@@ -441,3 +441,39 @@ window.MRNIV={prof:function(){var p=P();return p?{name:p.name,av:img(p.av||'rico
  openSet:function(){return new Set(HAS[view]||[])},autoUp:autoUp,prog:prog,
  ensure:function(){if(!PS)ld()},show:function(s){HI=[];SC=s||'galaxie';draw()}};
 })();
+
+/* MR-FR-001 — parcours CE1, sans suppression des missions existantes. */
+(function(){
+var old=MRNIV.cpHome, bypass=false, mode='s', current=0, pos=0, selected=-1;
+var subjects=['Lina','Tom','Le chat','Le chien','Papa','Maman','Les enfants','Les oiseaux','Le bébé','Le lapin'];
+var verbs=['dessine','lit','dort','court','cuisine','chante','jouent','volent','sourit','saute'];
+var phrases=subjects.map(function(s,i){return s+' '+verbs[i]});
+var titles={s:["Qu’est-ce qu’une phrase ?","La majuscule","La fin de la phrase","Une phrase qui a du sens","Reconnaître une phrase complète"],a:["Phrases courtes et longues","Retrouver les limites des phrases","Le maître de la ponctuation","Reconstruire des phrases","Le détective des textes"]};
+var rules={s:["Une phrase transmet une idée. À l’écrit, elle commence par une majuscule et se termine par un signe de ponctuation.","Une phrase commence par une majuscule.","Le point termine une déclaration, le point d’interrogation une question, le point d’exclamation peut exprimer une émotion.","Les mots sont organisés pour transmettre une idée, réelle ou imaginaire.","Vérifie le début, la fin et le sens."],a:["Une phrase peut être courte ou enrichie de précisions.","Repère chaque idée et les limites des phrases.","Choisis la ponctuation selon le message. La virgule peut séparer des éléments ou une précision.","Reconstruis les mots pour transmettre une idée.","Relis le texte, vérifie les majuscules, les signes et le sens."]};
+var questions=['Où vas-tu','Comment vas-tu','Qui est là','Quand pars-tu','Pourquoi ris-tu','Que fais-tu','Où est ton sac','Quel âge as-tu','Qui vient demain','Comment fais-tu'];
+var exclam=['Quel beau soleil','Quelle surprise','Bravo','Quel joli dessin','Quelle joie','Attention','Quel beau gâteau','Super','Quel bonheur','Quelle belle journée'];
+function lower(s){return s.charAt(0).toLowerCase()+s.slice(1)}
+function q(i){var p=phrases[i], n=phrases[(i+1)%10], words=p.split(' '), wrong=words.slice().reverse().join(' '), opts, prompt, answer;
+if(mode==='s'){
+if(current===0){prompt='Quelle est une phrase ?';opts=[subjects[i],p+'.',wrong];answer=1}
+if(current===1){prompt='Choisis la majuscule correcte.';opts=[lower(p)+'.',p+'.'];answer=1}
+if(current===2){var k=i%3;prompt=(k===0?p:k===1?questions[i]:exclam[i])+' …';opts=['.','?','!'];answer=k}
+if(current===3){prompt='Quelle phrase est bien organisée ?';opts=[wrong+'.',p+'.'];answer=1}
+if(current===4){prompt='Vérifie le début, la fin et le sens.';opts=[lower(p)+'.',p,p+'.'];answer=2}
+}else{
+if(current===0){prompt='Quelle phrase ajoute une précision ?';opts=[p+'.',p+' '+(i%2?'dans le jardin':'ce matin')+'.'];answer=1}
+if(current===1){prompt=p+' '+lower(n)+' — Combien de phrases peux-tu retrouver ?';opts=['Une','Deux','Trois'];answer=1}
+if(current===2){var k=i%4;prompt=k===3?'Ce matin … '+lower(p)+'.':(k===0?p:k===1?questions[i]:exclam[i])+' …';opts=['.','?','!',','];answer=k}
+if(current===3){prompt='Remets les mots dans l’ordre : '+wrong;opts=[wrong+'.',p+'.'];answer=1}
+if(current===4){prompt='Corrige : '+lower(p)+' '+lower(n);opts=[p+'. '+n+'.',lower(p)+'. '+lower(n)+'.',p+' '+n+'.'];answer=0}
+}
+return {prompt:prompt,opts:opts,answer:answer}}
+function key(i,j){return 'mrfr001_'+mode+'_'+i+'_'+j}
+function count(i){var n=0;for(var j=0;j<10;j++)if(save[key(i,j)])n++;return n}
+function bind(id,fn){var e=document.getElementById(id);if(e)e.onclick=fn}
+function audio(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='fr-FR';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function menu(){app.innerHTML=tabs('g')+'<h1>Français · CE1</h1><p>Phase 1 — Les fondamentaux</p><div style="display:flex;gap:8px"><button class="go" id="mrfr-s" style="flex:1;opacity:'+(mode==='s'?1:.65)+'">Parcours scolaire</button><button class="go" id="mrfr-a" style="flex:1;opacity:'+(mode==='a'?1:.65)+'">Parcours avancé</button></div><h2>Séquence 1 — La phrase</h2><h3>Reconnaître une phrase</h3><p>5 mini-leçons · 50 exercices</p>'+titles[mode].map(function(t,i){return '<button class="go" data-frlesson="'+i+'" style="display:block;width:100%;margin:8px 0">'+(i+1)+'. '+t+' · '+count(i)+'/10</button>'}).join('')+'<button class="go" id="mrfr-old" style="margin-top:16px">Tous mes cours existants</button>';bindTabs();bind('mrfr-s',function(){mode='s';menu()});bind('mrfr-a',function(){mode='a';menu()});bind('mrfr-old',function(){bypass=true;try{home()}finally{bypass=false}});app.querySelectorAll('[data-frlesson]').forEach(function(b){b.onclick=function(){current=+b.dataset.frlesson;lesson()}})}
+function lesson(){app.innerHTML=tabs('g')+'<button class="go" id="mrfr-back">Retour aux mini-leçons</button><h1>'+titles[mode][current]+'</h1><div style="background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px"><p>'+rules[mode][current]+'</p><p style="font-size:1.5rem;font-weight:800">'+phrases[current]+'.</p><button class="go" id="mrfr-audio">Écouter</button></div><button class="go" id="mrfr-start">Je m’entraîne · 10 exercices</button>';bindTabs();bind('mrfr-back',menu);bind('mrfr-audio',function(){audio(rules[mode][current])});bind('mrfr-start',function(){pos=0;selected=-1;exercise()})}
+function exercise(){var x=q(pos);app.innerHTML=tabs('g')+'<button class="go" id="mrfr-back">Retour</button><h2>Exercice '+(pos+1)+'/10</h2><p class="big">'+x.prompt+'</p><button class="go" id="mrfr-audio">Écouter</button>'+x.opts.map(function(o,i){return '<button class="go" data-franswer="'+i+'" style="display:block;width:100%;margin:8px 0;'+(selected===i?'border:3px solid '+(i===x.answer?'var(--ok)':'var(--ko)'):'')+'">'+o+'</button>'}).join('')+(selected<0?'':selected===x.answer?'<p>Bravo ! '+rules[mode][current]+'</p><button class="go" id="mrfr-next">Suivant</button>':'<p>Essaie encore. '+rules[mode][current]+'</p>');bindTabs();bind('mrfr-back',lesson);bind('mrfr-audio',function(){audio(x.prompt)});app.querySelectorAll('[data-franswer]').forEach(function(b){b.onclick=function(){selected=+b.dataset.franswer;if(selected===x.answer){save[key(current,pos)]=1;persist()}exercise()}});bind('mrfr-next',function(){if(pos===9){menu();return}pos++;selected=-1;exercise()})}
+MRNIV.cpHome=function(kind){if(!bypass&&kind==='fr'&&MRNIV.lv()==='CE1'){menu();return true}return old(kind)};
+})();
