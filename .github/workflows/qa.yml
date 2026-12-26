@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'mr-niveaux.js'
+      - 'mr-lecture-055d*.js'
       - 'index.html'
       - 'tests/**'
       - '.github/workflows/qa.yml'
@@ -19,5 +20,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: node tests/mr-fr-055c-audit.cjs
+      - run: node tests/mr-fr-055d-audit.cjs
       - run: pip install playwright==1.57.0
       - run: python tests/test_mr_055c.py
+      - run: python tests/test_mr_055d.py
