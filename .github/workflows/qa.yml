@@ -20,5 +20,4 @@ jobs:
           python-version: '3.12'
       - run: node tests/mr-fr-055c-audit.cjs
       - run: pip install playwright==1.57.0
-      - run: python -m playwright install --with-deps chromium
       - run: python tests/test_mr_055c.py

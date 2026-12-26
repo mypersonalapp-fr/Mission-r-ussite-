@@ -1,4 +1,4 @@
-import pathlib, threading, functools, re
+import pathlib, threading, functools, re, os
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -6,7 +6,8 @@ server=ThreadingHTTPServer(("127.0.0.1",0),functools.partial(SimpleHTTPRequestHa
 threading.Thread(target=server.serve_forever,daemon=True).start()
 try:
  with sync_playwright() as p:
-  browser=p.chromium.launch()
+  # Sur GitHub, on utilise le Chrome déjà installé sur la machine.
+  browser=p.chromium.launch(channel="chrome" if os.environ.get("CI") else None)
   page=browser.new_page()
   errors=[]
   page.on("pageerror",lambda e: errors.append(str(e)))
@@ -22,6 +23,9 @@ try:
   page.route(re.compile(r"/mr-niveaux\.js(?:\?.*)?$"),instrument)
   page.goto(url,wait_until="load")
   page.wait_for_function("!!window.__mrQA")
+  # Passer l'écran d'accueil (il recouvre les boutons des exercices).
+  page.wait_for_selector("#mrn",state="visible")
+  page.evaluate("()=>{document.getElementById('mrn').style.display='none'}")
   assert not errors,errors
   page.evaluate("()=>{__mrQA.seed(189);__mrQA.start('s',190)}")
   assert not page.evaluate("__mrQA.state().next")
