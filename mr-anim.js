@@ -153,3 +153,108 @@
   if(document.readyState!=='complete')addEventListener('load',function(){tickDom([]);});
   }catch(e){}
 })();
+
+/* MR-UI-REFRESH-001 — Tirer vers le bas pour actualiser.
+   Le document n'est rechargé que depuis un écran de navigation reconnu.
+   Les exercices (dont ceux dont les réponses vivent seulement en mémoire),
+   les formulaires, les jeux et les histoires restent entièrement intacts. */
+(function(){
+ 'use strict';
+ var D=document,KEY='mr-pull-refresh-return-v1',gesture=null,busy=false,timer=null,status,blocked='input,textarea,select,button,a,summary,canvas,[contenteditable="true"],[role="button"],[data-gl],[data-sub],#mrbar,#mrfab,#mrch,#mrpm';
+ var q=function(s,root){return (root||D).querySelector(s)};
+ var visible=function(el){return !!el&&el.getClientRects().length&&getComputedStyle(el).visibility!=='hidden'&&!el.closest('[hidden]')};
+ var appHome=function(a){return !!q('[data-sub],.hmap,.hwrapL',a)};
+ function title(a){return (q('h1',a)?.textContent||'').trim()}
+ function selected(a,s){return q(s,a)?.dataset||{}}
+ function route(){
+  var a=D.getElementById('app'),overlay=D.getElementById('mrn');
+  if(!a||!window.MRNIV||q('#mrch,#mrpm,#histf')||q('.mr-zo')||D.activeElement?.matches('input,textarea,select,[contenteditable="true"]'))return null;
+  if(visible(overlay))return visible(q('.scr.space',overlay))?{kind:'galaxy'}:null;
+  if(!visible(a))return null;
+  var level=MRNIV.lv();
+  // Only restore the ordinary current level; a temporary preview of another level is not a safe reload.
+  try{var p=JSON.parse(localStorage.getItem('mr-prof')||'null');if(p&&p.list?.find(x=>x.id===p.cur)?.lvl!==level)return null}catch(_){return null}
+  if(appHome(a))return {kind:'home'};
+  if(typeof cur!=='undefined'&&cur)return null;
+  if(q('#mr055d [data-mode]',a))return {kind:'subject',subject:'r',level:level};
+  if(q('#mr055e [data-mode]',a))return {kind:'subject',subject:'e',level:level};
+  var f=q('[data-frsection]',a),c=q('[data-frcourse]',a),l=q('[data-frlesson]',a);
+  if(f)return {kind:'fr',level:level,section:f.dataset.frsection==='-2'?-1:-2};
+  var sectionFor=function(course){return course<7?0:course<15?1:course<25?2:course<31?3:course<38?4:5};
+  if(c){var course=Number(c.dataset.frcourse);return {kind:'fr',level:level,section:sectionFor(course)}}
+  if(l&&q('#mrfr-s',a)&&q('#mrfr-a',a)){
+   var course=Math.floor(Number(l.dataset.frlesson)/5);
+   return {kind:'fr',level:level,section:sectionFor(course),course:course,mode:q('#mrfr-a',a).style.opacity==='1'?'a':'s'};
+  }
+  var h=title(a), map={'Français':'g','Vocabulaire':'v','Conjugaison':'c','Maths':'m','⏱️ Calcul mental':'f','Culture générale':'k','Jeux':'j','Logique':'l','Choisis une histoire':'s'};
+  var subject=map[h];if(!subject&&/^(Français|Maths) · (CP|CE2)$/.test(h))subject=h.startsWith('Français')?'g':'m';
+  // A positive menu whitelist, not a blacklist of known exercise widgets.
+  if(!subject||(!q('.cgw,.menu,[data-mt],[data-lg],[data-v],.lc',a)&&subject!=='l'))return null;
+  var cg={};if(typeof CG!=='undefined')Object.keys(CG).forEach(k=>{if(/^[a-z0-9]{1,12}$/i.test(k)&&Number.isInteger(CG[k]))cg[k]=CG[k]});
+  return {kind:'subject',subject:subject,level:level,cg:cg,math:selected(a,'[data-mt].on').mt||null};
+ }
+ function restore(){
+  var r;try{r=JSON.parse(sessionStorage.getItem(KEY)||'null');sessionStorage.removeItem(KEY)}catch(_){return}
+  if(!r||!window.MRNIV||r.kind==='home'||r.kind==='galaxy')return;
+  if(r.level!==MRNIV.lv()||!appHome(D.getElementById('app')))return;
+  try{
+   if(r.kind==='subject'&&['g','v','c','m','f','k','j','l','s','r','e'].includes(r.subject)){
+    if(r.cg&&typeof CG!=='undefined')Object.keys(r.cg).forEach(k=>{if(/^[a-z0-9]{1,12}$/i.test(k)&&Number.isInteger(r.cg[k]))CG[k]=r.cg[k]});
+    GO[r.subject]();
+    if(r.math&&/^[a-z]{1,8}$/.test(r.math))q('[data-mt="'+r.math+'"]')?.click();
+   }else if(r.kind==='fr'){
+    GO.g();if(r.section===-1)return;q('[data-frsection="-2"]')?.click();
+    if(Number.isInteger(r.section)&&r.section>=0&&r.section<=5)q('[data-frsection="'+r.section+'"]')?.click();
+    if(Number.isInteger(r.course)&&r.course>=0&&r.course<44){q('[data-frcourse="'+r.course+'"]')?.click();q(r.mode==='a'?'#mrfr-a':'#mrfr-s')?.click()}
+   }
+  }catch(_){}
+ }
+ function label(t,delay){clearTimeout(timer);status.textContent=t;if(delay)timer=setTimeout(function(){status.textContent=''},delay)}
+ function top(target){
+  if(window.scrollY>1||D.scrollingElement?.scrollTop>1)return false;
+  for(var el=target;el&&el!==D.body;el=el.parentElement)if(el.scrollTop>1)return false;
+  return true;
+ }
+ function point(list,id){return Array.from(list||[]).find(t=>t.identifier===id)}
+ function cancel(){if(gesture?.armed&&!busy)label('');gesture=null}
+ async function refresh(){
+  if(busy)return;
+  var r=route();if(!r){label('Termine ton activité avant d’actualiser.',2400);return}
+  var signature=JSON.stringify(r),controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),9000);
+  busy=true;label('Actualisation…');
+  try{
+   // Vérification réseau avant de quitter les menus : une panne ne détruit pas l'écran courant.
+   const response=await fetch(location.href,{method:'HEAD',cache:'no-store',credentials:'same-origin',signal:controller.signal});
+   if(!response.ok||!response.headers.get('content-type')?.includes('text/html'))throw Error('offline');
+   if(signature!==JSON.stringify(route())){label('Écran conservé : actualisation annulée.',2400);return}
+   sessionStorage.setItem(KEY,signature);
+   sessionStorage.setItem('mr-skip',r.kind==='galaxy'?'galaxie':'app');
+   location.reload();
+  }catch(_){try{sessionStorage.removeItem(KEY)}catch(_){}label('Impossible d’actualiser. Réessaie.',2400)}
+  finally{clearTimeout(timeout);busy=false}
+ }
+ function start(e){
+  cancel();if(busy||e.touches.length!==1||window.visualViewport?.scale>1.15||!top(e.target)||e.defaultPrevented||e.target instanceof Element&&e.target.closest(blocked))return;
+  var t=e.touches[0];gesture={id:t.identifier,x:t.clientX,y:t.clientY,target:e.target,armed:false,start:performance.now()};
+ }
+ function move(e){
+  if(!gesture)return;if(e.touches.length!==1||e.defaultPrevented||!top(gesture.target)){cancel();return}
+  var t=point(e.touches,gesture.id);if(!t){cancel();return}var dx=Math.abs(t.clientX-gesture.x),dy=t.clientY-gesture.y;
+  if(dy<-12||dx>18&&dx>Math.max(0,dy)*.75){cancel();return}
+  if(dy>12&&dy>dx*1.7)gesture.armed=true;
+  if(gesture.armed){if(e.cancelable)e.preventDefault();label(dy>=76?'Relâche pour actualiser':'↓ Tire pour actualiser')}
+ }
+ function end(e){
+  if(!gesture)return;var g=gesture;gesture=null;var t=point(e.changedTouches,g.id),dy=t?t.clientY-g.y:0,dx=t?Math.abs(t.clientX-g.x):0;
+  if(!g.armed||!t||e.touches.length||!top(g.target)||dy<76||dy<dx*2||performance.now()-g.start>2500){if(g.armed)label('');return}
+  if(e.cancelable)e.preventDefault();void refresh();
+ }
+ function initialise(){
+  if(!D.body||D.getElementById('mr-refresh-status'))return;
+  var style=D.createElement('style');style.textContent='html,body,#mrn,#mrn .scr{overscroll-behavior-y:none}#mr-refresh-status{position:fixed;z-index:100001;top:calc(env(safe-area-inset-top,0px) + 10px);left:50%;transform:translateX(-50%);max-width:calc(100vw - 32px);width:max-content;padding:9px 14px;border:2px solid #d9dff5;border-radius:20px;background:#fff;color:#1b2347;font:800 13px/1.35 var(--body,Nunito,system-ui,sans-serif);text-align:center;box-shadow:0 4px 14px #1b234722;pointer-events:none}#mr-refresh-status:empty{display:none}';D.head.appendChild(style);
+  status=D.createElement('div');status.id='mr-refresh-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');D.body.appendChild(status);
+  D.addEventListener('touchstart',start,{passive:true});D.addEventListener('touchmove',move,{passive:false});D.addEventListener('touchend',end,{passive:false});D.addEventListener('touchcancel',cancel,{passive:true});window.addEventListener('blur',cancel);
+  restore();
+ }
+ if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',initialise,{once:true});else initialise();
+})();

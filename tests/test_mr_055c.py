@@ -21,11 +21,12 @@ try:
    hook="""window.__mrQA={start:function(m,k){mode=m;current=k;frSection=5;frCourse=Math.floor(k/5);begin('train')},target:function(){return evalQuestion().target},question:function(){return evalQuestion()},state:function(){return {phase:phase,pos:pos,validated:acquired(current),next:unlocked(current+1),current:current,mode:mode}},seed:function(k,m){save[vk(k,m||'s')]=1},lesson:function(m,k){mode=m;current=k;frSection=5;frCourse=Math.floor(k/5);lesson()},clear:function(m,k){delete save[vk(k,m)];delete save['mrfr_dict_attempt_'+m+'_'+k]}};"""
    route.fulfill(status=200,content_type="application/javascript",body=source.replace(marker,hook+marker,1))
   page.route(re.compile(r"/mr-niveaux\.js(?:\?.*)?$"),instrument)
+  # Utiliser le parcours existant vers l’accueil au lieu de masquer le splash,
+  # dont le minuteur pourrait rouvrir l’interface de sélection pendant la recette.
+  page.add_init_script("sessionStorage.setItem('mr-skip','app')")
   page.goto(url,wait_until="load")
   page.wait_for_function("!!window.__mrQA")
-  # Passer l'écran d'accueil (il recouvre les boutons des exercices).
-  page.wait_for_selector("#mrn",state="visible")
-  page.evaluate("()=>{document.getElementById('mrn').style.display='none'}")
+  page.locator("#app").wait_for(state="visible")
   assert not errors,errors
   page.evaluate("()=>{__mrQA.seed(189);__mrQA.start('s',190)}")
   assert not page.evaluate("__mrQA.state().next")
