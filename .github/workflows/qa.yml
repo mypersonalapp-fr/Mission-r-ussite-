@@ -9,6 +9,7 @@ on:
       - 'mr-math-056b.js'
       - 'mr-math-056c.js'
       - 'mr-math-056d.js'
+      - 'mr-math-056e*.js'
       - 'mr-quiz.js'
       - 'mr-ech.js'
       - 'mr-longueurs.js'
@@ -36,6 +37,7 @@ jobs:
           python-version: '3.12'
       - run: node tests/mr-math-056c-audit.cjs
       - run: node tests/mr-math-056d-audit.cjs
+      - run: node tests/mr-math-056e-audit.cjs
       - run: node tests/mr-fr-055j-audit.cjs
       - run: node tests/mr-fr-055i-audit.cjs
       - run: node tests/mr-fr-055g-audit.cjs
@@ -61,3 +63,4 @@ jobs:
       - run: python tests/test_mr_math_056b.py
       - run: python tests/test_mr_math_056c.py
       - run: python tests/test_mr_math_056d.py
+      - run: python tests/test_mr_math_056e.py

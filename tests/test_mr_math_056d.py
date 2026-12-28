@@ -8,10 +8,13 @@ server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str
 threading.Thread(target=server.serve_forever,daemon=True).start();url=f'http://127.0.0.1:{server.server_port}/'
 profile={'cur':'p1','list':[{'id':'p1','name':'Recette CE1 fictive','av':'rico','lvl':'CE1','early':False,'pres':'m','tests':{},'rat':[]}],'data':{}}
 seed={'lab-bil':1,'mrfr_val_s_0':1,'mr_math_056b_v1':{'courses':{'lab-bil':{'certified':True,'certifiedAt':123,'history':[{'status':'passed','correct':14,'total':14,'ended':123}]}}}}
+# Scope: verify new assessments after the school fraction prerequisites were confirmed in a fictitious profile.
+for prereq in ('fh-cpt','fr-4'):
+ seed['mr_math_056b_v1']['courses'][prereq]={'certified':True,'certifiedAt':100,'history':[]}
 harness=r"""window.DQA={
  click:s=>{const b=document.querySelector(s);if(!b||b.disabled)throw Error('Contrôle '+s+' '+document.querySelector('#app')?.innerText.slice(0,120));b.click()},
  type:(sel,v)=>{let e=document.querySelector(sel);if(!e||e.disabled)throw Error('Champ '+sel);e.value=String(v);e.dispatchEvent(new Event('input',{bubbles:true}))},
- open:id=>{GO.m();let tab=id.includes('-fr-')?'fra':'sg';DQA.click('[data-mt="'+tab+'"]');if(document.querySelector('#cgback'))DQA.click('#cgback');const groups=[...document.querySelectorAll('[data-cg]')].map(x=>x.dataset.cg);for(const i of groups){DQA.click('[data-cg="'+i+'"]');const b=[...document.querySelectorAll('[data-m]')].find(x=>M[+x.dataset.m].id===id);if(b){b.click();return}DQA.click('#cgback')}throw Error('Cours invisible : '+id)},
+ open:(id)=>{let c=MRMATH056E.entry(id);if(!c)throw Error('module absent '+id);GO.m();document.querySelector('#m6-catalog').click();if(c.track==='a')document.querySelector('[data-m6-track=a]').click();document.querySelector('[data-m6-domain='+c.domain+']').click();let b=document.querySelector('[data-m6-course='+id+']');if(!b)throw Error('cours invisible '+id);b.click();let launch=document.querySelector('#m6-start');if(!launch||launch.disabled)throw Error('cours verrouillé '+id);launch.click()},
  now:()=>M[cur.m].steps[cur.i],
  field:(q,wrong)=>{DQA.type('#m6-n',wrong?q.expected+1:q.expected);DQA.type('#m6-d',q.n);DQA.click('[data-m6-model="'+q.ans+'"]')},
  collect:(q,wrong=false)=>{if(wrong){let actual=q.observations[0];DQA.click('[data-m6-group="'+((actual+1)%q.categories.length)+'"]');if(st.m056d.obs!==0)throw Error('Mauvaise catégorie comptée')}
