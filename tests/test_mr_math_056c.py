@@ -9,7 +9,7 @@ threading.Thread(target=server.serve_forever,daemon=True).start();url=f'http://1
 profile={'cur':'p1','list':[{'id':'p1','name':'Recette variantes','av':'rico','lvl':'CE1','early':False,'pres':'m','tests':{},'rat':[]}],'data':{}}
 old={'lab-bil':1,'mrfr_val_s_0':1,'mr_math_056b_v1':{'courses':{'lab-bil':{'certified':True,'certifiedAt':100,'history':[{'correct':14,'total':14,'status':'passed','ended':100}], 'active':{'started':101,'status':'in-progress','expected':[1],'items':{'1':{'complete':True,'success':True}}}}}}}
 # The bank is observed after actual app boot, by opening each menu. No hidden simulated module list.
-inventory="""()=>{GO.h();document.querySelector('[data-sub=m]').click();let c=document.querySelector('#mrch [data-go=m]');if(c)c.click();const ids=new Set();for(let tab of [...document.querySelectorAll('[data-mt]')].map(x=>x.dataset.mt)){document.querySelector('[data-mt="'+tab+'"]').click();MRORD.forEach(i=>ids.add(M[i].id))}GO.f();document.querySelector('[data-mt=calc]').click();MRORD.forEach(i=>ids.add(M[i].id));return M.filter(m=>ids.has(m.id)&&m.mth&&!m.cp&&!m.ce2).map(m=>({id:m.id,steps:m.steps}))}"""
+inventory="""()=>{GO.h();document.querySelector('[data-sub=m]').click();let c=document.querySelector('#mrch [data-go=m]');if(c)c.click();const ids=new Set();for(let tab of [...document.querySelectorAll('[data-mt]')].map(x=>x.dataset.mt)){document.querySelector('[data-mt="'+tab+'"]').click();MRORD.forEach(i=>ids.add(M[i].id))}GO.f();document.querySelector('[data-mt=calc]').click();MRORD.forEach(i=>ids.add(M[i].id));return M.filter(m=>ids.has(m.id)&&m.mth&&!m.cp&&!m.ce2&&!m.mathCoverage).map(m=>({id:m.id,steps:m.steps}))}"""
 def unique(ms,omit=()):
  d=collections.Counter()
  for m in ms:
