@@ -27,10 +27,10 @@ try:
   p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHPROBLEMS056G&&!!window.MRNIV&&!!window.MRMATHMENTAL056F');p.evaluate(H)
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.evaluate("QPG.detail('m056g-01-s')");assert p.locator('#m6-start').is_enabled();p.evaluate("QPG.detail('m056g-03-s')");assert p.locator('#m6-start').is_disabled();p.evaluate("QPG.detail('m056g-01-a')");assert p.locator('#m6-start').is_disabled()
-  inv=p.evaluate('QPG.inventory()');assert len(inv)==546,len(inv);assert len([i for i in inv if i['id'].startswith('m056g-')])==75
+  inv=p.evaluate('QPG.inventory()');assert len(inv)==653,len(inv);assert len([i for i in inv if i['id'].startswith('m056g-')])==75
   assert p.evaluate("save['pb-et']===1&&!MRMATH056B.peek(save,'m056g-27-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='pb-et'))");assert p.evaluate("MRMATH056E.route().id==='m056g-27-s'&&cur===null")
-  print('PASS 546 cours actifs, 75 problèmes, archives et prérequis',flush=True)
+  print('PASS 653 cours actifs, 75 problèmes, archives et prérequis',flush=True)
   r=p.evaluate("QPG.run('m056g-01-s',[true,true])");assert r['score']==8 and r['status']=='review',r;assert not p.evaluate("MRMATH056B.peek(save,'m056g-01-s').certified")
   p.locator('#math-review').click();p.locator('#math-problems-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056g-01-s'))")
   for q in p.evaluate("MRMATHPROBLEMS056G_DATA.getLevel('m056g-01-s').remedy.slice(0,2)"):
