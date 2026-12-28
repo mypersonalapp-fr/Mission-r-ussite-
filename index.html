@@ -13,8 +13,8 @@
 <title>Mission réussite</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800&family=Playwrite+FR+Moderne&display=swap">
 <style>
-/* animations : mr-anim.css + mr-anim.js */</style><link rel="stylesheet" href="mr-anim.css"><script src="mr-anim.js?v=055g-20261228"></script><script src="mr-en.js?v=1"></script><script src="mr-ech.js?v=1"></script><script src="mr-hist.js?v=1"></script><script src="mr-orient.js?v=1"></script><script src="mr-tables.js?v=1"></script><script src="mr-longueurs.js?v=1"></script><script src="mr-phen.js?v=4"></script><script src="mr-fracpb.js?v=1"></script>
-<script src="mr-quiz.js"></script><script src="mr-rico.js?v=1"></script><script src="mr-cp.js"></script><script src="mr-ce2.js"></script><script src="mr-defis.js"></script><script src="mr-log.js"></script><script src="mr-imp.js"></script><script src="mr-tn.js"></script><script src="mr-voc-data.js?v=2"></script><script src="mr-voc-riche.js?v=1"></script><script src="mr-voc.js?v=2"></script><script src="mr-sy.js?v=1"></script><script src="mr-voc-en-data.js?v=5"></script><script src="mr-voc-en.js?v=5"></script><script src="mr-pres.js"></script><script src="mr-niveaux.js?v=055g-20261228"></script><script src="mr-lecture-055d-data.js?v=1"></script><script src="mr-lecture-055d.js?v=reset-20261228"></script><script src="mr-ecriture-055e-data.js?v=1"></script><script src="mr-ecriture-055e.js?v=reset-20261228"></script><script src="mr-vocab-055f-data.js?v=1"></script><script src="mr-vocab-055f-networks.js?v=1"></script><script src="mr-vocab-055f.js?v=1"></script><script src="mr-oral-055g-data.js?v=1"></script><script src="mr-oral-055g.js?v=1"></script><script src="mr-surpasse.js"></script><style>/* Layout : une mission = un écran court, une seule action à la fois, grosses zones tactiles. Code couleur constant : rouge = verbe, bleu = groupe nominal, vert = pronom. */
+/* animations : mr-anim.css + mr-anim.js */</style><link rel="stylesheet" href="mr-anim.css"><script src="mr-anim.js?v=055h-20261228"></script><script src="mr-en.js?v=1"></script><script src="mr-ech.js?v=1"></script><script src="mr-hist.js?v=1"></script><script src="mr-orient.js?v=1"></script><script src="mr-tables.js?v=1"></script><script src="mr-longueurs.js?v=1"></script><script src="mr-phen.js?v=4"></script><script src="mr-fracpb.js?v=1"></script>
+<script src="mr-quiz.js"></script><script src="mr-rico.js?v=1"></script><script src="mr-cp.js"></script><script src="mr-ce2.js"></script><script src="mr-defis.js"></script><script src="mr-log.js"></script><script src="mr-imp.js"></script><script src="mr-tn.js"></script><script src="mr-voc-data.js?v=2"></script><script src="mr-voc-riche.js?v=1"></script><script src="mr-voc.js?v=2"></script><script src="mr-sy.js?v=1"></script><script src="mr-voc-en-data.js?v=5"></script><script src="mr-voc-en.js?v=5"></script><script src="mr-pres.js"></script><script src="mr-niveaux.js?v=055h-20261228"></script><script src="mr-lecture-055d-data.js?v=1"></script><script src="mr-lecture-055d.js?v=055h-20261228"></script><script src="mr-ecriture-055e-data.js?v=1"></script><script src="mr-ecriture-055e.js?v=055h-20261228"></script><script src="mr-vocab-055f-data.js?v=1"></script><script src="mr-vocab-055f-networks.js?v=1"></script><script src="mr-vocab-055f.js?v=055h-20261228"></script><script src="mr-oral-055g-data.js?v=1"></script><script src="mr-oral-055g.js?v=055h-20261228"></script><script src="mr-periodes-055h-data.js?v=1"></script><script src="mr-periodes-055h-bilans.js?v=1"></script><script src="mr-periodes-055h.js?v=1"></script><script src="mr-surpasse.js"></script><style>/* Layout : une mission = un écran court, une seule action à la fois, grosses zones tactiles. Code couleur constant : rouge = verbe, bleu = groupe nominal, vert = pronom. */
 :root{
   --bg:#f2f5ff; --card:#ffffff; --ink:#1b2347; --soft:#5b6491; --line:#d9dff5;
   --verb:#e0393f; --verb-bg:#ffe3e4;
@@ -956,9 +956,9 @@ const home=()=>{
 const tabs=on=>`<div class="tabs"><button class="tab" data-tab="h" style="flex:0 0 auto;padding-inline:18px">🏠 Accueil</button></div>`;
 const bindTabs=()=>app.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{const k=b.dataset.tab;if(k!=='h'&&!openSet().has(k)){toast(window.MRNIV?MRNIV.lockMsg():'🔒 Réussis une mission pour débloquer cette destination');return;}GO[k]();});
 const soon=(t,e)=>{stopCr(); cur=null; app.innerHTML=`${tabs('x')}<h1>${e} ${t}</h1><p style="margin-top:14px;font-weight:800;color:var(--soft)">Cet espace arrive bientôt.</p>`;bindTabs();};
-const lecture=(ancienne=false)=>{
+const lecture=(ancienne=false,annual=null)=>{
   stopCr(); cur=null; flStop();
-  if(!ancienne&&window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRLECT055D&&window.MR055D_DATA){return MRLECT055D.open({app,tabs,bindTabs,getSave:()=>save,persist,say,legacy:()=>lecture(true),fluence});}
+  if(!ancienne&&window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRLECT055D&&window.MR055D_DATA){return MRLECT055D.open({app,tabs,bindTabs,getSave:()=>save,persist,say,legacy:()=>lecture(true),fluence},annual);}
   const L=['l-oral','l-lire'].map(id=>M.find(m=>m.id===id)).filter(Boolean);
   const nf=FLD.filter(x=>flRes(x.n)).length;
   const L2=['l-liaison','l-ponct','l-guide'].map(id=>M.find(m=>m.id===id)).filter(Boolean);
@@ -1596,9 +1596,9 @@ vocTheme("v-chambre","La chambre","Lit, lampe, réveil, jouet…","🧸",[
 BANK.voc=window.vocBank?vocBank():[];
 delete CNAME.mix; CNAME.voc='Vocabulaire'; CNAME.mix='Mélange de tout';
 
-const vocab=(ancienne=false)=>{
+const vocab=(ancienne=false,annual=null)=>{
   stopCr();cur=null;flStop();
-  if(!ancienne&&window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRVOC055F&&window.MR055F_DATA){return MRVOC055F.open({app,tabs,bindTabs,getSave:()=>save,persist,say,legacy:()=>vocab(true)});}
+  if(!ancienne&&window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRVOC055F&&window.MR055F_DATA){return MRVOC055F.open({app,tabs,bindTabs,getSave:()=>save,persist,say,legacy:()=>vocab(true)},annual);}
   const list=window.vocGroups?vocGroups():[], gd=g=>g.ks.every(k=>vocDone(k)), done=list.filter(gd).length;
   app.innerHTML=tabs('v')+`<h1>Vocabulaire</h1>
   <p style="margin-top:8px;color:var(--soft);font-weight:700">Choisis un sujet : fiches, démos et quiz.</p>
@@ -4430,7 +4430,7 @@ const intro=p=>{
   document.getElementById('back').onclick=accueil;
   document.getElementById('cn').onclick=()=>{if(p<2)intro(p+1);else{save.rintro=1;persist();adventure();}};
 };
-const GO={o:()=>{stopCr();cur=null;flStop();if(window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRORAL055G&&window.MR055G_DATA)return MRORAL055G.open({app,tabs,bindTabs,getSave:()=>save,persist,say,legacy:()=>lecture(true)});return lecture();},e:()=>{stopCr();cur=null;flStop();if(window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRECR055E)return MRECR055E.open({app,tabs,bindTabs,getSave:()=>save,persist,say,legacy:home});return home();},g:()=>home(),c:()=>conjug(),m:()=>{mmode='m';mtab='nb';maths();},j:()=>jeux(),s:()=>stories(),k:()=>culture(),l:()=>logique(),f:()=>{mmode='f';mtab='calc';maths();},r:()=>lecture(),v:()=>vocab(),h:()=>accueil()};
+const GO={p:()=>{stopCr();cur=null;flStop();if(window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRANNUAL055H&&window.MR055H_PLAN)return MRANNUAL055H.open({app,tabs,bindTabs,getSave:()=>save,persist,launch:(k,opt)=>GO[k](opt)});return home();},o:(opts=null)=>{stopCr();cur=null;flStop();if(window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRORAL055G&&window.MR055G_DATA)return MRORAL055G.open({app,tabs,bindTabs,getSave:()=>save,persist,say,legacy:()=>lecture(true)},opts);return lecture();},e:(opts=null)=>{stopCr();cur=null;flStop();if(window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRECR055E)return MRECR055E.open({app,tabs,bindTabs,getSave:()=>save,persist,say,legacy:home},opts);return home();},g:()=>home(),c:()=>conjug(),m:()=>{mmode='m';mtab='nb';maths();},j:()=>jeux(),s:()=>stories(),k:()=>culture(),l:()=>logique(),f:()=>{mmode='f';mtab='calc';maths();},r:(opts=null)=>lecture(false,opts),v:(opts=null)=>vocab(false,opts),h:()=>accueil()};
 function adventure(){
   stopCr(); if(typeof mstop==='function')mstop(); cur=null; clearInterval(pzIv);
   if(!save.rintro){intro(0);return;}

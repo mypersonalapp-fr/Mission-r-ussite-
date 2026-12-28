@@ -180,6 +180,7 @@
   if(q('#mr055e [data-mode]',a))return {kind:'subject',subject:'e',level:level};
   if(q('#mr055f #f-skills,#mr055f [data-mode]',a))return {kind:'subject',subject:'v',level:level};
   if(q('#mr055g #o-listen,#mr055g [data-mode]',a))return {kind:'subject',subject:'o',level:level};
+  if(q('#mr055h [data-period]',a)&&!q('#h-bilan-response',a))return {kind:'subject',subject:'p',level:level};
   var f=q('[data-frsection]',a),c=q('[data-frcourse]',a),l=q('[data-frlesson]',a);
   if(f)return {kind:'fr',level:level,section:f.dataset.frsection==='-2'?-1:-2};
   var sectionFor=function(course){return course<7?0:course<15?1:course<25?2:course<31?3:course<38?4:5};

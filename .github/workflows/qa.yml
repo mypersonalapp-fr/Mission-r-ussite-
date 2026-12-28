@@ -7,6 +7,9 @@ on:
       - 'mr-anim.js'
       - 'mr-lecture-055d*.js'
       - 'mr-ecriture-055e*.js'
+      - 'mr-vocab-055f*.js'
+      - 'mr-oral-055g*.js'
+      - 'mr-periodes-055h*.js'
       - 'index.html'
       - 'tests/**'
       - '.github/workflows/qa.yml'
@@ -29,6 +32,7 @@ jobs:
       - run: node tests/mr-fr-055d-audit.cjs
       - run: node tests/mr-fr-055e-audit.cjs
       - run: pip install playwright==1.57.0
+      - run: python tests/test_mr_055h.py
       - run: python tests/test_mr_055g.py
       - run: python tests/test_mr_055f.py
       - run: python tests/test_mr_reset.py

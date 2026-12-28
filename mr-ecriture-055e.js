@@ -173,5 +173,5 @@ body:has(#mr055e) #mrfab,body:has(#mr055e) #mrbar{display:none!important}
 #mr055e .e-check{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;font-weight:600;margin:8px 0}#mr055e .e-check input{flex:0 0 24px;width:24px;height:24px;accent-color:var(--gn)}
 #mr055e .e-images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}#mr055e .e-images.single{grid-template-columns:1fr}#mr055e .e-picture{background:linear-gradient(180deg,#e1f4ff 0 74%,#c9e8c2 74%);min-height:105px;border:1px solid #b6d1d1;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#21374b;text-align:center}#mr055e .e-picture span{font-size:clamp(29px,9vw,44px);line-height:1.5}#mr055e .single .e-picture span{font-size:clamp(27px,10vw,54px);letter-spacing:1px}#mr055e .e-picture small{font-size:12px;font-weight:800}
 `;
-root.MRECR055E={open(c){ctx=c;mode=state().mode==='a'?'a':'s';home()},check,normalize};
+root.MRECR055E={open(c,opts=null){ctx=c;mode=opts?.mode==='a'?'a':opts?.mode==='s'?'s':state().mode==='a'?'a':'s';if(opts?.id&&course(opts.id)&&allowed(opts.id)){openCourse(opts.id);return}home()},check,normalize};
 })(typeof window==='undefined'?globalThis:window);

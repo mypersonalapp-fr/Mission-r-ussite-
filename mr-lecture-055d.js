@@ -223,5 +223,5 @@
   #mr055d .mr55-example{padding:10px;border-left:3px solid var(--gn);background:var(--bg);border-radius:8px;white-space:pre-line}#mr055d label{display:block;font-weight:800;margin:10px 0 5px}#mr055d select,#mr055d input{width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px;font-size:16px}
   #mr055d .mr55-note{font-size:13px;color:var(--soft)}
   `;
-  root.MRLECT055D={open(c){ctx=c;mode=state().mode==='a'?'a':'s';home()},passages,mastery};
+  root.MRLECT055D={open(c,opts=null){ctx=c;mode=opts?.mode==='a'?'a':opts?.mode==='s'?'s':state().mode==='a'?'a':'s';if(opts?.id&&getCourse(opts.id)&&allowed(opts.id)){openCourse(opts.id);return}home()},passages,mastery};
 })(window);
