@@ -73,6 +73,7 @@ function home(){
  document.querySelectorAll('#mr055e [data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;state().mode=mode;persist();home()});
  document.querySelectorAll('#mr055e [data-course]').forEach(b=>b.onclick=()=>openCourse(b.dataset.course));
  bind('e-resume',()=>openCourse(pending.id));bind('e-parent',portfolio);bind('e-legacy',ctx.legacy);
+if(root.MRNIV?.installFrenchReset)root.MRNIV.installFrenchReset(el('mr055e'),'writing',()=>{mode='s';home()});
 }
 function openCourse(id){if(!course(id)||!allowed(id))return;active=id;entry().session?draw():lesson()}
 function lesson(){

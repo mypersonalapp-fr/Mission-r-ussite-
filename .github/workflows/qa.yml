@@ -21,11 +21,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: node tests/mr-fr-reset-audit.cjs
       - run: node tests/mr-fr-055a-bis-audit.cjs
       - run: node tests/mr-fr-055c-audit.cjs
       - run: node tests/mr-fr-055d-audit.cjs
       - run: node tests/mr-fr-055e-audit.cjs
       - run: pip install playwright==1.57.0
+      - run: python tests/test_mr_reset.py
       - run: python tests/test_mr_055a_bis.py
       - run: python tests/test_mr_055c.py
       - run: python tests/test_mr_055d.py

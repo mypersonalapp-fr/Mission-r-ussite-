@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const source=fs.readFileSync(path.join(__dirname,'../mr-niveaux.js'),'utf8'),start=source.indexOf('// MR-FR-RESET-001'),end=source.indexOf('function mrResetLabel',start);assert(start>=0&&end>start);
+const dummy={mrfr001_s_0_2:1,mrfr_val_s_0:1,mrfr_val_s_0_date:1,mrfr_diag_a_34_history:[1],mrfr_diag_s_35_round:2,mrfr_errors_s_34:[1],mrfr_phrase_attempt_s_1:1,mrfr_dict_attempt_a_190:1,mrfr_val_s_219:1,mrfr_bilan1_s:{},mrfr_bilan6_a:{},mr055d_v1:{},mr055e_v1:{},mrfr_val_s_220:1,mrfr_unrelated:1,math:1,fl_1:1,legacy:1};
+let stored=JSON.stringify(dummy),failure=false;
+const ctx={save:{...dummy},mode:'a',MRNIV:{lv:()=> 'CE1'},localStorage:{getItem:k=>stored,setItem:(k,v)=>{assert.equal(k,'mgram');if(failure)throw Error('test');stored=v},removeItem:()=>{stored=null}}};vm.createContext(ctx);vm.runInContext(source.slice(start,end),ctx);
+assert.equal(ctx.mrResetKeys(dummy,'invalid').length,0);assert.deepEqual([...ctx.mrResetKeys(dummy,'domain:0')].sort(),['mrfr001_s_0_2','mrfr_val_s_0','mrfr_val_s_0_date','mrfr_diag_a_34_history','mrfr_errors_s_34','mrfr_phrase_attempt_s_1','mrfr_bilan1_s'].sort());
+assert.equal(ctx.mrResetKeys(dummy,'reading').join(','),'mr055d_v1');assert.equal(ctx.mrResetKeys(dummy,'writing').join(','),'mr055e_v1');assert.equal(ctx.mrResetKeys(dummy,'foundation').length,11);assert.equal(ctx.mrResetKeys(dummy,'all').length,13);
+failure=true;assert.throws(()=>ctx.mrResetApply('all'));assert.equal(stored,JSON.stringify(dummy));assert.deepEqual(ctx.save,dummy);
+failure=false;assert.equal(ctx.mrResetApply('all'),13);const preserved={mrfr_val_s_220:1,mrfr_unrelated:1,math:1,fl_1:1,legacy:1};assert.deepEqual(JSON.parse(stored),preserved);assert.deepEqual(ctx.save,preserved);assert.equal(ctx.mode,'s');assert.equal(ctx.mrResetApply('all'),0);
+console.log('PASS : périmètres, clés connues, refus de stockage, préservation des activités et idempotence.');

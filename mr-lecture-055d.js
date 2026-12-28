@@ -53,6 +53,7 @@
     document.querySelectorAll('#mr055d [data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
     document.querySelectorAll('#mr055d [data-course]').forEach(b=>b.onclick=()=>openCourse(b.dataset.course));
     bind('mr55-resume',()=>openCourse(pending[0].id));bind('mr55-legacy',()=>ctx.legacy());bind('mr55-fluence',fluenceMenu);bind('mr55-follow',report);
+  if(root.MRNIV?.installFrenchReset)root.MRNIV.installFrenchReset(el('mr055d'),'reading',()=>{mode='s';home()});
   }
   function report(){
     const cs=root.MR055D_DATA.map(c=>{const e=entry(c.id,mode);const h=(e.history||[]).slice(-1)[0];return '<button class="mr55-tile mr55-wide" data-course="'+c.id+'" '+(!allowed(c.id)?'disabled':'')+'><strong>'+esc(c.title)+'</strong><small>'+(e.mastered?'Validé · meilleur score '+e.best+' %':h?'Dernier résultat : '+h.percent+' % · '+(e.session?'reprise disponible':'à travailler'):'Pas encore évalué')+'</small></button>'}).join('');

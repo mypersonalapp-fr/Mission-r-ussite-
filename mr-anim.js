@@ -160,7 +160,7 @@
    les formulaires, les jeux et les histoires restent entièrement intacts. */
 (function(){
  'use strict';
- var D=document,KEY='mr-pull-refresh-return-v1',gesture=null,busy=false,timer=null,status,blocked='input,textarea,select,button,a,summary,canvas,[contenteditable="true"],[role="button"],[data-gl],[data-sub],#mrbar,#mrfab,#mrch,#mrpm';
+ var D=document,KEY='mr-pull-refresh-return-v1',gesture=null,busy=false,timer=null,status,blocked='input,textarea,select,button,a,summary,canvas,[contenteditable="true"],[role="button"],[data-gl],[data-sub],#mrbar,#mrfab,#mrch,#mrpm,#mr-reset-dialog';
  var q=function(s,root){return (root||D).querySelector(s)};
  var visible=function(el){return !!el&&el.getClientRects().length&&getComputedStyle(el).visibility!=='hidden'&&!el.closest('[hidden]')};
  var appHome=function(a){return !!q('[data-sub],.hmap,.hwrapL',a)};
@@ -168,7 +168,7 @@
  function selected(a,s){return q(s,a)?.dataset||{}}
  function route(){
   var a=D.getElementById('app'),overlay=D.getElementById('mrn');
-  if(!a||!window.MRNIV||q('#mrch,#mrpm,#histf')||q('.mr-zo')||D.activeElement?.matches('input,textarea,select,[contenteditable="true"]'))return null;
+  if(!a||!window.MRNIV||q('#mrch,#mrpm,#histf,#mr-reset-dialog')||q('.mr-zo')||D.activeElement?.matches('input,textarea,select,[contenteditable="true"]'))return null;
   if(visible(overlay))return visible(q('.scr.space',overlay))?{kind:'galaxy'}:null;
   if(!visible(a))return null;
   var level=MRNIV.lv();
