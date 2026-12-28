@@ -110,7 +110,11 @@ function sceneMarkup(key){
  return '<svg viewBox="0 0 180 94" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">'+defs+ellipse(90,84,68,7,'#102446',.17)+art+'</svg>';
 }
 function illustrated(key){
- const box=document.createElement('span');box.className='mr-fr-menu-art';box.setAttribute('aria-hidden','true');box.dataset.art=key;box.innerHTML=sceneMarkup(key);return box;
+ const box=document.createElement('span');box.className='mr-fr-menu-art';box.setAttribute('aria-hidden','true');box.dataset.art=key;
+ if(key==='o'){
+  const img=document.createElement('img');img.className='mr-fr-oral-children';img.src='img/voyage/fr-oral-enfants.webp';img.alt='';img.draggable=false;box.append(img);
+ }else box.innerHTML=sceneMarkup(key);
+ return box;
 }
 function decoratePicker(){
  const m=document.getElementById('mrch');

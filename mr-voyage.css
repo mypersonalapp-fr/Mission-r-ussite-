@@ -107,3 +107,6 @@ body.mv-bar-visible #app button,body.mv-bar-visible #app input,body.mv-bar-visib
 #app .mr-fr-overview-art>span:nth-child(2){font-size:clamp(13px,3.8vw,16px);line-height:1.3;padding:0 5px;max-width:100%;overflow-wrap:normal;word-break:normal}
 #app .mr-fr-overview-art>small{padding:0 5px 5px}
 @media(max-width:350px){#mrch .mr-fr-menu-head{min-height:83px}#mrch .mr-fr-menu-choice .mr-fr-menu-art{max-height:69px}#mrch .mr-fr-menu-label{font-size:12px!important;padding-bottom:3px}#mrch .mr-fr-menu-year .mr-fr-menu-art{max-height:54px}#mrch .mr-fr-menu-year{min-height:58px}}
+
+/* MR-UI-FR-003 : personnages 3D détenteurs d’une conversation ; le fond reste celui du voyage. */
+.mr-fr-menu-art>.mr-fr-oral-children{display:block;position:relative;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center bottom;border-radius:0;filter:drop-shadow(0 2px 3px #10244666)}
