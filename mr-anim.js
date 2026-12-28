@@ -176,6 +176,7 @@
   try{var p=JSON.parse(localStorage.getItem('mr-prof')||'null');if(p&&p.list?.find(x=>x.id===p.cur)?.lvl!==level)return null}catch(_){return null}
   if(appHome(a))return {kind:'home'};
   if(typeof cur!=='undefined'&&cur)return null;
+  if(q('#mr056e',a)&&window.MRMATH056E)return {kind:'math-annual',level:level,route:MRMATH056E.route()};
   if(q('#mr055d [data-mode]',a))return {kind:'subject',subject:'r',level:level};
   if(q('#mr055e [data-mode]',a))return {kind:'subject',subject:'e',level:level};
   if(q('#mr055f #f-skills,#mr055f [data-mode]',a))return {kind:'subject',subject:'v',level:level,sub:q('#mr055f [data-skill]',a)?'skills':null};
@@ -210,7 +211,7 @@
   if(!r||!window.MRNIV||r.kind==='home'||r.kind==='galaxy')return;
   if(r.level!==MRNIV.lv()||!appHome(D.getElementById('app')))return;
   try{
-   if(r.kind==='subject'&&['g','v','c','m','f','k','j','l','s','r','e','o','p'].includes(r.subject)){
+   if(r.kind==='math-annual'&&window.MRMATH056E){GO.m();MRMATH056E.restore(r.route)}else if(r.kind==='subject'&&['g','v','c','m','f','k','j','l','s','r','e','o','p'].includes(r.subject)){
     if(r.cg&&typeof CG!=='undefined')Object.keys(r.cg).forEach(k=>{if(/^[a-z0-9]{1,12}$/i.test(k)&&Number.isInteger(r.cg[k]))CG[k]=r.cg[k]});
     GO[r.subject]();
     if(r.subject==='v'&&r.sub==='skills')q('#f-skills')?.click();

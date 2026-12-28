@@ -12,6 +12,16 @@ on:
       - 'mr-voyage.js'
       - 'mr-voyage.css'
       - 'img/voyage/**'
+      - 'mr-math-056b.js'
+      - 'mr-math-056c.js'
+      - 'mr-math-056d.js'
+      - 'mr-math-056e*.js'
+      - 'mr-math-num-*.js'
+      - 'mr-math-num-visuels.css'
+      - 'mr-ech.js'
+      - 'mr-longueurs.js'
+      - 'mr-tables.js'
+      - 'mr-orient.js'
       - 'mr-lecture-055d*.js'
       - 'mr-ecriture-055e*.js'
       - 'mr-vocab-055f*.js'
@@ -32,6 +42,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: node tests/mr-math-056c-audit.cjs
+      - run: node tests/mr-math-056d-audit.cjs
+      - run: node tests/mr-math-056e-audit.cjs
+      - run: node tests/mr-math-num-056b-audit.cjs
       - run: node tests/mr-fr-055j-audit.cjs
       - run: node tests/mr-fr-055i-audit.cjs
       - run: node tests/mr-fr-055g-audit.cjs
@@ -56,6 +70,11 @@ jobs:
       - run: python tests/test_mr_navigation.py
       - run: python tests/test_mr_fr_lecons.py
       - run: python tests/test_mr_voyage.py
+      - run: python tests/test_mr_math_056b.py
+      - run: python tests/test_mr_math_056c.py
+      - run: python tests/test_mr_math_056d.py
+      - run: python tests/test_mr_math_056e.py
+      - run: python tests/test_mr_math_num_056b.py
 
   nettoyage-ce1:
     runs-on: ubuntu-latest
