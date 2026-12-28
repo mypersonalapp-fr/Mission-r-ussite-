@@ -45,7 +45,7 @@ H=r"""window.QMul={
   QMul.respond(q,wrong);QMul.click('#next')}
   if(!document.querySelector('#math-retry'))throw Error('Pas de résultat '+id);let rr=MRMATH056B.peek(save,id).last;return {count,guided,practice,examples,score:rr.correct,total:rr.total,status:rr.status,complete:rr.complete,version:rr.contentVersion,items:rr.items,questions,fluence:rr.fluency||null}},
  show:id=>{QMul.open(id);let m=M[cur.m],i=m.steps.findIndex(q=>q.t==='m056m'&&q.phase==='assessment');cur.i=i;st={};step();return m.steps[i]},
- inventory:()=>{let found=[];for(let track of ['s','a']){GO.m();QMul.click('#m6-catalog');QMul.click('[data-m6-track='+track+']');for(let domain of [...document.querySelectorAll('[data-m6-domain]')].map(x=>x.dataset.m6Domain)){QMul.click('[data-m6-domain='+domain+']');for(let b of document.querySelectorAll('[data-m6-course]'))found.push({id:b.dataset.m6Course,domain,track});QMul.click('#m6-back')}}return found}
+ inventory:()=>{const found=[];for(let track of ['s','a']){GO.m();QMul.click('#m6-catalog');QMul.click('[data-m6-track='+track+']');for(let domain of [...document.querySelectorAll('[data-m6-domain]')].map(x=>x.dataset.m6Domain)){QMul.click('[data-m6-domain='+domain+']');const collect=()=>{for(const b of document.querySelectorAll('[data-m6-course]'))found.push({id:b.dataset.m6Course,track:track,domain})};const sections=[...document.querySelectorAll('[data-m6-geosection]')].map(x=>x.dataset.m6Geosection);if(sections.length){for(const section of sections){QMul.click('[data-m6-geosection='+section+']');collect();QMul.click('#m6-back')}}else collect();QMul.click('#m6-back')}}return found}
 }"""
 def canon(v):return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 try:
