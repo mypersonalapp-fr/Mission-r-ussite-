@@ -30,5 +30,5 @@ assert.equal(check(C[4].s[0],'Lina arrose les roses.').status,'review');
 assert.equal(check(C[4].s[0],'Lina arrose le potager.').status,'review');
 assert(check(C[5].s[0],'lina joue').issues.includes('capital'));
 assert(check(C[5].s[0],'lina joue').issues.includes('punctuation'));
-const html=fs.readFileSync('index.html','utf8');assert(html.includes('mr-ecriture-055e-data.js?v=1')&&html.includes('mr-ecriture-055e.js?v=1'));
+const html=fs.readFileSync('index.html','utf8');assert(html.includes('mr-ecriture-055e-data.js?v=1')&&/<script\s+src="mr-ecriture-055e\.js\?v=[\w.-]+"\s*><\/script>/.test(html));
 console.log(JSON.stringify({competences:C.length,parcours:2,...counts,formulationsAutomatiques:variants,syntaxe:'OK'}));

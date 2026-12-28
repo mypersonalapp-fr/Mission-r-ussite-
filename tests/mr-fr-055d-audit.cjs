@@ -34,7 +34,7 @@ for(const c of data){
 assert.equal(train,280);assert.equal(test,280);assert.equal(retry,140);
 new Function(fs.readFileSync('mr-lecture-055d.js','utf8'));
 const html=fs.readFileSync('index.html','utf8');
-assert(html.includes('mr-lecture-055d-data.js?v=1')&&html.includes('mr-lecture-055d.js?v=1'));
+assert(html.includes('mr-lecture-055d-data.js?v=1')&&/<script\s+src="mr-lecture-055d\.js\?v=[\w.-]+"\s*><\/script>/.test(html));
 const start=html.indexOf('const FLD='),end=html.indexOf('let fl=',start);
 const lists=new Function(html.slice(start,end)+';return FLD')();
 assert.equal(lists.length,20);
