@@ -5,3 +5,15 @@
 .mu-decompose{display:grid;gap:8px}.mu-part{padding:7px;background:var(--bg,#f4f4fb);border-radius:12px}.mu-part .mu-static-pieces{grid-template-columns:repeat(4,minmax(0,1fr))}.mu-part .mn-block{max-width:100%;height:auto}.mu-part .mn-block.mn-d{width:100%;max-width:85px}
 
 .mu-compare{display:grid;gap:8px}.mu-compare>div{background:var(--bg,#f4f4fb);border:1px solid var(--line,#d8dfe6);border-radius:12px;padding:8px}
+
+/* Keep the six-apples bags and partial products compact while retaining exact pieces. */
+@media(min-width:375px){.mul-example-visual .mu-sachets{grid-template-columns:repeat(3,minmax(0,1fr))}.mul-example-visual .mu-sachets .mu-static-pieces{grid-template-columns:repeat(3,minmax(0,1fr))}.mul-example-visual .mu-part-small .mu-static-groups{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mul-example-visual .mu-part-d .mu-static-pieces{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mul-example-visual .mu-part-d.mu-part-small .mu-static-pieces{grid-template-columns:repeat(1,minmax(0,1fr))}
+.mul-example-visual .mu-part-u.mu-part-small .mu-static-pieces{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mul-example-visual .mu-part .mu-static-group{padding:5px}
+.mul-example-visual .mu-part{padding:5px;line-height:1.35}
+.mul-example-visual .mu-part p{margin:4px 0}
+
+.mul056d #mul-kit .mm-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.mul056d #mul-kit .mm-group{padding:7px;min-width:0}.mul056d #mul-kit .mm-group-controls{flex-wrap:wrap;gap:4px;justify-content:center}.mul056d #mul-kit .mm-group-controls button{min-width:44px;min-height:44px;flex:0 0 44px}.mul056d #mul-kit .mm-pieces{grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}.mul056d #mul-kit .mm-group[data-container=dizaines] .mm-pieces{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:680px){.mul056d #mul-kit .mm-groups{grid-template-columns:repeat(3,minmax(0,1fr))}}
