@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const source=fs.readFileSync(require('path').join(__dirname,'../mr-niveaux.js'),'utf8');const src=source.slice(source.indexOf('// MR-FR-055A-BIS : banques distinctes'),source.indexOf('// Fin MR-FR-055A-BIS'));assert(src.length>10000);let ctx={phase:'train',current:0,mode:'s',lower:s=>s[0].toLowerCase()+s.slice(1),midSubject:s=>/^(Le |La |Les |Un |Une |Des )/.test(s)?s[0].toLowerCase()+s.slice(1):s};vm.createContext(ctx);vm.runInContext(src,ctx);
+console.log('Themes',ctx.mrPhraseThemes.length,'Poly',ctx.mrPhrasePoly.length,'Clues',ctx.mrPhraseClues.length,'Clues2',ctx.mrPhraseClues2.length,'Lists',ctx.mrPhraseLists.length);
+assert(ctx.mrPhraseThemes.length*64>=2800);assert(ctx.mrPhraseLessons.s.length===35&&ctx.mrPhraseLessons.a.length===35);let found=new Map(),frames=new Set(),dups=[];let count=0;
+for(let mode of ['s','a'])for(let k=0;k<35;k++)for(let set=0;set<4;set++)for(let i=0;i<10;i++){
+ctx.mode=mode;ctx.current=k;ctx.phase=['train','test','review','test'][set];ctx.mrPhraseRound=set===3?1:0;let x=ctx.mrPhraseQuestion(i),id=[mode,k,set,i].join('/');assert(x.prompt&&!(x.prompt.includes('undefined')),[id,x.prompt]);
+let frame=ctx.mrPhraseBase(ctx.mrPhraseFrame(ctx.mrPhraseIdx(i)));assert(!frames.has(frame),[id,frame]);frames.add(frame);
+if(x.opts){assert(new Set(x.opts).size===x.opts.length,[id,x.opts]);assert(x.opts[x.answer]&&x.opts.every(t=>typeof t==='string'&&!t.includes('undefined')),[id,x.opts]);assert(x.why&&Object.keys(x.why).length===x.opts.length-1,[id,x.why]);}else if(x.tokens){assert(x.tokens.every(t=>typeof t==='string'&&!t.includes('undefined')),[id,x]);assert([...x.tokens].sort().join(' ').split(' ').sort().join(' ')===x.target.split(' ').sort().join(' '),[id,x]);}else assert(x.written&&x.target,[id,x]);
+let key=JSON.stringify([x.prompt,x.opts?[...x.opts].sort():x.target]);if(found.has(key))dups.push([id,found.get(key),x.prompt,x.opts]);found.set(key,id);count++;
+}console.log({count,unique:found.size,duplicateCount:dups.length});console.log(dups.slice(0,20));assert(dups.length===0);
