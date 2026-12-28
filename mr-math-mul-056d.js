@@ -73,7 +73,7 @@ function drawExercise(q,s,c){
  if(get('mul-check'))get('mul-check').onclick=()=>{if(!ready(q,s))return;if(correct(q,s))pass(q,s,c);else fail(q,s,c,feedbackType(q,s));redraw()};
  if(get('mul-audio'))get('mul-audio').onclick=()=>speak(q);if(get('mul-timer'))get('mul-timer').onclick=()=>{startTimer();redraw()};timerDisplay(host);if(c.rem&&get('mul-rem-back'))get('mul-rem-back').onclick=c.back;bindActions();
  if(kit){let method=q.kind==='kit'?q.method:s.method,strict=q.phase==='assessment'||q.method==='table'||q.skill===1||q.skill===3,tm=q.skill===1&&q.prompt.includes('pommes')?'earth':theme();
-  K().mount(get('mul-kit'),{a:d.a,b:d.b,c:d.c,d:d.d,missing:d.missing,method,theme:tm,mode:strict?'assessment':'guided',onResult:r=>{if(s.locked)return;if(r.correct&&r.completed&&r.answer===q.expected)pass(q,s,c);else if(!r.correct)fail(q,s,c,r.errorType||'product');statusUpdate()}})
+  K().mount(get('mul-kit'),{a:d.a,b:d.b,c:d.c,d:d.d,missing:d.missing,method,theme:tm,mode:strict?'assessment':'guided',repeatGroupAfterFirst:true,onResult:r=>{if(s.locked)return;if(r.correct&&r.completed&&r.answer===q.expected)pass(q,s,c);else if(!r.correct)fail(q,s,c,r.errorType||'product');statusUpdate()}})
  }
 }
 function draw(q){st.mul056d=st.mul056d?.id===q.id?st.mul056d:state(q);const m=M[cur.m],total=m.steps.filter(x=>x.phase===q.phase).length,index=m.steps.slice(0,cur.i+1).filter(x=>x.phase===q.phase).length;drawExercise(q,st.mul056d,{index,progress:index+' / '+total,next:()=>next()})}
