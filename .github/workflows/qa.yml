@@ -5,6 +5,7 @@ on:
     paths:
       - 'mr-niveaux.js'
       - 'mr-anim.js'
+      - 'mr-navigation.js'
       - 'mr-lecture-055d*.js'
       - 'mr-ecriture-055e*.js'
       - 'mr-vocab-055f*.js'
@@ -46,3 +47,4 @@ jobs:
       - run: python tests/test_mr_055d.py
       - run: python tests/test_mr_055e.py
       - run: python tests/test_mr_pull_refresh.py
+      - run: python tests/test_mr_navigation.py

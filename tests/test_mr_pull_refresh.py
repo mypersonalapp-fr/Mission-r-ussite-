@@ -50,6 +50,15 @@ def test(browser,engine,w):
  click(p,'[data-course="04"]');click(p,'#e-start');p.locator('#e-write').fill('Une fille arrose des fleurs.');p.locator('#e-write').evaluate('(e)=>e.blur()')
  before=reset_count(p);saved=read(p);swipe(p,c,'#mr055e h1');wait(p,'#mr-refresh-status');assert 'Termine' in p.locator('#mr-refresh-status').inner_text()
  assert p.locator('#e-write').input_value()=='Une fille arrose des fleurs.' and reset_count(p)==before and read(p)==saved
+ # The annual programme keeps the exact period and domain, not the general landing page.
+ click(p,'#app [data-tab="h"]');click(p,'[data-sub="g"]');click(p,'#mrch [data-go="p"]');click(p,'[data-period="3"]');click(p,'[data-domain="verbe"]');wait(p,'[data-unit="c:110"]')
+ before=reset_count(p);swipe(p,c,'#mr055h h1');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'[data-unit="c:110"]')
+ assert p.locator('#mr055h h1').inner_text()=='Le verbe et sa conjugaison' or p.locator('[data-unit="c:110"]').is_visible()
+ # Lexique and oral restore their submenus, not just their parent subject.
+ click(p,'[data-nav-menu="g"]');click(p,'#mrch [data-go="v"]');click(p,'#f-skills');wait(p,'#mr055f [data-skill="01"]')
+ before=reset_count(p);swipe(p,c,'#mr055f h1');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'#mr055f [data-skill="01"]')
+ click(p,'[data-nav-menu="g"]');click(p,'#mrch [data-go="o"]');click(p,'#o-speak');wait(p,'#mr055g [data-skill="06"]')
+ before=reset_count(p);swipe(p,c,'#mr055g h1');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'#mr055g [data-skill="06"]')
  # Offline preflight: remain on menu and do not clear saved progress.
  click(p,'#app [data-tab="h"]');wait(p,'#app [data-sub="g"]');click(p,'#app [data-sub="g"]');click(p,'#mrch [data-go="r"]');wait(p,'#mr055d [data-mode]')
  p.route(URL,lambda r:r.abort() if r.request.method=='HEAD' else r.continue_())

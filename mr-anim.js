@@ -178,9 +178,18 @@
   if(typeof cur!=='undefined'&&cur)return null;
   if(q('#mr055d [data-mode]',a))return {kind:'subject',subject:'r',level:level};
   if(q('#mr055e [data-mode]',a))return {kind:'subject',subject:'e',level:level};
-  if(q('#mr055f #f-skills,#mr055f [data-mode]',a))return {kind:'subject',subject:'v',level:level};
-  if(q('#mr055g #o-listen,#mr055g [data-mode]',a))return {kind:'subject',subject:'o',level:level};
-  if(q('#mr055h [data-period]',a)&&!q('#h-bilan-response',a))return {kind:'subject',subject:'p',level:level};
+  if(q('#mr055f #f-skills,#mr055f [data-mode]',a))return {kind:'subject',subject:'v',level:level,sub:q('#mr055f [data-skill]',a)?'skills':null};
+  if(q('#mr055g #o-listen,#mr055g [data-mode]',a))return {kind:'subject',subject:'o',level:level,sub:q('#mr055g [data-skill]',a)?(Number(q('#mr055g [data-skill]',a).dataset.skill)<=5?'listen':'speech'):null};
+  if(q('#mr055h',a)&&!q('#h-bilan-response',a)){
+   if(q('#h-report',a))return {kind:'subject',subject:'p',level:level};
+   if(q('#mr055h [data-period]',a))return {kind:'subject',subject:'p',level:level,sub:'report'};
+   const period=Number(save?.mr055h_v1?.selected);
+   if(period>=1&&period<=5){
+    if(q('#h-assess',a))return {kind:'subject',subject:'p',level:level,period};
+    const unit=q('#mr055h [data-unit]',a);
+    if(unit&&q('#mr055h [data-mode]',a)){const data=MRANNUAL055H.inventory().find(u=>u.id===unit.dataset.unit);if(data)return {kind:'subject',subject:'p',level:level,period,domain:data.domain}}
+   }
+  }
   var f=q('[data-frsection]',a),c=q('[data-frcourse]',a),l=q('[data-frlesson]',a);
   if(f)return {kind:'fr',level:level,section:f.dataset.frsection==='-2'?-1:-2};
   var sectionFor=function(course){return course<7?0:course<15?1:course<25?2:course<31?3:course<38?4:5};
@@ -201,9 +210,15 @@
   if(!r||!window.MRNIV||r.kind==='home'||r.kind==='galaxy')return;
   if(r.level!==MRNIV.lv()||!appHome(D.getElementById('app')))return;
   try{
-   if(r.kind==='subject'&&['g','v','c','m','f','k','j','l','s','r','e'].includes(r.subject)){
+   if(r.kind==='subject'&&['g','v','c','m','f','k','j','l','s','r','e','o','p'].includes(r.subject)){
     if(r.cg&&typeof CG!=='undefined')Object.keys(r.cg).forEach(k=>{if(/^[a-z0-9]{1,12}$/i.test(k)&&Number.isInteger(r.cg[k]))CG[k]=r.cg[k]});
     GO[r.subject]();
+    if(r.subject==='v'&&r.sub==='skills')q('#f-skills')?.click();
+    if(r.subject==='o'&&['listen','speech'].includes(r.sub))q(r.sub==='listen'?'#o-listen':'#o-speak')?.click();
+    if(r.subject==='p'){
+     if(r.sub==='report')q('#h-report')?.click();
+     if(Number.isInteger(r.period)&&r.period>=1&&r.period<=5){q('[data-period="'+r.period+'"]')?.click();if(typeof r.domain==='string'&&/^[a-z]{1,12}$/.test(r.domain))q('[data-domain="'+r.domain+'"]')?.click()}
+    }
     if(r.math&&/^[a-z]{1,8}$/.test(r.math))q('[data-mt="'+r.math+'"]')?.click();
    }else if(r.kind==='fr'){
     GO.g();if(r.section===-1)return;q('[data-frsection="-2"]')?.click();
