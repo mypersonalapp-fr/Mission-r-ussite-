@@ -36,10 +36,10 @@ try:
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.evaluate("QDiv.detail('m056v-01-s')");assert p.locator('#m6-start').is_enabled();p.evaluate("QDiv.detail('m056v-03-s')");assert p.locator('#m6-start').is_disabled();p.evaluate("QDiv.detail('m056v-01-a')");assert p.locator('#m6-start').is_disabled()
   print('PASS navigation, prérequis, profil vierge',flush=True)
-  inv=p.evaluate('QDiv.inventory()');assert len(inv)==506, len(inv);assert len([i for i in inv if i['id'].startswith('m056v-')])==55
+  inv=p.evaluate('QDiv.inventory()');assert len(inv)==546, len(inv);assert len([i for i in inv if i['id'].startswith('m056v-')])==55
   assert p.evaluate("save['c-div']===1&&!MRMATH056B.peek(save,'m056v-01-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='c-div'))");assert p.evaluate("MRMATH056E.route().id==='m056v-01-s'&&cur===null")
-  print('PASS 506 cours actifs, c-div archivé et historique conservé',flush=True)
+  print('PASS 546 cours actifs, c-div archivé et historique conservé',flush=True)
   r=p.evaluate("QDiv.run('m056v-01-s',['quantity','quantity'])");assert r['score']==8 and r['status']=='review',r;assert not p.evaluate("MRMATH056B.peek(save,'m056v-01-s').certified")
   p.locator('#math-review').click();p.locator('#math-div-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056v-01-s'))")
   for q in p.evaluate("MRMATHDIV056E_DATA.getLevel('m056v-03-s').remedy.slice(0,2)"):

@@ -29,6 +29,8 @@ on:
       - 'mr-math-mental-*.css'
       - 'mr-math-problems-*.js'
       - 'mr-math-problems-*.css'
+      - 'mr-math-fractions-*.js'
+      - 'mr-math-fractions-*.css'
       - 'mr-numeric-input.js'
       - 'mr-ech.js'
       - 'mr-longueurs.js'
@@ -63,6 +65,7 @@ jobs:
       - run: node tests/mr-math-div-056e-audit.cjs
       - run: node tests/mr-math-mental-056f-audit.cjs
       - run: node tests/mr-math-problems-056g-audit.cjs
+      - run: node tests/mr-math-fractions-056h-audit.cjs
       - run: node tests/mr-fr-055j-audit.cjs
       - run: node tests/mr-fr-055i-audit.cjs
       - run: node tests/mr-fr-055g-audit.cjs
@@ -99,6 +102,7 @@ jobs:
       - run: python tests/test_mr_numeric_input.py
       - run: python tests/test_mr_math_mental_056f.py
       - run: python tests/test_mr_math_problems_056g.py
+      - run: python tests/test_mr_math_fractions_056h.py
 
   nettoyage-ce1:
     runs-on: ubuntu-latest

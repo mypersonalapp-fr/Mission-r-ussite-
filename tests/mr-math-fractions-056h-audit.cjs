@@ -1,0 +1,35 @@
+'use strict';for(let f of ['mr-math-056e-plan','mr-math-num-056b-data','mr-math-add-056c-data','mr-math-mul-056d-data','mr-math-div-056e-data','mr-math-mental-056f-data','mr-math-problems-056g-data','mr-math-fractions-056h-data','mr-math-fractions-visuels','mr-math-fractions-056h'])require('../'+f+'.js');
+const D=global.MRMATHFRACTIONS056H_DATA,V=global.MRFractionsVisuals,R=global.MRMATHFRACTIONS056H,assert=require('node:assert/strict');
+const count=(h,r)=>(h.match(r)||[]).length,ids=new Set(),prompts=new Set(),counts={example:0,guided:0,practice:0,assessment:0,remediation:0},kinds={},visuals={pizza:0,band:0,comparison:0,collection:0,line:0};let rational=0;
+assert.equal(D.spec.length,35);assert.equal(D.levels.length,68);assert.equal(D.levels.filter(l=>l.mode==='s').length,33);assert(!D.getLevel('m056h-27-s')&&!D.getLevel('m056h-28-s'));assert.equal(Object.keys(D.tasks).length,3060);
+let b=MRMATH056E_PLAN.courses;for(let n of ['MRMATHNUM056B_DATA','MRMATHADD056C_DATA','MRMATHMUL056D_DATA','MRMATHDIV056E_DATA','MRMATHMENTAL056F_DATA','MRMATHPROBLEMS056G_DATA'])b=global[n].plan(b);let all=D.plan(b);assert.equal(b.filter(c=>!c.archived).length,506);assert.equal(all.filter(c=>!c.archived).length,546);assert.equal(b.filter(c=>!c.archived&&D.target(c.id)).length,28);let rebuilt=b.filter(c=>/^m056[anmvfg]-/.test(c.id));assert.equal(rebuilt.length,373);assert(rebuilt.every(c=>all.find(n=>n.id===c.id&&!n.archived)));assert(b.filter(c=>c.archived).every(c=>all.find(n=>n.id===c.id).archived));
+for(const l of D.levels){assert.equal(l.examples.length,2);assert.equal(l.guided.length,3);assert.equal(l.practice.length,5);assert.equal(l.remedy.length,5);assert.equal(l.banks.length,3);assert.equal(new Set(l.banks.flat().map(q=>q.id)).size,30);let meta=D.meta.find(c=>c.id===l.id);assert(meta.required.every(i=>all.find(c=>c.id===i&&!c.archived)));if(l.mode==='s')assert(meta.required.every(id=>id.endsWith('-s')));}
+for(const q of Object.values(D.tasks)){const d=q.data;assert(!ids.has(q.id));ids.add(q.id);assert(!prompts.has(q.prompt));prompts.add(q.prompt);assert(/^[A-ZÉÈÀÂÎÔÛ]/u.test(q.prompt),q.prompt);assert(/[.!?]$/.test(q.prompt),q.prompt);counts[q.phase]++;kinds[q.kind]=(kinds[q.kind]||0)+1;let s=R.state(q);
+ if(q.mode==='s'){assert(![27,28].includes(q.skill));for(let den of [d.d,d.b&&q.kind==='compare'?d.b:null,d.e,d.newD].filter(Boolean))assert(D.CE1.includes(den),q.id+' '+den);if(q.visual?.type==='compare')for(let [n,d] of q.visual.rows)assert(n<=d&&D.CE1.includes(d));}
+ switch(q.kind){
+ case'color':assert.equal(q.expected,d.n);assert(d.n>=1&&d.n<=d.d);s.pieces=V.mask(d.n,d.d);s.touched=true;break;
+ case'construct':assert.deepEqual(q.expected,[d.n,d.d]);s.d=d.d;s.pieces=V.mask(d.n,d.d);s.touched=true;break;
+ case'equal':assert(['A','B'].includes(q.expected));s.choice=q.expected;assert(q.visual.equalLabel===q.expected);break;
+ case'fraction':assert.deepEqual(q.expected,[d.n,d.d]);assert(Number.isInteger(d.n)&&Number.isInteger(d.d)&&d.d>0);if(q.mode==='s')assert(d.n<=d.d,q.id);if(q.skill===22||q.skill===34&&d.given!=null)assert.equal(d.n+d.given,d.d);if(q.skill===26)assert.equal(d.n,d.d);if(q.skill===27)assert(d.n>d.d);if(d.op==='+')assert.equal(d.n,d.a+d.b);if(d.op==='-')assert.equal(d.n,d.a-d.b);if(d.op==='+-')assert.equal(d.n,d.a+d.b-d.c);s.fields=q.expected.map(String);rational++;break;
+ case'number':assert.equal(q.expected,q.skill===12?d.n:q.skill===13?d.d:d.n*d.newD/d.d);if(q.skill===25){assert(Number.isInteger(q.expected));assert.equal(d.n*d.newD,q.expected*d.d);rational++;}s.fields=[String(q.expected)];break;
+ case'read':assert(q.expected.includes(D.read(d.n,d.d)));s.written=q.expected[0];break;
+ case'picture':assert.equal(d.options.filter(x=>x.n===d.n&&x.d===d.d).length,1);assert.deepEqual(d.options[q.expected],{n:d.n,d:d.d});s.choice=q.expected;break;
+ case'compare':assert.equal(q.expected,Math.sign(d.a*d.e-d.c*d.b));s.choice=q.expected;rational++;break;
+ case'order':assert.equal(new Set(d.fractions.map(x=>x.join('/'))).size,d.fractions.length);assert.deepEqual(q.expected,[...d.fractions].sort((a,b)=>Math.sign(b[0]*a[1]-a[0]*b[1])).map(x=>x.join('/')));s.sequence=q.expected.slice();rational++;break;
+ case'line':assert.equal(q.expected,d.n);assert(d.n<=d.d*d.units);s.pos=d.n;rational++;break;
+ case'collection':assert(d.total%d.d===0);assert.equal(q.expected,d.total/d.d*d.n);assert(q.prompt.includes(String(d.total)+' '));s.pieces=V.mask(d.n,d.d);s.fields=[String(q.expected)];s.touched=true;rational++;break;
+ default:throw Error(q.kind);
+ }
+ assert(R.ready(q,s)&&R.correct(q,s),q.id);if(q.kind==='fraction'&&d.n!==d.d){s.fields=[String(d.d),String(d.n)];assert(!R.correct(q,s));assert.equal(R.errorType(q,s),'inversion');}else if(q.kind==='construct'){s.d++;assert(!R.correct(q,s));}else if(q.kind==='color'||q.kind==='collection'){s.pieces=Array(s.d).fill(false);if(q.expected!==0)assert(!R.correct(q,s));}else if(q.kind==='read'){s.written='un autre nombre';assert(!R.correct(q,s));}else if(q.kind==='order'){s.sequence.reverse();assert(!R.correct(q,s));}else if(q.kind==='line'){s.pos=0;assert(!R.correct(q,s));}
+ let v=q.visual,h=V.render(q,true);assert(typeof h==='string'&&h.length>0,q.id);
+ if(v.type==='pizza'){assert.equal(count(h,/data-fh-sector=/g),v.d);assert.equal(count(h,/class="fh-wedge on"/g),v.n);visuals.pizza++;}
+ if(v.type==='equal'){assert.equal(count(h,/data-fh-sector=/g),2*v.d);assert(h.includes('Pizza '+q.expected+'<br><strong class="fh-yes">'));visuals.pizza+=2;}
+ if(v.type==='band'||v.type==='terms'){assert.equal(count(h,/data-fh-cell=/g),v.d);assert.equal(count(h,/class="fh-segment on"/g),v.n);visuals.band++;}
+ if(v.type==='compare'){assert.equal(count(h,/data-fh-cell=/g),v.rows.reduce((a,x)=>a+x[1],0));assert.equal(count(h,/class="fh-segment on"/g),v.rows.reduce((a,x)=>a+x[0],0));visuals.comparison++;}
+ if(v.type==='collection'){assert.equal(count(h,/data-fh-object=/g),v.total);assert.equal(count(h,/class="fh-object on"/g),v.total*v.n/v.d);assert.equal(count(h,/data-fh-group=/g),v.d);visuals.collection++;}
+ if(v.type==='line'){assert.equal(count(h,/data-tick-index=/g),v.d*v.units+1);visuals.line++;}
+ if(v.type==='multiple'){assert.equal(count(h,v.shape==='pizza'?/class="fh-wedge on"/g:/class="fh-segment on"/g),v.n);visuals.band++;}
+ if(v.type==='compose'){assert.equal(count(h,/data-fh-cell=/g),v.rows.reduce((a,x)=>a+x[1],0)+v.result[1]);assert.equal(count(h,/class="fh-segment on"/g),v.rows.reduce((a,x)=>a+x[0],0)+v.result[0]);visuals.band++;}
+}
+for(let d=2;d<=12;d++){let s=V.sectors(d);assert.equal(s.length,d);assert(Math.abs(s.at(-1).to-s[0].from-2*Math.PI)<1e-12);for(let q of s)assert(Math.abs((q.to-q.from)-2*Math.PI/d)<1e-12);let weights=[2,.5,...Array(d-2).fill(1)],u=V.sectors(d,weights);assert.notEqual(u[0].weight,u[1].weight);assert(Math.abs(u.at(-1).to-u[0].from-2*Math.PI)<1e-12)}
+assert.deepEqual(counts,{example:136,guided:204,practice:340,assessment:2040,remediation:340});console.log('PASS 68 niveaux, 3060 supports, 546 actifs,',JSON.stringify(kinds),'rationnels',rational,'visuels',visuals,'par phase',counts);
