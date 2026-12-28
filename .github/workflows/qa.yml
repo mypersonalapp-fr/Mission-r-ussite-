@@ -55,3 +55,4 @@ jobs:
       - run: python tests/test_mr_pull_refresh.py
       - run: python tests/test_mr_navigation.py
       - run: python tests/test_mr_math_056b.py
+      - run: python tests/test_mr_fr_lecons.py
