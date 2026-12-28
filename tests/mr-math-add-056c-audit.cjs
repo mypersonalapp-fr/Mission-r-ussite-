@@ -34,6 +34,7 @@ for(const q of Object.values(D.tasks)){
  }
  equal(actual,q.expected,q.id);assert(q.explain&&q.nt&&q.prompt.trim(),q.id);
 }
+assert.equal(D.getLevel('m056a-13-s').period,1);assert.equal(D.getLevel('m056a-14-s').period,2);assert.equal(D.getLevel('m056a-18-s').period,3);assert(Object.values(D.tasks).some(q=>q.skill===16&&q.mode==='s'&&q.data.terms.some(n=>n>=100)));
 assert.equal(D.levels.length,60);assert.equal(Object.keys(D.tasks).length,2700);
 equal(cnt,{example:120,guided:180,practice:300,assessment:1800,remediation:300},'quotas');
 for(let l of D.levels){assert.equal(l.examples.length,2);assert.equal(l.guided.length,3);assert.equal(l.practice.length,5);assert.equal(l.remedy.length,5);assert.equal(l.banks.length,3);let ids=l.banks.flat().map(q=>q.sig);assert.equal(ids.length,30);assert.equal(new Set(ids).size,30);assert.equal(l.banks.every(b=>b.length===10),true);}
