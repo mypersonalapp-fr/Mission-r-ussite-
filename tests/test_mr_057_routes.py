@@ -16,7 +16,7 @@ def open_page(br,server,grade='CE1'):
  errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(f'http://127.0.0.1:{server.server_port}/',wait_until='domcontentloaded');p.wait_for_function('!!window.MRNIV&&!!window.MRANNUAL055H');return p,errors
 try:
  with sync_playwright() as pw:
-  br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or '/tmp/chromium',args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
+  br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,channel='chrome' if os.environ.get('CI') else None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
   a,ea=open_page(br,s0);b,eb=open_page(br,s1)
   dump="""()=>{mrFlagM();GO.p();return {modules:M.map(m=>({id:m.id,flags:['cp','ce2','pass','mth','voc','cj','lec','met','remp','log','qt','hist','train','ev','ori','tbl','lgu','phe','sy','ech'].filter(k=>!!m[k]),steps:m.steps?.length})),inventory:MRANNUAL055H.inventory(),wordSessions:FLD.length,networks:MRVOC055F.networks().map(n=>n.id),chrono:Object.fromEntries(Object.entries(BANK).map(([k,v])=>[k,v.length]))}}"""
   base=a.evaluate(dump);new=b.evaluate(dump);assert len(base['inventory'])==len(new['inventory'])==276;assert base['inventory']==new['inventory'];assert base['wordSessions']==new['wordSessions']==20;assert base['networks']==new['networks'];assert base['chrono']==new['chrono'],(base['chrono'],new['chrono'])
