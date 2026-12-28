@@ -160,7 +160,7 @@
    les formulaires, les jeux et les histoires restent entièrement intacts. */
 (function(){
  'use strict';
- var D=document,KEY='mr-pull-refresh-return-v1',gesture=null,busy=false,timer=null,status,blocked='input,textarea,select,button,a,summary,canvas,[contenteditable="true"],[role="button"],[data-gl],[data-sub],#mrbar,#mrfab,#mrch,#mrpm,#mr-reset-dialog';
+ var D=document,KEY='mr-pull-refresh-return-v1',gesture=null,busy=false,timer=null,status,blocked='input,textarea,select,button,a,summary,canvas,[contenteditable="true"],[role="button"],[data-gl],[data-sub],#mrbar,#mrfab,#mrch,#mrpm,#mr-reset-dialog,#o-transcript-dialog';
  var q=function(s,root){return (root||D).querySelector(s)};
  var visible=function(el){return !!el&&el.getClientRects().length&&getComputedStyle(el).visibility!=='hidden'&&!el.closest('[hidden]')};
  var appHome=function(a){return !!q('[data-sub],.hmap,.hwrapL',a)};
@@ -168,7 +168,7 @@
  function selected(a,s){return q(s,a)?.dataset||{}}
  function route(){
   var a=D.getElementById('app'),overlay=D.getElementById('mrn');
-  if(!a||!window.MRNIV||q('#mrch,#mrpm,#histf,#mr-reset-dialog')||q('.mr-zo')||D.activeElement?.matches('input,textarea,select,[contenteditable="true"]'))return null;
+  if(!a||!window.MRNIV||q('#mrch,#mrpm,#histf,#mr-reset-dialog,#o-transcript-dialog')||q('.mr-zo')||D.activeElement?.matches('input,textarea,select,[contenteditable="true"]'))return null;
   if(visible(overlay))return visible(q('.scr.space',overlay))?{kind:'galaxy'}:null;
   if(!visible(a))return null;
   var level=MRNIV.lv();
@@ -179,6 +179,7 @@
   if(q('#mr055d [data-mode]',a))return {kind:'subject',subject:'r',level:level};
   if(q('#mr055e [data-mode]',a))return {kind:'subject',subject:'e',level:level};
   if(q('#mr055f #f-skills,#mr055f [data-mode]',a))return {kind:'subject',subject:'v',level:level};
+  if(q('#mr055g #o-listen,#mr055g [data-mode]',a))return {kind:'subject',subject:'o',level:level};
   var f=q('[data-frsection]',a),c=q('[data-frcourse]',a),l=q('[data-frlesson]',a);
   if(f)return {kind:'fr',level:level,section:f.dataset.frsection==='-2'?-1:-2};
   var sectionFor=function(course){return course<7?0:course<15?1:course<25?2:course<31?3:course<38?4:5};
