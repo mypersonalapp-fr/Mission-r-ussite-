@@ -57,7 +57,7 @@ try:
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.locator('#mvbar [data-mv-nav="journey"]').click();p.locator('[data-mv="math-periods"]').click();assert p.locator('#mr056e [data-m6-period]').count()==5
   p.locator('[data-m6-period="1"]').click();p.locator('[data-m6-domain="calc"]').click();p.locator('[data-m6-course="m056a-01-s"]').click();assert p.locator('#m6-start').is_enabled()
-  inv=p.evaluate('AQ.inventory()');assert len(inv)==326 and len({x['id'] for x in inv})==326
+  inv=p.evaluate('AQ.inventory()');assert len(inv)==380 and len({x['id'] for x in inv})==380
   assert len([x for x in inv if x['domain']=='nb'])==51 and len([x for x in inv if x['id'].startswith('m056a-')])==60
   assert p.evaluate("MRMATH056E.metric(save)[0]===MRMATH056E.inventory().filter(x=>!x.archived&&x.track==='s'&&MRMATH056B.peek(save,x.id)?.certified).length&&MRMATH056E.metric(save)[1]===MRMATH056E.inventory().filter(x=>!x.archived&&x.track==='s').length")
   assert p.evaluate("MRMATHADD056C_DATA.levels.every(l=>M.some(m=>m.id===l.id))&&MRMATH056E.inventory().filter(x=>MRMATHADD056C.target(x.id)).every(x=>x.archived)")
@@ -67,7 +67,7 @@ try:
   p.evaluate("start(M.findIndex(m=>m.id==='m-add'))");assert p.evaluate("MRMATH056E.route().id==='m056a-01-s'&&cur===null")
   p.evaluate("AQ.detail('m056a-01-a')");assert p.locator('#m6-start').is_disabled()
   p.evaluate("AQ.detail('m056a-03-s')");assert p.locator('#m6-start').is_disabled()
-  print('PASS 326 cours actifs, 60 addition/soustraction, 51 numération, 28 anciennes entrées masquées, 204 empreintes intactes et prérequis',flush=True)
+  print('PASS 380 cours actifs, 60 addition/soustraction, 51 numération, 28 anciennes entrées masquées, 204 empreintes intactes et prérequis',flush=True)
   r=p.evaluate("AQ.run('m056a-01-s',['comprehension','comprehension'])");assert r['score']==8 and r['status']=='review' and not p.evaluate("MRMATH056B.peek(save,'m056a-01-s').certified"),r
   assert any('comprehension' in i.get('errorTypes',[]) for i in r['items'].values())
   p.locator('#math-review').click();p.locator('#math-add-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056a-01-s'))")

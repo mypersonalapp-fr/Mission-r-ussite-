@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 JS=(ROOT/'mr-math-mul-visuels.js').read_text()+(ROOT/'mr-math-div-visuels.js').read_text()
 CSS=(ROOT/'mr-math-div-visuels.css').read_text()
 with sync_playwright() as pw:
-    br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
+    br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,channel='chrome' if os.environ.get('CI') else None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
     p=br.new_page(viewport={'width':390,'height':844});p.set_content('<meta name="viewport" content="width=device-width,initial-scale=1"><style>'+CSS+'</style><div id="host"></div>');p.add_script_tag(content=JS)
     def mount(n,d,method,rest=False,theme='earth'):
         p.evaluate('([n,d,method,askRemainder,theme])=>{window.results=[];window.ctrl=MRMATHDIVVIS.mount(document.querySelector("#host"),{n,d,method,theme,askRemainder,onResult:r=>results.push(r)})}',[n,d,method,rest,theme])
