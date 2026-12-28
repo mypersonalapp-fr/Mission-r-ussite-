@@ -52,7 +52,7 @@ def test(br,w):
  menu(p);click(p,'#mrch [data-go="e"]');click(p,'#mr055e [data-course="04"]');click(p,'#e-start');p.locator('#e-write').fill('Une fille arrose des fleurs.')
  menu(p);click(p,'#mrch [data-go="r"]');wait(p,'#mr055d [data-mode]');menu(p);click(p,'#mrch [data-go="e"]');click(p,'#e-resume');assert p.locator('#e-write').input_value()=='Une fille arrose des fleurs.'
  click(p,'#mvbar [data-mv-nav="home"]');wait(p,'[data-sub="m"]');click(p,'[data-sub="m"]');click(p,'#mrch [data-go="m"]')
- wait(p,'[data-nav-menu="m"]');fit(p);menu(p,'m');click(p,'#mrch [data-go="f"]');wait(p,'[data-nav-menu="m"]');menu(p,'m');click(p,'#mrch [data-go="l"]');wait(p,'[data-nav-menu="m"]');fit(p)
+ wait(p,'#mr056e [data-m6-period]');fit(p);menu(p,'m');click(p,'#mrch [data-go="f"]');wait(p,'#mr056e [data-m6-course]');menu(p,'m');click(p,'#mrch [data-go="l"]');wait(p,'[data-nav-menu="m"]');fit(p)
  click(p,'#mvbar [data-mv-nav="home"]');wait(p,'[data-sub="s"]')
  for key in ['s','k','j']:
   click(p,f'[data-sub="{key}"]');wait(p,'#mvbar [data-mv-nav="home"]');fit(p);click(p,'#mvbar [data-mv-nav="home"]');wait(p,'[data-sub="g"]')

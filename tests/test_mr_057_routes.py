@@ -13,7 +13,7 @@ def open_page(br,server,grade='CE1'):
  p=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
  p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('https://fonts.gstatic.com/**',lambda r:r.abort())
  prof={'cur':'p1','list':[{'id':'p1','name':'Profil fictif','av':'rico','lvl':grade,'early':False,'pres':'m','tests':{},'rat':[]},{'id':'p2','name':'Profil témoin','av':'rico','lvl':'CP','early':False,'pres':'m','tests':{},'rat':[]}],'data':{'p2':{'g':'{"cp-assemble":1,"mathScore":7}','r':'{}'}}}
- p.add_init_script('sessionStorage.setItem("mr-skip","app");if(!sessionStorage.getItem("seeded")){sessionStorage.setItem("seeded","1");localStorage.setItem("mgram",'+json.dumps(json.dumps(seed))+');localStorage.setItem("mr-prof",'+json.dumps(json.dumps(prof))+');localStorage.setItem("mr-rem",JSON.stringify({"Sujet":{"s":"ok"}}));}')
+ p.add_init_script('Math.random=()=>0.31415926;sessionStorage.setItem("mr-skip","app");if(!sessionStorage.getItem("seeded")){sessionStorage.setItem("seeded","1");localStorage.setItem("mgram",'+json.dumps(json.dumps(seed))+');localStorage.setItem("mr-prof",'+json.dumps(json.dumps(prof))+');localStorage.setItem("mr-rem",JSON.stringify({"Sujet":{"s":"ok"}}));}')
  errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(f'http://127.0.0.1:{server.server_port}/',wait_until='domcontentloaded');p.wait_for_function('!!window.MRNIV&&!!window.MRANNUAL055H');return p,errors
 try:
  with sync_playwright() as pw:
