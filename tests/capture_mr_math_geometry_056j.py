@@ -1,0 +1,27 @@
+"""Captures de la version locale via le parcours CE1, données fictives."""
+from pathlib import Path
+source=Path(__file__).with_name('test_mr_math_geometry_056j.py')
+exec(compile(source.read_text().split('\ntry:\n')[0],str(source),'exec'))
+out=root/'tests/screenshots-math-geometry-056j';out.mkdir(exist_ok=True)
+try:
+ with sync_playwright() as pw:
+  br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--no-zygote'])
+  p=br.new_page(viewport={'width':428,'height':926},is_mobile=True,has_touch=True,device_scale_factor=1)
+  p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('https://fonts.gstatic.com/**',lambda r:r.abort())
+  p.add_init_script("sessionStorage.setItem('mr-skip','app');window.confirm=()=>true;localStorage.setItem('mr-prof',"+json.dumps(json.dumps(profile))+");localStorage.setItem('mgram',"+json.dumps(json.dumps(seed))+");")
+  p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHGEOMETRY056J&&!!window.MRNIV');p.evaluate(H)
+  if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
+  def snap(name):p.wait_for_timeout(4500 if name=='01-univers.png' else 180);p.screenshot(path=str(out/name),full_page=True);print(name,flush=True)
+  p.evaluate("GO.m();QGJ.click('#m6-catalog');QGJ.click('[data-m6-domain=geo]')");snap('01-univers.png')
+  p.evaluate("for(let l of MRMATHGEOMETRY056J_DATA.levels){save.mr_math_056b_v1.courses[l.id]={certified:true,certifiedAt:1,history:[]}};persist()")
+  q=p.evaluate("QGJ.show('m056j-008-s')");p.locator('[data-gj-dir="'+q['expected'][0]+'"]').click();snap('02-trajet.png')
+  q=p.evaluate("QGJ.show('m056j-027-s')");p.locator('button[data-gj-feature="0"]').click();snap('03-cotes.png')
+  q=p.evaluate("QGJ.show('m056j-043-s')");p.locator('#gj-ruler-angle').fill('10');p.locator('#gj-visual [data-gj-xy="'+','.join(map(str,q['expected'][0]))+'"]').click();snap('04-regle.png')
+  q=p.evaluate("QGJ.show('m056j-051-s')");p.locator('#gj-angle').fill(str(q['expected']));p.locator('#gj-draw').click();snap('05-equerre.png')
+  q=p.evaluate("QGJ.show('m056j-066-s')");p.locator('#gj-visual [data-gj-xy="'+','.join(map(str,q['expected'][0]))+'"]').click();snap('06-symetrie.png')
+  p.evaluate("()=>{QGJ.open('m056j-080-s');let m=M[cur.m];let i=m.steps.findIndex(q=>q.phase==='assessment'&&q.visual.solid==='cube');if(i<0){m.steps.push(MRMATHGEOMETRY056J_DATA.getLevel(m.id).banks.flat().find(q=>q.visual.solid==='cube'));i=m.steps.length-1;}cur.i=i;st={};step() }");p.locator('#gj-ry').fill('75');p.locator('button[data-gj-feature=\"0\"]').click();snap('07-cube-3d.png')
+  q=p.evaluate("QGJ.show('m056j-089-a')");p.locator('button[data-gj-net="'+str(q['expected'])+'"]').click();p.locator('#gj-fold-net').click();p.locator('#gj-fold-angle').fill('45');snap('08-patron-pliage.png')
+  q=p.evaluate("QGJ.show('m056j-093-s')");i=q['data']['order'][0];p.locator('button[data-gj-piece="'+str(i)+'"]').click();p.locator('#gj-turn-piece').click();p.locator('button[data-gj-tangram="'+str(i)+'"]').click();snap('09-tangram.png')
+  p.evaluate("()=>{QGJ.open('m056j-090-s');let m=M[cur.m];let i=m.steps.findIndex(q=>q.kind==='cubeassembly');if(i<0){m.steps.push(MRMATHGEOMETRY056J_DATA.getLevel(m.id).banks.flat().find(q=>q.kind==='cubeassembly'));i=m.steps.length-1;}cur.i=i;st={};step() }");p.locator('#gj-visual [data-gj-xy=\"0,0\"]').click();snap('10-assemblage-cubes.png')
+  br.close()
+finally:server.shutdown()
