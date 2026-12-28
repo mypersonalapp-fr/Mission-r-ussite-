@@ -23,7 +23,7 @@ function subjects(c){return '<div class="mv-grid">'+c.subjects.map(s=>'<button t
 function bind(){app.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{if(b.getAttribute('aria-disabled')==='true')return;act(b.dataset.sub)});app.querySelectorAll('[data-mv]').forEach(b=>b.onclick=()=>navigate(b.dataset.mv));}
 function home(mode='home'){const c=ctx();if(!c)return false;apply();section=mode;let content=header(c,mode!=='home');
 if(mode==='home'){content+=scene(c,'Bonjour '+c.name+' !','Prêt à continuer ton voyage ?')+'<button class="mv-primary" type="button" data-mv="resume">▶ Reprendre mon aventure</button><div class="mv-deck"><img src="img/nv/home/rico.jpg" alt=""><div><strong>Ton compagnon Rico</strong><p>Choisis ta prochaine destination.</p></div><button type="button" class="mv-outline" data-mv="adventure">Défi</button></div><h2>Mes matières</h2>'+subjects(c)}
-else {content+=scene(c,mode==='journey'?'Mon voyage':'Mes matières',mode==='journey'?'Choisis une étape de ton apprentissage.':'Les destinations de '+c.level);if(mode==='journey'){content+='<div class="mv-deck"><div><strong>'+esc(c.level)+' · niveau actuel</strong><p>Retrouve tes acquis dans les parcours et les bilans.</p></div><button class="mv-outline" data-mv="classes">Classes</button></div>';if(c.level==='CE1')content+='<button class="mv-primary" data-mv="periods">Mon année de français · 5 périodes ›</button>';content+='<p class="mv-note">Les parcours par période disponibles sont ceux déjà programmés dans l’application.</p>'}content+=subjects(c)}
+else {content+=scene(c,mode==='journey'?'Mon voyage':'Mes matières',mode==='journey'?'Choisis une étape de ton apprentissage.':'Les destinations de '+c.level);if(mode==='journey'){content+='<div class="mv-deck"><div><strong>'+esc(c.level)+' · niveau actuel</strong><p>Retrouve tes acquis dans les parcours et les bilans.</p></div><button class="mv-outline" data-mv="classes">Classes</button></div>';if(c.level==='CE1')content+='<button class="mv-primary" data-mv="periods">Mon année de français · 5 périodes ›</button><button class="mv-primary" data-mv="math-periods">Mon année de maths · 5 périodes ›</button>';content+='<p class="mv-note">Les parcours par période disponibles sont ceux déjà programmés dans l’application.</p>'}content+=subjects(c)}
 if(c.hasPass)content+='<button class="mv-outline mv-full" data-mv="pass">🌉 Passerelle · '+esc(c.passStatus==='lock'?'À débloquer':c.passProgress+' %')+'</button>';
 content+='<button class="mv-outline mv-full" data-mv="surpasse">🏆 Surpasse-toi</button>';
 app.innerHTML='<section class="mv-shell" data-mv-page="'+mode+'">'+content+'</section>';bind();scrollTo(0,0);return true}
@@ -31,7 +31,7 @@ function guard(){if(window.MRNAV?.beforeSwitch?.()===false)return false;return t
 function navigate(k){if(k==='profile')return profile();if(k==='parent')return parent();if(!guard())return;
  window.MRANNUAL055H?.clearReturn?.();
  if(k==='home')return act('home');if(k==='journey'||k==='subjects'){act('home');if(app.querySelector('.mv-shell'))return home(k);return}
- if(k==='periods')return GO.p();
+ if(k==='periods')return GO.p();if(k==='math-periods')return GO.m();
  if(k==='stories')return act('s');
  return act(k)}
 function modal(title,build){const old=D.getElementById('mv-dialog');if(old)return;const origin=D.activeElement;const dialog=D.createElement('dialog');dialog.id='mv-dialog';dialog.className='mv-dialog';dialog.innerHTML='<div class="mv-modal-head"><h2>'+esc(title)+'</h2><button type="button" class="mv-back" aria-label="Fermer">×</button></div>';dialog.querySelector('button').onclick=()=>dialog.close();D.body.append(dialog);dialog.addEventListener('close',()=>{dialog.remove();if(origin?.isConnected)origin.focus({preventScroll:true})},{once:true});build(dialog);dialog.showModal();return dialog}
@@ -50,7 +50,7 @@ function refreshBar(overlay,screen){apply();const legacy=D.getElementById('mrbar
  const old=D.getElementById('mrfab');if(old)old.style.display='none';const p=D.getElementById('mrpp');if(p)p.style.display='none';D.body.classList.remove('mrb');
  const show=overlay?['galaxie','par','set'].includes(screen):!!app.textContent.trim();b.className='mv-bar';b.style.display=show?'flex':'none';D.body.classList.toggle('mv-bar-visible',show&&!overlay);
  if(!show){window.MRNAV?.decorate?.();return;}
- const selected=overlay?(screen==='par'||screen==='set'?'parent':'journey'):app.querySelector('.mv-shell')?.dataset.mvPage|| (app.querySelector('#mr055h')?'journey':app.querySelector('.lc')?'stories':'subjects');
+ const selected=overlay?(screen==='par'||screen==='set'?'parent':'journey'):app.querySelector('.mv-shell')?.dataset.mvPage|| (app.querySelector('#mr055h,#mr056e')?'journey':app.querySelector('.lc')?'stories':'subjects');
  if(b.dataset.selection!==selected||!b.firstElementChild){b.dataset.selection=selected;b.innerHTML=[['home','⌂','Accueil'],['journey','◇','Mon voyage'],['subjects','▦','Matières'],['stories','▤','Histoires'],['parent','⚿','Parent']].map(([k,i,t])=>'<button type="button" data-mv-nav="'+k+'"'+(k===selected?' aria-current="page"':'')+'><span aria-hidden="true">'+i+'</span>'+t+'</button>').join('');b.querySelectorAll('button').forEach(x=>x.onclick=()=>navigate(x.dataset.mvNav))}
  window.MRNAV?.decorate?.();
 }

@@ -83,7 +83,15 @@ try:
   for w in [320,375,390,428,768,1024]:
    p.set_viewport_size({'width':w,'height':844})
    for tm in ['galaxie','iles','avion','terre-etoiles']:
-    p.evaluate("(t)=>document.documentElement.dataset.voyage=t",tm)
+    p.evaluate('cur=null; GO.h()')
+    p.locator('[data-mv="profile"]').click()
+    p.locator('[data-theme-choice="'+tm+'"]').click()
+    assert p.locator('[data-theme-choice="'+tm+'"]').get_attribute('aria-pressed')=='true'
+    p.locator('#mv-dialog [aria-label="Fermer"]').click()
+    p.locator('#mvbar [data-mv-nav="journey"]').click()
+    p.locator('[data-mv="math-periods"]').click()
+    assert p.locator('#mr056e [data-m6-period]').count()==5
+    assert p.evaluate('document.documentElement.dataset.voyage')==tm
     for id in ['m056n-01-s','m056n-02-s','m056n-08-s','m056n-14-a','m056n-17-s','m056n-21-a']:
      p.evaluate("id=>NQ.show(id)",id);assert p.locator('.num056b').get_attribute('data-theme')=={'galaxie':'galaxy','iles':'island','avion':'plane','terre-etoiles':'earth'}[tm]
      assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,tm,id)

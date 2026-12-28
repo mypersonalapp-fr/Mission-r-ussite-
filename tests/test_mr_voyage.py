@@ -64,7 +64,7 @@ def full(br,w):
   nav(p,'journey');click(p,'[data-mv="periods"]');wait(p,'.mv-period-map');p.screenshot(path=str(OUT/'carte-390.png'),full_page=False);nav(p,'home')
  assert p.evaluate('save.mathScore===42&&save.mrfr_val_s_0===1')
  # Existing subject menu and protected parent entry.
- click(p,'[data-sub="m"]');click(p,'#mrch [data-go="m"]');wait(p,'[data-nav-menu="m"]');fit(p,'maths')
+ nav(p,'journey');click(p,'[data-mv="math-periods"]');wait(p,'#mr056e');assert p.locator('[data-m6-period]').count()==5;fit(p,'maths');nav(p,'home');click(p,'[data-sub="m"]');click(p,'#mrch [data-go="m"]');wait(p,'#mr056e');fit(p,'maths par matières')
  nav(p,'parent');wait(p,'#mv-dialog');assert not p.locator('#mrn #pl-set:visible').count()
  p.locator('#mv-pin').fill('4862');p.locator('#mv-confirm').fill('4863');p.locator('.mv-adult input').check();click(p,'#mv-dialog [type="submit"]');assert 'correspondent' in p.locator('.mv-status').inner_text()
  p.locator('#mv-confirm').fill('4862');click(p,'#mv-dialog [type="submit"]');wait(p,'#pl-set');assert p.evaluate("!localStorage.getItem('mr-voyage-parent-pin-v1').includes('4862')")

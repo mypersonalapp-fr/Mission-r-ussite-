@@ -90,7 +90,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install playwright==1.57.0
+      - uses: actions/checkout@v4
+        with:
+          ref: 'e5dce6e7ae7a55043170429dc85e4b7f72c4ee92'
+          path: '.mr056-main-reference'
+          persist-credentials: false
       - run: python tests/test_mr_057_routes.py
         env:
           MR057_REFERENCE: ${{ github.workspace }}/.mr057-reference
+          MR056_MAIN_REFERENCE: ${{ github.workspace }}/.mr056-main-reference
       - run: python tests/test_mr_057_552.py
