@@ -54,10 +54,12 @@ try:
    p.add_init_script("sessionStorage.setItem('mr-skip','app');if(!sessionStorage.getItem('seed056add')){sessionStorage.setItem('seed056add','1');localStorage.setItem('mr-prof',"+json.dumps(json.dumps(prof))+");localStorage.setItem('mgram',"+json.dumps(json.dumps(storage))+");}")
    p.on('dialog',lambda d:d.accept());p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHADD056C&&!!window.MRNIV&&!!window.MRMATHNUM056B');p.evaluate(H);return p,errs
   p,errs=make(profile,seed)
+  if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.locator('#mvbar [data-mv-nav="journey"]').click();p.locator('[data-mv="math-periods"]').click();assert p.locator('#mr056e [data-m6-period]').count()==5
   p.locator('[data-m6-period="1"]').click();p.locator('[data-m6-domain="calc"]').click();p.locator('[data-m6-course="m056a-01-s"]').click();assert p.locator('#m6-start').is_enabled()
   inv=p.evaluate('AQ.inventory()');assert len(inv)==277 and len({x['id'] for x in inv})==277
   assert len([x for x in inv if x['domain']=='nb'])==51 and len([x for x in inv if x['id'].startswith('m056a-')])==60
+  assert p.evaluate("MRMATH056E.metric(save)[0]===MRMATH056E.inventory().filter(x=>!x.archived&&x.track==='s'&&MRMATH056B.peek(save,x.id)?.certified).length&&MRMATH056E.metric(save)[1]===MRMATH056E.inventory().filter(x=>!x.archived&&x.track==='s').length")
   assert p.evaluate("MRMATHADD056C_DATA.levels.every(l=>M.some(m=>m.id===l.id))&&MRMATH056E.inventory().filter(x=>MRMATHADD056C.target(x.id)).every(x=>x.archived)")
   old=p.evaluate("()=>{let ids=new Set(MRMATH056E_PLAN.courses.filter(c=>!c.id.startsWith('m056e-')).map(c=>c.id));return M.filter(m=>ids.has(m.id)).map(m=>({id:m.id,name:m.name,sub:m.sub,steps:m.steps}))}")
   baseline=json.load(open(root/'tests/mr-math-056e-baseline.json'));assert {x['id']:canon(x) for x in old}==baseline
@@ -101,12 +103,12 @@ try:
     for id in ['m056a-01-s','m056a-06-a','m056a-12-s','m056a-14-s','m056a-21-a','m056a-29-a']:
      p.evaluate("id=>AQ.show(id)",id);assert p.locator('.add056c').get_attribute('data-theme')=={'galaxie':'galaxy','iles':'island','avion':'plane','terre-etoiles':'earth'}[tm]
      assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,tm,id)
-     assert p.evaluate("[...document.querySelectorAll('.add056c button')].every(b=>b.getBoundingClientRect().height>=43.5&&b.getBoundingClientRect().width>=43.5)"),(w,tm,id)
+     assert p.evaluate("[...document.querySelectorAll('.add056c button')].filter(b=>b.getClientRects().length).every(b=>b.getBoundingClientRect().height>=43.5&&b.getBoundingClientRect().width>=43.5)"),(w,tm,id)
      if p.locator('[data-add-align]').count():
       p.evaluate("()=>{while(document.querySelector('[data-add-align]'))AQ.click('[data-add-align=0]')}")
       assert p.locator('#add-kit').count()
       assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,tm,id,'colonnes')
-      assert p.evaluate("[...document.querySelectorAll('.add056c button')].every(b=>b.getBoundingClientRect().height>=43.5&&b.getBoundingClientRect().width>=43.5)"),(w,tm,id,'colonnes')
+      assert p.evaluate("[...document.querySelectorAll('.add056c button')].filter(b=>b.getClientRects().length).every(b=>b.getBoundingClientRect().height>=43.5&&b.getBoundingClientRect().width>=43.5)"),(w,tm,id,'colonnes')
      screens+=1
   p.evaluate("GO.g()");assert p.locator('.add056c').count()==0;p.evaluate('GO.k()');assert 'Culture' in p.locator('#app').inner_text();p.evaluate('GO.s()');assert p.locator('.add056c').count()==0
   assert not errs,errs;p.close()

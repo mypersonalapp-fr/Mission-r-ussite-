@@ -25,13 +25,13 @@ function bar(t){return '<div class="a6-bars">'+t.map((n,i)=>'<div class="a6-bar-
 function neutral(q){let d=q.data,t=d.terms;
  if(d.pattern){return '<div class="a6-chain"><b>Départ : '+t[0]+'</b><span>Première étape</span><em>'+(d.pattern[0]==='+'?'+ '+t[1]:'− '+t[2])+'</em><span>Deuxième étape</span><em>'+(d.pattern[1]==='+'?'+ '+t[1]:'− '+t[2])+'</em></div>'}
  if(q.skill===23||q.skill===3||q.skill===24||q.skill===25)return '';
- if(q.kind==='story'){if(q.method==='objects'&&t.every(n=>n<=60))return '<div class="a6-collections">'+t.map((n,i)=>'<div><b>Quantité '+(i+1)+'</b>'+V().collection(n,theme())+'</div>').join('')+'</div>';return bar(t)}
+ if(q.kind==='story'){if(q.method==='objects'&&t.every(n=>n<=60)){const visualTheme=q.prompt.includes('pommes')?'earth':theme();return '<div class="a6-collections">'+t.map((n,i)=>'<div><b>Quantité '+(i+1)+'</b>'+V().collection(n,visualTheme)+'</div>').join('')+'</div><p class="a6-object-note">Chaque objet dessiné représente un élément de l’histoire.</p>'}return bar(t)}
  if(q.skill===22)return bar(t);return null;
 }
 function possible(q){if(q.kind==='story'||q.kind==='choice'||q.kind==='fields')return q.alternatives.filter(x=>['mental','bar','decompose','columns'].includes(x));let t=q.data.terms,o=q.data.op;if(!t||q.skill===23||q.skill===25||q.skill===24||q.skill===22)return ['mental'];if(q.phase==='assessment'&&[4,5,6,7,8,9].includes(q.skill)){let methods=K().methods(K().trace(t,o));return [methods.includes(q.method)?q.method:'decompose']}return [...new Set([...q.alternatives.filter(x=>x==='mental'||x==='bar'||K().methods(K().trace(t,o)).includes(x)),'mental'])]}
 function illustration(q,m,solution=false){
  let d=q.data,t=d.terms;if(!t)return '';
- if(d.pattern||q.kind==='story'||q.skill===22||[3,23,24,25].includes(q.skill)){let n=neutral(q);return n||''}
+ if(d.pattern||q.kind==='story'||q.skill===22||[3,23,24,25].includes(q.skill)){let n=neutral(q);if(solution&&q.kind==='story'&&q.method==='objects'&&t.every(v=>v<=60)&&D().result(t,d.op)<=60){let z=D().result(t,d.op),v=q.prompt.includes('pommes')?'earth':theme();n+=(d.op==='+'?'<div class="a6-collection-result"><b>Collections réunies</b>':'<div class="a6-collection-result"><b>Objets restants</b>')+V().collection(z,v)+'<strong>'+z+' en tout.</strong></div>'}return n||''}
  if(m==='bar')return bar(t);
  if(m==='mental'&&!solution)return '';
  let method=m==='mental'?'decompose':m;if(!K().methods(K().trace(t,d.op)).includes(method))method='decompose';
@@ -49,7 +49,7 @@ function drawExercise(q,s,config){
  const host=config.host||app,headHTML=config.rem?'<div class="top"><button type="button" class="back" id="add-rem-back">‹ Retour aux résultats</button></div>':head();let t=q.data.terms,posed=q.kind==='column',needAlign=posed&&s.align<t.length-1&&!s.locked;
  let avail=possible(q);if(q.kind==='number'&&!avail.includes(s.method))s.method=avail.includes('decompose')?'decompose':avail.find(x=>x!=='mental')||'mental';
  let interactive=!needAlign&&!s.locked&&isInteractive(q,s),visual=needAlign?'':interactive?'':illustration(q,s.method,false);
- let body='<div class="a6-phase"><b>'+PHASE[q.phase]+' · '+esc(config.progress||'')+'</b><span>'+ (q.phase==='assessment'?'Réponse autonome':'Non noté')+'</span></div>'+wrap('<h2>'+esc(q.prompt)+'</h2>'+(!posed?methods(q,s):'')+(needAlign?alignment(q,s):interactive?'<div id="add-kit"></div>':(visual?'<div class="a6-source">'+visual+'</div>':'')+(!s.locked?controls(q,s):'')+(!s.locked&&q.phase!=='assessment'&&[12,17].includes(q.skill)?'<button type="button" class="a6-secondary" id="add-manipulate">Manipuler le calcul pas à pas</button><div id="add-guide"></div>':''))+(q.phase!=='assessment'?'<button type="button" class="a6-secondary" id="add-audio">🔊 Écouter la consigne</button><small id="add-audio-status" role="status"></small>':'')+'<div id="add-feedback">'+status(s)+'</div><div id="add-actions">'+actions(q,s,interactive||needAlign)+'</div>');
+ let body='<div class="a6-phase"><b>'+PHASE[q.phase]+' · '+esc(config.progress||'')+'</b><span>'+ (q.phase==='assessment'?'Réponse autonome':'Non noté')+'</span></div>'+wrap('<h2>'+esc(q.prompt)+'</h2>'+(!posed?methods(q,s):'')+(needAlign?alignment(q,s):interactive?([4,5].includes(q.skill)?'<p class="a6-object-note">Les objets dessinés représentent les éléments de l’histoire.</p>':'')+'<div id="add-kit"></div>':(visual?'<div class="a6-source">'+visual+'</div>':'')+(!s.locked?controls(q,s):'')+(!s.locked&&q.phase!=='assessment'&&[12,17].includes(q.skill)?'<button type="button" class="a6-secondary" id="add-manipulate">Manipuler le calcul pas à pas</button><div id="add-guide"></div>':''))+(q.phase!=='assessment'?'<button type="button" class="a6-secondary" id="add-audio">🔊 Écouter la consigne</button><small id="add-audio-status" role="status"></small>':'')+'<div id="add-feedback">'+status(s)+'</div><div id="add-actions">'+actions(q,s,interactive||needAlign)+'</div>');
  host.innerHTML=headHTML+'<section class="add056c mrnum" data-theme="'+theme()+'">'+body+'</section>';
  let section=host.querySelector('.add056c'),get=id=>host.querySelector('#'+id),redraw=()=>drawExercise(q,s,config);
  function bindActions(){if(get('next'))get('next').onclick=config.next;if(get('add-reveal'))get('add-reveal').onclick=()=>{reveal(q,s,config);redraw()};}
@@ -68,6 +68,8 @@ function drawExercise(q,s,config){
    if(s.locked)return;
    if(r.correct&&r.completed&&r.answer===q.expected)pass(q,s,config);else if(!r.correct)fail(q,s,config,r.errorType||'calculation');statusUpdate();
   }});
+  // No decorative motion: emphasize only a successfully triggered mathematical action.
+  const kit=get('add-kit');kit.addEventListener('click',e=>{if(root.matchMedia?.('(prefers-reduced-motion: reduce)').matches)return;let b=e.target.closest('button');if(!b)return;let target=null;if(b.dataset.action==='step'&&kit.querySelector('.op-feedback')?.textContent==='Colonne correcte.')target=kit.querySelector('.op-step:last-child');else if(b.hasAttribute('data-line-delta')&&kit.querySelector('.op-feedback')?.textContent==='Saut correct.')target=[...kit.querySelectorAll('[data-jump]')].at(-1);else if(b.dataset.action==='next')target=kit.querySelector('.op-tray:last-child');if(target?.animate)target.animate([{opacity:.55,transform:'translateY(-3px)'},{opacity:1,transform:'translateY(0)'}],{duration:280,easing:'ease-out'});});
  }
 }
 function draw(q){st.add056c=st.add056c?.id===q.id?st.add056c:state(q);const m=M[cur.m],total=m.steps.filter(x=>x.phase===q.phase).length,idx=m.steps.slice(0,cur.i+1).filter(x=>x.phase===q.phase).length;drawExercise(q,st.add056c,{progress:idx+' / '+total,next:()=>next()})}

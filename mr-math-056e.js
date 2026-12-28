@@ -57,5 +57,5 @@ function open(c,dest){ctx=c;if(owner!==save()){owner=save();let stored=save()[KE
  render();}
 function restore(r){if(ctx&&validRoute(r)){origin=null;change(r,{persist:false});return true}return false}
 function showNext(m,res,app){if(res.status!=='passed'||!entry(m.id)||!ctx||owner!==save())return;let c=entry(m.id),l=relevant(c.period,c.track,c.domain),i=l.indexOf(c),n=l.slice(i+1).find(x=>!cert(save(),x.id)&&allowed(save(),x.id));if(!n)return;let b=document.createElement('button');b.type='button';b.className='go mr056e-result-next';b.id='math-next-cycle';b.textContent='Continuer : '+ byID(n.id).name;app.querySelector('#menu')?.before(b);b.onclick=()=>{origin={view:'list',period:n.period,track:n.track,domain:n.domain,catalog:false};change({view:'detail',id:n.id,period:n.period,track:n.track,domain:n.domain,catalog:false})}}
-root.MRMATH056E={KEY,open,restore,route:()=>({...loc}),entry,allowed,blockers,counts,status,showNext,inventory:()=>all()};
+root.MRMATH056E={KEY,open,restore,route:()=>({...loc}),entry,allowed,blockers,counts,status,showNext,inventory:()=>all(),metric(s){let c=counts(s,relevant(null,'s'));return [c.certified,c.total]}};
 })(typeof window==='undefined'?window:globalThis);
