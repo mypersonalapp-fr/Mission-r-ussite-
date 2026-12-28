@@ -87,9 +87,8 @@ try:
   assert counts=={"train":280,"test":280,"review":112,"retry":140},counts
   print("PASS réponses réellement rendues :",counts,flush=True)
   # Legacy links and saved data preservation.
-  page.locator('#mr55-legacy').click()
-  assert page.locator('#lec-new').is_visible()
-  page.locator('#lec-new').click()
+  assert page.locator('#mr55-legacy').count()==0
+  assert page.locator('#lec-new').count()==0
   page.locator('#mr55-fluence').click()
   page.locator('#mr55-words').click()
   assert page.locator('[data-fl]').count()==20

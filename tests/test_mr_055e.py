@@ -105,7 +105,7 @@ try:
   page.screenshot(path='/tmp/mr055e-exercice.png',full_page=True)
   page.locator('[data-home]').click();page.screenshot(path='/tmp/mr055e-menu.png',full_page=True)
   # menu and legacy path remain usable and independent of existing content.
-  page.locator('#e-legacy').click()
+  page.locator('#e-foundations').click()
   assert page.locator('#mr055e').count()==0
   assert not errors,errors
   print("PASS 6 largeurs, portfolio, historique, brouillon, liens, console/réseau",flush=True)

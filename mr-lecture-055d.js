@@ -49,10 +49,10 @@
       '<div class="mr55-switch" role="group" aria-label="Parcours"><button data-mode="s" aria-pressed="'+(mode==='s')+'">Scolaire</button><button data-mode="a" aria-pressed="'+(mode==='a')+'">Avancé</button></div>'+
       '<div class="mr55-card"><div class="mr55-row"><strong>'+done+' / '+total+' compétences validées</strong>'+pill(pathName(mode))+'</div><div class="mr55-bar"><i style="width:'+(done/total*100)+'%"></i></div><p class="mr55-muted">Chaque compétence contient une mini-leçon, des exercices, une évaluation et une reprise ciblée.</p>'+(pending.length?'<button class="mr55-primary" id="mr55-resume">Reprendre '+esc(pending[0].title)+'</button>':'')+'</div>'+
       '<button class="mr55-tile mr55-wide" id="mr55-fluence"><strong>⏱️ Lecture à voix haute</strong><small>Lire des mots et des textes, avec un adulte.</small></button>'+
-      cards+'<section class="mr55-group"><h2>Mes autres ressources</h2><div class="mr55-grid"><button class="mr55-tile" id="mr55-legacy"><strong>📚 Activités déjà présentes</strong><small>Mes anciennes missions et acquis</small></button><button class="mr55-tile" id="mr55-follow"><strong>📊 Mes progrès</strong><small>Résultats et compétences à revoir</small></button></div></section>');
+      cards+'<section class="mr55-group"><h2>Mes autres ressources</h2><div class="mr55-grid"><button class="mr55-tile" id="mr55-follow"><strong>📊 Mes progrès</strong><small>Résultats et compétences à revoir</small></button></div></section>');
     document.querySelectorAll('#mr055d [data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
     document.querySelectorAll('#mr055d [data-course]').forEach(b=>b.onclick=()=>openCourse(b.dataset.course));
-    bind('mr55-resume',()=>openCourse(pending[0].id));bind('mr55-legacy',()=>ctx.legacy());bind('mr55-fluence',fluenceMenu);bind('mr55-follow',report);
+    bind('mr55-resume',()=>openCourse(pending[0].id));bind('mr55-fluence',fluenceMenu);bind('mr55-follow',report);
   if(root.MRNIV?.installFrenchReset)root.MRNIV.installFrenchReset(el('mr055d'),'reading',()=>{mode='s';home()});
   }
   function report(){

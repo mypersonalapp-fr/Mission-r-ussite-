@@ -1,0 +1,49 @@
+import pathlib,threading,functools,os,json
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from playwright.sync_api import sync_playwright
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+BASE=pathlib.Path(os.environ.get('MR057_REFERENCE','/tmp/mr057-reference/Mission-Reussite-9e08120'))
+def serve(root):
+ s=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(SimpleHTTPRequestHandler,directory=str(root)))
+ threading.Thread(target=s.serve_forever,daemon=True).start();return s
+s1=serve(ROOT);s0=serve(BASE)
+seed={'mrfr_val_s_0':1,'mrfr_val_a_0':1,'mr055d_v1':{'courses':{'s-01':{'mastered':True,'best':100}}},'mr055e_v1':{'courses':{}},'mr055f_v1':{'courses':{}},'mr055g_v1':{'courses':{}},'mathScore':42,'verbe':1,'l-lire':1,'cj-1':1,'last':'cj-1','fl_1':{'score':12},'p1_saved_custom':17}
+def open_page(br,server,grade='CE1'):
+ p=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
+ p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('https://fonts.gstatic.com/**',lambda r:r.abort())
+ prof={'cur':'p1','list':[{'id':'p1','name':'Profil fictif','av':'rico','lvl':grade,'early':False,'pres':'m','tests':{},'rat':[]},{'id':'p2','name':'Profil témoin','av':'rico','lvl':'CP','early':False,'pres':'m','tests':{},'rat':[]}],'data':{'p2':{'g':'{"cp-assemble":1,"mathScore":7}','r':'{}'}}}
+ p.add_init_script('sessionStorage.setItem("mr-skip","app");if(!sessionStorage.getItem("seeded")){sessionStorage.setItem("seeded","1");localStorage.setItem("mgram",'+json.dumps(json.dumps(seed))+');localStorage.setItem("mr-prof",'+json.dumps(json.dumps(prof))+');localStorage.setItem("mr-rem",JSON.stringify({"Sujet":{"s":"ok"}}));}')
+ errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(f'http://127.0.0.1:{server.server_port}/',wait_until='domcontentloaded');p.wait_for_function('!!window.MRNIV&&!!window.MRANNUAL055H');return p,errors
+try:
+ with sync_playwright() as pw:
+  br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or '/tmp/chromium',args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
+  a,ea=open_page(br,s0);b,eb=open_page(br,s1)
+  dump="""()=>{mrFlagM();GO.p();return {modules:M.map(m=>({id:m.id,flags:['cp','ce2','pass','mth','voc','cj','lec','met','remp','log','qt','hist','train','ev','ori','tbl','lgu','phe','sy','ech'].filter(k=>!!m[k]),steps:m.steps?.length})),inventory:MRANNUAL055H.inventory(),wordSessions:FLD.length,networks:MRVOC055F.networks().map(n=>n.id),chrono:Object.fromEntries(Object.entries(BANK).map(([k,v])=>[k,v.length]))}}"""
+  base=a.evaluate(dump);new=b.evaluate(dump);assert len(base['inventory'])==len(new['inventory'])==276;assert base['inventory']==new['inventory'];assert base['wordSessions']==new['wordSessions']==20;assert base['networks']==new['networks'];assert base['chrono']==new['chrono'],(base['chrono'],new['chrono'])
+  removed={m['id'] for m in base['modules']} - {m['id'] for m in new['modules']};added={m['id'] for m in new['modules']} - {m['id'] for m in base['modules']}
+  protected=['cp','ce2','pass','mth','voc','met','log','qt','hist','train','ev','ori','tbl','lgu','phe','sy','ech']
+  oldP={m['id']:m for m in base['modules'] if any(f in m['flags'] for f in protected)};newP={m['id']:m for m in new['modules'] if any(f in m['flags'] for f in protected)}
+  assert oldP==newP,({k:v for k,v in oldP.items() if newP.get(k)!=v},{k:v for k,v in newP.items() if oldP.get(k)!=v})
+  print('Inventaire:',len(base['modules']),'->',len(new['modules']),'retirés',len(removed),'ajoutés',len(added),'protégés',len(oldP),'niveaux',len(new['inventory'])*2,flush=True)
+  assert not added
+  for route,selector in [('g','#mrfr-annual'),('c','[data-frcourse]'),('r','#mr055d'),('v','#mr055f'),('o','#mr055g'),('e','#mr055e'),('p','#mr055h')]:
+   b.evaluate(f'GO.{route}()');assert b.locator(selector).count(),(route,b.locator('#app').inner_text()[:100])
+   assert b.locator('#mrfr-old,#mr55-legacy,#f-legacy,#o-legacy,#lec-new,#e-legacy').count()==0
+  b.evaluate("mrFr057Redirect('cj-1')");assert 'Le verbe et la conjugaison' in b.locator('#app h1').inner_text()
+  b.evaluate("mrRemGo(null,'lec')");assert b.locator('#mr055d').count()
+  b.evaluate("mrRemGo(null,'ort')");assert 'L’orthographe' in b.locator('#app h1').inner_text()
+  b.evaluate("GO.p()");assert b.locator('#mr055h').count()
+  data=b.evaluate("JSON.parse(localStorage.getItem('mgram'))")
+  for k,v in seed.items():assert data[k]==v,(k,data.get(k),v)
+  assert b.evaluate("JSON.parse(localStorage.getItem('mr-prof')).data.p2.g")== '{"cp-assemble":1,"mathScore":7}'
+  assert b.evaluate("JSON.parse(localStorage.getItem('mr-rem')).Sujet.s")=='ok'
+  b.reload(wait_until='domcontentloaded');b.wait_for_function('!!window.MRANNUAL055H');b.evaluate('GO.p()');assert b.evaluate("JSON.parse(localStorage.getItem('mgram')).mrfr_val_s_0===1")
+  for grade in ['CP','CE2']:
+   q,e=open_page(br,s1,grade);q.evaluate("GO.g()");assert q.locator('#app').inner_text().strip();assert q.locator('#mrfr-annual').count()==0;assert not e,e;q.close()
+  for k in ['m','s','k','j','l','f']:
+   b.evaluate(f'GO.{k}()');assert b.locator('#app').inner_text().strip(),k
+  assert not ea,ea;assert not eb,eb
+  (ROOT/'docs'/'recette'/'mr-fr-057-inventory.json').write_text(json.dumps({'baseline':len(base['modules']),'after':len(new['modules']),'retired':sorted(removed),'preserved':sorted(oldP),'annualUnits':new['inventory'],'wordSessions':new['wordSessions'],'networkIds':new['networks'],'chrono':new['chrono']},ensure_ascii=False,indent=2))
+  print('PASS : inventaires identiques 552, données historiques/second profil/remédiations conservés, redirections, CP/CE2, autres matières.',flush=True)
+  br.close()
+finally:s1.shutdown();s0.shutdown()

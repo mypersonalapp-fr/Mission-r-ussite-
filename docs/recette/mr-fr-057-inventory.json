@@ -1,0 +1,5276 @@
+{
+  "baseline": 756,
+  "after": 500,
+  "retired": [
+    "accords",
+    "adj-1",
+    "adj-2",
+    "al-1",
+    "alp-1",
+    "alp-2",
+    "alp-bil",
+    "bil-1",
+    "bil-2",
+    "cd-1",
+    "cd-2",
+    "cj-0",
+    "cj-1",
+    "cj-10",
+    "cj-10b",
+    "cj-11",
+    "cj-2",
+    "cj-3",
+    "cj-4",
+    "cj-5",
+    "cj-6",
+    "cj-7",
+    "cj-8",
+    "cj-9",
+    "cj-bil",
+    "cj-ps1",
+    "cj-ps2",
+    "cj-ps3",
+    "co-1",
+    "co-2",
+    "co-3",
+    "co-4",
+    "co-5",
+    "co-6",
+    "co-bil",
+    "conj",
+    "cs-1",
+    "cs-2",
+    "cs-3",
+    "cs-bil",
+    "ctr-1",
+    "ctr-2",
+    "ctr-bil",
+    "det",
+    "detective",
+    "dia-1",
+    "dia-2",
+    "dic-1",
+    "dl-1",
+    "dl-2",
+    "dl-3",
+    "dl-4",
+    "f-comp",
+    "f-debut",
+    "f-final",
+    "f-ordre",
+    "f-ponct",
+    "f-sv",
+    "fam-1",
+    "fam-2",
+    "fam-3",
+    "fam-4",
+    "fam-5",
+    "fam-bil",
+    "fr-fiche-gn",
+    "fu-1",
+    "fu-2",
+    "fu-3",
+    "fu-4",
+    "fu-5",
+    "fu-6",
+    "fu-bil",
+    "gn",
+    "hm-bil1",
+    "hm-bil2",
+    "hm-bil3",
+    "hm-bil4",
+    "hm-casa-1",
+    "hm-casa-2",
+    "hm-cese-1",
+    "hm-cese-2",
+    "hm-cesses-1",
+    "hm-cesses-2",
+    "hm-cestsest-1",
+    "hm-cestsest-2",
+    "hm-laa-1",
+    "hm-laa-2",
+    "hm-lala-1",
+    "hm-lala-2",
+    "hm-leurs-1",
+    "hm-leurs-2",
+    "hm-maismes-1",
+    "hm-maismes-2",
+    "hm-mama-1",
+    "hm-mama-2",
+    "hm-ouou-1",
+    "hm-ouou-2",
+    "hm-peupeut-1",
+    "hm-peupeut-2",
+    "hm-presprets-1",
+    "hm-presprets-2",
+    "hm-sanssent-1",
+    "hm-sanssent-2",
+    "hm-sonsont-1",
+    "hm-sonsont-2",
+    "hm-tata-1",
+    "hm-tata-2",
+    "hm-toustous-1",
+    "hm-toustous-2",
+    "inf-1",
+    "inf-2",
+    "inf-3",
+    "inf-4",
+    "inf-bil",
+    "infinitif",
+    "iv-bil1",
+    "iv-bil2",
+    "iv-dire-1",
+    "iv-dire-2",
+    "iv-pouvoir-1",
+    "iv-pouvoir-2",
+    "iv-prendre-1",
+    "iv-prendre-2",
+    "iv-venir-1",
+    "iv-venir-2",
+    "iv-voir-1",
+    "iv-voir-2",
+    "iv-vouloir-1",
+    "iv-vouloir-2",
+    "l-guide",
+    "l-liaison",
+    "l-lire",
+    "l-oral",
+    "l-ponct",
+    "lia-1",
+    "lv-1",
+    "ml-2",
+    "nl-1",
+    "nl-2",
+    "nl-bil",
+    "nm-1",
+    "nm-2",
+    "nm-3",
+    "nm-4",
+    "nm-5",
+    "nm-6",
+    "nm-def",
+    "nom",
+    "oi",
+    "or-1",
+    "or-10",
+    "or-11",
+    "or-2",
+    "or-3",
+    "or-4",
+    "or-5",
+    "or-6",
+    "or-7",
+    "or-8",
+    "or-9",
+    "or-bil",
+    "pattes",
+    "ph-1",
+    "ph-2",
+    "ph-3",
+    "ph-4",
+    "ph-def",
+    "pl-bil",
+    "poe-1",
+    "poe-2",
+    "pol-1",
+    "pol-2",
+    "pr-1",
+    "pronom",
+    "ps-1",
+    "ps-10",
+    "ps-2",
+    "ps-3",
+    "ps-4",
+    "ps-5",
+    "ps-6",
+    "ps-7",
+    "ps-8",
+    "ps-9",
+    "ps-bil",
+    "ps-bil2",
+    "s-aan",
+    "s-ail",
+    "s-an",
+    "s-ch",
+    "s-chj",
+    "s-e2",
+    "s-ee",
+    "s-eille",
+    "s-emuet",
+    "s-eu",
+    "s-eu2",
+    "s-f",
+    "s-fv",
+    "s-g",
+    "s-gn",
+    "s-h",
+    "s-ien",
+    "s-ill",
+    "s-in",
+    "s-ion",
+    "s-j",
+    "s-k",
+    "s-kg",
+    "s-l",
+    "s-lr",
+    "s-mn",
+    "s-muet",
+    "s-o",
+    "s-oin",
+    "s-on",
+    "s-oon",
+    "s-pb",
+    "s-r",
+    "s-sz",
+    "s-sz2",
+    "s-td",
+    "s-ui",
+    "s-un",
+    "s-uou",
+    "s-w",
+    "s-x",
+    "s-y",
+    "s-è",
+    "s-èe",
+    "s-èin",
+    "s-é",
+    "s-éè",
+    "seg-1",
+    "sens",
+    "sujet",
+    "sv-1",
+    "sv-2",
+    "sv-3",
+    "sv-4",
+    "sy-1",
+    "sy-2",
+    "sy-3",
+    "sy-4",
+    "sy-bil",
+    "tp-1",
+    "tp-2",
+    "tp-3",
+    "tp-4",
+    "tp-5",
+    "tp-bil",
+    "tx-1",
+    "vb-1",
+    "vb-2",
+    "vb-3",
+    "verbe"
+  ],
+  "preserved": [
+    "ang-1",
+    "ang-10",
+    "ang-11",
+    "ang-12",
+    "ang-13",
+    "ang-14",
+    "ang-15",
+    "ang-16",
+    "ang-17",
+    "ang-18",
+    "ang-2",
+    "ang-3",
+    "ang-4",
+    "ang-5",
+    "ang-6",
+    "ang-7",
+    "ang-8",
+    "ang-9",
+    "ang-ev",
+    "ang-sy",
+    "as-5",
+    "as-56",
+    "as-7",
+    "as-9",
+    "as-m5",
+    "atelier",
+    "bl-cen",
+    "bl-cmb",
+    "bl-dz",
+    "bl-fab",
+    "c-10",
+    "c-100",
+    "c-9",
+    "c-at",
+    "c-div",
+    "c-st",
+    "c-t",
+    "c100-1",
+    "c100-2",
+    "c100-bil",
+    "c2-accgn",
+    "c2-accsv",
+    "c2-adj",
+    "c2-adv",
+    "c2-affixe",
+    "c2-attribut",
+    "c2-auteurs",
+    "c2-avis",
+    "c2-bd",
+    "c2-bilan-conj",
+    "c2-bilan-gram",
+    "c2-bilan-ortho",
+    "c2-bilan-ortho2",
+    "c2-bilan-voc",
+    "c2-cc",
+    "c2-champ",
+    "c2-cod",
+    "c2-collec",
+    "c2-compose",
+    "c2-conj",
+    "c2-consigne",
+    "c2-descr",
+    "c2-det",
+    "c2-dial",
+    "c2-dico",
+    "c2-dicoab",
+    "c2-dictee",
+    "c2-ecr",
+    "c2-expose",
+    "c2-expr",
+    "c2-fable",
+    "c2-fam",
+    "c2-fem",
+    "c2-fluence",
+    "c2-fonction",
+    "c2-fut",
+    "c2-genres",
+    "c2-gn",
+    "c2-hist",
+    "c2-homo1",
+    "c2-homo2",
+    "c2-homo3",
+    "c2-homol",
+    "c2-images",
+    "c2-imp",
+    "c2-imp2",
+    "c2-inf",
+    "c2-inv",
+    "c2-invent",
+    "c2-lec-inf",
+    "c2-lec1",
+    "c2-lec10",
+    "c2-lec2",
+    "c2-lec3",
+    "c2-lec4",
+    "c2-lec5",
+    "c2-lec6",
+    "c2-lec7",
+    "c2-lec8",
+    "c2-lec9",
+    "c2-lecL1",
+    "c2-lecL2",
+    "c2-lettre",
+    "c2-livre",
+    "c2-metier",
+    "c2-nature",
+    "c2-neg",
+    "c2-nom",
+    "c2-nuance",
+    "c2-o-acc",
+    "c2-o-copie",
+    "c2-o-dbl",
+    "c2-o-er",
+    "c2-o-g",
+    "c2-o-mbp",
+    "c2-o-mu",
+    "c2-o-ph",
+    "c2-o-s",
+    "c2-oral",
+    "c2-pc",
+    "c2-perrault",
+    "c2-phr",
+    "c2-plur",
+    "c2-poeme",
+    "c2-poly",
+    "c2-ponct",
+    "c2-prep",
+    "c2-pres1",
+    "c2-pres2",
+    "c2-pres3",
+    "c2-proche",
+    "c2-pron",
+    "c2-resume",
+    "c2-schema",
+    "c2-sent",
+    "c2-simple",
+    "c2-sv",
+    "c2-syn",
+    "c2-temps",
+    "c2-texte",
+    "c2-theatre",
+    "c2-themes",
+    "c2-types",
+    "c2-var",
+    "c2-vperc",
+    "ce-l2",
+    "ce-l4",
+    "cm-add",
+    "cm-ast",
+    "cm-bil",
+    "cm-cen",
+    "cm-diz",
+    "cm-ech",
+    "cm-sou",
+    "cm-tab",
+    "cor-1",
+    "cor-2",
+    "cor-3",
+    "cor-bil",
+    "cp-accsv",
+    "cp-addp",
+    "cp-addr",
+    "cp-algo",
+    "cp-alpha",
+    "cp-assemble",
+    "cp-bilan",
+    "cp-c10",
+    "cp-cal",
+    "cp-classe",
+    "cp-cmental",
+    "cp-compar",
+    "cp-comprend",
+    "cp-compter",
+    "cp-comptines2",
+    "cp-consignes",
+    "cp-contraire",
+    "cp-copie",
+    "cp-dbl",
+    "cp-dec10",
+    "cp-dec20",
+    "cp-dechiffre",
+    "cp-dictee",
+    "cp-diz",
+    "cp-ecrit",
+    "cp-eur",
+    "cp-fig",
+    "cp-freq",
+    "cp-gram",
+    "cp-heure",
+    "cp-histoire",
+    "cp-lecmin",
+    "cp-legende",
+    "cp-lettres",
+    "cp-lirephr",
+    "cp-logique",
+    "cp-long",
+    "cp-mag",
+    "cp-main",
+    "cp-maj",
+    "cp-masse",
+    "cp-mult",
+    "cp-n20",
+    "cp-nombre",
+    "cp-oeuvres",
+    "cp-oral",
+    "cp-ord",
+    "cp-p-accord",
+    "cp-p-add",
+    "cp-p-fluide",
+    "cp-p-heure",
+    "cp-p-n1000",
+    "cp-p-pb2e",
+    "cp-p-phrase",
+    "cp-pb1",
+    "cp-pb2",
+    "cp-pb3",
+    "cp-phr-ecr",
+    "cp-phrases",
+    "cp-poesie",
+    "cp-ponct",
+    "cp-pres-1",
+    "cp-pres-2",
+    "cp-pres-3",
+    "cp-quad",
+    "cp-relire",
+    "cp-rep",
+    "cp-s-cons",
+    "cp-s-nas",
+    "cp-s-voy",
+    "cp-sens",
+    "cp-sol",
+    "cp-sons",
+    "cp-suite",
+    "cp-syl",
+    "cp-tab",
+    "cp-tabadd",
+    "cp-texte",
+    "cp-vocab",
+    "dv-1",
+    "dv-2",
+    "dv-3",
+    "dv-4",
+    "dv-5",
+    "dv-6",
+    "emc-1",
+    "emc-2",
+    "emc-3",
+    "emc-bil",
+    "env-1",
+    "env-2",
+    "env-3",
+    "env-bil",
+    "es-ori",
+    "esp-1",
+    "esp-2",
+    "esp-3",
+    "esp-bil",
+    "fh-cmp",
+    "fh-col",
+    "fh-cpt",
+    "fh-eg",
+    "fh-fiche",
+    "fh-fiche2",
+    "fh-h0",
+    "fh-h1",
+    "fh-h2",
+    "fh-h3",
+    "fh-h4",
+    "fh-h5",
+    "fh-lire",
+    "fh-nd",
+    "fh-sert",
+    "fp-1",
+    "fp-2",
+    "fp-3",
+    "fp-4",
+    "fp-5",
+    "fp-6",
+    "fr-3",
+    "fr-4",
+    "fr-5",
+    "fr-6",
+    "fr-bil",
+    "fr-fin",
+    "g-air",
+    "g-ang",
+    "g-cer",
+    "g-cot",
+    "g-cpt",
+    "g-dep",
+    "g-dev",
+    "g-fig",
+    "g-fsa",
+    "g-mil",
+    "g-per",
+    "g-qua",
+    "g-reg",
+    "g-seg",
+    "g-sol",
+    "g-spt",
+    "g-sym",
+    "ge-1",
+    "ge-2",
+    "ge-3",
+    "ge-fin",
+    "gr-1",
+    "gr-2",
+    "he-1",
+    "he-2",
+    "he-3",
+    "he-4",
+    "he-5",
+    "he-6",
+    "he-7",
+    "he-8",
+    "he-9",
+    "he-bil",
+    "he-fin",
+    "his-1",
+    "his-2",
+    "his-3",
+    "his-bil",
+    "hist-cle",
+    "k-arts",
+    "k-com",
+    "k-constr",
+    "k-droit",
+    "k-ecole",
+    "k-nature",
+    "k-sante",
+    "k-sci",
+    "k-secu",
+    "k-sport",
+    "k-trans",
+    "lab-1",
+    "lab-2",
+    "lab-3",
+    "lab-bil",
+    "lg-combien",
+    "lg-deux",
+    "lg-estim",
+    "lg-fr-deduire",
+    "lg-fr-famille",
+    "lg-fr-intrus",
+    "lg-fr-ordre",
+    "lg-fr-pourquoi",
+    "lg-fr-vrai",
+    "lg-nombre",
+    "lg-qui",
+    "lg-rap",
+    "lg-suites",
+    "lg-trous",
+    "lg-vrai",
+    "m-add",
+    "m-addl",
+    "m-addp",
+    "m-mul",
+    "m-mult",
+    "m-sg1",
+    "m-sg2",
+    "m-sg3",
+    "m-sou",
+    "m-soul",
+    "m-soup",
+    "mat-1",
+    "mat-2",
+    "mat-3",
+    "mat-bil",
+    "me-1",
+    "me-2",
+    "me-3",
+    "me-4",
+    "me-5",
+    "me-6",
+    "me-7",
+    "me-8",
+    "me-bil",
+    "me-ce2",
+    "mo-add",
+    "mo-cpt",
+    "mo-pb",
+    "mo-pr1",
+    "mo-pr2",
+    "mo-rend",
+    "mo-vir",
+    "n-av",
+    "n-c100",
+    "n-c999",
+    "n-cen",
+    "n-cmp",
+    "n-dec",
+    "n-diz",
+    "n-dm",
+    "n-dou",
+    "n-dr",
+    "n-ent",
+    "n-let",
+    "n-mil",
+    "n-moi",
+    "n-ord",
+    "n-pi",
+    "n-s1",
+    "n-s10",
+    "n-s2",
+    "n-s20",
+    "n-s3",
+    "n-s4",
+    "n-s5",
+    "n-uni",
+    "nb-bil",
+    "ord-1",
+    "ord-2",
+    "p-2et",
+    "p-arg",
+    "p-cmp",
+    "p-cor",
+    "p-dbm",
+    "p-dif",
+    "p-fac",
+    "p-gre",
+    "p-mes",
+    "p-moy",
+    "p-par",
+    "p-tmp",
+    "pav-1",
+    "pav-2",
+    "pav-3",
+    "pav-bil",
+    "pb-bil",
+    "pb-et",
+    "pb-s1",
+    "pb-s2",
+    "pb-s3",
+    "pb-s4",
+    "pb-s5",
+    "pb-s6",
+    "pb-s7",
+    "pb-s9",
+    "phe-rap",
+    "prg-1",
+    "prg-2",
+    "pt-1",
+    "pt-2",
+    "pt-3",
+    "pt-4",
+    "pt-bil",
+    "rem",
+    "sui-1",
+    "sui-2",
+    "sui-bil",
+    "ta-1",
+    "ta-2",
+    "tab-1",
+    "tab-bil",
+    "tb-rap",
+    "tmp-1",
+    "tmp-2",
+    "tmp-3",
+    "tmp-bil",
+    "tn-1",
+    "tn-2",
+    "tn-3",
+    "v-actions",
+    "v-animaux",
+    "v-bain",
+    "v-chambre",
+    "v-corps",
+    "v-cuisine",
+    "v-ecole",
+    "v-fete",
+    "v-fruits",
+    "v-habits",
+    "v-maison",
+    "v-meteo",
+    "v-transport",
+    "viv-1",
+    "viv-2",
+    "viv-3",
+    "viv-bil"
+  ],
+  "annualUnits": [
+    {
+      "id": "c:0",
+      "domain": "phrase",
+      "key": "c",
+      "index": 0,
+      "course": 0,
+      "title": "Qu’est-ce qu’une phrase ?",
+      "advancedTitle": "Phrases courtes et longues",
+      "courseTitle": "Reconnaître une phrase",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 0,
+      "pre": []
+    },
+    {
+      "id": "c:1",
+      "domain": "phrase",
+      "key": "c",
+      "index": 1,
+      "course": 0,
+      "title": "La majuscule",
+      "advancedTitle": "Retrouver les limites des phrases",
+      "courseTitle": "Reconnaître une phrase",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 1,
+      "pre": [
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:2",
+      "domain": "phrase",
+      "key": "c",
+      "index": 2,
+      "course": 0,
+      "title": "La fin de la phrase",
+      "advancedTitle": "Le maître de la ponctuation",
+      "courseTitle": "Reconnaître une phrase",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 2,
+      "pre": [
+        "c:1"
+      ]
+    },
+    {
+      "id": "c:3",
+      "domain": "phrase",
+      "key": "c",
+      "index": 3,
+      "course": 0,
+      "title": "Une phrase qui a du sens",
+      "advancedTitle": "Reconstruire des phrases",
+      "courseTitle": "Reconnaître une phrase",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 3,
+      "pre": [
+        "c:2"
+      ]
+    },
+    {
+      "id": "c:4",
+      "domain": "phrase",
+      "key": "c",
+      "index": 4,
+      "course": 0,
+      "title": "Reconnaître une phrase complète",
+      "advancedTitle": "Le détective des textes",
+      "courseTitle": "Reconnaître une phrase",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 4,
+      "pre": [
+        "c:3"
+      ]
+    },
+    {
+      "id": "c:5",
+      "domain": "phrase",
+      "key": "c",
+      "index": 5,
+      "course": 1,
+      "title": "Comprendre le message",
+      "advancedTitle": "Comprendre les détails",
+      "courseTitle": "Le sens de la phrase",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 5,
+      "pre": [
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:6",
+      "domain": "phrase",
+      "key": "c",
+      "index": 6,
+      "course": 1,
+      "title": "Associer une phrase à une scène",
+      "advancedTitle": "Le mot intrus",
+      "courseTitle": "Le sens de la phrase",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 6,
+      "pre": [
+        "c:5",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:7",
+      "domain": "phrase",
+      "key": "c",
+      "index": 7,
+      "course": 1,
+      "title": "Choisir le bon mot",
+      "advancedTitle": "Comprendre selon le contexte",
+      "courseTitle": "Le sens de la phrase",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 7,
+      "pre": [
+        "c:6",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:8",
+      "domain": "phrase",
+      "key": "c",
+      "index": 8,
+      "course": 1,
+      "title": "Réel et imaginaire",
+      "advancedTitle": "Déduire une information",
+      "courseTitle": "Le sens de la phrase",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 8,
+      "pre": [
+        "c:7",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:9",
+      "domain": "phrase",
+      "key": "c",
+      "index": 9,
+      "course": 1,
+      "title": "Repérer les incohérences",
+      "advancedTitle": "Le détective du sens",
+      "courseTitle": "Le sens de la phrase",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 9,
+      "pre": [
+        "c:8",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:10",
+      "domain": "phrase",
+      "key": "c",
+      "index": 10,
+      "course": 2,
+      "title": "Placer les mots dans le bon ordre",
+      "advancedTitle": "Reconstruire des phrases longues",
+      "courseTitle": "L’ordre des mots",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 10,
+      "pre": [
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:11",
+      "domain": "phrase",
+      "key": "c",
+      "index": 11,
+      "course": 2,
+      "title": "De qui parle-t-on ?",
+      "advancedTitle": "Déplacer des groupes de mots",
+      "courseTitle": "L’ordre des mots",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 11,
+      "pre": [
+        "c:10",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:12",
+      "domain": "phrase",
+      "key": "c",
+      "index": 12,
+      "course": 2,
+      "title": "Que dit-on du sujet ?",
+      "advancedTitle": "Enrichir une phrase",
+      "courseTitle": "L’ordre des mots",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 12,
+      "pre": [
+        "c:11",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:13",
+      "domain": "phrase",
+      "key": "c",
+      "index": 13,
+      "course": 2,
+      "title": "Reconstruire une phrase",
+      "advancedTitle": "Quand l’ordre change le sens",
+      "courseTitle": "L’ordre des mots",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 13,
+      "pre": [
+        "c:12",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:14",
+      "domain": "phrase",
+      "key": "c",
+      "index": 14,
+      "course": 2,
+      "title": "Corriger l’ordre des mots",
+      "advancedTitle": "Le détective des phrases",
+      "courseTitle": "L’ordre des mots",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 14,
+      "pre": [
+        "c:13",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:15",
+      "domain": "phrase",
+      "key": "c",
+      "index": 15,
+      "course": 3,
+      "title": "Le point",
+      "advancedTitle": "Ponctuer un paragraphe",
+      "courseTitle": "La ponctuation",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 15,
+      "pre": [
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:16",
+      "domain": "phrase",
+      "key": "c",
+      "index": 16,
+      "course": 3,
+      "title": "Le point d’interrogation",
+      "advancedTitle": "Ponctuer un dialogue",
+      "courseTitle": "La ponctuation",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 16,
+      "pre": [
+        "c:15",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:17",
+      "domain": "phrase",
+      "key": "c",
+      "index": 17,
+      "course": 3,
+      "title": "Le point d’exclamation",
+      "advancedTitle": "La virgule dans une énumération",
+      "courseTitle": "La ponctuation",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 17,
+      "pre": [
+        "c:16",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:18",
+      "domain": "phrase",
+      "key": "c",
+      "index": 18,
+      "course": 3,
+      "title": "Choisir le bon signe",
+      "advancedTitle": "Ponctuation et intonation",
+      "courseTitle": "La ponctuation",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 18,
+      "pre": [
+        "c:17",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:19",
+      "domain": "phrase",
+      "key": "c",
+      "index": 19,
+      "course": 3,
+      "title": "Ponctuer plusieurs phrases",
+      "advancedTitle": "Le détective de la ponctuation",
+      "courseTitle": "La ponctuation",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 19,
+      "pre": [
+        "c:18",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:20",
+      "domain": "phrase",
+      "key": "c",
+      "index": 20,
+      "course": 4,
+      "title": "La phrase déclarative",
+      "advancedTitle": "Transformer une déclaration en question",
+      "courseTitle": "Les types de phrases",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 20,
+      "pre": [
+        "c:15"
+      ]
+    },
+    {
+      "id": "c:21",
+      "domain": "phrase",
+      "key": "c",
+      "index": 21,
+      "course": 4,
+      "title": "La phrase interrogative",
+      "advancedTitle": "Les formulations interrogatives",
+      "courseTitle": "Les types de phrases",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 21,
+      "pre": [
+        "c:20",
+        "c:15"
+      ]
+    },
+    {
+      "id": "c:22",
+      "domain": "phrase",
+      "key": "c",
+      "index": 22,
+      "course": 4,
+      "title": "La phrase impérative",
+      "advancedTitle": "Transformer en consigne",
+      "courseTitle": "Les types de phrases",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 22,
+      "pre": [
+        "c:21",
+        "c:15"
+      ]
+    },
+    {
+      "id": "c:23",
+      "domain": "phrase",
+      "key": "c",
+      "index": 23,
+      "course": 4,
+      "title": "La forme exclamative",
+      "advancedTitle": "Les intentions dans un dialogue",
+      "courseTitle": "Les types de phrases",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 23,
+      "pre": [
+        "c:22",
+        "c:15"
+      ]
+    },
+    {
+      "id": "c:24",
+      "domain": "phrase",
+      "key": "c",
+      "index": 24,
+      "course": 4,
+      "title": "Différencier les types",
+      "advancedTitle": "Le détective des types de phrases",
+      "courseTitle": "Les types de phrases",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 24,
+      "pre": [
+        "c:23",
+        "c:15"
+      ]
+    },
+    {
+      "id": "c:25",
+      "domain": "phrase",
+      "key": "c",
+      "index": 25,
+      "course": 5,
+      "title": "La forme affirmative",
+      "advancedTitle": "Les différentes négations",
+      "courseTitle": "Les formes de phrases",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 25,
+      "pre": [
+        "c:20"
+      ]
+    },
+    {
+      "id": "c:26",
+      "domain": "phrase",
+      "key": "c",
+      "index": 26,
+      "course": 5,
+      "title": "La forme négative",
+      "advancedTitle": "Choisir entre pas, plus et jamais",
+      "courseTitle": "Les formes de phrases",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 26,
+      "pre": [
+        "c:25",
+        "c:20"
+      ]
+    },
+    {
+      "id": "c:27",
+      "domain": "phrase",
+      "key": "c",
+      "index": 27,
+      "course": 5,
+      "title": "Les mots de la négation",
+      "advancedTitle": "Corriger une négation incomplète",
+      "courseTitle": "Les formes de phrases",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 27,
+      "pre": [
+        "c:26",
+        "c:20"
+      ]
+    },
+    {
+      "id": "c:28",
+      "domain": "phrase",
+      "key": "c",
+      "index": 28,
+      "course": 5,
+      "title": "Transformer en phrase négative",
+      "advancedTitle": "Transformer des phrases longues",
+      "courseTitle": "Les formes de phrases",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 28,
+      "pre": [
+        "c:27",
+        "c:20"
+      ]
+    },
+    {
+      "id": "c:29",
+      "domain": "phrase",
+      "key": "c",
+      "index": 29,
+      "course": 5,
+      "title": "Revenir à la forme affirmative",
+      "advancedTitle": "La forme exclamative",
+      "courseTitle": "Les formes de phrases",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 29,
+      "pre": [
+        "c:28",
+        "c:20"
+      ]
+    },
+    {
+      "id": "c:30",
+      "domain": "phrase",
+      "key": "c",
+      "index": 30,
+      "course": 6,
+      "title": "Construire une phrase simple",
+      "advancedTitle": "Enrichir une phrase",
+      "courseTitle": "Construire des phrases",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 30,
+      "pre": [
+        "c:0",
+        "c:10"
+      ]
+    },
+    {
+      "id": "c:31",
+      "domain": "phrase",
+      "key": "c",
+      "index": 31,
+      "course": 6,
+      "title": "Compléter une phrase",
+      "advancedTitle": "Relier deux idées",
+      "courseTitle": "Construire des phrases",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 31,
+      "pre": [
+        "c:30",
+        "c:0",
+        "c:10"
+      ]
+    },
+    {
+      "id": "c:32",
+      "domain": "phrase",
+      "key": "c",
+      "index": 32,
+      "course": 6,
+      "title": "Reconnaître le complément du verbe",
+      "advancedTitle": "Éviter les répétitions",
+      "courseTitle": "Construire des phrases",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 32,
+      "pre": [
+        "c:31",
+        "c:0",
+        "c:10"
+      ]
+    },
+    {
+      "id": "c:33",
+      "domain": "phrase",
+      "key": "c",
+      "index": 33,
+      "course": 6,
+      "title": "Corriger une phrase",
+      "advancedTitle": "Construire un petit texte",
+      "courseTitle": "Construire des phrases",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 33,
+      "pre": [
+        "c:32",
+        "c:0",
+        "c:10"
+      ]
+    },
+    {
+      "id": "c:34",
+      "domain": "phrase",
+      "key": "c",
+      "index": 34,
+      "course": 6,
+      "title": "Écrire une phrase seul",
+      "advancedTitle": "L’atelier du jeune écrivain",
+      "courseTitle": "Construire des phrases",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 34,
+      "pre": [
+        "c:33",
+        "c:0",
+        "c:10"
+      ]
+    },
+    {
+      "id": "c:35",
+      "domain": "nom",
+      "key": "c",
+      "index": 35,
+      "course": 7,
+      "title": "Nommer une personne",
+      "advancedTitle": "Classer les noms",
+      "courseTitle": "Reconnaître le nom",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 35,
+      "pre": []
+    },
+    {
+      "id": "c:36",
+      "domain": "nom",
+      "key": "c",
+      "index": 36,
+      "course": 7,
+      "title": "Nommer un animal",
+      "advancedTitle": "Distinguer nom et verbe",
+      "courseTitle": "Reconnaître le nom",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 36,
+      "pre": [
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:37",
+      "domain": "nom",
+      "key": "c",
+      "index": 37,
+      "course": 7,
+      "title": "Nommer un objet",
+      "advancedTitle": "Distinguer nom et adjectif",
+      "courseTitle": "Reconnaître le nom",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 37,
+      "pre": [
+        "c:36"
+      ]
+    },
+    {
+      "id": "c:38",
+      "domain": "nom",
+      "key": "c",
+      "index": 38,
+      "course": 7,
+      "title": "Nommer un lieu ou une idée",
+      "advancedTitle": "Repérer plusieurs noms",
+      "courseTitle": "Reconnaître le nom",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 38,
+      "pre": [
+        "c:37"
+      ]
+    },
+    {
+      "id": "c:39",
+      "domain": "nom",
+      "key": "c",
+      "index": 39,
+      "course": 7,
+      "title": "Repérer le nom dans une phrase",
+      "advancedTitle": "Le détective des noms",
+      "courseTitle": "Reconnaître le nom",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 39,
+      "pre": [
+        "c:38"
+      ]
+    },
+    {
+      "id": "c:40",
+      "domain": "nom",
+      "key": "c",
+      "index": 40,
+      "course": 8,
+      "title": "Reconnaître un nom commun",
+      "advancedTitle": "Classer plusieurs noms",
+      "courseTitle": "Le nom propre et le nom commun",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 40,
+      "pre": [
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:41",
+      "domain": "nom",
+      "key": "c",
+      "index": 41,
+      "course": 8,
+      "title": "Reconnaître un nom propre",
+      "advancedTitle": "Les noms dans un texte",
+      "courseTitle": "Le nom propre et le nom commun",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 41,
+      "pre": [
+        "c:40",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:42",
+      "domain": "nom",
+      "key": "c",
+      "index": 42,
+      "course": 8,
+      "title": "La majuscule du nom propre",
+      "advancedTitle": "Deux usages de la majuscule",
+      "courseTitle": "Le nom propre et le nom commun",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 42,
+      "pre": [
+        "c:41",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:43",
+      "domain": "nom",
+      "key": "c",
+      "index": 43,
+      "course": 8,
+      "title": "Différencier les deux noms",
+      "advancedTitle": "Associer nom commun et nom propre",
+      "courseTitle": "Le nom propre et le nom commun",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 43,
+      "pre": [
+        "c:42",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:44",
+      "domain": "nom",
+      "key": "c",
+      "index": 44,
+      "course": 8,
+      "title": "Repérer les noms dans une phrase",
+      "advancedTitle": "Le détective des noms propres",
+      "courseTitle": "Le nom propre et le nom commun",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 44,
+      "pre": [
+        "c:43",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:45",
+      "domain": "nom",
+      "key": "c",
+      "index": 45,
+      "course": 9,
+      "title": "Reconnaître un déterminant",
+      "advancedTitle": "Articles définis et indéfinis",
+      "courseTitle": "Le déterminant",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 45,
+      "pre": [
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:46",
+      "domain": "nom",
+      "key": "c",
+      "index": 46,
+      "course": 9,
+      "title": "Le, la, les et l’",
+      "advancedTitle": "Les déterminants possessifs",
+      "courseTitle": "Le déterminant",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 46,
+      "pre": [
+        "c:45",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:47",
+      "domain": "nom",
+      "key": "c",
+      "index": 47,
+      "course": 9,
+      "title": "Un, une et des",
+      "advancedTitle": "Les déterminants démonstratifs",
+      "courseTitle": "Le déterminant",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 47,
+      "pre": [
+        "c:46",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:48",
+      "domain": "nom",
+      "key": "c",
+      "index": 48,
+      "course": 9,
+      "title": "Associer déterminant et nom",
+      "advancedTitle": "Choisir selon le contexte",
+      "courseTitle": "Le déterminant",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 48,
+      "pre": [
+        "c:47",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:49",
+      "domain": "nom",
+      "key": "c",
+      "index": 49,
+      "course": 9,
+      "title": "Repérer les déterminants",
+      "advancedTitle": "Le détective des déterminants",
+      "courseTitle": "Le déterminant",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 49,
+      "pre": [
+        "c:48",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:50",
+      "domain": "nom",
+      "key": "c",
+      "index": 50,
+      "course": 10,
+      "title": "Reconnaître le masculin",
+      "advancedTitle": "Les transformations en -e",
+      "courseTitle": "Le masculin et le féminin",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 50,
+      "pre": [
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:51",
+      "domain": "nom",
+      "key": "c",
+      "index": 51,
+      "course": 10,
+      "title": "Reconnaître le féminin",
+      "advancedTitle": "Les transformations en -eur et -euse",
+      "courseTitle": "Le masculin et le féminin",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 51,
+      "pre": [
+        "c:50",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:52",
+      "domain": "nom",
+      "key": "c",
+      "index": 52,
+      "course": 10,
+      "title": "Classer les noms par genre",
+      "advancedTitle": "Les transformations particulières",
+      "courseTitle": "Le masculin et le féminin",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 52,
+      "pre": [
+        "c:51",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:53",
+      "domain": "nom",
+      "key": "c",
+      "index": 53,
+      "course": 10,
+      "title": "Passer du masculin au féminin",
+      "advancedTitle": "Les noms qui ne changent pas",
+      "courseTitle": "Le masculin et le féminin",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 53,
+      "pre": [
+        "c:52",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:54",
+      "domain": "nom",
+      "key": "c",
+      "index": 54,
+      "course": 10,
+      "title": "Choisir le bon déterminant",
+      "advancedTitle": "Le détective du genre",
+      "courseTitle": "Le masculin et le féminin",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 54,
+      "pre": [
+        "c:53",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:55",
+      "domain": "nom",
+      "key": "c",
+      "index": 55,
+      "course": 11,
+      "title": "Reconnaître le singulier",
+      "advancedTitle": "Les pluriels en -x",
+      "courseTitle": "Le singulier et le pluriel",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 55,
+      "pre": [
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:56",
+      "domain": "nom",
+      "key": "c",
+      "index": 56,
+      "course": 11,
+      "title": "Reconnaître le pluriel",
+      "advancedTitle": "Les noms en -al et -aux",
+      "courseTitle": "Le singulier et le pluriel",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 56,
+      "pre": [
+        "c:55",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:57",
+      "domain": "nom",
+      "key": "c",
+      "index": 57,
+      "course": 11,
+      "title": "Former le pluriel en -s",
+      "advancedTitle": "Les noms en -ou",
+      "courseTitle": "Le singulier et le pluriel",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 57,
+      "pre": [
+        "c:56",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:58",
+      "domain": "nom",
+      "key": "c",
+      "index": 58,
+      "course": 11,
+      "title": "Revenir au singulier",
+      "advancedTitle": "Les noms qui ne changent pas",
+      "courseTitle": "Le singulier et le pluriel",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 58,
+      "pre": [
+        "c:57",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:59",
+      "domain": "nom",
+      "key": "c",
+      "index": 59,
+      "course": 11,
+      "title": "Accorder le déterminant et le nom",
+      "advancedTitle": "Le détective du pluriel",
+      "courseTitle": "Le singulier et le pluriel",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 59,
+      "pre": [
+        "c:58",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:60",
+      "domain": "nom",
+      "key": "c",
+      "index": 60,
+      "course": 12,
+      "title": "Reconnaître un groupe nominal",
+      "advancedTitle": "Repérer plusieurs groupes nominaux",
+      "courseTitle": "Le groupe nominal",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 60,
+      "pre": [
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:61",
+      "domain": "nom",
+      "key": "c",
+      "index": 61,
+      "course": 12,
+      "title": "Identifier le nom principal",
+      "advancedTitle": "Enrichir un groupe nominal",
+      "courseTitle": "Le groupe nominal",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 61,
+      "pre": [
+        "c:60",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:62",
+      "domain": "nom",
+      "key": "c",
+      "index": 62,
+      "course": 12,
+      "title": "Associer déterminant et nom",
+      "advancedTitle": "Réduire un groupe nominal",
+      "courseTitle": "Le groupe nominal",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 62,
+      "pre": [
+        "c:61",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:63",
+      "domain": "nom",
+      "key": "c",
+      "index": 63,
+      "course": 12,
+      "title": "Construire un groupe nominal",
+      "advancedTitle": "Transformer un groupe nominal",
+      "courseTitle": "Le groupe nominal",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 63,
+      "pre": [
+        "c:62",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:64",
+      "domain": "nom",
+      "key": "c",
+      "index": 64,
+      "course": 12,
+      "title": "Repérer le groupe nominal dans une phrase",
+      "advancedTitle": "Le détective du groupe nominal",
+      "courseTitle": "Le groupe nominal",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 64,
+      "pre": [
+        "c:63",
+        "c:35",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:65",
+      "domain": "nom",
+      "key": "c",
+      "index": 65,
+      "course": 13,
+      "title": "Reconnaître un adjectif",
+      "advancedTitle": "La place de l’adjectif",
+      "courseTitle": "L’adjectif",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 65,
+      "pre": [
+        "c:35",
+        "c:60"
+      ]
+    },
+    {
+      "id": "c:66",
+      "domain": "nom",
+      "key": "c",
+      "index": 66,
+      "course": 13,
+      "title": "Décrire une personne ou un animal",
+      "advancedTitle": "Utiliser plusieurs adjectifs",
+      "courseTitle": "L’adjectif",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 66,
+      "pre": [
+        "c:65",
+        "c:35",
+        "c:60"
+      ]
+    },
+    {
+      "id": "c:67",
+      "domain": "nom",
+      "key": "c",
+      "index": 67,
+      "course": 13,
+      "title": "Décrire un objet",
+      "advancedTitle": "Choisir un adjectif précis",
+      "courseTitle": "L’adjectif",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 67,
+      "pre": [
+        "c:66",
+        "c:35",
+        "c:60"
+      ]
+    },
+    {
+      "id": "c:68",
+      "domain": "nom",
+      "key": "c",
+      "index": 68,
+      "course": 13,
+      "title": "Associer l’adjectif au nom",
+      "advancedTitle": "Transformer une description",
+      "courseTitle": "L’adjectif",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 68,
+      "pre": [
+        "c:67",
+        "c:35",
+        "c:60"
+      ]
+    },
+    {
+      "id": "c:69",
+      "domain": "nom",
+      "key": "c",
+      "index": 69,
+      "course": 13,
+      "title": "Enrichir un groupe nominal",
+      "advancedTitle": "Le détective des adjectifs",
+      "courseTitle": "L’adjectif",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 69,
+      "pre": [
+        "c:68",
+        "c:35",
+        "c:60"
+      ]
+    },
+    {
+      "id": "c:70",
+      "domain": "nom",
+      "key": "c",
+      "index": 70,
+      "course": 14,
+      "title": "Accorder déterminant et nom",
+      "advancedTitle": "Accorder plusieurs adjectifs",
+      "courseTitle": "Les accords dans le groupe nominal",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 70,
+      "pre": [
+        "c:50",
+        "c:55",
+        "c:60",
+        "c:65"
+      ]
+    },
+    {
+      "id": "c:71",
+      "domain": "nom",
+      "key": "c",
+      "index": 71,
+      "course": 14,
+      "title": "Accorder l’adjectif au féminin",
+      "advancedTitle": "Les accords particuliers",
+      "courseTitle": "Les accords dans le groupe nominal",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 71,
+      "pre": [
+        "c:70",
+        "c:50",
+        "c:55",
+        "c:60",
+        "c:65"
+      ]
+    },
+    {
+      "id": "c:72",
+      "domain": "nom",
+      "key": "c",
+      "index": 72,
+      "course": 14,
+      "title": "Accorder l’adjectif au pluriel",
+      "advancedTitle": "Transformer un groupe nominal complet",
+      "courseTitle": "Les accords dans le groupe nominal",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 72,
+      "pre": [
+        "c:71",
+        "c:50",
+        "c:55",
+        "c:60",
+        "c:65"
+      ]
+    },
+    {
+      "id": "c:73",
+      "domain": "nom",
+      "key": "c",
+      "index": 73,
+      "course": 14,
+      "title": "Accorder les trois éléments",
+      "advancedTitle": "Corriger les accords dans une phrase",
+      "courseTitle": "Les accords dans le groupe nominal",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 73,
+      "pre": [
+        "c:72",
+        "c:50",
+        "c:55",
+        "c:60",
+        "c:65"
+      ]
+    },
+    {
+      "id": "c:74",
+      "domain": "nom",
+      "key": "c",
+      "index": 74,
+      "course": 14,
+      "title": "Repérer les erreurs d’accord",
+      "advancedTitle": "Le détective des accords",
+      "courseTitle": "Les accords dans le groupe nominal",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 74,
+      "pre": [
+        "c:73",
+        "c:50",
+        "c:55",
+        "c:60",
+        "c:65"
+      ]
+    },
+    {
+      "id": "c:75",
+      "domain": "verbe",
+      "key": "c",
+      "index": 75,
+      "course": 15,
+      "title": "Découvrir le verbe",
+      "advancedTitle": "Distinguer action et état",
+      "courseTitle": "Reconnaître le verbe",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 75,
+      "pre": []
+    },
+    {
+      "id": "c:76",
+      "domain": "verbe",
+      "key": "c",
+      "index": 76,
+      "course": 15,
+      "title": "Reconnaître un verbe d’action",
+      "advancedTitle": "Repérer plusieurs verbes",
+      "courseTitle": "Reconnaître le verbe",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 76,
+      "pre": [
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:77",
+      "domain": "verbe",
+      "key": "c",
+      "index": 77,
+      "course": 15,
+      "title": "Reconnaître un verbe d’état",
+      "advancedTitle": "Distinguer le nom du verbe",
+      "courseTitle": "Reconnaître le verbe",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 77,
+      "pre": [
+        "c:76"
+      ]
+    },
+    {
+      "id": "c:78",
+      "domain": "verbe",
+      "key": "c",
+      "index": 78,
+      "course": 15,
+      "title": "Trouver le verbe dans une phrase",
+      "advancedTitle": "Repérer le verbe en changeant le temps",
+      "courseTitle": "Reconnaître le verbe",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 78,
+      "pre": [
+        "c:77"
+      ]
+    },
+    {
+      "id": "c:79",
+      "domain": "verbe",
+      "key": "c",
+      "index": 79,
+      "course": 15,
+      "title": "Identifier le verbe conjugué",
+      "advancedTitle": "Le détective des verbes",
+      "courseTitle": "Reconnaître le verbe",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 79,
+      "pre": [
+        "c:78"
+      ]
+    },
+    {
+      "id": "c:80",
+      "domain": "verbe",
+      "key": "c",
+      "index": 80,
+      "course": 16,
+      "title": "Découvrir l’infinitif",
+      "advancedTitle": "Les infinitifs irréguliers",
+      "courseTitle": "L’infinitif",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 80,
+      "pre": [
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:81",
+      "domain": "verbe",
+      "key": "c",
+      "index": 81,
+      "course": 16,
+      "title": "Infinitif ou verbe conjugué",
+      "advancedTitle": "Reconnaître les terminaisons",
+      "courseTitle": "L’infinitif",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 81,
+      "pre": [
+        "c:80",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:82",
+      "domain": "verbe",
+      "key": "c",
+      "index": 82,
+      "course": 16,
+      "title": "L’astuce « il faut »",
+      "advancedTitle": "Repérer plusieurs infinitifs",
+      "courseTitle": "L’infinitif",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 82,
+      "pre": [
+        "c:81",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:83",
+      "domain": "verbe",
+      "key": "c",
+      "index": 83,
+      "course": 16,
+      "title": "Retrouver l’infinitif",
+      "advancedTitle": "Transformer un verbe conjugué",
+      "courseTitle": "L’infinitif",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 83,
+      "pre": [
+        "c:82",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:84",
+      "domain": "verbe",
+      "key": "c",
+      "index": 84,
+      "course": 16,
+      "title": "Associer infinitif et verbe conjugué",
+      "advancedTitle": "Le détective des infinitifs",
+      "courseTitle": "L’infinitif",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 84,
+      "pre": [
+        "c:83",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:85",
+      "domain": "verbe",
+      "key": "c",
+      "index": 85,
+      "course": 17,
+      "title": "Découvrir les trois temps",
+      "advancedTitle": "Repérer le temps sans indicateur",
+      "courseTitle": "Passé, présent et futur",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 85,
+      "pre": [
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:86",
+      "domain": "verbe",
+      "key": "c",
+      "index": 86,
+      "course": 17,
+      "title": "Reconnaître le passé",
+      "advancedTitle": "Transformer au passé",
+      "courseTitle": "Passé, présent et futur",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 86,
+      "pre": [
+        "c:85",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:87",
+      "domain": "verbe",
+      "key": "c",
+      "index": 87,
+      "course": 17,
+      "title": "Reconnaître le présent",
+      "advancedTitle": "Transformer au futur",
+      "courseTitle": "Passé, présent et futur",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 87,
+      "pre": [
+        "c:86",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:88",
+      "domain": "verbe",
+      "key": "c",
+      "index": 88,
+      "course": 17,
+      "title": "Reconnaître le futur",
+      "advancedTitle": "Associer le temps et le verbe",
+      "courseTitle": "Passé, présent et futur",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 88,
+      "pre": [
+        "c:87",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:89",
+      "domain": "verbe",
+      "key": "c",
+      "index": 89,
+      "course": 17,
+      "title": "Classer les actions dans le temps",
+      "advancedTitle": "Le détective du temps",
+      "courseTitle": "Passé, présent et futur",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 89,
+      "pre": [
+        "c:88",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:90",
+      "domain": "verbe",
+      "key": "c",
+      "index": 90,
+      "course": 18,
+      "title": "Découvrir les pronoms personnels sujets",
+      "advancedTitle": "Reconnaître : Les pronoms personnels sujets",
+      "courseTitle": "Les pronoms personnels sujets",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 90,
+      "pre": [
+        "c:125"
+      ]
+    },
+    {
+      "id": "c:91",
+      "domain": "verbe",
+      "key": "c",
+      "index": 91,
+      "course": 18,
+      "title": "Choisir le pronom personnel",
+      "advancedTitle": "Choisir la forme correcte",
+      "courseTitle": "Les pronoms personnels sujets",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 91,
+      "pre": [
+        "c:90",
+        "c:125"
+      ]
+    },
+    {
+      "id": "c:92",
+      "domain": "verbe",
+      "key": "c",
+      "index": 92,
+      "course": 18,
+      "title": "Identifier la personne grammaticale",
+      "advancedTitle": "Changer de sujet",
+      "courseTitle": "Les pronoms personnels sujets",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 92,
+      "pre": [
+        "c:91",
+        "c:125"
+      ]
+    },
+    {
+      "id": "c:93",
+      "domain": "verbe",
+      "key": "c",
+      "index": 93,
+      "course": 18,
+      "title": "Identifier la personne ou le groupe",
+      "advancedTitle": "Corriger une erreur",
+      "courseTitle": "Les pronoms personnels sujets",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 93,
+      "pre": [
+        "c:92",
+        "c:125"
+      ]
+    },
+    {
+      "id": "c:94",
+      "domain": "verbe",
+      "key": "c",
+      "index": 94,
+      "course": 18,
+      "title": "Vérifier les pronoms sujets",
+      "advancedTitle": "Le détective : Les pronoms personnels sujets",
+      "courseTitle": "Les pronoms personnels sujets",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 94,
+      "pre": [
+        "c:93",
+        "c:125"
+      ]
+    },
+    {
+      "id": "c:95",
+      "domain": "verbe",
+      "key": "c",
+      "index": 95,
+      "course": 19,
+      "title": "Découvrir : Le présent des verbes en -er",
+      "advancedTitle": "Reconnaître le radical et la terminaison",
+      "courseTitle": "Le présent des verbes en -er",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 95,
+      "pre": [
+        "c:80",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:96",
+      "domain": "verbe",
+      "key": "c",
+      "index": 96,
+      "course": 19,
+      "title": "Conjuguer avec je et tu",
+      "advancedTitle": "Choisir la forme correcte",
+      "courseTitle": "Le présent des verbes en -er",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 96,
+      "pre": [
+        "c:95",
+        "c:80",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:97",
+      "domain": "verbe",
+      "key": "c",
+      "index": 97,
+      "course": 19,
+      "title": "Conjuguer avec il et elle",
+      "advancedTitle": "Changer de sujet",
+      "courseTitle": "Le présent des verbes en -er",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 97,
+      "pre": [
+        "c:96",
+        "c:80",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:98",
+      "domain": "verbe",
+      "key": "c",
+      "index": 98,
+      "course": 19,
+      "title": "Conjuguer avec nous et vous",
+      "advancedTitle": "Corriger une erreur",
+      "courseTitle": "Le présent des verbes en -er",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 98,
+      "pre": [
+        "c:97",
+        "c:80",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:99",
+      "domain": "verbe",
+      "key": "c",
+      "index": 99,
+      "course": 19,
+      "title": "Conjuguer avec ils et elles",
+      "advancedTitle": "Le détective : Le présent des verbes en -er",
+      "courseTitle": "Le présent des verbes en -er",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 99,
+      "pre": [
+        "c:98",
+        "c:80",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:100",
+      "domain": "verbe",
+      "key": "c",
+      "index": 100,
+      "course": 20,
+      "title": "Découvrir : Être et avoir au présent",
+      "advancedTitle": "Reconnaître : Être et avoir au présent",
+      "courseTitle": "Être et avoir au présent",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 100,
+      "pre": [
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:101",
+      "domain": "verbe",
+      "key": "c",
+      "index": 101,
+      "course": 20,
+      "title": "Conjuguer avec je et tu",
+      "advancedTitle": "Choisir la forme correcte",
+      "courseTitle": "Être et avoir au présent",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 101,
+      "pre": [
+        "c:100",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:102",
+      "domain": "verbe",
+      "key": "c",
+      "index": 102,
+      "course": 20,
+      "title": "Conjuguer avec il et elle",
+      "advancedTitle": "Changer de sujet",
+      "courseTitle": "Être et avoir au présent",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 102,
+      "pre": [
+        "c:101",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:103",
+      "domain": "verbe",
+      "key": "c",
+      "index": 103,
+      "course": 20,
+      "title": "Conjuguer avec nous et vous",
+      "advancedTitle": "Corriger une erreur",
+      "courseTitle": "Être et avoir au présent",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 103,
+      "pre": [
+        "c:102",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:104",
+      "domain": "verbe",
+      "key": "c",
+      "index": 104,
+      "course": 20,
+      "title": "Conjuguer avec ils et elles",
+      "advancedTitle": "Le détective : Être et avoir au présent",
+      "courseTitle": "Être et avoir au présent",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 104,
+      "pre": [
+        "c:103",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:105",
+      "domain": "verbe",
+      "key": "c",
+      "index": 105,
+      "course": 21,
+      "title": "Consolider le présent des verbes en -er",
+      "advancedTitle": "Reconnaître : Les verbes fréquents",
+      "courseTitle": "Consolider le présent",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 105,
+      "pre": [
+        "c:95",
+        "c:100"
+      ]
+    },
+    {
+      "id": "c:106",
+      "domain": "verbe",
+      "key": "c",
+      "index": 106,
+      "course": 21,
+      "title": "Présent : je et tu",
+      "advancedTitle": "Choisir la forme correcte",
+      "courseTitle": "Consolider le présent",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 106,
+      "pre": [
+        "c:105",
+        "c:95",
+        "c:100"
+      ]
+    },
+    {
+      "id": "c:107",
+      "domain": "verbe",
+      "key": "c",
+      "index": 107,
+      "course": 21,
+      "title": "Présent : il, elle et on",
+      "advancedTitle": "Changer de sujet",
+      "courseTitle": "Consolider le présent",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 107,
+      "pre": [
+        "c:106",
+        "c:95",
+        "c:100"
+      ]
+    },
+    {
+      "id": "c:108",
+      "domain": "verbe",
+      "key": "c",
+      "index": 108,
+      "course": 21,
+      "title": "Présent : nous et vous",
+      "advancedTitle": "Corriger une erreur",
+      "courseTitle": "Consolider le présent",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 108,
+      "pre": [
+        "c:107",
+        "c:95",
+        "c:100"
+      ]
+    },
+    {
+      "id": "c:109",
+      "domain": "verbe",
+      "key": "c",
+      "index": 109,
+      "course": 21,
+      "title": "Présent : ils et elles",
+      "advancedTitle": "Le détective : Les verbes fréquents",
+      "courseTitle": "Consolider le présent",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 109,
+      "pre": [
+        "c:108",
+        "c:95",
+        "c:100"
+      ]
+    },
+    {
+      "id": "c:110",
+      "domain": "verbe",
+      "key": "c",
+      "index": 110,
+      "course": 22,
+      "title": "Découvrir : L’imparfait",
+      "advancedTitle": "Reconnaître : L’imparfait",
+      "courseTitle": "L’imparfait",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 115,
+      "pre": [
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:111",
+      "domain": "verbe",
+      "key": "c",
+      "index": 111,
+      "course": 22,
+      "title": "Conjuguer avec je et tu",
+      "advancedTitle": "Choisir la forme correcte",
+      "courseTitle": "L’imparfait",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 116,
+      "pre": [
+        "c:110",
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:112",
+      "domain": "verbe",
+      "key": "c",
+      "index": 112,
+      "course": 22,
+      "title": "Conjuguer avec il et elle",
+      "advancedTitle": "Changer de sujet",
+      "courseTitle": "L’imparfait",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 117,
+      "pre": [
+        "c:111",
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:113",
+      "domain": "verbe",
+      "key": "c",
+      "index": 113,
+      "course": 22,
+      "title": "Conjuguer avec nous et vous",
+      "advancedTitle": "Corriger une erreur",
+      "courseTitle": "L’imparfait",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 118,
+      "pre": [
+        "c:112",
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:114",
+      "domain": "verbe",
+      "key": "c",
+      "index": 114,
+      "course": 22,
+      "title": "Conjuguer avec ils et elles",
+      "advancedTitle": "Le détective : L’imparfait",
+      "courseTitle": "L’imparfait",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 119,
+      "pre": [
+        "c:113",
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:115",
+      "domain": "verbe",
+      "key": "c",
+      "index": 115,
+      "course": 23,
+      "title": "Découvrir : Le futur",
+      "advancedTitle": "Reconnaître : Le futur",
+      "courseTitle": "Le futur",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 110,
+      "pre": [
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:116",
+      "domain": "verbe",
+      "key": "c",
+      "index": 116,
+      "course": 23,
+      "title": "Conjuguer avec je et tu",
+      "advancedTitle": "Choisir la forme correcte",
+      "courseTitle": "Le futur",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 111,
+      "pre": [
+        "c:115",
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:117",
+      "domain": "verbe",
+      "key": "c",
+      "index": 117,
+      "course": 23,
+      "title": "Conjuguer avec il et elle",
+      "advancedTitle": "Changer de sujet",
+      "courseTitle": "Le futur",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 112,
+      "pre": [
+        "c:116",
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:118",
+      "domain": "verbe",
+      "key": "c",
+      "index": 118,
+      "course": 23,
+      "title": "Conjuguer avec nous et vous",
+      "advancedTitle": "Corriger une erreur",
+      "courseTitle": "Le futur",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 113,
+      "pre": [
+        "c:117",
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:119",
+      "domain": "verbe",
+      "key": "c",
+      "index": 119,
+      "course": 23,
+      "title": "Conjuguer avec ils et elles",
+      "advancedTitle": "Le détective : Le futur",
+      "courseTitle": "Le futur",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 114,
+      "pre": [
+        "c:118",
+        "c:95",
+        "c:85"
+      ]
+    },
+    {
+      "id": "c:120",
+      "domain": "verbe",
+      "key": "c",
+      "index": 120,
+      "course": 24,
+      "title": "Découvrir : Le passé composé",
+      "advancedTitle": "Reconnaître : Le passé composé",
+      "courseTitle": "Le passé composé",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 120,
+      "pre": [
+        "c:95",
+        "c:100",
+        "c:115",
+        "c:110"
+      ]
+    },
+    {
+      "id": "c:121",
+      "domain": "verbe",
+      "key": "c",
+      "index": 121,
+      "course": 24,
+      "title": "Conjuguer avec je et tu",
+      "advancedTitle": "Choisir la forme correcte",
+      "courseTitle": "Le passé composé",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 121,
+      "pre": [
+        "c:120",
+        "c:95",
+        "c:100",
+        "c:115",
+        "c:110"
+      ]
+    },
+    {
+      "id": "c:122",
+      "domain": "verbe",
+      "key": "c",
+      "index": 122,
+      "course": 24,
+      "title": "Conjuguer avec il et elle",
+      "advancedTitle": "Changer de sujet",
+      "courseTitle": "Le passé composé",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 122,
+      "pre": [
+        "c:121",
+        "c:95",
+        "c:100",
+        "c:115",
+        "c:110"
+      ]
+    },
+    {
+      "id": "c:123",
+      "domain": "verbe",
+      "key": "c",
+      "index": 123,
+      "course": 24,
+      "title": "Conjuguer avec nous et vous",
+      "advancedTitle": "Corriger une erreur",
+      "courseTitle": "Le passé composé",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 123,
+      "pre": [
+        "c:122",
+        "c:95",
+        "c:100",
+        "c:115",
+        "c:110"
+      ]
+    },
+    {
+      "id": "c:124",
+      "domain": "verbe",
+      "key": "c",
+      "index": 124,
+      "course": 24,
+      "title": "Conjuguer avec ils et elles",
+      "advancedTitle": "Le détective : Le passé composé",
+      "courseTitle": "Le passé composé",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 124,
+      "pre": [
+        "c:123",
+        "c:95",
+        "c:100",
+        "c:115",
+        "c:110"
+      ]
+    },
+    {
+      "id": "c:125",
+      "domain": "sujet",
+      "key": "c",
+      "index": 125,
+      "course": 25,
+      "title": "Découvrir le sujet",
+      "advancedTitle": "Sujet dans une phrase longue",
+      "courseTitle": "Reconnaître le sujet",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 125,
+      "pre": [
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:126",
+      "domain": "sujet",
+      "key": "c",
+      "index": 126,
+      "course": 25,
+      "title": "Qui fait l’action ?",
+      "advancedTitle": "Sujet et complément",
+      "courseTitle": "Reconnaître le sujet",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 126,
+      "pre": [
+        "c:125",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:127",
+      "domain": "sujet",
+      "key": "c",
+      "index": 127,
+      "course": 25,
+      "title": "Le sujet et son état",
+      "advancedTitle": "Sujet et état",
+      "courseTitle": "Reconnaître le sujet",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 127,
+      "pre": [
+        "c:126",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:128",
+      "domain": "sujet",
+      "key": "c",
+      "index": 128,
+      "course": 25,
+      "title": "Trouver le sujet",
+      "advancedTitle": "Sujet enrichi",
+      "courseTitle": "Reconnaître le sujet",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 128,
+      "pre": [
+        "c:127",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:129",
+      "domain": "sujet",
+      "key": "c",
+      "index": 129,
+      "course": 25,
+      "title": "Identifier le sujet complet",
+      "advancedTitle": "Détective du sujet",
+      "courseTitle": "Reconnaître le sujet",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 129,
+      "pre": [
+        "c:128",
+        "c:0"
+      ]
+    },
+    {
+      "id": "c:130",
+      "domain": "sujet",
+      "key": "c",
+      "index": 130,
+      "course": 26,
+      "title": "Le nom du sujet",
+      "advancedTitle": "Noyau du groupe sujet",
+      "courseTitle": "Le groupe sujet",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 130,
+      "pre": [
+        "c:125",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:131",
+      "domain": "sujet",
+      "key": "c",
+      "index": 131,
+      "course": 26,
+      "title": "Le déterminant du sujet",
+      "advancedTitle": "Délimiter le groupe sujet",
+      "courseTitle": "Le groupe sujet",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 131,
+      "pre": [
+        "c:130",
+        "c:125",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:132",
+      "domain": "sujet",
+      "key": "c",
+      "index": 132,
+      "course": 26,
+      "title": "Le sujet enrichi",
+      "advancedTitle": "Sujet avec adjectif",
+      "courseTitle": "Le groupe sujet",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 132,
+      "pre": [
+        "c:131",
+        "c:125",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:133",
+      "domain": "sujet",
+      "key": "c",
+      "index": 133,
+      "course": 26,
+      "title": "Le groupe sujet complet",
+      "advancedTitle": "Sujet et complément",
+      "courseTitle": "Le groupe sujet",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 133,
+      "pre": [
+        "c:132",
+        "c:125",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:134",
+      "domain": "sujet",
+      "key": "c",
+      "index": 134,
+      "course": 26,
+      "title": "Sujet singulier ou pluriel",
+      "advancedTitle": "Détective du groupe sujet",
+      "courseTitle": "Le groupe sujet",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 134,
+      "pre": [
+        "c:133",
+        "c:125",
+        "c:45"
+      ]
+    },
+    {
+      "id": "c:135",
+      "domain": "sujet",
+      "key": "c",
+      "index": 135,
+      "course": 27,
+      "title": "Relier sujet et verbe",
+      "advancedTitle": "Identifier le couple",
+      "courseTitle": "La relation sujet-verbe",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 135,
+      "pre": [
+        "c:125",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:136",
+      "domain": "sujet",
+      "key": "c",
+      "index": 136,
+      "course": 27,
+      "title": "Action et sujet",
+      "advancedTitle": "Sujet éloigné du verbe",
+      "courseTitle": "La relation sujet-verbe",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 136,
+      "pre": [
+        "c:135",
+        "c:125",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:137",
+      "domain": "sujet",
+      "key": "c",
+      "index": 137,
+      "course": 27,
+      "title": "État et sujet",
+      "advancedTitle": "Changer le nombre",
+      "courseTitle": "La relation sujet-verbe",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 137,
+      "pre": [
+        "c:136",
+        "c:125",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:138",
+      "domain": "sujet",
+      "key": "c",
+      "index": 138,
+      "course": 27,
+      "title": "Changer le sujet",
+      "advancedTitle": "Sujet et état",
+      "courseTitle": "La relation sujet-verbe",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 138,
+      "pre": [
+        "c:137",
+        "c:125",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:139",
+      "domain": "sujet",
+      "key": "c",
+      "index": 139,
+      "course": 27,
+      "title": "Trouver le couple sujet-verbe",
+      "advancedTitle": "Détective sujet-verbe",
+      "courseTitle": "La relation sujet-verbe",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 139,
+      "pre": [
+        "c:138",
+        "c:125",
+        "c:75"
+      ]
+    },
+    {
+      "id": "c:140",
+      "domain": "sujet",
+      "key": "c",
+      "index": 140,
+      "course": 28,
+      "title": "Accorder au singulier",
+      "advancedTitle": "Accord avec sujet enrichi",
+      "courseTitle": "L’accord sujet-verbe",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 140,
+      "pre": [
+        "c:135",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:141",
+      "domain": "sujet",
+      "key": "c",
+      "index": 141,
+      "course": 28,
+      "title": "Accorder au pluriel",
+      "advancedTitle": "Accord au pluriel",
+      "courseTitle": "L’accord sujet-verbe",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 141,
+      "pre": [
+        "c:140",
+        "c:135",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:142",
+      "domain": "sujet",
+      "key": "c",
+      "index": 142,
+      "course": 28,
+      "title": "Choisir la terminaison",
+      "advancedTitle": "Accord malgré un complément",
+      "courseTitle": "L’accord sujet-verbe",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 142,
+      "pre": [
+        "c:141",
+        "c:135",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:143",
+      "domain": "sujet",
+      "key": "c",
+      "index": 143,
+      "course": 28,
+      "title": "Changer le nombre",
+      "advancedTitle": "Corriger la phrase",
+      "courseTitle": "L’accord sujet-verbe",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 143,
+      "pre": [
+        "c:142",
+        "c:135",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:144",
+      "domain": "sujet",
+      "key": "c",
+      "index": 144,
+      "course": 28,
+      "title": "Corriger un accord",
+      "advancedTitle": "Détective des accords",
+      "courseTitle": "L’accord sujet-verbe",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 144,
+      "pre": [
+        "c:143",
+        "c:135",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:145",
+      "domain": "sujet",
+      "key": "c",
+      "index": 145,
+      "course": 29,
+      "title": "Remplacer un nom",
+      "advancedTitle": "Reprendre un groupe enrichi",
+      "courseTitle": "Remplacer le sujet par un pronom",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 145,
+      "pre": [
+        "c:130",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:146",
+      "domain": "sujet",
+      "key": "c",
+      "index": 146,
+      "course": 29,
+      "title": "Remplacer un groupe nominal",
+      "advancedTitle": "Pronom et genre",
+      "courseTitle": "Remplacer le sujet par un pronom",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 146,
+      "pre": [
+        "c:145",
+        "c:130",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:147",
+      "domain": "sujet",
+      "key": "c",
+      "index": 147,
+      "course": 29,
+      "title": "Il ou elle",
+      "advancedTitle": "Pronom et nombre",
+      "courseTitle": "Remplacer le sujet par un pronom",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 147,
+      "pre": [
+        "c:146",
+        "c:130",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:148",
+      "domain": "sujet",
+      "key": "c",
+      "index": 148,
+      "course": 29,
+      "title": "Ils ou elles",
+      "advancedTitle": "Choisir une reprise",
+      "courseTitle": "Remplacer le sujet par un pronom",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 148,
+      "pre": [
+        "c:147",
+        "c:130",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:149",
+      "domain": "sujet",
+      "key": "c",
+      "index": 149,
+      "course": 29,
+      "title": "Choisir le pronom",
+      "advancedTitle": "Détective des pronoms",
+      "courseTitle": "Remplacer le sujet par un pronom",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 149,
+      "pre": [
+        "c:148",
+        "c:130",
+        "c:90"
+      ]
+    },
+    {
+      "id": "c:150",
+      "domain": "sujet",
+      "key": "c",
+      "index": 150,
+      "course": 30,
+      "title": "Repérer une répétition",
+      "advancedTitle": "Reprendre sans ambiguïté",
+      "courseTitle": "Éviter les répétitions",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 150,
+      "pre": [
+        "c:145"
+      ]
+    },
+    {
+      "id": "c:151",
+      "domain": "sujet",
+      "key": "c",
+      "index": 151,
+      "course": 30,
+      "title": "Reprendre un personnage",
+      "advancedTitle": "Éviter une répétition",
+      "courseTitle": "Éviter les répétitions",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 151,
+      "pre": [
+        "c:150",
+        "c:145"
+      ]
+    },
+    {
+      "id": "c:152",
+      "domain": "sujet",
+      "key": "c",
+      "index": 152,
+      "course": 30,
+      "title": "Reprendre plusieurs personnages",
+      "advancedTitle": "Suivre les personnages",
+      "courseTitle": "Éviter les répétitions",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 152,
+      "pre": [
+        "c:151",
+        "c:145"
+      ]
+    },
+    {
+      "id": "c:153",
+      "domain": "sujet",
+      "key": "c",
+      "index": 153,
+      "course": 30,
+      "title": "Relier deux phrases",
+      "advancedTitle": "Choisir le bon référent",
+      "courseTitle": "Éviter les répétitions",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 153,
+      "pre": [
+        "c:152",
+        "c:145"
+      ]
+    },
+    {
+      "id": "c:154",
+      "domain": "sujet",
+      "key": "c",
+      "index": 154,
+      "course": 30,
+      "title": "Choisir une reprise claire",
+      "advancedTitle": "Détective du texte",
+      "courseTitle": "Éviter les répétitions",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 154,
+      "pre": [
+        "c:153",
+        "c:145"
+      ]
+    },
+    {
+      "id": "c:155",
+      "domain": "ortho",
+      "key": "c",
+      "index": 155,
+      "course": 31,
+      "title": "Entendre et écrire é",
+      "advancedTitle": "Écrire et appliquer : Entendre et écrire é",
+      "courseTitle": "Les accents",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 155,
+      "pre": []
+    },
+    {
+      "id": "c:156",
+      "domain": "ortho",
+      "key": "c",
+      "index": 156,
+      "course": 31,
+      "title": "Entendre et écrire è",
+      "advancedTitle": "Écrire et appliquer : Entendre et écrire è",
+      "courseTitle": "Les accents",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 156,
+      "pre": [
+        "c:155"
+      ]
+    },
+    {
+      "id": "c:157",
+      "domain": "ortho",
+      "key": "c",
+      "index": 157,
+      "course": 31,
+      "title": "Retrouver les accents circonflexes",
+      "advancedTitle": "Écrire et appliquer : Retrouver les accents circonflexes",
+      "courseTitle": "Les accents",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 157,
+      "pre": [
+        "c:156"
+      ]
+    },
+    {
+      "id": "c:158",
+      "domain": "ortho",
+      "key": "c",
+      "index": 158,
+      "course": 31,
+      "title": "Observer le tréma",
+      "advancedTitle": "Écrire et appliquer : Observer le tréma",
+      "courseTitle": "Les accents",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 158,
+      "pre": [
+        "c:157"
+      ]
+    },
+    {
+      "id": "c:159",
+      "domain": "ortho",
+      "key": "c",
+      "index": 159,
+      "course": 31,
+      "title": "Distinguer é, è, ê et les autres accents",
+      "advancedTitle": "Écrire et appliquer : Distinguer é, è, ê et les autres accents",
+      "courseTitle": "Les accents",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 159,
+      "pre": [
+        "c:158"
+      ]
+    },
+    {
+      "id": "c:160",
+      "domain": "ortho",
+      "key": "c",
+      "index": 160,
+      "course": 32,
+      "title": "Écrire les sons ou et oi",
+      "advancedTitle": "Écrire et appliquer : Écrire les sons ou et oi",
+      "courseTitle": "Les sons complexes",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 160,
+      "pre": []
+    },
+    {
+      "id": "c:161",
+      "domain": "ortho",
+      "key": "c",
+      "index": 161,
+      "course": 32,
+      "title": "Écrire les sons an, en et on",
+      "advancedTitle": "Écrire et appliquer : Écrire les sons an, en et on",
+      "courseTitle": "Les sons complexes",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 161,
+      "pre": [
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:162",
+      "domain": "ortho",
+      "key": "c",
+      "index": 162,
+      "course": 32,
+      "title": "Écrire in, ain et ein",
+      "advancedTitle": "Écrire et appliquer : Écrire in, ain et ein",
+      "courseTitle": "Les sons complexes",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 162,
+      "pre": [
+        "c:161"
+      ]
+    },
+    {
+      "id": "c:163",
+      "domain": "ortho",
+      "key": "c",
+      "index": 163,
+      "course": 32,
+      "title": "Écrire o, au et eau",
+      "advancedTitle": "Écrire et appliquer : Écrire o, au et eau",
+      "courseTitle": "Les sons complexes",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 163,
+      "pre": [
+        "c:162"
+      ]
+    },
+    {
+      "id": "c:164",
+      "domain": "ortho",
+      "key": "c",
+      "index": 164,
+      "course": 32,
+      "title": "Observer ch, gn, ill et ail",
+      "advancedTitle": "Écrire et appliquer : Observer ch, gn, ill et ail",
+      "courseTitle": "Les sons complexes",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 164,
+      "pre": [
+        "c:163"
+      ]
+    },
+    {
+      "id": "c:165",
+      "domain": "ortho",
+      "key": "c",
+      "index": 165,
+      "course": 33,
+      "title": "Entendre le c : k ou s",
+      "advancedTitle": "Écrire et appliquer : Entendre le c : k ou s",
+      "courseTitle": "Les règles de c, g et s",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 165,
+      "pre": [
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:166",
+      "domain": "ortho",
+      "key": "c",
+      "index": 166,
+      "course": 33,
+      "title": "C ou ç devant a, o et u",
+      "advancedTitle": "Écrire et appliquer : C ou ç devant a, o et u",
+      "courseTitle": "Les règles de c, g et s",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 166,
+      "pre": [
+        "c:165",
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:167",
+      "domain": "ortho",
+      "key": "c",
+      "index": 167,
+      "course": 33,
+      "title": "G ou gu pour le son g",
+      "advancedTitle": "Écrire et appliquer : G ou gu pour le son g",
+      "courseTitle": "Les règles de c, g et s",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 167,
+      "pre": [
+        "c:166",
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:168",
+      "domain": "ortho",
+      "key": "c",
+      "index": 168,
+      "course": 33,
+      "title": "G ou ge pour le son j",
+      "advancedTitle": "Écrire et appliquer : G ou ge pour le son j",
+      "courseTitle": "Les règles de c, g et s",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 168,
+      "pre": [
+        "c:167",
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:169",
+      "domain": "ortho",
+      "key": "c",
+      "index": 169,
+      "course": 33,
+      "title": "S ou ss entre deux voyelles",
+      "advancedTitle": "Écrire et appliquer : S ou ss entre deux voyelles",
+      "courseTitle": "Les règles de c, g et s",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 169,
+      "pre": [
+        "c:168",
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:170",
+      "domain": "ortho",
+      "key": "c",
+      "index": 170,
+      "course": 34,
+      "title": "An ou am devant b, p et m",
+      "advancedTitle": "Écrire et appliquer : An ou am devant b, p et m",
+      "courseTitle": "M devant m, b et p",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 170,
+      "pre": [
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:171",
+      "domain": "ortho",
+      "key": "c",
+      "index": 171,
+      "course": 34,
+      "title": "En ou em devant b, p et m",
+      "advancedTitle": "Écrire et appliquer : En ou em devant b, p et m",
+      "courseTitle": "M devant m, b et p",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 171,
+      "pre": [
+        "c:170",
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:172",
+      "domain": "ortho",
+      "key": "c",
+      "index": 172,
+      "course": 34,
+      "title": "In ou im devant b, p et m",
+      "advancedTitle": "Écrire et appliquer : In ou im devant b, p et m",
+      "courseTitle": "M devant m, b et p",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 172,
+      "pre": [
+        "c:171",
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:173",
+      "domain": "ortho",
+      "key": "c",
+      "index": 173,
+      "course": 34,
+      "title": "On ou om devant b, p et m",
+      "advancedTitle": "Écrire et appliquer : On ou om devant b, p et m",
+      "courseTitle": "M devant m, b et p",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 173,
+      "pre": [
+        "c:172",
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:174",
+      "domain": "ortho",
+      "key": "c",
+      "index": 174,
+      "course": 34,
+      "title": "Appliquer la règle et mémoriser les exceptions",
+      "advancedTitle": "Écrire et appliquer : Appliquer la règle et mémoriser les exceptions",
+      "courseTitle": "M devant m, b et p",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 174,
+      "pre": [
+        "c:173",
+        "c:160"
+      ]
+    },
+    {
+      "id": "c:175",
+      "domain": "ortho",
+      "key": "c",
+      "index": 175,
+      "course": 35,
+      "title": "Retrouver la lettre finale grâce au féminin",
+      "advancedTitle": "Écrire et appliquer : Retrouver la lettre finale grâce au féminin",
+      "courseTitle": "Les lettres muettes et les accords",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 175,
+      "pre": [
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:176",
+      "domain": "ortho",
+      "key": "c",
+      "index": 176,
+      "course": 35,
+      "title": "Retrouver la lettre finale grâce à la famille",
+      "advancedTitle": "Écrire et appliquer : Retrouver la lettre finale grâce à la famille",
+      "courseTitle": "Les lettres muettes et les accords",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 176,
+      "pre": [
+        "c:175",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:177",
+      "domain": "ortho",
+      "key": "c",
+      "index": 177,
+      "course": 35,
+      "title": "Accorder le nom en nombre",
+      "advancedTitle": "Écrire et appliquer : Accorder le nom en nombre",
+      "courseTitle": "Les lettres muettes et les accords",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 177,
+      "pre": [
+        "c:176",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:178",
+      "domain": "ortho",
+      "key": "c",
+      "index": 178,
+      "course": 35,
+      "title": "Accorder l’adjectif avec le nom",
+      "advancedTitle": "Écrire et appliquer : Accorder l’adjectif avec le nom",
+      "courseTitle": "Les lettres muettes et les accords",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 178,
+      "pre": [
+        "c:177",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:179",
+      "domain": "ortho",
+      "key": "c",
+      "index": 179,
+      "course": 35,
+      "title": "Accorder le verbe avec le sujet",
+      "advancedTitle": "Écrire et appliquer : Accorder le verbe avec le sujet",
+      "courseTitle": "Les lettres muettes et les accords",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 179,
+      "pre": [
+        "c:178",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:180",
+      "domain": "ortho",
+      "key": "c",
+      "index": 180,
+      "course": 36,
+      "title": "Distinguer a et à",
+      "advancedTitle": "Écrire et appliquer : Distinguer a et à",
+      "courseTitle": "Les homophones grammaticaux",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 180,
+      "pre": [
+        "c:75",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:181",
+      "domain": "ortho",
+      "key": "c",
+      "index": 181,
+      "course": 36,
+      "title": "Distinguer et et est",
+      "advancedTitle": "Écrire et appliquer : Distinguer et et est",
+      "courseTitle": "Les homophones grammaticaux",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 181,
+      "pre": [
+        "c:180",
+        "c:75",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:182",
+      "domain": "ortho",
+      "key": "c",
+      "index": 182,
+      "course": 36,
+      "title": "Distinguer son et sont",
+      "advancedTitle": "Écrire et appliquer : Distinguer son et sont",
+      "courseTitle": "Les homophones grammaticaux",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 182,
+      "pre": [
+        "c:181",
+        "c:75",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:183",
+      "domain": "ortho",
+      "key": "c",
+      "index": 183,
+      "course": 36,
+      "title": "Distinguer on et ont",
+      "advancedTitle": "Écrire et appliquer : Distinguer on et ont",
+      "courseTitle": "Les homophones grammaticaux",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 183,
+      "pre": [
+        "c:182",
+        "c:75",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:184",
+      "domain": "ortho",
+      "key": "c",
+      "index": 184,
+      "course": 36,
+      "title": "Réinvestir les homophones dans le contexte",
+      "advancedTitle": "Écrire et appliquer : Réinvestir les homophones dans le contexte",
+      "courseTitle": "Les homophones grammaticaux",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 184,
+      "pre": [
+        "c:183",
+        "c:75",
+        "c:35"
+      ]
+    },
+    {
+      "id": "c:185",
+      "domain": "ortho",
+      "key": "c",
+      "index": 185,
+      "course": 37,
+      "title": "Mémoriser les mots de temps fréquents",
+      "advancedTitle": "Écrire et appliquer : Mémoriser les mots de temps fréquents",
+      "courseTitle": "Les mots fréquents et invariables",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 185,
+      "pre": []
+    },
+    {
+      "id": "c:186",
+      "domain": "ortho",
+      "key": "c",
+      "index": 186,
+      "course": 37,
+      "title": "Mémoriser les mots de lieu et de position",
+      "advancedTitle": "Écrire et appliquer : Mémoriser les mots de lieu et de position",
+      "courseTitle": "Les mots fréquents et invariables",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 186,
+      "pre": [
+        "c:185"
+      ]
+    },
+    {
+      "id": "c:187",
+      "domain": "ortho",
+      "key": "c",
+      "index": 187,
+      "course": 37,
+      "title": "Mémoriser les mots qui relient les idées",
+      "advancedTitle": "Écrire et appliquer : Mémoriser les mots qui relient les idées",
+      "courseTitle": "Les mots fréquents et invariables",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 187,
+      "pre": [
+        "c:186"
+      ]
+    },
+    {
+      "id": "c:188",
+      "domain": "ortho",
+      "key": "c",
+      "index": 188,
+      "course": 37,
+      "title": "Mémoriser les expressions invariables",
+      "advancedTitle": "Écrire et appliquer : Mémoriser les expressions invariables",
+      "courseTitle": "Les mots fréquents et invariables",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 188,
+      "pre": [
+        "c:187"
+      ]
+    },
+    {
+      "id": "c:189",
+      "domain": "ortho",
+      "key": "c",
+      "index": 189,
+      "course": 37,
+      "title": "Réinvestir les mots invariables",
+      "advancedTitle": "Écrire et appliquer : Réinvestir les mots invariables",
+      "courseTitle": "Les mots fréquents et invariables",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 189,
+      "pre": [
+        "c:188"
+      ]
+    },
+    {
+      "id": "c:190",
+      "domain": "dictee",
+      "key": "c",
+      "index": 190,
+      "course": 38,
+      "title": "Syllabes simples",
+      "advancedTitle": "Défi : Syllabes simples",
+      "courseTitle": "Dictées de syllabes",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 190,
+      "pre": []
+    },
+    {
+      "id": "c:191",
+      "domain": "dictee",
+      "key": "c",
+      "index": 191,
+      "course": 38,
+      "title": "Syllabes simples et voyelles complexes",
+      "advancedTitle": "Défi : Syllabes simples et voyelles complexes",
+      "courseTitle": "Dictées de syllabes",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 191,
+      "pre": [
+        "c:190"
+      ]
+    },
+    {
+      "id": "c:192",
+      "domain": "dictee",
+      "key": "c",
+      "index": 192,
+      "course": 38,
+      "title": "Voyelles complexes et sons nasals",
+      "advancedTitle": "Défi : Voyelles complexes et sons nasals",
+      "courseTitle": "Dictées de syllabes",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 192,
+      "pre": [
+        "c:191"
+      ]
+    },
+    {
+      "id": "c:193",
+      "domain": "dictee",
+      "key": "c",
+      "index": 193,
+      "course": 38,
+      "title": "Des sons nasals aux groupes de consonnes",
+      "advancedTitle": "Défi : Des sons nasals aux groupes de consonnes",
+      "courseTitle": "Dictées de syllabes",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 193,
+      "pre": [
+        "c:192"
+      ]
+    },
+    {
+      "id": "c:194",
+      "domain": "dictee",
+      "key": "c",
+      "index": 194,
+      "course": 38,
+      "title": "Encoder des syllabes complexes",
+      "advancedTitle": "Défi : Encoder des syllabes complexes",
+      "courseTitle": "Dictées de syllabes",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 194,
+      "pre": [
+        "c:193"
+      ]
+    },
+    {
+      "id": "c:195",
+      "domain": "dictee",
+      "key": "c",
+      "index": 195,
+      "course": 39,
+      "title": "Mots courts et usuels",
+      "advancedTitle": "Défi : Mots courts et usuels",
+      "courseTitle": "Dictées de mots",
+      "period": 1,
+      "optional": false,
+      "advancedIndex": 195,
+      "pre": [
+        "c:190"
+      ]
+    },
+    {
+      "id": "c:196",
+      "domain": "dictee",
+      "key": "c",
+      "index": 196,
+      "course": 39,
+      "title": "Mots et graphèmes fréquents",
+      "advancedTitle": "Défi : Mots et graphèmes fréquents",
+      "courseTitle": "Dictées de mots",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 196,
+      "pre": [
+        "c:195",
+        "c:190"
+      ]
+    },
+    {
+      "id": "c:197",
+      "domain": "dictee",
+      "key": "c",
+      "index": 197,
+      "course": 39,
+      "title": "Accents et lettres finales",
+      "advancedTitle": "Défi : Accents et lettres finales",
+      "courseTitle": "Dictées de mots",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 197,
+      "pre": [
+        "c:196",
+        "c:190"
+      ]
+    },
+    {
+      "id": "c:198",
+      "domain": "dictee",
+      "key": "c",
+      "index": 198,
+      "course": 39,
+      "title": "Graphèmes complexes et familles",
+      "advancedTitle": "Défi : Graphèmes complexes et familles",
+      "courseTitle": "Dictées de mots",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 198,
+      "pre": [
+        "c:197",
+        "c:190"
+      ]
+    },
+    {
+      "id": "c:199",
+      "domain": "dictee",
+      "key": "c",
+      "index": 199,
+      "course": 39,
+      "title": "Mots longs : réinvestir les graphies",
+      "advancedTitle": "Défi : Mots longs : réinvestir les graphies",
+      "courseTitle": "Dictées de mots",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 199,
+      "pre": [
+        "c:198",
+        "c:190"
+      ]
+    },
+    {
+      "id": "c:200",
+      "domain": "dictee",
+      "key": "c",
+      "index": 200,
+      "course": 40,
+      "title": "Mots outils fréquents",
+      "advancedTitle": "Défi : Mots outils fréquents",
+      "courseTitle": "Dictées de mots invariables",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 200,
+      "pre": [
+        "c:185",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:201",
+      "domain": "dictee",
+      "key": "c",
+      "index": 201,
+      "course": 40,
+      "title": "Temps, lieu et petites expressions",
+      "advancedTitle": "Défi : Temps, lieu et petites expressions",
+      "courseTitle": "Dictées de mots invariables",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 201,
+      "pre": [
+        "c:200",
+        "c:185",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:202",
+      "domain": "dictee",
+      "key": "c",
+      "index": 202,
+      "course": 40,
+      "title": "Mots de liaison et expressions",
+      "advancedTitle": "Défi : Mots de liaison et expressions",
+      "courseTitle": "Dictées de mots invariables",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 202,
+      "pre": [
+        "c:201",
+        "c:185",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:203",
+      "domain": "dictee",
+      "key": "c",
+      "index": 203,
+      "course": 40,
+      "title": "Expressions et adverbes",
+      "advancedTitle": "Défi : Expressions et adverbes",
+      "courseTitle": "Dictées de mots invariables",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 203,
+      "pre": [
+        "c:202",
+        "c:185",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:204",
+      "domain": "dictee",
+      "key": "c",
+      "index": 204,
+      "course": 40,
+      "title": "Mots invariables : réinvestissement",
+      "advancedTitle": "Défi : Mots invariables : réinvestissement",
+      "courseTitle": "Dictées de mots invariables",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 204,
+      "pre": [
+        "c:203",
+        "c:185",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:205",
+      "domain": "dictee",
+      "key": "c",
+      "index": 205,
+      "course": 41,
+      "title": "Groupes nominaux simples",
+      "advancedTitle": "Défi : Groupes nominaux simples",
+      "courseTitle": "Dictées de groupes nominaux",
+      "period": 2,
+      "optional": false,
+      "advancedIndex": 205,
+      "pre": [
+        "c:60",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:206",
+      "domain": "dictee",
+      "key": "c",
+      "index": 206,
+      "course": 41,
+      "title": "Déterminant, nom et adjectif",
+      "advancedTitle": "Défi : Déterminant, nom et adjectif",
+      "courseTitle": "Dictées de groupes nominaux",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 206,
+      "pre": [
+        "c:205",
+        "c:60",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:207",
+      "domain": "dictee",
+      "key": "c",
+      "index": 207,
+      "course": 41,
+      "title": "Accords dans le groupe nominal",
+      "advancedTitle": "Défi : Accords dans le groupe nominal",
+      "courseTitle": "Dictées de groupes nominaux",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 207,
+      "pre": [
+        "c:206",
+        "c:60",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:208",
+      "domain": "dictee",
+      "key": "c",
+      "index": 208,
+      "course": 41,
+      "title": "Marques du pluriel",
+      "advancedTitle": "Défi : Marques du pluriel",
+      "courseTitle": "Dictées de groupes nominaux",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 208,
+      "pre": [
+        "c:207",
+        "c:60",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:209",
+      "domain": "dictee",
+      "key": "c",
+      "index": 209,
+      "course": 41,
+      "title": "Accords complexes et révision",
+      "advancedTitle": "Défi : Accords complexes et révision",
+      "courseTitle": "Dictées de groupes nominaux",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 209,
+      "pre": [
+        "c:208",
+        "c:60",
+        "c:195"
+      ]
+    },
+    {
+      "id": "c:210",
+      "domain": "dictee",
+      "key": "c",
+      "index": 210,
+      "course": 42,
+      "title": "Phrases courtes",
+      "advancedTitle": "Défi : Phrases courtes",
+      "courseTitle": "Dictées de phrases",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 210,
+      "pre": [
+        "c:0",
+        "c:140",
+        "c:205"
+      ]
+    },
+    {
+      "id": "c:211",
+      "domain": "dictee",
+      "key": "c",
+      "index": 211,
+      "course": 42,
+      "title": "Phrases avec groupes nominaux",
+      "advancedTitle": "Défi : Phrases avec groupes nominaux",
+      "courseTitle": "Dictées de phrases",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 211,
+      "pre": [
+        "c:210",
+        "c:0",
+        "c:140",
+        "c:205"
+      ]
+    },
+    {
+      "id": "c:212",
+      "domain": "dictee",
+      "key": "c",
+      "index": 212,
+      "course": 42,
+      "title": "Phrases avec sujets et verbes",
+      "advancedTitle": "Défi : Phrases avec sujets et verbes",
+      "courseTitle": "Dictées de phrases",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 212,
+      "pre": [
+        "c:211",
+        "c:0",
+        "c:140",
+        "c:205"
+      ]
+    },
+    {
+      "id": "c:213",
+      "domain": "dictee",
+      "key": "c",
+      "index": 213,
+      "course": 42,
+      "title": "Homophones et accords en contexte",
+      "advancedTitle": "Défi : Homophones et accords en contexte",
+      "courseTitle": "Dictées de phrases",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 213,
+      "pre": [
+        "c:212",
+        "c:0",
+        "c:140",
+        "c:205"
+      ]
+    },
+    {
+      "id": "c:214",
+      "domain": "dictee",
+      "key": "c",
+      "index": 214,
+      "course": 42,
+      "title": "Phrases : relecture complète",
+      "advancedTitle": "Défi : Phrases : relecture complète",
+      "courseTitle": "Dictées de phrases",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 214,
+      "pre": [
+        "c:213",
+        "c:0",
+        "c:140",
+        "c:205"
+      ]
+    },
+    {
+      "id": "c:215",
+      "domain": "dictee",
+      "key": "c",
+      "index": 215,
+      "course": 43,
+      "title": "Deux phrases très courtes",
+      "advancedTitle": "Défi : Deux phrases très courtes",
+      "courseTitle": "Dictées de petits textes",
+      "period": 3,
+      "optional": false,
+      "advancedIndex": 215,
+      "pre": [
+        "c:210",
+        "c:30"
+      ]
+    },
+    {
+      "id": "c:216",
+      "domain": "dictee",
+      "key": "c",
+      "index": 216,
+      "course": 43,
+      "title": "Petits textes et groupes nominaux",
+      "advancedTitle": "Défi : Petits textes et groupes nominaux",
+      "courseTitle": "Dictées de petits textes",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 216,
+      "pre": [
+        "c:215",
+        "c:210",
+        "c:30"
+      ]
+    },
+    {
+      "id": "c:217",
+      "domain": "dictee",
+      "key": "c",
+      "index": 217,
+      "course": 43,
+      "title": "Petits textes avec sujets pluriels",
+      "advancedTitle": "Défi : Petits textes avec sujets pluriels",
+      "courseTitle": "Dictées de petits textes",
+      "period": 4,
+      "optional": false,
+      "advancedIndex": 217,
+      "pre": [
+        "c:216",
+        "c:210",
+        "c:30"
+      ]
+    },
+    {
+      "id": "c:218",
+      "domain": "dictee",
+      "key": "c",
+      "index": 218,
+      "course": 43,
+      "title": "Petits textes avec homophones",
+      "advancedTitle": "Défi : Petits textes avec homophones",
+      "courseTitle": "Dictées de petits textes",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 218,
+      "pre": [
+        "c:217",
+        "c:210",
+        "c:30"
+      ]
+    },
+    {
+      "id": "c:219",
+      "domain": "dictee",
+      "key": "c",
+      "index": 219,
+      "course": 43,
+      "title": "Textes courts : réinvestissement complet",
+      "advancedTitle": "Défi : Textes courts : réinvestissement complet",
+      "courseTitle": "Dictées de petits textes",
+      "period": 5,
+      "optional": false,
+      "advancedIndex": 219,
+      "pre": [
+        "c:218",
+        "c:210",
+        "c:30"
+      ]
+    },
+    {
+      "id": "r:01",
+      "key": "r",
+      "sourceId": "01",
+      "domain": "r",
+      "title": "Lire les syllabes et les mots",
+      "advancedTitle": "Lire les syllabes et les mots",
+      "period": 1,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "r:02",
+      "key": "r",
+      "sourceId": "02",
+      "domain": "r",
+      "title": "Lire avec aisance et comprendre",
+      "advancedTitle": "Lire avec aisance et comprendre",
+      "period": 1,
+      "optional": false,
+      "pre": [
+        "r:01"
+      ]
+    },
+    {
+      "id": "r:03",
+      "key": "r",
+      "sourceId": "03",
+      "domain": "r",
+      "title": "Comprendre les consignes simples",
+      "advancedTitle": "Comprendre les consignes simples",
+      "period": 1,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "r:04",
+      "key": "r",
+      "sourceId": "04",
+      "domain": "r",
+      "title": "Comprendre les consignes multiples",
+      "advancedTitle": "Comprendre les consignes multiples",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "r:03"
+      ]
+    },
+    {
+      "id": "r:05",
+      "key": "r",
+      "sourceId": "05",
+      "domain": "r",
+      "title": "Comprendre des phrases",
+      "advancedTitle": "Comprendre des phrases",
+      "period": 1,
+      "optional": false,
+      "pre": [
+        "r:01"
+      ]
+    },
+    {
+      "id": "r:06",
+      "key": "r",
+      "sourceId": "06",
+      "domain": "r",
+      "title": "Comprendre un petit texte",
+      "advancedTitle": "Comprendre un petit texte",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "r:05"
+      ]
+    },
+    {
+      "id": "r:07",
+      "key": "r",
+      "sourceId": "07",
+      "domain": "r",
+      "title": "Identifier les personnages, les lieux et les actions",
+      "advancedTitle": "Identifier les personnages, les lieux et les actions",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "r:06"
+      ]
+    },
+    {
+      "id": "r:08",
+      "key": "r",
+      "sourceId": "08",
+      "domain": "r",
+      "title": "Retrouver les informations explicites",
+      "advancedTitle": "Retrouver les informations explicites",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "r:07"
+      ]
+    },
+    {
+      "id": "r:09",
+      "key": "r",
+      "sourceId": "09",
+      "domain": "r",
+      "title": "Déduire les informations implicites",
+      "advancedTitle": "Déduire les informations implicites",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "r:08"
+      ]
+    },
+    {
+      "id": "r:10",
+      "key": "r",
+      "sourceId": "10",
+      "domain": "r",
+      "title": "Comprendre l’ordre chronologique",
+      "advancedTitle": "Comprendre l’ordre chronologique",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "r:07"
+      ]
+    },
+    {
+      "id": "r:11",
+      "key": "r",
+      "sourceId": "11",
+      "domain": "r",
+      "title": "Comprendre les émotions et les intentions",
+      "advancedTitle": "Comprendre les émotions et les intentions",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "r:07"
+      ]
+    },
+    {
+      "id": "r:12",
+      "key": "r",
+      "sourceId": "12",
+      "domain": "r",
+      "title": "Comprendre un mot grâce au contexte",
+      "advancedTitle": "Comprendre un mot grâce au contexte",
+      "period": 4,
+      "optional": false,
+      "pre": [
+        "r:08"
+      ]
+    },
+    {
+      "id": "r:13",
+      "key": "r",
+      "sourceId": "13",
+      "domain": "r",
+      "title": "Reformuler et résumer un texte",
+      "advancedTitle": "Reformuler et résumer un texte",
+      "period": 4,
+      "optional": false,
+      "pre": [
+        "r:06"
+      ]
+    },
+    {
+      "id": "r:14",
+      "key": "r",
+      "sourceId": "14",
+      "domain": "r",
+      "title": "Comprendre différents types de textes",
+      "advancedTitle": "Comprendre différents types de textes",
+      "period": 5,
+      "optional": false,
+      "pre": [
+        "r:13"
+      ]
+    },
+    {
+      "id": "e:01",
+      "key": "e",
+      "sourceId": "01",
+      "domain": "e",
+      "title": "Copier des mots sans erreur",
+      "advancedTitle": "Copier des mots sans erreur",
+      "period": 1,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "e:02",
+      "key": "e",
+      "sourceId": "02",
+      "domain": "e",
+      "title": "Copier des phrases et de petits textes",
+      "advancedTitle": "Copier des phrases et de petits textes",
+      "period": 1,
+      "optional": false,
+      "pre": [
+        "e:01"
+      ]
+    },
+    {
+      "id": "e:03",
+      "key": "e",
+      "sourceId": "03",
+      "domain": "e",
+      "title": "Construire une phrase à partir de mots",
+      "advancedTitle": "Construire une phrase à partir de mots",
+      "period": 1,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "e:04",
+      "key": "e",
+      "sourceId": "04",
+      "domain": "e",
+      "title": "Construire une phrase à partir d’une image",
+      "advancedTitle": "Construire une phrase à partir d’une image",
+      "period": 1,
+      "optional": false,
+      "pre": [
+        "e:03"
+      ]
+    },
+    {
+      "id": "e:05",
+      "key": "e",
+      "sourceId": "05",
+      "domain": "e",
+      "title": "Compléter une phrase",
+      "advancedTitle": "Compléter une phrase",
+      "period": 1,
+      "optional": false,
+      "pre": [
+        "e:03"
+      ]
+    },
+    {
+      "id": "e:06",
+      "key": "e",
+      "sourceId": "06",
+      "domain": "e",
+      "title": "Enrichir une phrase",
+      "advancedTitle": "Enrichir une phrase",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "e:03"
+      ]
+    },
+    {
+      "id": "e:07",
+      "key": "e",
+      "sourceId": "07",
+      "domain": "e",
+      "title": "Relier plusieurs phrases",
+      "advancedTitle": "Relier plusieurs phrases",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "e:06"
+      ]
+    },
+    {
+      "id": "e:08",
+      "key": "e",
+      "sourceId": "08",
+      "domain": "e",
+      "title": "Utiliser les connecteurs logiques et temporels",
+      "advancedTitle": "Utiliser les connecteurs logiques et temporels",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "e:07"
+      ]
+    },
+    {
+      "id": "e:09",
+      "key": "e",
+      "sourceId": "09",
+      "domain": "e",
+      "title": "Décrire une personne, un animal ou un lieu",
+      "advancedTitle": "Décrire une personne, un animal ou un lieu",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "e:06"
+      ]
+    },
+    {
+      "id": "e:10",
+      "key": "e",
+      "sourceId": "10",
+      "domain": "e",
+      "title": "Raconter une action ou un événement",
+      "advancedTitle": "Raconter une action ou un événement",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "e:07"
+      ]
+    },
+    {
+      "id": "e:11",
+      "key": "e",
+      "sourceId": "11",
+      "domain": "e",
+      "title": "Écrire une histoire à partir d’images séquentielles",
+      "advancedTitle": "Écrire une histoire à partir d’images séquentielles",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "e:10"
+      ]
+    },
+    {
+      "id": "e:12",
+      "key": "e",
+      "sourceId": "12",
+      "domain": "e",
+      "title": "Inventer la suite d’une histoire",
+      "advancedTitle": "Inventer la suite d’une histoire",
+      "period": 4,
+      "optional": false,
+      "pre": [
+        "e:10"
+      ]
+    },
+    {
+      "id": "e:13",
+      "key": "e",
+      "sourceId": "13",
+      "domain": "e",
+      "title": "Rédiger un petit texte cohérent",
+      "advancedTitle": "Rédiger un petit texte cohérent",
+      "period": 4,
+      "optional": false,
+      "pre": [
+        "e:07",
+        "e:08"
+      ]
+    },
+    {
+      "id": "e:14",
+      "key": "e",
+      "sourceId": "14",
+      "domain": "e",
+      "title": "Écrire différents types de textes",
+      "advancedTitle": "Écrire différents types de textes",
+      "period": 5,
+      "optional": false,
+      "pre": [
+        "e:13"
+      ]
+    },
+    {
+      "id": "e:15",
+      "key": "e",
+      "sourceId": "15",
+      "domain": "e",
+      "title": "Se relire, repérer et corriger ses erreurs",
+      "advancedTitle": "Se relire, repérer et corriger ses erreurs",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "e:02"
+      ]
+    },
+    {
+      "id": "e:16",
+      "key": "e",
+      "sourceId": "16",
+      "domain": "e",
+      "title": "Améliorer sa production écrite",
+      "advancedTitle": "Améliorer sa production écrite",
+      "period": 5,
+      "optional": false,
+      "pre": [
+        "e:15",
+        "e:13"
+      ]
+    },
+    {
+      "id": "v:01",
+      "key": "v",
+      "sourceId": "01",
+      "domain": "v",
+      "title": "Classer les mots et trouver leur catégorie",
+      "advancedTitle": "Classer les mots et trouver leur catégorie",
+      "period": 1,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "v:02",
+      "key": "v",
+      "sourceId": "02",
+      "domain": "v",
+      "title": "Les champs lexicaux",
+      "advancedTitle": "Les champs lexicaux",
+      "period": 1,
+      "optional": false,
+      "pre": [
+        "v:01"
+      ]
+    },
+    {
+      "id": "v:03",
+      "key": "v",
+      "sourceId": "03",
+      "domain": "v",
+      "title": "Les synonymes et les nuances",
+      "advancedTitle": "Les synonymes et les nuances",
+      "period": 2,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "v:04",
+      "key": "v",
+      "sourceId": "04",
+      "domain": "v",
+      "title": "Les mots de sens contraire",
+      "advancedTitle": "Les mots de sens contraire",
+      "period": 2,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "v:05",
+      "key": "v",
+      "sourceId": "05",
+      "domain": "v",
+      "title": "Les familles de mots",
+      "advancedTitle": "Les familles de mots",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "v:01"
+      ]
+    },
+    {
+      "id": "v:06",
+      "key": "v",
+      "sourceId": "06",
+      "domain": "v",
+      "title": "Les préfixes",
+      "advancedTitle": "Les préfixes",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "v:05"
+      ]
+    },
+    {
+      "id": "v:07",
+      "key": "v",
+      "sourceId": "07",
+      "domain": "v",
+      "title": "Les suffixes",
+      "advancedTitle": "Les suffixes",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "v:05"
+      ]
+    },
+    {
+      "id": "v:08",
+      "key": "v",
+      "sourceId": "08",
+      "domain": "v",
+      "title": "Un mot, plusieurs sens",
+      "advancedTitle": "Un mot, plusieurs sens",
+      "period": 4,
+      "optional": false,
+      "pre": [
+        "v:03"
+      ]
+    },
+    {
+      "id": "v:09",
+      "key": "v",
+      "sourceId": "09",
+      "domain": "v",
+      "title": "Comprendre un mot inconnu grâce aux indices",
+      "advancedTitle": "Comprendre un mot inconnu grâce aux indices",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "v:02"
+      ]
+    },
+    {
+      "id": "v:10",
+      "key": "v",
+      "sourceId": "10",
+      "domain": "v",
+      "title": "Ordre alphabétique et dictionnaire",
+      "advancedTitle": "Ordre alphabétique et dictionnaire",
+      "period": 4,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "v:11",
+      "key": "v",
+      "sourceId": "11",
+      "domain": "v",
+      "title": "Les expressions imagées",
+      "advancedTitle": "Les expressions imagées",
+      "period": 4,
+      "optional": false,
+      "pre": [
+        "v:08"
+      ]
+    },
+    {
+      "id": "v:12",
+      "key": "v",
+      "sourceId": "12",
+      "domain": "v",
+      "title": "Choisir et réemployer le mot précis",
+      "advancedTitle": "Choisir et réemployer le mot précis",
+      "period": 5,
+      "optional": false,
+      "pre": [
+        "v:03",
+        "v:02"
+      ]
+    },
+    {
+      "id": "o:01",
+      "key": "o",
+      "sourceId": "01",
+      "domain": "o",
+      "title": "Écouter une consigne simple",
+      "advancedTitle": "Écouter une consigne simple",
+      "period": 1,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "o:02",
+      "key": "o",
+      "sourceId": "02",
+      "domain": "o",
+      "title": "Comprendre plusieurs consignes successives",
+      "advancedTitle": "Comprendre plusieurs consignes successives",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "o:01"
+      ]
+    },
+    {
+      "id": "o:03",
+      "key": "o",
+      "sourceId": "03",
+      "domain": "o",
+      "title": "Écouter et comprendre une phrase",
+      "advancedTitle": "Écouter et comprendre une phrase",
+      "period": 1,
+      "optional": false,
+      "pre": []
+    },
+    {
+      "id": "o:04",
+      "key": "o",
+      "sourceId": "04",
+      "domain": "o",
+      "title": "Écouter et comprendre une histoire",
+      "advancedTitle": "Écouter et comprendre une histoire",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "o:03"
+      ]
+    },
+    {
+      "id": "o:05",
+      "key": "o",
+      "sourceId": "05",
+      "domain": "o",
+      "title": "Retenir les informations importantes",
+      "advancedTitle": "Retenir les informations importantes",
+      "period": 2,
+      "optional": false,
+      "pre": [
+        "o:03"
+      ]
+    },
+    {
+      "id": "o:06",
+      "key": "o",
+      "sourceId": "06",
+      "domain": "o",
+      "title": "Répondre oralement à une question",
+      "advancedTitle": "Répondre oralement à une question",
+      "period": 1,
+      "optional": false,
+      "pre": [
+        "o:03"
+      ]
+    },
+    {
+      "id": "o:07",
+      "key": "o",
+      "sourceId": "07",
+      "domain": "o",
+      "title": "Formuler une phrase orale complète",
+      "advancedTitle": "Formuler une phrase orale complète",
+      "period": 1,
+      "optional": false,
+      "pre": [
+        "o:06"
+      ]
+    },
+    {
+      "id": "o:08",
+      "key": "o",
+      "sourceId": "08",
+      "domain": "o",
+      "title": "Reformuler une consigne",
+      "advancedTitle": "Reformuler une consigne",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "o:02",
+        "o:06"
+      ]
+    },
+    {
+      "id": "o:09",
+      "key": "o",
+      "sourceId": "09",
+      "domain": "o",
+      "title": "Décrire une image, une personne ou un lieu",
+      "advancedTitle": "Décrire une image, une personne ou un lieu",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "o:07"
+      ]
+    },
+    {
+      "id": "o:10",
+      "key": "o",
+      "sourceId": "10",
+      "domain": "o",
+      "title": "Raconter les événements dans l’ordre",
+      "advancedTitle": "Raconter les événements dans l’ordre",
+      "period": 3,
+      "optional": false,
+      "pre": [
+        "o:04",
+        "o:07"
+      ]
+    },
+    {
+      "id": "o:11",
+      "key": "o",
+      "sourceId": "11",
+      "domain": "o",
+      "title": "Exprimer ses émotions et ses opinions",
+      "advancedTitle": "Exprimer ses émotions et ses opinions",
+      "period": 4,
+      "optional": false,
+      "pre": [
+        "o:07"
+      ]
+    },
+    {
+      "id": "o:12",
+      "key": "o",
+      "sourceId": "12",
+      "domain": "o",
+      "title": "Expliquer et justifier une réponse",
+      "advancedTitle": "Expliquer et justifier une réponse",
+      "period": 4,
+      "optional": false,
+      "pre": [
+        "o:06"
+      ]
+    },
+    {
+      "id": "o:13",
+      "key": "o",
+      "sourceId": "13",
+      "domain": "o",
+      "title": "Participer à un dialogue",
+      "advancedTitle": "Participer à un dialogue",
+      "period": 5,
+      "optional": false,
+      "pre": [
+        "o:06",
+        "o:11"
+      ]
+    },
+    {
+      "id": "o:14",
+      "key": "o",
+      "sourceId": "14",
+      "domain": "o",
+      "title": "Enrichir son expression orale",
+      "advancedTitle": "Enrichir son expression orale",
+      "period": 5,
+      "optional": false,
+      "pre": [
+        "o:07",
+        "o:12"
+      ]
+    }
+  ],
+  "wordSessions": 20,
+  "networkIds": [
+    "conS",
+    "exoS",
+    "logS",
+    "metS",
+    "volS",
+    "seiS",
+    "traS",
+    "aviS",
+    "bateS",
+    "espS",
+    "metoS",
+    "corpS",
+    "dinoS",
+    "chaS",
+    "ruS",
+    "natS",
+    "expS",
+    "regS",
+    "food",
+    "feelings",
+    "sport",
+    "arts",
+    "maths",
+    "time",
+    "home"
+  ],
+  "chrono": {
+    "verbe": 58,
+    "pronom": 58,
+    "conj": 58,
+    "sens": 58,
+    "gn": 58,
+    "voc": 161,
+    "conjug": 141
+  }
+}

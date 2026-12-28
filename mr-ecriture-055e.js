@@ -69,10 +69,10 @@ function home(){
  '<div class="e-switch"><button data-mode="s" aria-pressed="'+(mode==='s')+'">Scolaire</button><button data-mode="a" aria-pressed="'+(mode==='a')+'">Avancé</button></div>'+
  card('<strong>'+done+' / 16 compétences validées</strong><div class="e-bar"><i style="width:'+done/16*100+'%"></i></div><p class="e-muted">J’écris mes propres réponses, je me relis, puis je progresse. Les écrits libres sont relus avec un adulte.</p>'+(pending?primary('e-resume','Reprendre '+pending.title):''))+
  groups.map(([title,...ids])=>'<h2>'+esc(title)+'</h2><div class="e-grid">'+ids.map(id=>'<button class="e-tile" data-course="'+id+'" '+(!allowed(id)?'disabled':'')+'><small>'+id+'</small><strong>'+esc(course(id).title)+'</strong><span>'+(!allowed(id)?'🔒 Scolaire d’abord':status(entry(id)))+'</span></button>').join('')+'</div>').join('')+
- primary('e-parent','📚 Mes productions et progrès')+'<button class="e-back" id="e-legacy">‹ Français : grammaire et orthographe</button>');
+ primary('e-parent','📚 Mes productions et progrès')+'<button class="e-back" id="e-foundations">‹ Français : grammaire et orthographe</button>');
  document.querySelectorAll('#mr055e [data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;state().mode=mode;persist();home()});
  document.querySelectorAll('#mr055e [data-course]').forEach(b=>b.onclick=()=>openCourse(b.dataset.course));
- bind('e-resume',()=>openCourse(pending.id));bind('e-parent',portfolio);bind('e-legacy',ctx.legacy);
+ bind('e-resume',()=>openCourse(pending.id));bind('e-parent',portfolio);bind('e-foundations',ctx.foundations);
 if(root.MRNIV?.installFrenchReset)root.MRNIV.installFrenchReset(el('mr055e'),'writing',()=>{mode='s';home()});
 }
 function openCourse(id){if(!course(id)||!allowed(id))return;active=id;entry().session?draw():lesson()}
