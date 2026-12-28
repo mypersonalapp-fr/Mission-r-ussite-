@@ -32,6 +32,8 @@ try:
   b.evaluate("mrFr057Redirect('cj-1')");assert 'Le verbe et la conjugaison' in b.locator('#app h1').inner_text()
   b.evaluate("mrRemGo(null,'lec')");assert b.locator('#mr055d').count()
   b.evaluate("mrRemGo(null,'ort')");assert 'L’orthographe' in b.locator('#app h1').inner_text()
+  b.evaluate("mrFr057Redirect('dic-rev')");assert 'Les dictées' in b.locator('#app h1').inner_text()
+  assert b.evaluate("mrFr057HistoricalGroup('vb-1')==='g' && mrFr057HistoricalGroup('cj-1')==='c' && mrFr057HistoricalGroup('l-lire')==='r'")
   b.evaluate("GO.p()");assert b.locator('#mr055h').count()
   data=b.evaluate("JSON.parse(localStorage.getItem('mgram'))")
   for k,v in seed.items():assert data[k]==v,(k,data.get(k),v)

@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - 'mr-niveaux.js'
+      - 'mr-quiz.js'
+      - 'mr-imp.js'
+      - 'mr-pres.js'
       - 'mr-anim.js'
       - 'mr-lecture-055d*.js'
       - 'mr-ecriture-055e*.js'
@@ -46,3 +49,22 @@ jobs:
       - run: python tests/test_mr_055d.py
       - run: python tests/test_mr_055e.py
       - run: python tests/test_mr_pull_refresh.py
+
+  nettoyage-ce1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: '9e081202ad823493fc038b79680c46211c26af3a'
+          path: '.mr057-reference'
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0
+      - run: python tests/test_mr_057_routes.py
+        env:
+          MR057_REFERENCE: ${{ github.workspace }}/.mr057-reference
+      - run: python tests/test_mr_057_552.py
