@@ -7,8 +7,8 @@
 (function(root){
 'use strict';
 const KEY='mr_math_056b_v1', LIMIT=20, THRESHOLD=0.9;
-const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n','m056a','m056m','m056v','m056cF']);
-const assessed=(step)=>(step.t==='m056d'||step.t==='m056n'||step.t==='m056a'||step.t==='m056m'||step.t==='m056v'||step.t==='m056cF')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
+const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n','m056a','m056m','m056v','m056cF','m056cG']);
+const assessed=(step)=>(step.t==='m056d'||step.t==='m056n'||step.t==='m056a'||step.t==='m056m'||step.t==='m056v'||step.t==='m056cF'||step.t==='m056cG')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
 const scope=()=>typeof root.MRNIV!=='undefined'&&root.MRNIV.lv()==='CE1';
 const eligible=m=>scope()&&!!m&&m.mth&&!m.cp&&!m.ce2&&!m.hist&&!m.train&&Array.isArray(m.steps)&&(!/^rem/.test(m.id)||m.id==='rem');
 const record=(s,id)=>{
@@ -34,12 +34,12 @@ function current(m,i){
  if(!run||!eligible(m)||run.m!==m||!run.a.expected.includes(i))return null;
  return run.a.items[i]||(run.a.items[i]={observed:false,error:false,complete:false});
 }
-function feedback(m,i,cls,errorType=null){
+function feedback(m,i,cls,errorType=null,validation=null){
  const item=current(m,i);if(!item||item.complete)return;
  if(cls==='ko'&&errorType){item.errorType=item.errorType||errorType;item.errorTypes=[...new Set([...(item.errorTypes||[]),errorType])];run.write()}
  if(cls==='ko'&&!item.error){item.error=true;item.observed=true;run.write();const name=m.steps[i]?.nt;if(name&&typeof root.mrRemErr==='function')root.mrRemErr(name)}
  if(cls==='ok'&&!item.observed){item.observed=true;run.write()}
- if(cls==='ok'&&!item.success){item.success=true;run.write()}
+ if(cls==='ok'&&!item.success){item.success=true;if(validation==='adult')item.validation='adult';run.write()}
 }
 function advance(m,i){
  const item=current(m,i);if(!item||item.complete)return;
@@ -83,7 +83,7 @@ function beforeLegacyReview(m,names){if(!run||run.m!==m||m.id!=='rem')return;con
 function safe(t){return String(t??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))}
 function summaryHTML(s,m,res){
  const v=res.status==='passed',old=!!s[m.id]&&!peek(s,m.id)?.certified;
- return '<div class="top"><button class="back" id="back">‹ Maths</button></div><div class="card done"><div class="star">'+(v?'⭐':'🎯')+'</div><h2>'+(v?'Mission validée !':'Mission terminée · à retravailler')+'</h2><p><b>'+res.correct+' / '+res.total+'</b> étapes justes au premier essai'+(res.total?' · objectif '+res.threshold+'/'+res.total:'')+'</p><p>'+(v?'Réussite mesurée sur cette série.':'Une correction guidée ne compte pas comme une réponse juste au premier essai. Reprends tes difficultés puis refais la série.')+'</p>'+(!res.complete?' <p>Certains exercices n’ont pas fourni une preuve complète : aucun nouvel acquis n’a été validé.</p>':'')+(old?'<p>Ta progression historique est conservée, mais cette tentative ne la confirme pas.</p>':'')+(res.fluency?m.mathMental056F?'<p><b>Défi personnel :</b> '+res.fluency.correctFirstMinute+' réponses justes pendant la première minute. Meilleur score : '+res.fluency.personalBest+'. Tu progresses à ton rythme, sans effet sur la validation.</p>':'<p><b>Chronomètre facultatif :</b> '+res.fluency.correctFirstMinute+' réponses justes au premier essai pendant la première minute (repère : 8). Ce résultat ne conditionne pas la validation.</p>':'')+(res.misses.length?'<button class="go" id="math-review">Revoir mes difficultés ('+res.misses.length+')</button>':'')+'<button class="go" id="math-retry">Nouvel essai sur cette série</button><button class="ghost" id="menu">Retour aux missions</button></div>';
+ return '<div class="top"><button class="back" id="back">‹ Maths</button></div><div class="card done"><div class="star">'+(v?'⭐':'🎯')+'</div><h2>'+(v?'Mission validée !':'Mission terminée · à retravailler')+'</h2><p><b>'+res.correct+' / '+res.total+'</b> étapes justes au premier essai'+(res.total?' · objectif '+res.threshold+'/'+res.total:'')+'</p><p>'+(v?'Réussite mesurée sur cette série.':'Une correction guidée ne compte pas comme une réponse juste au premier essai. Reprends tes difficultés puis refais la série.')+'</p>'+(!res.complete?' <p>Certains exercices n’ont pas fourni une preuve complète : aucun nouvel acquis n’a été validé.</p>':'')+(old?'<p>Ta progression historique est conservée, mais cette tentative ne la confirme pas.</p>':'')+(res.fluency?m.mathMental056F?'<p><b>Défi personnel :</b> '+res.fluency.correctFirstMinute+' réponses justes pendant la première minute. Meilleur score : '+res.fluency.personalBest+'. Tu progresses à ton rythme, sans effet sur la validation.</p>':'<p><b>Chronomètre facultatif :</b> '+res.fluency.correctFirstMinute+' réponses justes au premier essai pendant la première minute (repère : 8). Ce résultat ne conditionne pas la validation.</p>':'')+(m.mathProblems056G&&Object.values(res.items).some(i=>i.validation==='adult')?'<p>Dont '+Object.values(res.items).filter(i=>i.validation==='adult').length+' réponses vérifiées par l’adulte accompagnant (validation déclarative, non automatique).</p>':'')+(res.misses.length?'<button class="go" id="math-review">Revoir mes difficultés ('+res.misses.length+')</button>':'')+'<button class="go" id="math-retry">Nouvel essai sur cette série</button><button class="ghost" id="menu">Retour aux missions</button></div>';
 }
 function reviewHTML(m,res){
  const rows=res.misses.map(i=>{const st=m.steps[i]||{},title=st.prompt||st.nt||st.q||('Exercice '+(i+1)),hint=st.hint||st.ko||st.tip||st.why||'Relis la leçon et refais cet exercice avec la méthode.';

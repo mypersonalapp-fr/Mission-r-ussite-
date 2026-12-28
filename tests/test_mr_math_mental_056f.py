@@ -27,10 +27,10 @@ try:
   p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHMENTAL056F&&!!window.MRNIV&&!!window.MRMATHDIV056E');p.evaluate(H)
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.evaluate("QMed.detail('m056f-01-s')");assert p.locator('#m6-start').is_enabled();p.evaluate("QMed.detail('m056f-03-s')");assert p.locator('#m6-start').is_disabled();p.evaluate("QMed.detail('m056f-01-a')");assert p.locator('#m6-start').is_disabled()
-  inv=p.evaluate('QMed.inventory()');assert len(inv)==444, len(inv);assert len([i for i in inv if i['id'].startswith('m056f-')])==74
+  inv=p.evaluate('QMed.inventory()');assert len(inv)==506, len(inv);assert len([i for i in inv if i['id'].startswith('m056f-')])==74
   assert p.evaluate("save['c-10']===1&&!MRMATH056B.peek(save,'m056f-03-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='c-10'))");assert p.evaluate("MRMATH056E.route().id==='m056f-03-s'&&cur===null")
-  print('PASS 444 cours actifs, 74 calcul mental, 10 anciens masqués, historique et prérequis',flush=True)
+  print('PASS 506 cours actifs, 74 calcul mental, 10 anciens masqués, historique et prérequis',flush=True)
   r=p.evaluate("QMed.run('m056f-01-s',[true,true])");assert r['score']==8 and r['status']=='review',r;assert not p.evaluate("MRMATH056B.peek(save,'m056f-01-s').certified")
   p.locator('#math-review').click();p.locator('#math-mental-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056f-01-s'))")
   for q in p.evaluate("MRMATHMENTAL056F_DATA.getLevel('m056f-01-s').remedy.slice(0,2)"):
