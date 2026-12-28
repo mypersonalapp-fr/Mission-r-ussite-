@@ -73,7 +73,7 @@ try:
   assert p.evaluate("!MRMATH056B.passed(0,0,true)&&!MRMATH056B.passed(11,10,true)&&!MRMATH056B.passed(9,10,false)&&MRMATH056B.passed(9,10,true)&&!MRMATH056B.passed(8,10,true)")
   # No historic completion: the original 0/5 repro must not create any new save flag.
   fresh=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
-  fresh.route('https://fonts.googleapis.com/**',lambda r:r.abort());fresh.route('https://fonts.gstatic.com/**',lambda r:r.abort())
+  fresh.route('**/mr-math-add-056c*.js*',lambda r:r.fulfill(status=200,content_type='application/javascript',body='/* isolated prior-stage regression */'));fresh.route('https://fonts.googleapis.com/**',lambda r:r.abort());fresh.route('https://fonts.gstatic.com/**',lambda r:r.abort())
   fresh.add_init_script("sessionStorage.setItem('mr-skip','app');localStorage.setItem('mgram',JSON.stringify({}));localStorage.setItem('mr-prof',"+json.dumps(json.dumps(profiles))+");")
   fresh.goto(url,wait_until='domcontentloaded');fresh.wait_for_function('!!window.MRMATH056B&&!!window.MRNIV');fresh.evaluate(setup)
   result=fresh.evaluate("a056b.play('as-m5','ast',5)");assert result['res']['correct']==0 and fresh.evaluate("!save['as-m5']&&!a056b.read('as-m5').certified")
