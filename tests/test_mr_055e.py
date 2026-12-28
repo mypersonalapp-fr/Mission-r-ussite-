@@ -19,7 +19,7 @@ try:
   page.add_init_script(f"""if(!localStorage.getItem('mr-prof')) localStorage.setItem('mr-prof',{json.dumps(json.dumps(profile))});if(!localStorage.getItem('mgram'))localStorage.setItem('mgram',{json.dumps(json.dumps(OLD))});sessionStorage.setItem('mr-skip','app');""")
   def enter():
    page.locator('#app [data-sub="g"]').click()
-   assert page.locator('#mrch [data-go]').count()==4
+   assert set(page.locator('#mrch [data-go]').evaluate_all('(xs)=>xs.map(x=>x.dataset.go)'))=={'g','c','r','e','o'}
    page.locator('#mrch [data-go="e"]').click()
    page.locator('#mr055e').wait_for()
    assert page.locator('#mr055e h1').inner_text()=="✍️ Production écrite"
