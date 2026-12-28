@@ -120,6 +120,7 @@ function win(q,ans){var up,txt;
  $('eins').innerHTML='<div class="ins '+(up?'u':'d')+'">'+(up?'⬆️ Je monte : le nombre GRANDIT':'⬇️ Je descends : le nombre RAPETISSE')+'</div>'+(q[0]==='go'&&hop>1?'<div class="sub">Grand pas = j\'arrive plus vite ! 🚀</div>':'')+(q[0]==='p'&&Math.abs(q[3])%cfg.unit?'<div class="sub">'+Math.abs(q[3])+' = une demi-marche ✨</div>':'')}
 function fin(){sess++;var n=lvl.n,tot=Q[n].length,r=save['ech_'+n];
  if(r==null||score>r){save['ech_'+n]=score;if(typeof persist==='function')persist()}
+ if(window.MRMATH056B&&MRMATH056B.scope()){MRMATH056B.external(save,'cm-ech-'+n,score,tot,persist);var passedLevels=LV.filter(l=>MRMATH056B.peek(save,'cm-ech-'+l.n)?.certified).length;if(passedLevels===LV.length)MRMATH056B.external(save,'cm-ech',passedLevels,LV.length,persist)}
  $('echh').innerHTML='<button class="x" id="eb">‹ Menu</button>';$('eb').onclick=menu;
  $('echn').innerHTML='<div class="say"><img src="'+P.av+'" alt=""><div class="bq"><b>'+P.name+' :</b> « '+(score>=tot-1?'Champion de l\'échelle ! 🏆':score>=tot*0.6?'Bien joué ! 💪':'On recommence, tu vas y arriver ! 🪜')+' »</div></div><div class="eq"><span class="pill p">'+score+' / '+tot+' du premier coup</span></div>';
  $('echd').innerHTML='<button class="go" id="erp">🔁 Rejouer</button>'+(n<LV.length?'<button class="go g" id="eng">Niveau suivant ➜</button>':'')+'<button class="go g" id="emn">Menu</button>';

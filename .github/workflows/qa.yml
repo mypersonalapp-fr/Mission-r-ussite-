@@ -6,6 +6,12 @@ on:
       - 'mr-niveaux.js'
       - 'mr-anim.js'
       - 'mr-navigation.js'
+      - 'mr-math-056b.js'
+      - 'mr-quiz.js'
+      - 'mr-ech.js'
+      - 'mr-longueurs.js'
+      - 'mr-tables.js'
+      - 'mr-orient.js'
       - 'mr-lecture-055d*.js'
       - 'mr-ecriture-055e*.js'
       - 'mr-vocab-055f*.js'
@@ -48,3 +54,4 @@ jobs:
       - run: python tests/test_mr_055e.py
       - run: python tests/test_mr_pull_refresh.py
       - run: python tests/test_mr_navigation.py
+      - run: python tests/test_mr_math_056b.py

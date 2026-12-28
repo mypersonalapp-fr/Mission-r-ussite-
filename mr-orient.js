@@ -124,9 +124,9 @@ function q(){clearInterval(T);var e=EX[ix],n=EX.length;tried=0;st={q:[],busy:fal
  $('oq').onclick=menu}
 function fin(){clearInterval(T);var n=EX.length,b=save.ori_best;
  if(b==null||score>b){save.ori_best=score}
- if(score>=Math.ceil(n*0.7))save['es-ori']=1;if(typeof persist==='function')persist();
+ var strict=window.MRMATH056B&&MRMATH056B.scope(),target=Math.ceil(n*(strict?0.9:0.7));if(strict)MRMATH056B.external(save,'es-ori',score,n,persist);else if(score>=target)save['es-ori']=1;if(typeof persist==='function')persist();
  var msg=score>=n-3?'Champion de la carte ! 🏆':score>=n*0.7?'Bien joué ! 💪':'On recommence, tu vas y arriver ! 🧭';
- body('<div class="top"><button class="back" id="oq">‹ Menu</button></div><div class="card"><span class="lead">Résultat</span><h2>'+score+' / '+n+'</h2>'+say('<b>'+P.name+' :</b> '+msg+(score>=Math.ceil(n*0.7)?'<br>Mission réussie ⭐':'<br>Il faut '+Math.ceil(n*0.7)+' bonnes réponses du premier coup pour la réussir.'))+'<div class="btns"><button class="go" id="orp2">🔁 Rejouer</button><button class="ghost" id="omn">Menu</button></div></div>');
+ body('<div class="top"><button class="back" id="oq">‹ Menu</button></div><div class="card"><span class="lead">Résultat</span><h2>'+score+' / '+n+'</h2>'+say('<b>'+P.name+' :</b> '+msg+(score>=target?'<br>Mission réussie ⭐':'<br>Il faut '+target+' bonnes réponses du premier coup pour la réussir.'))+'<div class="btns"><button class="go" id="orp2">🔁 Rejouer</button><button class="ghost" id="omn">Menu</button></div></div>');
  $('oq').onclick=menu;$('omn').onclick=menu;$('orp2').onclick=play}
 window.oriOpen=menu;window.oriEX=EX;
 })();

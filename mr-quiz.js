@@ -553,7 +553,7 @@ MRW['w-share']=function(){var s=M[cur.m].steps[cur.i],box=document.getElementByI
   draw()};
 MRW['w-pick']=function(){var s=M[cur.m].steps[cur.i],box=document.getElementById('mrw');if(!box)return;mrGate(false);var tries=0,ok=false;
   var draw=function(){var dn=ok||tries>=2;box.innerHTML='<div style="display:flex;flex-direction:column;gap:10px">'+s.opts.map(function(o,k){return '<button class="opt '+(dn&&k===s.ans?'good':'')+'" data-wp="'+k+'" '+(dn?'disabled':'')+'>'+esc(mrCap(o))+'</button>'}).join('')+'</div>'+(ok?fbBox('ok',s.ok):tries>=2?fbBox('ko',s.ok.replace(/^Oui : /,'La réponse : ')):tries?fbBox('ko',s.ko):'');
-    box.querySelectorAll('[data-wp]').forEach(function(b){b.onclick=function(){if(+b.dataset.wp===s.ans)ok=true;else tries++;if(ok||tries>=2)mrGate(true);draw()}})};draw()};
+    box.querySelectorAll('[data-wp]').forEach(function(b){b.onclick=function(){if(+b.dataset.wp===s.ans)ok=true;else tries++;if(!ok&&tries>=2&&window.MRMATH056B&&cur)MRMATH056B.reveal(M[cur.m],cur.i);if(ok||tries>=2)mrGate(true);draw()}})};draw()};
 MRW['w-grid']=function(){var s=M[cur.m].steps[cur.i],box=document.getElementById('mrw');if(!box)return;mrGate(false);
   var C=34,X=9,Y=6,O=14,pts=s.mode==='path'?[s.start]:[],k=0,msg='',done=false;
   var P=function(p){return [O+p[0]*C,O+p[1]*C]};
@@ -568,12 +568,12 @@ MRW['w-grid']=function(){var s=M[cur.m].steps[cur.i],box=document.getElementById
     box.querySelectorAll('[data-g]').forEach(function(c){c.onclick=function(){if(done)return;var g=c.dataset.g.split(',').map(Number);tap(g)}});
     var r=document.getElementById('wgr');if(r)r.onclick=function(){pts=s.mode==='path'?[s.start]:[];k=0;msg='';draw()}};
   var same=function(a,b){return a[0]===b[0]&&a[1]===b[1]};
-  var tap=function(g){if(s.mode==='path'){var e=s.pts[k];if(same(g,e)){pts.push(g);k++;msg=k<s.pts.length?'Oui ! Continue.':'';if(k===s.pts.length){done=true;mrGate(true)}}else{var last=pts[pts.length-1];msg='Pas tout à fait : compte les carreaux depuis le point '+(pts.length===1?'vert':'rouge')+'.'}}
+  var tap=function(g){if(s.mode==='path'){var e=s.pts[k];if(same(g,e)){pts.push(g);k++;msg=k<s.pts.length?'Oui ! Continue.':'';if(k===s.pts.length){done=true;mrGate(true)}}else{if(window.MRMATH056B&&cur)MRMATH056B.feedback(M[cur.m],cur.i,'ko');var last=pts[pts.length-1];msg='Pas tout à fait : compte les carreaux depuis le point '+(pts.length===1?'vert':'rouge')+'.'}}
     else{if(pts.some(function(p){return same(p,g)}))return;pts.push(g);msg=pts.length<4?'Sommet '+pts.length+' sur 4':'';
       if(pts.length===4){var xs=pts.map(function(p){return p[0]}),ys=pts.map(function(p){return p[1]}),x0=Math.min.apply(0,xs),x1=Math.max.apply(0,xs),y0=Math.min.apply(0,ys),y1=Math.max.apply(0,ys);
         var corners=[[x0,y0],[x1,y0],[x1,y1],[x0,y1]],okc=corners.every(function(c){return pts.some(function(p){return same(p,c)})}),w=x1-x0,h=y1-y0;
         if(okc&&((w===s.w&&h===s.h)||(w===s.h&&h===s.w))){pts=corners.concat([corners[0]]);done=true;mrGate(true);msg=''}
-        else{msg=okc?'C\'est un rectangle de '+w+' sur '+h+' carreaux. Il en faut '+s.w+' sur '+s.h+'. Recommence.':'Ces 4 points ne forment pas un rectangle. Recommence.';setTimeout(function(){if(!done){pts=[];draw()}},1600)}}}
+        else{if(window.MRMATH056B&&cur)MRMATH056B.feedback(M[cur.m],cur.i,'ko');msg=okc?'C\'est un rectangle de '+w+' sur '+h+' carreaux. Il en faut '+s.w+' sur '+s.h+'. Recommence.':'Ces 4 points ne forment pas un rectangle. Recommence.';setTimeout(function(){if(!done){pts=[];draw()}},1600)}}}
     draw()};
   draw()};
 
@@ -650,7 +650,7 @@ MRW['w-line']=function(){var s=M[cur.m].steps[cur.i],box=document.getElementById
     u.innerHTML=h;var b=document.getElementById('wlgo');if(b)b.onclick=function(){if(pos===s.to)return;var a=X(pos),z=X(pos+dir),mid=(a+z)/2;pos+=dir;hops++;
       arcs.insertAdjacentHTML('beforeend','<path class="wl-arc" d="M'+a+' 108 Q'+mid+' 36 '+z+' 108" fill="none" stroke="#f5a623" stroke-width="3"/>'+(s.per?'<text x="'+mid+'" y="52" text-anchor="middle" font-size="12" font-weight="800" fill="#c98a00">'+(dir>0?'+':'−')+s.per+'</text>':''));
       Q++;go();if(pos===s.to)arrived=true;ui()};
-    u.querySelectorAll('[data-wp]').forEach(function(b){b.onclick=function(){if(+b.dataset.wp===s.ans)ok=true;else tries++;if(ok||tries>=2)mrGate(true);ui()}})};
+    u.querySelectorAll('[data-wp]').forEach(function(b){b.onclick=function(){if(+b.dataset.wp===s.ans)ok=true;else tries++;if(!ok&&tries>=2&&window.MRMATH056B&&cur)MRMATH056B.reveal(M[cur.m],cur.i);if(ok||tries>=2)mrGate(true);ui()}})};
   place(X(vis),0,0);ui()};
 /* Anciennes leçons de l'heure : mêmes exercices, horloge 3D */
 var mrClkCtl=function(c,T0,full){var me={T:T0,vis:T0,base:T0},Q=[],run=false,gen=0;
@@ -736,7 +736,7 @@ MRW['w-cut']=function(){var s=M[cur.m].steps[cur.i],box=document.getElementById(
     h+='</svg><p class="msg">'+msg+'</p></div>'+(done?fbBox('ok',paint?'Bravo : '+s.paint+' part sur '+n+' = 1/'+n+' !':'Bravo : '+(s.need.length+1)+' parts égales !'):'');
     box.innerHTML=h;
     box.querySelectorAll('[data-c]').forEach(function(r){r.onclick=function(){if(done)return;var c=+r.dataset.c,k=cuts.indexOf(c);if(k>=0)cuts.splice(k,1);else cuts.push(c);msg='';
-      if(cuts.length===s.need.length){var a=cuts.slice().sort(function(x,y){return x-y}).join(),b=s.need.join();if(a===b){done=true;mrGate(true)}else{msg='Les parts ne sont pas égales : compte les carreaux !';draw();setTimeout(function(){if(!done){cuts=[];msg='';draw()}},1500);return}}
+      if(cuts.length===s.need.length){var a=cuts.slice().sort(function(x,y){return x-y}).join(),b=s.need.join();if(a===b){done=true;mrGate(true)}else{if(window.MRMATH056B&&cur)MRMATH056B.feedback(M[cur.m],cur.i,'ko');msg='Les parts ne sont pas égales : compte les carreaux !';draw();setTimeout(function(){if(!done){cuts=[];msg='';draw()}},1500);return}}
       else if(cuts.length>s.need.length){msg='Trop de séparations !'}
       draw()}});
     box.querySelectorAll('[data-p]').forEach(function(r){r.onclick=function(){if(done)return;var p=+r.dataset.p,k=col.indexOf(p);if(k>=0)col.splice(k,1);else col.push(p);msg='';
@@ -908,6 +908,7 @@ window.MRREM={"mods": [{"id": "fra", "name": "Fractions", "icon": "🍕", "comps
  window.MRW=window.MRW||{};
  MRW['remstart']=function(){window.mrRunErr={}};
  MRW['remend']=function(){var s=M[cur.m].steps[cur.i],box=document.getElementById('mrw');if(!box)return;var o=get(),ok=[],ko=[];
+  if(window.MRMATH056B&&MRMATH056B.scope()&&M[cur.m]?.id==='rem')MRMATH056B.beforeLegacyReview(M[cur.m],s.names);
   s.names.forEach(function(c){var e=o[c]||{n:0,r:0};e.r=(e.r||0)+1;if(!mrRunErr[c]){e.s='ok';e.later=1;e.n=0;ok.push(c)}else{e.s='ko';ko.push(c)}o[c]=e});put(o);window.mrRunErr={};
   box.innerHTML='<p class="big">'+(ko.length?'Bien travaillé !':'Bravo, tout est réussi !')+'</p>'+(ok.length?'<p><b>Réussi, à revoir plus tard :</b></p><div class="dic-list">'+ok.map(function(n){return '<span style="background:var(--pro-bg)">✓ '+esc(n)+'</span>'}).join('')+'</div>':'')+(ko.length?'<p><b>On y retournera, avec un exercice plus concret :</b></p><div class="dic-list">'+ko.map(function(n){return '<span style="background:color-mix(in srgb,var(--ko) 18%,var(--card))">↻ '+esc(n)+'</span>'}).join('')+'</div>':'')};
  /* tableau de suivi */
