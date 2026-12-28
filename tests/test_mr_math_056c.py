@@ -33,7 +33,7 @@ try:
   def make(before):
    p=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
    errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
-   p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('**/mr-math-num-056b*.js*',lambda r:r.fulfill(status=200,content_type='application/javascript',body='/* isolated previous-stage regression */'));p.route('https://fonts.gstatic.com/**',lambda r:r.abort())
+   p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('**/mr-math-add-056c*.js*',lambda r:r.fulfill(status=200,content_type='application/javascript',body='/* isolated prior-stage regression */'));p.route('**/mr-math-num-056b*.js*',lambda r:r.fulfill(status=200,content_type='application/javascript',body='/* isolated previous-stage regression */'));p.route('https://fonts.gstatic.com/**',lambda r:r.abort())
    if before:p.route('**/mr-math-056c.js*',lambda r:r.fulfill(status=200,content_type='application/javascript',body='window.MRMATH056C={apply:()=>({changed:0})};'))
    p.add_init_script("sessionStorage.setItem('mr-skip','app');if(!sessionStorage.getItem('seed')){sessionStorage.setItem('seed','1');localStorage.setItem('mgram',"+json.dumps(json.dumps(old))+");localStorage.setItem('mr-prof',"+json.dumps(json.dumps(profile))+");}")
    p.goto(url,wait_until='load');p.wait_for_function('!!window.MRMATH056C&&!!window.MRNIV');return p,errors

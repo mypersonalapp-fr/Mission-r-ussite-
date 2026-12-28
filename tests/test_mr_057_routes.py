@@ -26,7 +26,7 @@ try:
   oldP={m['id']:m for m in base['modules'] if any(f in m['flags'] for f in protected)};newP={m['id']:m for m in new['modules'] if any(f in m['flags'] for f in protected)}
   assert oldP=={k:v for k,v in newP.items() if k not in added},({k:v for k,v in oldP.items() if newP.get(k)!=v},{k:v for k,v in newP.items() if oldP.get(k)!=v})
   print('Inventaire:',len(base['modules']),'->',len(new['modules']),'retirés',len(removed),'ajoutés',len(added),'protégés',len(oldP),'niveaux',len(new['inventory'])*2,flush=True)
-  expected=set(b.evaluate("()=>[...MRMATH056D.ids,...MRMATH056E_COURSES.courses.map(x=>x.id),...MRMATHNUM056B_DATA.levels.map(x=>x.id)]"))
+  expected=set(b.evaluate("()=>[...MRMATH056D.ids,...MRMATH056E_COURSES.courses.map(x=>x.id),...MRMATHNUM056B_DATA.levels.map(x=>x.id),...MRMATHADD056C_DATA.levels.map(x=>x.id)]"))
   assert added==expected,(added-expected,expected-added)
   assert len(base['modules'])==756 and len(new['modules'])==499+len(expected) and len(removed)==257 and 'det-cah' in removed;assert not (ROOT/'mr-imp.js').exists()
   # Exact content (including question banks, not only count) vs published post-cleanup main.
