@@ -65,15 +65,53 @@ if(app.querySelector("[data-sub]")&&!app.querySelector(".mv-shell"))home();
    Aucun contenu, score, identifiant, règle de progression ni donnée locale modifié. */
 (function(){
 'use strict';
-const icon={
- g:'<path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1v15"/><path d="M6 8h3m-3 4h3m6-4h3m-3 4h3"/>',
- c:'<circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2M4 4l2 2M20 4l-2 2"/>',
- r:'<path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3V4Z"/><path d="M4 16h15M8 8h7M8 11h5"/>',
- v:'<path d="M4 4h16v13H11l-5 4v-4H4z"/><path d="M7 8h10M7 12h6"/>',
- e:'<path d="m15 4 5 5M4 20l5-1L21 7l-4-4L5 15zM4 20l5-1-4-4"/><path d="M13 21h7"/>',
- o:'<rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 10v2a6 6 0 0 0 12 0v-2m-6 8v3m-4 0h8"/>',
- p:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2m-8 3h2m4 0h2"/>'
-};
+// Des mini-scènes illustrées, fixes et indépendantes des fonds du voyage.
+// La carte, son libellé et son gestionnaire de navigation restent ceux du moteur.
+let illustrationId=0;
+function sceneMarkup(key){
+ const id='frart'+(++illustrationId),g=n=>'url(#'+id+n+')';
+ const rect=(x,y,w,h,r,fill,stroke='none')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.2"/>';
+ const ellipse=(x,y,rx,ry,fill,opacity=1)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'" opacity="'+opacity+'"/>';
+ const text=(x,y,str,size,fill='#30415a',weight=800)=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+fill+'" font-family="Nunito,Arial,sans-serif" font-weight="'+weight+'" text-anchor="middle">'+str+'</text>';
+ const group=(t,body)=>'<g transform="'+t+'">'+body+'</g>';
+ const grad=(n,a,b)=>'<linearGradient id="'+id+n+'" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="'+a+'"/><stop offset="1" stop-color="'+b+'"/></linearGradient>';
+ const defs='<defs>'+grad('paper','#fffef4','#e7debc')+grad('teal','#a5f2d5','#32aaa6')+grad('blue','#a4d9ff','#4485de')+grad('purple','#e4c9ff','#9566cf')+grad('gold','#fff0a1','#efb749')+grad('pink','#ffd9dc','#eb7b9d')+grad('wood','#ffdfb1','#be8055')+grad('green','#b8ed8c','#65b765')+grad('ink','#5c76a4','#263b60')+'</defs>';
+ const star=(x,y)=>'<path d="M'+x+' '+(y-5)+'l2 4 4 1-4 2-2 4-2-4-4-2 4-1z" fill="#fff3ac"/>';
+ const tile=(x,y,w,label,colour,angle=0)=>group('translate('+x+' '+y+') rotate('+angle+')',rect(-w/2,-13,w,29,6,'#34425a', 'none')+rect(-w/2,-17,w,29,6,g(colour),'#fff9')+text(0,2,label,11,'#28354d'));
+ const book=(x,y)=>group('translate('+x+' '+y+')','<path d="M-50 -14Q-18 -26 0 -12Q18 -26 50 -14L55 24Q22 15 0 29Q-22 15 -55 24Z" fill="'+g('purple')+'"/><path d="M-48 -20Q-21 -31 0 -15V25Q-24 10 -51 19Z" fill="'+g('paper')+'" stroke="#b3a78d"/><path d="M0 -15Q21 -31 48 -20L51 19Q24 10 0 25Z" fill="'+g('paper')+'" stroke="#b3a78d"/><path d="M0 -13V24" stroke="#95876d" stroke-width="1.4"/>');
+ const lines=(x,y,w,colour='#9fabc3')=>'<path d="M'+x+' '+y+'h'+w+'m-'+w+' 5h'+(w-7)+'m-'+(w-7)+' 5h'+(w-3)+'" stroke="'+colour+'" stroke-width="1.6" stroke-linecap="round"/>';
+ const pencil=(x,y,ang=-35)=>group('translate('+x+' '+y+') rotate('+ang+')','<path d="M-5 -26H5V20L0 30-5 20Z" fill="'+g('gold')+'" stroke="#a97a40"/><path d="M-5 20H5L0 30Z" fill="#ecbd83"/><path d="M-2 26H2L0 30Z" fill="#304762"/>'+rect(-5,-33,10,9,3,g('pink'))+'<path d="M-1 -24V18" stroke="#fffae1" stroke-width="2"/>');
+ const smallFlag=(x,y,c)=>group('translate('+x+' '+y+')','<path d="M0 12V-8" stroke="#68583a" stroke-width="2.3" stroke-linecap="round"/><path d="M0 -9Q8 -13 14 -6L12 2Q5 -3 0 1Z" fill="'+g(c)+'" stroke="#fff9"/>');
+ let art='';
+ if(key==='g'||key==='sentence'){
+  // Des blocs de mots deviennent une phrase ; le livre forme leur socle.
+  art=book(92,63)+lines(53,53,24)+lines(110,53,26)+tile(46,27,42,'Le','blue',-9)+tile(92,28,48,'chat','gold',3)+tile(139,28,43,'joue.','pink',8)+star(23,11)+star(161,9);
+ }else if(key==='c'){
+  // Trois étapes du temps et un véritable sablier.
+  art=ellipse(90,80,60,8,'#24365c',.16)+tile(43,27,45,'Hier','purple',-9)+tile(136,27,48,'Demain','teal',8)+tile(91,74,68,'Aujourd’hui','blue',0)+group('translate(91 33)',rect(-19,-20,38,7,3,g('wood'))+rect(-19,25,38,7,3,g('wood'))+'<path d="M-15 -13Q-16 0 0 6Q16 0 15 -13Z M0 6Q-16 14 -15 25H15Q16 14 0 6Z" fill="#d9f6fcbb" stroke="#91b5cc" stroke-width="2"/><path d="M-11 -7H11L0 5Z M-11 24L0 13 11 24Z" fill="#e9b65c"/>')+star(27,65)+star(153,64);
+ }else if(key==='r'){
+  // Le livre ouvert révèle une scène de conte, et non une icône de lecture.
+  art=book(90,60)+'<path d="M49 61l18-20 12 13 15-24 26 31z" fill="'+g('green')+'" stroke="#599b66"/><circle cx="121" cy="33" r="13" fill="'+g('gold')+'"/><path d="M99 62V43h24v19m-29-19 17-17 17 17z" fill="'+g('wood')+'" stroke="#8f624e"/><path d="M108 62v-12h8v12" fill="#775f66"/>'+lines(47,73,27)+lines(108,73,27)+star(31,18)+star(151,21);
+ }else if(key==='v'||key==='noun'){
+  // Des cartes illustrées et une loupe pour découvrir les mots et leurs images.
+  art=group('translate(41 48) rotate(-12)',rect(-20,-28,43,61,6,g('paper'),'#c8b699')+'<circle cx="1" cy="-6" r="11" fill="'+g('pink')+'"/><path d="M0 -17q7-9 13-5-3 8-11 10" fill="#51a274"/>'+text(1,21,'pomme',9))+group('translate(93 46) rotate(4)',rect(-21,-28,44,63,6,g('paper'),'#c8b699')+'<path d="M-13 8V-2l14-15 14 15v10z" fill="'+g('blue')+'"/><path d="M-16-2l17-17 17 17" stroke="#613e56" stroke-width="3" fill="none"/><rect x="-2" y="0" width="7" height="9" rx="1" fill="#f3cf83"/>'+text(1,22,'maison',9))+group('translate(135 45) rotate(-17)','<path d="M0 12v26" stroke="'+g('wood')+'" stroke-width="9" stroke-linecap="round"/><circle r="21" fill="#d1effa88" stroke="'+g('ink')+'" stroke-width="6"/><path d="M-13 -7q3-9 12-10" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>')+star(151,13);
+ }else if(key==='e'||key==='orthography'){
+  // Cahier réglé, stylo, mots réellement écrits.
+  art=group('translate(83 48) rotate(-9)',rect(-42,-33,84,66,8,g('purple'))+rect(-36,-33,78,61,7,g('paper'),'#dac9ab')+'<path d="M-22 -28V25" stroke="#e6a1a1"/><path d="M-33 -14H35M-33 0H35M-33 14H35" stroke="#9bb6d7" stroke-width="1"/>'+text(3,-1,key==='orthography'?'é · è · ê':'Bonjour !',12,'#6179a9')+'<path d="M-40 -24h10m-10 15h10m-10 15h10m-10 15h10" stroke="#424c68" stroke-linecap="round" stroke-width="3"/>')+pencil(137,53,-30)+star(151,14)+star(37,13);
+ }else if(key==='o'||key==='dictation'){
+  // Deux personnages en conversation, et un casque pour écouter.
+  art=group('translate(43 53)',ellipse(0,9,20,20,g('blue'))+ellipse(0,-11,15,16,'#f3bf89')+'<path d="M-14 -12Q-17 -33 0 -31Q18 -33 15 -12L7 -19Q0 -11 -14 -12" fill="#70513e"/><circle cx="-5" cy="-10" r="1.5" fill="#34415b"/><circle cx="5" cy="-10" r="1.5" fill="#34415b"/><path d="M-4 -4q4 5 8 0" fill="none" stroke="#ad7e65" stroke-width="1.7"/>')+group('translate(134 54)',ellipse(0,8,19,19,g('pink'))+ellipse(0,-11,14,15,'#ae7757')+'<path d="M-15 -14Q-21 -37 2 -32Q20 -29 14 -14Q8 -23 2 -22Q-3 -18 -15 -14" fill="#4a3848"/><circle cx="-5" cy="-9" r="1.5" fill="#28354d"/><circle cx="5" cy="-9" r="1.5" fill="#28354d"/><path d="M-4 -3q4 4 8 0" fill="none" stroke="#714b42" stroke-width="1.7"/>')+group('translate(90 56)','<path d="M-19 2V-6a19 19 0 0 1 38 0v8" fill="none" stroke="'+g('purple')+'" stroke-width="7"/>'+rect(-23,-2,11,23,5,g('ink'))+rect(12,-2,11,23,5,g('ink'))+'<path d="M19 18Q18 27 5 27" fill="none" stroke="#536181" stroke-width="2.3"/><circle cx="4" cy="27" r="3" fill="#536181"/>')+group('translate(90 14)',rect(-29,-9,58,21,10,g('paper'))+'<path d="M-14 10l-6 7 15-6" fill="#f2e8c9"/>'+text(0,5,key==='dictation'?'Écoute…':'Bonjour !',10,'#52668c'))+star(16,12)+star(162,14);
+ }else if(key==='pronoun'){
+  art=tile(44,34,42,'Je','blue',-6)+tile(92,24,44,'Tu','gold',5)+tile(139,35,43,'Il','pink',8)+book(90,64)+lines(50,53,25)+lines(109,53,25)+star(29,12)+star(154,12);
+ }else if(key==='p'){
+  // Cinq étapes d’une carte de voyage ; chaque année est un parcours.
+  art=group('translate(90 46)','<path d="M-69 -20L-22 -30 20 -19 68 -30V24L20 34-22 23-69 33Z" fill="'+g('paper')+'" stroke="#bdad85" stroke-width="1.3"/><path d="M-22 -30v53M20 -19v53" stroke="#cdbd9a" stroke-width="1.2"/><path d="M-57 18Q-48 -10 -32 0T-5 1Q7 -18 21 5T54 -13" stroke="#42a7af" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="4 5"/>'+smallFlag(-57,14,'blue')+smallFlag(-31,-1,'gold')+smallFlag(-5,0,'pink')+smallFlag(22,4,'teal')+smallFlag(54,-13,'purple'))+star(14,12)+star(166,12);
+ }
+ return '<svg viewBox="0 0 180 94" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">'+defs+ellipse(90,84,68,7,'#102446',.17)+art+'</svg>';
+}
+function illustrated(key){
+ const box=document.createElement('span');box.className='mr-fr-menu-art';box.setAttribute('aria-hidden','true');box.dataset.art=key;box.innerHTML=sceneMarkup(key);return box;
+}
 function decoratePicker(){
  const m=document.getElementById('mrch');
  const dialog=m?.querySelector('[role=dialog][aria-label="Menu Français"]');
@@ -85,13 +123,11 @@ function decoratePicker(){
  const title=head.firstElementChild;
  if(title){title.classList.add('mr-fr-menu-title');const small=document.createElement('small');small.textContent='Choisis ton parcours';title.append(small)}
  grid.querySelectorAll('button[data-go]').forEach(b=>{
-  const k=b.dataset.go;if(!icon[k])return;
+  const k=b.dataset.go;if(!['g','c','r','v','e','o','p'].includes(k))return;
   b.classList.add('mr-fr-menu-choice');
   const label=b.querySelector('span');if(label)label.classList.add('mr-fr-menu-label');
   const img=b.querySelector('img');if(img){
-   const badge=document.createElement('span');badge.className='mr-fr-menu-icon';badge.setAttribute('aria-hidden','true');
-   badge.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">'+icon[k]+'</svg>';
-   img.replaceWith(badge);
+   img.replaceWith(illustrated(k));
   }
   if(k==='p')b.classList.add('mr-fr-menu-year');
  });
@@ -101,6 +137,14 @@ function orderOverview(){
  const phrase=document.querySelector('#app [data-frsection="-2"]');
  if(annual&&phrase&&annual.parentElement===phrase.parentElement&&phrase.compareDocumentPosition(annual)&Node.DOCUMENT_POSITION_FOLLOWING){
   phrase.before(annual);
+ }
+ const cards=new Map([['#mrfr-annual','p'],['[data-frsection="-2"]','g'],['#mrfr-oral','o'],['[data-frsection="0"]','sentence'],['[data-frsection="1"]','noun'],['[data-frsection="2"]','c'],['[data-frsection="3"]','pronoun'],['[data-frsection="4"]','orthography'],['[data-frsection="5"]','dictation']]);
+ for(const [selector,key] of cards){
+  const button=document.querySelector('#app '+selector);
+  if(!button||button.classList.contains('mr-fr-overview-art'))continue;
+  const first=button.firstElementChild;
+  if(!first||first.tagName!=='SPAN')continue;
+  button.classList.add('mr-fr-overview-art');first.replaceWith(illustrated(key));
  }
 }
 let timer=false;
