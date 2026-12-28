@@ -100,12 +100,12 @@ try:
    for tm in ['galaxie','iles','avion','terre-etoiles']:
     p.evaluate('cur=null; GO.h()');p.locator('[data-mv="profile"]').click();p.locator('[data-theme-choice="'+tm+'"]').click();p.locator('#mv-dialog [aria-label="Fermer"]').click()
     p.locator('#mvbar [data-mv-nav="journey"]').click();p.locator('[data-mv="math-periods"]').click();assert p.locator('#mr056e [data-m6-period]').count()==5
-    for id in ['m056a-01-s','m056a-06-a','m056a-12-s','m056a-14-s','m056a-21-a','m056a-29-a']:
+    for id in ['m056a-01-s','m056a-04-s','m056a-05-s','m056a-06-a','m056a-12-s','m056a-14-s','m056a-21-a','m056a-29-a']:
      p.evaluate("id=>AQ.show(id)",id);assert p.locator('.add056c').get_attribute('data-theme')=={'galaxie':'galaxy','iles':'island','avion':'plane','terre-etoiles':'earth'}[tm]
      assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,tm,id)
      assert p.evaluate("[...document.querySelectorAll('.add056c button')].filter(b=>b.getClientRects().length).every(b=>b.getBoundingClientRect().height>=43.5&&b.getBoundingClientRect().width>=43.5)"),(w,tm,id)
      if p.locator('[data-add-align]').count():
-      p.evaluate("()=>{while(document.querySelector('[data-add-align]'))AQ.click('[data-add-align=0]')}")
+      p.evaluate("()=>{while(document.querySelector('[data-add-align]'))AQ.click('[data-add-align=\"0\"]')}")
       assert p.locator('#add-kit').count()
       assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,tm,id,'colonnes')
       assert p.evaluate("[...document.querySelectorAll('.add056c button')].filter(b=>b.getClientRects().length).every(b=>b.getBoundingClientRect().height>=43.5&&b.getBoundingClientRect().width>=43.5)"),(w,tm,id,'colonnes')

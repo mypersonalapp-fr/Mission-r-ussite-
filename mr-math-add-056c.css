@@ -3,3 +3,15 @@
 @media(min-width:680px){.a6-align-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .a6-object-note{font-size:13px;margin:6px 0;color:var(--muted)}.a6-collection-result{margin:8px 0;text-align:center;padding:8px;background:var(--bg);border-radius:12px}.a6-collection-result .mn-collection{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.a6-collection-result .mn-static{min-height:0;padding:1px}.a6-collection-result strong{display:block;margin:6px 0}
+
+/* Static examples remain compact; interactive object cells retain a full 44px touch zone. */
+.add-example-visual .a6-collections .mn-collection{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.add-example-visual .a6-collections .mn-static svg{max-width:38px}
+.add-example-visual .op-columns{border-spacing:3px;margin:4px auto}
+.add-example-visual .op-columns td,.add-example-visual .op-columns th:not(:first-child){height:31px;font-size:21px;padding:2px}
+.add-example-visual .op-columns thead th{height:25px;font-size:13px}
+.add-example-visual .op-columns .op-carry td{height:20px;font-size:14px}
+.add-example-visual .op-feedback{margin:4px 0}
+.add056c #add-kit .mn-collection{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.add056c #add-kit .mn-object{min-width:44px;min-height:44px}
+@media(min-width:680px){.add056c #add-kit .mn-collection{grid-template-columns:repeat(6,minmax(0,1fr))}}

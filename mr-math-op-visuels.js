@@ -26,7 +26,7 @@ function line(t,k){const a=t.terms[0],path=jumpsFor(t),lo=Math.min(a,t.result),h
  return '<svg class="op-line" viewBox="0 0 360 119" role="img" aria-label="Droite graduée, '+k+' déplacement(s), position '+current+'"><path d="M9 71 H351" stroke="#526581" stroke-width="2"/>'+marks+jumps+'<circle cx="'+x(current)+'" cy="71" r="5" fill="var(--accent)"/><text x="'+x(current)+'" y="111" text-anchor="middle" font-size="14" font-weight="bold">'+current+'</text></svg>';
 }
 function columns(t,k){let last=t.steps[k-1],r=t.rows;const row=(items,cls='',op='')=>'<tr class="'+cls+'"><th scope="row">'+op+'</th>'+Array.from({length:t.width},(_,j)=>{let i=t.width-1-j;return '<td class="op-'+colors[i]+'">'+(items[i]??'')+'</td>';}).join('')+'</tr>';
- let carry=Array(t.width).fill('');if(t.operator==='+'&&last&&last.carry&&k<t.width)carry[k]=last.carry;
+ let carry=Array(t.width).fill('');if(t.operator==='+')for(const s of t.steps.slice(0,k)){if(s.carry&&s.index+1<t.width)carry[s.index+1]=s.carry;}
  let old=r[0].slice();if(t.operator==='-'&&last){for(const step of t.steps.slice(0,k))if(step.exchanges.length){const changed=step.exchanges.at(-1).after;for(let i=step.index;i<t.width;i++)old[i]=changed[i];}}
  return '<table class="op-columns"><thead><tr><th></th>'+Array.from({length:t.width},(_,j)=>'<th class="op-'+colors[t.width-1-j]+'">'+['U','D','C','M'][t.width-1-j]+'</th>').join('')+'</tr></thead><tbody>'+row(carry,'op-carry','')+row(old,'','')+r.slice(1).map((a,i)=>row(a,'',i===0||t.operator==='+'?symbol(t.operator):'')).join('')+row(last?last.completed:[],'op-result','=')+'</tbody></table>';
 }
