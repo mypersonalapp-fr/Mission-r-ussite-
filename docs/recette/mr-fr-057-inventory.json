@@ -1,6 +1,6 @@
 {
   "baseline": 756,
-  "after": 500,
+  "after": 499,
   "retired": [
     "accords",
     "adj-1",
@@ -46,6 +46,7 @@
     "ctr-2",
     "ctr-bil",
     "det",
+    "det-cah",
     "detective",
     "dia-1",
     "dia-2",

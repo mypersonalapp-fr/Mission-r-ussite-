@@ -25,7 +25,7 @@ try:
   oldP={m['id']:m for m in base['modules'] if any(f in m['flags'] for f in protected)};newP={m['id']:m for m in new['modules'] if any(f in m['flags'] for f in protected)}
   assert oldP==newP,({k:v for k,v in oldP.items() if newP.get(k)!=v},{k:v for k,v in newP.items() if oldP.get(k)!=v})
   print('Inventaire:',len(base['modules']),'->',len(new['modules']),'retirés',len(removed),'ajoutés',len(added),'protégés',len(oldP),'niveaux',len(new['inventory'])*2,flush=True)
-  assert not added
+  assert not added;assert len(base['modules'])==756 and len(new['modules'])==499 and len(removed)==257 and 'det-cah' in removed;assert not (ROOT/'mr-imp.js').exists()
   for route,selector in [('g','#mrfr-annual'),('c','[data-frcourse]'),('r','#mr055d'),('v','#mr055f'),('o','#mr055g'),('e','#mr055e'),('p','#mr055h')]:
    b.evaluate(f'GO.{route}()');assert b.locator(selector).count(),(route,b.locator('#app').inner_text()[:100])
    assert b.locator('#mrfr-old,#mr55-legacy,#f-legacy,#o-legacy,#lec-new,#e-legacy').count()==0
