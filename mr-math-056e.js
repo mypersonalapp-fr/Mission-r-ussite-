@@ -3,10 +3,10 @@
 const KEY='mr_math_056e_ui_v1',P=()=>root.MRMATH056E_PLAN,esc=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[x]);
 const icons={nb:'🔢',calc:'🧮',prob:'🧩',fra:'🍕',mes:'📏',money:'🪙',temps:'🕒',geo:'📐',data:'📊'};
 let ctx=null,owner=null,loc={view:'home',period:1,domain:null,track:'s'},origin=null;
-const all=()=>{let b=root.MRMATHNUM056B?root.MRMATHNUM056B.plan(P().courses):P().courses;return root.MRMATHADD056C?root.MRMATHADD056C.plan(b):b},entry=id=>all().find(x=>x.id===id),byID=id=>ctx.missions().find(m=>m.id===id),cert=(s,id)=>root.MRMATH056B?.peek(s,id)?.certified===true;
-function blockers(s,id){const c=entry(id);if(!c||cert(s,id))return[];return c.required.filter(i=>!(cert(s,i)||root.MRMATHNUM056B?.prereqSatisfied(s,i)||root.MRMATHADD056C?.prereqSatisfied(s,i)))}
+const all=()=>{let b=root.MRMATHNUM056B?root.MRMATHNUM056B.plan(P().courses):P().courses;b=root.MRMATHADD056C?root.MRMATHADD056C.plan(b):b;return root.MRMATHMUL056D?root.MRMATHMUL056D.plan(b):b},entry=id=>all().find(x=>x.id===id),byID=id=>ctx.missions().find(m=>m.id===id),cert=(s,id)=>root.MRMATH056B?.peek(s,id)?.certified===true;
+function blockers(s,id){const c=entry(id);if(!c||cert(s,id))return[];return c.required.filter(i=>!(cert(s,i)||root.MRMATHNUM056B?.prereqSatisfied(s,i)||root.MRMATHADD056C?.prereqSatisfied(s,i)||root.MRMATHMUL056D?.prereqSatisfied(s,i)))}
 const allowed=(s,id)=>blockers(s,id).length===0;
-const historical=(s,id)=>!cert(s,id)&&(!!s[id]||!!root.MRMATHNUM056B?.historical(s,id)||!!root.MRMATHADD056C?.historical(s,id));
+const historical=(s,id)=>!cert(s,id)&&(!!s[id]||!!root.MRMATHNUM056B?.historical(s,id)||!!root.MRMATHADD056C?.historical(s,id)||!!root.MRMATHMUL056D?.historical(s,id));
 function counts(s,list){return {total:list.length,certified:list.filter(x=>cert(s,x.id)).length,historic:list.filter(x=>historical(s,x.id)).length}}
 function status(s,id){let p=root.MRMATH056B?.peek(s,id);return cert(s,id)?'✓ Validé':historical(s,id)?'Historique · à confirmer':p?.last?.status==='review'?'À retravailler':blockers(s,id).length?'🔒 Prérequis à valider':'À découvrir'}
 const save=()=>ctx.getSave(),periods=()=>P().periods,domains=()=>P().domains;
