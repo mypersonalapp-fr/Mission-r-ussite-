@@ -1,0 +1,10 @@
+MISSION RÉUSSITE — Images de voyage indépendantes
+Pack MR-VOYAGE-ASSETS-001
+
+Quatre décors indépendants (WebP, 1254 × 1254) : Galaxie, Îles, Avion, Terre & étoiles.
+Neuf éléments mobiles indépendants (PNG RGBA transparent) : fusée, avion, hélicoptère, planète à anneaux, planète violette, planète bleue, nuage volumineux, nuage long, vague.
+Les véhicules et les planètes mobiles ne sont plus dessinés dans le fond. Les calques PNG peuvent être positionnés, redimensionnés et animés indépendamment, sans déplacer le décor ni les zones tactiles.
+Pour animer l'eau, superposer le calque vague et un effet de déformation limité à la surface aquatique. Pour animer les étoiles, superposer des scintillements séparés sur le fond Galaxie. Pour les nuages, appliquer une translation lente aux deux calques.
+Les ancres des sprites et dimensions sont indiquées dans manifest.json.
+Ces fichiers sont des ressources graphiques originales de maquette. Les niveaux et données de l'application officielle ne sont pas modifiés.
+Aucun son ni vidéo intégrée.

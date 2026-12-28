@@ -8,6 +8,10 @@ on:
       - 'mr-imp.js'
       - 'mr-pres.js'
       - 'mr-anim.js'
+      - 'mr-navigation.js'
+      - 'mr-voyage.js'
+      - 'mr-voyage.css'
+      - 'img/voyage/**'
       - 'mr-lecture-055d*.js'
       - 'mr-ecriture-055e*.js'
       - 'mr-vocab-055f*.js'
@@ -22,7 +26,7 @@ permissions:
 jobs:
   recette:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -49,6 +53,9 @@ jobs:
       - run: python tests/test_mr_055d.py
       - run: python tests/test_mr_055e.py
       - run: python tests/test_mr_pull_refresh.py
+      - run: python tests/test_mr_navigation.py
+      - run: python tests/test_mr_fr_lecons.py
+      - run: python tests/test_mr_voyage.py
 
   nettoyage-ce1:
     runs-on: ubuntu-latest

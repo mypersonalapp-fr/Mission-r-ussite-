@@ -1,0 +1,134 @@
+{
+  "version": "MR-VOYAGE-ASSETS-001",
+  "fonds": {
+    "galaxie": {
+      "fichier": "fonds/galaxie.webp",
+      "largeur": 1254,
+      "hauteur": 1254,
+      "alpha": false,
+      "role": "décor fixe"
+    },
+    "iles": {
+      "fichier": "fonds/iles.webp",
+      "largeur": 1254,
+      "hauteur": 1254,
+      "alpha": false,
+      "role": "décor fixe"
+    },
+    "avion": {
+      "fichier": "fonds/avion.webp",
+      "largeur": 1254,
+      "hauteur": 1254,
+      "alpha": false,
+      "role": "décor fixe"
+    },
+    "terre-etoiles": {
+      "fichier": "fonds/terre-etoiles.webp",
+      "largeur": 1254,
+      "hauteur": 1254,
+      "alpha": false,
+      "role": "décor fixe"
+    }
+  },
+  "sprites": {
+    "fusee": {
+      "fichier": "sprites/fusee.png",
+      "largeur": 336,
+      "hauteur": 341,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    },
+    "avion": {
+      "fichier": "sprites/avion.png",
+      "largeur": 402,
+      "hauteur": 285,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    },
+    "helicoptere": {
+      "fichier": "sprites/helicoptere.png",
+      "largeur": 396,
+      "hauteur": 284,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    },
+    "planete-anneaux": {
+      "fichier": "sprites/planete-anneaux.png",
+      "largeur": 439,
+      "hauteur": 303,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    },
+    "planete-violette": {
+      "fichier": "sprites/planete-violette.png",
+      "largeur": 341,
+      "hauteur": 338,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    },
+    "planete-bleue": {
+      "fichier": "sprites/planete-bleue.png",
+      "largeur": 248,
+      "hauteur": 250,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    },
+    "nuage-volumineux": {
+      "fichier": "sprites/nuage-volumineux.png",
+      "largeur": 405,
+      "hauteur": 309,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    },
+    "nuage-long": {
+      "fichier": "sprites/nuage-long.png",
+      "largeur": 412,
+      "hauteur": 160,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    },
+    "vague": {
+      "fichier": "sprites/vague.png",
+      "largeur": 415,
+      "hauteur": 241,
+      "alpha": true,
+      "role": "calque mobile indépendant",
+      "ancre": [
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

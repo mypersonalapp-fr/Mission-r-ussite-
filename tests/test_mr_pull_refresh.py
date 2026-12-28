@@ -32,7 +32,7 @@ def test(browser,engine,w):
  c=p.context.new_cdp_session(p) if engine=='chromium' else None
  if c:c.send('Emulation.setTouchEmulationEnabled',{'enabled':True,'maxTouchPoints':5})
  p.goto(URL,wait_until='load');wait(p,'#app [data-sub="g"]')
- before=reset_count(p);swipe(p,c,'#app > div:first-child > div:first-child');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'#app [data-sub="g"]')
+ before=reset_count(p);swipe(p,c,'.mv-scene');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'#app [data-sub="g"]')
  # French menu, actual document reload, exact submenu remains.
  click(p,'#app [data-sub="g"]');click(p,'#mrch [data-go="g"]');click(p,'[data-frsection="-2"]');click(p,'[data-frsection="4"]');click(p,'[data-frcourse="31"]')
  wait(p,'#mrfr-s');before=reset_count(p);saved=read(p)
@@ -45,13 +45,22 @@ def test(browser,engine,w):
  click(p,'[data-frlesson="155"]');wait(p,'#mrfr-lesson');before=reset_count(p);saved=read(p)
  swipe(p,c,'#mrfr-lesson h1');wait(p,'#mr-refresh-status');assert 'Termine' in p.locator('#mr-refresh-status').inner_text();assert reset_count(p)==before and read(p)==saved and p.locator('#mrfr-lesson').is_visible()
  # Writing session draft remains in the exact current question.
- click(p,'#app [data-tab="h"]');click(p,'#app [data-sub="g"]');click(p,'#mrch [data-go="e"]');wait(p,'#mr055e [data-mode]')
+ click(p,'#mvbar [data-mv-nav="home"]');click(p,'#app [data-sub="g"]');click(p,'#mrch [data-go="e"]');wait(p,'#mr055e [data-mode]')
  before=reset_count(p);swipe(p,c,'#mr055e h1');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'#mr055e [data-mode]')
  click(p,'[data-course="04"]');click(p,'#e-start');p.locator('#e-write').fill('Une fille arrose des fleurs.');p.locator('#e-write').evaluate('(e)=>e.blur()')
  before=reset_count(p);saved=read(p);swipe(p,c,'#mr055e h1');wait(p,'#mr-refresh-status');assert 'Termine' in p.locator('#mr-refresh-status').inner_text()
  assert p.locator('#e-write').input_value()=='Une fille arrose des fleurs.' and reset_count(p)==before and read(p)==saved
+ # The annual programme keeps the exact period and domain, not the general landing page.
+ click(p,'#mvbar [data-mv-nav="home"]');click(p,'[data-sub="g"]');click(p,'#mrch [data-go="p"]');click(p,'[data-period="3"]');click(p,'[data-domain="verbe"]');wait(p,'[data-unit="c:110"]')
+ before=reset_count(p);swipe(p,c,'#mr055h h1');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'[data-unit="c:110"]')
+ assert p.locator('#mr055h h1').inner_text()=='Le verbe et sa conjugaison' or p.locator('[data-unit="c:110"]').is_visible()
+ # Lexique and oral restore their submenus, not just their parent subject.
+ click(p,'#mvbar [data-mv-nav="subjects"]');click(p,'[data-sub="g"]');click(p,'#mrch [data-go="v"]');click(p,'#f-skills');wait(p,'#mr055f [data-skill="01"]')
+ before=reset_count(p);swipe(p,c,'#mr055f h1');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'#mr055f [data-skill="01"]')
+ click(p,'#mvbar [data-mv-nav="subjects"]');click(p,'[data-sub="g"]');click(p,'#mrch [data-go="o"]');click(p,'#o-speak');wait(p,'#mr055g [data-skill="06"]')
+ before=reset_count(p);swipe(p,c,'#mr055g h1');p.wait_for_function("(n)=>sessionStorage.getItem('mr-test-nav')!==n",arg=before,timeout=14000);wait(p,'#mr055g [data-skill="06"]')
  # Offline preflight: remain on menu and do not clear saved progress.
- click(p,'#app [data-tab="h"]');wait(p,'#app [data-sub="g"]');click(p,'#app [data-sub="g"]');click(p,'#mrch [data-go="r"]');wait(p,'#mr055d [data-mode]')
+ click(p,'#mvbar [data-mv-nav="home"]');wait(p,'#app [data-sub="g"]');click(p,'#app [data-sub="g"]');click(p,'#mrch [data-go="r"]');wait(p,'#mr055d [data-mode]')
  p.route(URL,lambda r:r.abort() if r.request.method=='HEAD' else r.continue_())
  before=reset_count(p);saved=read(p);swipe(p,c,'#mr055d h1');p.locator('#mr-refresh-status').get_by_text('Impossible d’actualiser. Réessaie.',exact=True).wait_for(timeout=5000)
  assert reset_count(p)==before and read(p)==saved and p.locator('#mr055d [data-mode]').count()==2
