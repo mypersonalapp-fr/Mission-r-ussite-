@@ -1,6 +1,10 @@
 # Mission Réussite – MR-FR-055J
 ## Recette de clôture du français CE1
-Version candidate : issue de MR-FR-055I (commit 7d90713f8046b3d4497b767b4ce44fe7031286ca).
+**Statut : publié et vérifié en production le 28 décembre 2026.**
+
+Version applicative : `b2170c6daacfe745f0674ca281da507e5d541e5d` ; issue de MR-FR-055I (`7d90713f8046b3d4497b767b4ce44fe7031286ca`).
+
+[Application officielle](https://mypersonalapp-fr.github.io/Mission-r-ussite-/) · [Recette GitHub 055J réussie](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52307278475) · [Recette 055I réussie](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52304798904). Les cinq ressources applicatives modifiées en I/J ont été téléchargées depuis l'URL publique après publication et leurs empreintes Git correspondent exactement au commit testé. Aucune donnée réelle d'élève n'a été modifiée.
 
 ### Périmètre et référentiel
 Le programme applicable depuis la rentrée 2025-2026 est celui de l’[arrêté du 22 octobre 2024, BO du 31 octobre 2024](https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A) et de son [annexe français cycle 2](https://www.education.gouv.fr/sites/default/files/document/Annexe%203%20%E2%80%93%20Programme%20de%20fran%C3%A7ais%20du%20cycle%202-403818.pdf). Le [livret d'accompagnement du CE1](https://eduscol.education.gouv.fr/sites/default/files/document/2026livretaccompagnementfrace1pdf-123917.pdf) sert à préciser la progressivité.
@@ -65,7 +69,7 @@ Recette annuelle : 4 400 réponses du socle, 280 de lecture, 160 d’écriture, 
 | J-25 | Corrections | Reprises d’évaluation, distinction formes/types, accords et carnet de lecteur. |
 | J-26 | Recette automatisée | Voir `tests/mr-fr-055j-audit.cjs` et `tests/test_mr_055j.py`, CI de la branche candidate. |
 | J-27 | Rapport | Ce fichier et les captures de profil fictif. |
-| J-28 | Production | À vérifier après autorisation séparée, avec correspondance exacte des fichiers déployés et du commit. |
+| J-28 | Production | Autorisation reçue, publication et vérification effectuées. Les cinq ressources applicatives correspondent au commit testé. |
 
 ### Limites clairement identifiées
 Les tests démontrent le fonctionnement des interactions, clés de progression, réponses attendues, parcours et robustesse observée. Ils ne permettent pas de déclarer automatiquement exacte chaque réponse imaginable, ni de certifier la maîtrise réelle d'un élève. Les lectures personnelles, la voix réelle, la fluence et l'écriture sur papier nécessitent la pratique réelle. La revue des contenus se poursuit en cas d'erreur signalée ; aucune donnée réelle de Miguel n’a été modifiée. Les autres matières ne sont pas redéveloppées au titre du 055J.
