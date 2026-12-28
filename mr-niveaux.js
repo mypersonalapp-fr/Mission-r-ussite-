@@ -1343,6 +1343,7 @@ function mrResetKeys(data,scope){
  return Object.keys(data).filter(function(k){
   if(k==='mr055d_v1')return scope==='all'||scope==='reading';
   if(k==='mr055e_v1')return scope==='all'||scope==='writing';
+  if(k==='mr055f_v1')return scope==='all'||scope==='vocabulary';
   if(scope!=='all'&&scope!=='foundation'&&!domain)return false;
   var level=/^mrfr001_[sa]_(\d+)_[0-9]+$/.exec(k)||/^mrfr_(?:val|diag|errors|phrase_attempt|dict_attempt)_[sa]_(\d+)(?:_date|_round|_history)?$/.exec(k);
   if(level){var n=Number(level[1]);return n>=0&&n<220&&(!domain||(n>=mrResetRanges[index]&&n<mrResetRanges[index+1]));}
@@ -1360,10 +1361,10 @@ function mrResetApply(scope){
  keys.forEach(k=>delete save[k]);if(scope==='all'||scope==='foundation'||scope.startsWith('domain:'))mode='s';return keys.length;
 }
 function mrResetLabel(scope){
- return scope==='all'?'Tout le français CE1':scope==='foundation'?'Tous les fondamentaux (6 domaines)':scope==='reading'?'Lecture et compréhension':scope==='writing'?'Production écrite':mrResetNames[Number(scope.split(':')[1])];
+ return scope==='all'?'Tout le français CE1':scope==='foundation'?'Tous les fondamentaux (6 domaines)':scope==='reading'?'Lecture et compréhension':scope==='writing'?'Production écrite':scope==='vocabulary'?'Vocabulaire et lexique':mrResetNames[Number(scope.split(':')[1])];
 }
 function mrResetDetail(scope){
- return scope==='all'?'Grammaire, conjugaison, orthographe, dictées, lecture et production écrite.':scope==='foundation'?'Les six domaines, parcours scolaire et avancé, bilans inclus.':scope==='reading'?'Les acquis, évaluations et séances du nouveau parcours de lecture.':scope==='writing'?'Les acquis, brouillons, évaluations et productions du nouveau parcours d’écriture.':'Les niveaux scolaires et avancés ainsi que le bilan de ce domaine.';
+ return scope==='all'?'Grammaire, conjugaison, orthographe, dictées, lecture, production écrite et vocabulaire.':scope==='foundation'?'Les six domaines, parcours scolaire et avancé, bilans inclus.':scope==='reading'?'Les acquis, évaluations et séances du nouveau parcours de lecture.':scope==='writing'?'Les acquis, brouillons, évaluations et productions du nouveau parcours d’écriture.':scope==='vocabulary'?'Compétences, révisions et réemplois du nouveau lexique.':'Les niveaux scolaires et avancés ainsi que le bilan de ce domaine.';
 }
 function mrResetStatus(msg){
  var status=document.createElement('p');status.setAttribute('role','status');status.style.cssText='padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ok);font-size:14px;text-align:center';status.textContent=msg;
