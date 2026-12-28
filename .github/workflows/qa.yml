@@ -10,6 +10,7 @@ on:
       - 'mr-vocab-055f*.js'
       - 'mr-oral-055g*.js'
       - 'mr-periodes-055h*.js'
+      - 'mr-lecteur-055j*.js'
       - 'index.html'
       - 'tests/**'
       - '.github/workflows/qa.yml'
@@ -24,6 +25,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: node tests/mr-fr-055j-audit.cjs
       - run: node tests/mr-fr-055i-audit.cjs
       - run: node tests/mr-fr-055g-audit.cjs
       - run: node tests/mr-fr-055f-audit.cjs
@@ -33,6 +35,7 @@ jobs:
       - run: node tests/mr-fr-055d-audit.cjs
       - run: node tests/mr-fr-055e-audit.cjs
       - run: pip install playwright==1.57.0
+      - run: python tests/test_mr_055j.py
       - run: python tests/test_mr_055i.py
       - run: python tests/test_mr_055h.py
       - run: python tests/test_mr_055g.py
