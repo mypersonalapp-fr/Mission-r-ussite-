@@ -60,3 +60,51 @@ window.MRVOYAGE={home,profile,parent,refreshBar};
 new MutationObserver(decorate).observe(app,{subtree:true,childList:true});decorate();
 if(app.querySelector("[data-sub]")&&!app.querySelector(".mv-shell"))home();
 })();
+
+/* MR-UI-FR-001 — présentation et ordre du menu uniquement.
+   Aucun contenu, score, identifiant, règle de progression ni donnée locale modifié. */
+(function(){
+'use strict';
+const icon={
+ g:'<path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1v15"/><path d="M6 8h3m-3 4h3m6-4h3m-3 4h3"/>',
+ c:'<circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2M4 4l2 2M20 4l-2 2"/>',
+ r:'<path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3V4Z"/><path d="M4 16h15M8 8h7M8 11h5"/>',
+ v:'<path d="M4 4h16v13H11l-5 4v-4H4z"/><path d="M7 8h10M7 12h6"/>',
+ e:'<path d="m15 4 5 5M4 20l5-1L21 7l-4-4L5 15zM4 20l5-1-4-4"/><path d="M13 21h7"/>',
+ o:'<rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 10v2a6 6 0 0 0 12 0v-2m-6 8v3m-4 0h8"/>',
+ p:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2m-8 3h2m4 0h2"/>'
+};
+function decoratePicker(){
+ const m=document.getElementById('mrch');
+ const dialog=m?.querySelector('[role=dialog][aria-label="Menu Français"]');
+ if(!dialog||dialog.classList.contains('mr-fr-menu-panel'))return;
+ m.classList.add('mr-fr-menu-overlay');dialog.classList.add('mr-fr-menu-panel');
+ const head=dialog.firstElementChild,grid=head?.nextElementSibling;
+ if(!head||!grid)return;
+ head.classList.add('mr-fr-menu-head');grid.classList.add('mr-fr-menu-grid');
+ const title=head.firstElementChild;
+ if(title){title.classList.add('mr-fr-menu-title');const small=document.createElement('small');small.textContent='Choisis ton parcours';title.append(small)}
+ grid.querySelectorAll('button[data-go]').forEach(b=>{
+  const k=b.dataset.go;if(!icon[k])return;
+  b.classList.add('mr-fr-menu-choice');
+  const label=b.querySelector('span');if(label)label.classList.add('mr-fr-menu-label');
+  const img=b.querySelector('img');if(img){
+   const badge=document.createElement('span');badge.className='mr-fr-menu-icon';badge.setAttribute('aria-hidden','true');
+   badge.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">'+icon[k]+'</svg>';
+   img.replaceWith(badge);
+  }
+  if(k==='p')b.classList.add('mr-fr-menu-year');
+ });
+}
+function orderOverview(){
+ const annual=document.querySelector('#app #mrfr-annual');
+ const phrase=document.querySelector('#app [data-frsection="-2"]');
+ if(annual&&phrase&&annual.parentElement===phrase.parentElement&&phrase.compareDocumentPosition(annual)&Node.DOCUMENT_POSITION_FOLLOWING){
+  phrase.before(annual);
+ }
+}
+let timer=false;
+function refresh(){timer=false;decoratePicker();orderOverview()}
+new MutationObserver(()=>{if(!timer){timer=true;queueMicrotask(refresh)}}).observe(document.body,{childList:true,subtree:true});
+refresh();
+})();
