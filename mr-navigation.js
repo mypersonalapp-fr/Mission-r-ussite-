@@ -2,7 +2,7 @@
 (function(){
   'use strict';
   const d=document;
-  const buttonSelector='#mr-annual-return,#h-detailback,#h-periodback,#h-backperiod,#j-back,#j-menu,[data-year],#mrfr-back,#mrfr-sections,#mrfr-domainback,#mrfr-root,#f-skills-back,#f-network-back,#mr55-fl-back,[data-home],.top button.back,.top button[onclick*="LC.go"],#app > .back';
+  const buttonSelector='#mr-annual-return,#h-detailback,#h-periodback,#h-backperiod,#j-back,#j-menu,[data-year],#mrfr-courseback,#mrfr-back,#mrfr-sections,#mrfr-domainback,#mrfr-root,#f-skills-back,#f-network-back,#mr55-fl-back,[data-home],.top button.back,.top button[onclick*="LC.go"],#app > .back';
   const activeSelector='#mrfr-lesson,#mrfr-submit,#mrfr-back:not(#mrfr-lesson #mrfr-back),#h-bilan-response,#e-write,#o-feedback,#mr55-feedback,#f-feedback,#mr055e textarea,#app canvas,#app input:not([type=hidden]),#app textarea';
   const style=d.createElement('style');style.textContent=`
     #app .mr-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 12px}
@@ -10,6 +10,7 @@
     #app .mr-nav-menu{order:-1}
     #app .mr-nav-local{margin-top:0!important;margin-bottom:8px!important}
     #app #mr-annual-return{color:var(--gn)!important;display:block;margin:8px auto!important}
+    body:has(#mrfr-lesson) #mrfab,body:has(#mrfr-course-lesson) #mrfab,body:has(#mrfr-lesson) #mrbar,body:has(#mrfr-course-lesson) #mrbar{display:none!important}
     #mrch [data-go]{min-height:44px;min-width:0}#mrch #mrchx{min-width:44px;min-height:44px}
   `;d.head.append(style);
   const app=d.getElementById('app');
