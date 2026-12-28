@@ -7,8 +7,8 @@
 (function(root){
 'use strict';
 const KEY='mr_math_056b_v1', LIMIT=20, THRESHOLD=0.9;
-const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n']);
-const assessed=(step)=>(step.t==='m056d'||step.t==='m056n')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
+const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n','m056a']);
+const assessed=(step)=>(step.t==='m056d'||step.t==='m056n'||step.t==='m056a')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
 const scope=()=>typeof root.MRNIV!=='undefined'&&root.MRNIV.lv()==='CE1';
 const eligible=m=>scope()&&!!m&&m.mth&&!m.cp&&!m.ce2&&!m.hist&&!m.train&&Array.isArray(m.steps)&&(!/^rem/.test(m.id)||m.id==='rem');
 const record=(s,id)=>{
@@ -34,8 +34,9 @@ function current(m,i){
  if(!run||!eligible(m)||run.m!==m||!run.a.expected.includes(i))return null;
  return run.a.items[i]||(run.a.items[i]={observed:false,error:false,complete:false});
 }
-function feedback(m,i,cls){
+function feedback(m,i,cls,errorType=null){
  const item=current(m,i);if(!item||item.complete)return;
+ if(cls==='ko'&&errorType){item.errorType=item.errorType||errorType;item.errorTypes=[...new Set([...(item.errorTypes||[]),errorType])];run.write()}
  if(cls==='ko'&&!item.error){item.error=true;item.observed=true;run.write();const name=m.steps[i]?.nt;if(name&&typeof root.mrRemErr==='function')root.mrRemErr(name)}
  if(cls==='ok'&&!item.observed){item.observed=true;run.write()}
  if(cls==='ok'&&!item.success){item.success=true;run.write()}
