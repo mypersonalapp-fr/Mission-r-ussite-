@@ -7,8 +7,8 @@
 (function(root){
 'use strict';
 const KEY='mr_math_056b_v1', LIMIT=20, THRESHOLD=0.9;
-const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d']);
-const assessed=(step)=>step.t==='m056d'?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
+const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n']);
+const assessed=(step)=>(step.t==='m056d'||step.t==='m056n')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
 const scope=()=>typeof root.MRNIV!=='undefined'&&root.MRNIV.lv()==='CE1';
 const eligible=m=>scope()&&!!m&&m.mth&&!m.cp&&!m.ce2&&!m.hist&&!m.train&&Array.isArray(m.steps)&&(!/^rem/.test(m.id)||m.id==='rem');
 const record=(s,id)=>{
