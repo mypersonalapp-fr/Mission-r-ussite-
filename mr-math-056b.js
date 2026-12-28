@@ -27,7 +27,7 @@ function begin(s,m,write){
  // Visiting/leaving a mission or reloading never converts an unfinished attempt into a success.
  const r=record(s,m.id);if(r.active){r.history.push({...r.active,status:'interrupted',ended:Date.now()});r.history=r.history.slice(-LIMIT)}
  const expected=m.steps.map((step,i)=>assessed(step)?i:-1).filter(i=>i>=0);
- const a={started:Date.now(),expected,items:{},status:'in-progress',kind:m.id==='rem'?'review':'course',version:1};
+ const a={started:Date.now(),expected,items:{},status:'in-progress',kind:m.id==='rem'?'review':'course',version:1,contentVersion:m.mathContentVersion||'legacy-bank'};
  r.active=a;run={s,m,a,write};write();
 }
 function current(m,i){
@@ -56,7 +56,7 @@ function end(s,m,write){
  // Numeric questions may end after seeing the solution: telemetry marks error and records completion
  // through the explicit advance hook. Such a question never adds to correct.
  const valid=passed(correct,total,complete);
- const summary={kind:m.id==='rem'?'review':'course',started:a?.started||Date.now(),ended:Date.now(),expected,items,correct,total,complete,misses,status:valid?'passed':'review',threshold:goal(total)};
+ const summary={kind:m.id==='rem'?'review':'course',contentVersion:a?.contentVersion||m.mathContentVersion||'legacy-bank',started:a?.started||Date.now(),ended:Date.now(),expected,items,correct,total,complete,misses,status:valid?'passed':'review',threshold:goal(total)};
  r.history.push(summary);r.history=r.history.slice(-LIMIT);r.last=summary;delete r.active;
  if(valid&&m.id!=='rem'){r.certified=true;r.certifiedAt=Date.now();s[m.id]=1}
  // Do not erase a prior historical completion or prior confirmed acquisition after a subsequent failure.

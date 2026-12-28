@@ -7,6 +7,7 @@ on:
       - 'mr-anim.js'
       - 'mr-navigation.js'
       - 'mr-math-056b.js'
+      - 'mr-math-056c.js'
       - 'mr-quiz.js'
       - 'mr-ech.js'
       - 'mr-longueurs.js'
@@ -32,6 +33,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: node tests/mr-math-056c-audit.cjs
       - run: node tests/mr-fr-055j-audit.cjs
       - run: node tests/mr-fr-055i-audit.cjs
       - run: node tests/mr-fr-055g-audit.cjs
@@ -55,3 +57,4 @@ jobs:
       - run: python tests/test_mr_pull_refresh.py
       - run: python tests/test_mr_navigation.py
       - run: python tests/test_mr_math_056b.py
+      - run: python tests/test_mr_math_056c.py
