@@ -18,12 +18,13 @@ permissions:
 jobs:
   recette:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: node tests/mr-fr-055i-audit.cjs
       - run: node tests/mr-fr-055g-audit.cjs
       - run: node tests/mr-fr-055f-audit.cjs
       - run: node tests/mr-fr-reset-audit.cjs
@@ -32,6 +33,7 @@ jobs:
       - run: node tests/mr-fr-055d-audit.cjs
       - run: node tests/mr-fr-055e-audit.cjs
       - run: pip install playwright==1.57.0
+      - run: python tests/test_mr_055i.py
       - run: python tests/test_mr_055h.py
       - run: python tests/test_mr_055g.py
       - run: python tests/test_mr_055f.py

@@ -77,7 +77,7 @@ try:
        if(s.screen==='remediation'){
         if(e.mastered)throw Error('Failed exam validated');
         if(!document.querySelector('#e-retry').disabled)throw Error('Revision bypass');
-        for(const field of document.querySelectorAll('[data-revise]')){type(field,'Je retravaille mon premier écrit avec attention.');count.revisions++}
+        for(const field of document.querySelectorAll('[data-revise]')){const ref=+field.dataset.revise,q=c[mode][ref],ans=q.answers?(q.kind==='flex'?q.answers.at(-1):q.answers[0]):q.model||'Je commence une histoire. Puis je continue mon récit. Enfin, je vérifie mon texte. Je relis les phrases. Je termine mon travail.';type(field,ans);const adult=document.querySelector('[data-rev-adult="'+ref+'"]');if(adult&&!adult.closest('label').hidden)adult.click();count.revisions++}if(document.querySelector('#e-retry').disabled)throw Error('Correction valide refusée')
         click('#e-retry');continue;
        }
        throw Error('Unknown screen');
