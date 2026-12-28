@@ -42,7 +42,7 @@ try:
    p=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('https://fonts.gstatic.com/**',lambda r:r.abort());p.add_init_script("sessionStorage.setItem('mr-skip','app');if(!sessionStorage.getItem('seed056n')){sessionStorage.setItem('seed056n','1');localStorage.setItem('mgram',"+json.dumps(json.dumps(storage))+");localStorage.setItem('mr-prof',"+json.dumps(json.dumps(prof))+");}");p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHNUM056B&&!!window.MRNumVisuals&&!!window.MRNIV&&!!window.MRMATH056B');p.evaluate(H);return p,errs
   p,errs=make(profile,seed)
   p.evaluate("()=>{GO.h();document.querySelector('[data-sub=m]').click();let b=document.querySelector('#mrch [data-go=m]');if(b)b.click()}")
-  inv=p.evaluate('NQ.inventory()');assert len(inv)==277 and len({x['id'] for x in inv})==277
+  inv=p.evaluate('NQ.inventory()');assert len(inv)==326 and len({x['id'] for x in inv})==326
   assert len([x for x in inv if x['domain']=='nb'])==51
   assert not any(x['id']=='n-cen' for x in inv) and any(x['id']=='m056n-04-s' for x in inv)
   old=p.evaluate("()=>{let ids=new Set(MRMATH056E_PLAN.courses.filter(c=>!c.id.startsWith('m056e-')).map(c=>c.id));return M.filter(m=>ids.has(m.id)).map(m=>({id:m.id,name:m.name,sub:m.sub,steps:m.steps}))}")
@@ -51,7 +51,7 @@ try:
   p.evaluate("start(M.findIndex(m=>m.id==='n-cen'))");assert p.evaluate("MRMATH056E.route().id==='m056n-04-s'&&cur===null")
   p.evaluate("NQ.detail('m056n-01-a')");assert p.locator('#m6-start').is_disabled()
   p.evaluate("NQ.detail('m056n-02-s')");assert p.locator('#m6-start').is_disabled()
-  print('PASS 277 cours actifs, 51 numération dont 48 nouveaux et 3 rangs distincts, 35 anciens hors catalogue, 204 empreintes protégées, historique non certifiant',flush=True)
+  print('PASS 326 cours actifs, 51 numération dont 48 nouveaux et 3 rangs distincts, 35 anciens hors catalogue, 204 empreintes protégées, historique non certifiant',flush=True)
   # First failure does not certify; actual targeted remediation then different form.
   r=p.evaluate("NQ.run('m056n-01-s',2)");assert r['score']==8 and r['status']=='review' and not p.evaluate("MRMATH056B.peek(save,'m056n-01-s').certified"),r
   p.locator('#math-review').click();p.locator('#math-num-rem').click();assert p.locator('.num056b').is_visible();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056n-01-s'))")

@@ -21,6 +21,8 @@ on:
       - 'mr-math-add-*.js'
       - 'mr-math-add-*.css'
       - 'mr-math-op-visuels.*'
+      - 'mr-math-mul-*.js'
+      - 'mr-math-mul-*.css'
       - 'mr-ech.js'
       - 'mr-longueurs.js'
       - 'mr-tables.js'
@@ -39,7 +41,7 @@ permissions:
 jobs:
   recette:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,6 +52,7 @@ jobs:
       - run: node tests/mr-math-056e-audit.cjs
       - run: node tests/mr-math-num-056b-audit.cjs
       - run: node tests/mr-math-add-056c-audit.cjs
+      - run: node tests/mr-math-mul-056d-audit.cjs
       - run: node tests/mr-fr-055j-audit.cjs
       - run: node tests/mr-fr-055i-audit.cjs
       - run: node tests/mr-fr-055g-audit.cjs
@@ -80,6 +83,7 @@ jobs:
       - run: python tests/test_mr_math_056e.py
       - run: python tests/test_mr_math_num_056b.py
       - run: python tests/test_mr_math_add_056c.py
+      - run: python tests/test_mr_math_mul_056d.py
 
   nettoyage-ce1:
     runs-on: ubuntu-latest

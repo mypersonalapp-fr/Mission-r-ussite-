@@ -84,7 +84,7 @@ function mk(k,mode,seed,phase,preset=null,special=null){
  case 10:{if(!preset)set(r(2,advanced?7:10),r(advanced?11:1,advanced?30:10));if(product>100){if(advanced)set(r(2,Math.max(2,Math.floor(100/b))),b);else set(a,Math.floor(100/a))}return kit('Sur la droite, pars de zéro et fais '+a+' sauts égaux de '+b+'. Où arrives-tu ?','line')}
  case 11:{return kit('Construis '+a+' lignes de '+b+' cubes. Combien de cubes y a-t-il au total ?','array')}
  case 12:{return make('fields','Un rectangle contient '+a+' lignes de '+b+' cubes. Inverse lignes et colonnes, puis donne les nouvelles dimensions et le total.',{a,b,fields:['Nouvelles lignes','Cubes par nouvelle ligne','Total']},[b,a,product],display(a,b)+' = '+display(b,a)+' = '+product+'. La collection ne change pas.','array',['array','mental'])}
- case 13:{let side=r(0,3),v=r(2,advanced?20:10);set(side===0?0:side===1?1:v,side===2?0:side===3?1:v);let f=r(0,3);if(f===0)return kit('Construis les groupes indiqués dans '+display(a,b)+'. Combien d’objets restent au total ?','zeroone')
+ case 13:{let side=r(0,3),v=r(2,advanced?20:10);set(side===0?0:side===1?1:Math.min(v,10),side===2?0:side===3?1:v);let f=r(0,3);if(f===0)return kit('Construis les groupes indiqués dans '+display(a,b)+'. Combien d’objets restent au total ?','zeroone')
   if(f===1)return fact('Complète : '+display(a,b)+' = …');
   if(f===2)return make('choice','Le produit '+display(a,b)+' est-il égal à zéro ?', {a,b,options:['Oui','Non'],variant:'zero'},product===0?'Oui':'Non',explanation(a,b),'mental',['mental']);
   return story(person+' compte '+a+' '+noun[0]+' contenant chacun '+b+' '+noun[1]+'. Quel est le total ?')}
