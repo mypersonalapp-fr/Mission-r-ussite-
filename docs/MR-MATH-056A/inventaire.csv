@@ -1,0 +1,207 @@
+﻿id;Nom;Onglets accessibles;Étapes leçon;Exercices hors leçon;Types exercices;Présent inventaire mth
+as-5;La table de 5;ast;2;5;num:4, choice:1;True
+as-56;7 × 8 = 56;ast;2;4;choice:3, num:1;True
+as-7;La table de 7;ast;3;6;choice:2, num:4;True
+as-9;La table de 9;ast;2;5;num:5;True
+as-m5;Enlever 5;ast;1;5;num:5;True
+bl-cen;Blocs : centaines, dizaines, unités;nb;1;14;num:14;True
+bl-cmb;Combien de dizaines, d'unités ?;nb;1;14;num:14;True
+bl-dz;Blocs : dizaines et unités;nb;2;14;num:14;True
+bl-fab;Fabriquer un nombre;nb;1;14;num:14;True
+c-10;Les compléments à 10;f-calc;1;15;num:15;True
+c-100;Les compléments à 100;f-calc;1;15;num:15;True
+c-9;Calculer malin;f-calc;1;15;num:15;True
+c-at;Additions à trous;f-calc;1;15;num:15;True
+c-div;Partager : la division;f-calc;1;15;num:15;True
+c-st;Soustractions à trous;f-calc;1;15;num:15;True
+c-t;Tables de 6, 7, 8 et 9;f-calc;1;15;num:15;True
+c100-1;La jauge à 100;f-calc;13;0;;True
+c100-2;La fusée de Rico;f-calc;15;0;;True
+c100-bil;Le bilan : arriver à 100;f-calc;11;0;;True
+ce-l2;Les mots-nombres jusqu'à 100;nb;1;10;choice:7, num:2, match:1;True
+ce-l4;Comparer les nombres;nb;2;12;choice:9, build:2, match:1;True
+cm-add;Additions de tête;f-calc;1;10;num:10;True
+cm-ast;Les astuces malines;f-calc;1;10;num:10;True
+cm-bil;Le contrôle de calcul mental;f-calc;2;20;choice:20;True
+cm-cen;Ajouter, enlever des centaines;f-calc;1;16;num:16;True
+cm-diz;Ajouter, enlever des dizaines;f-calc;1;18;num:18;True
+cm-ech;L'échelle des nombres;f-calc;1;0;;True
+cm-sou;Soustractions de tête;f-calc;1;10;num:10;True
+cm-tab;Doubles, tables et moitiés;f-calc;1;10;num:10;True
+dv-1;Partager équitablement;f-calc;5;12;choice:12;True
+dv-2;Former des groupes;f-calc;4;12;choice:12;True
+dv-3;Deux histoires, une même division;f-calc;1;14;choice:12, match:1, sort:1;True
+dv-4;Je dessine pour trouver;f-calc;5;9;choice:9;True
+dv-5;Les divisions qui ne tombent pas juste;f-calc;3;13;choice:13;True
+dv-6;Mission finale : le marché de l'île;f-calc;1;5;choice:5;True
+es-ori;Je me repère dans l'espace;geo;1;0;;True
+fh-cmp;Comparer des fractions;fra;1;2;choice:2;True
+fh-col;Colorier une fraction;fra;1;25;fr:25;True
+fh-cpt;Écrire la fraction;fra;1;25;choice:20, fr:5;True
+fh-eg;Parts égales;fra;1;25;num:10, fr:15;True
+fh-fiche;Lire, écrire et représenter;fra;0;4;fic:4;True
+fh-fiche2;Comparer : la fiche;fra;0;4;fic2:4;True
+fh-h0;Petite et grande aiguille;heu;7;25;ck:20, choice:5;True
+fh-h1;Un tour d'horloge;heu;2;27;ck:19, num:5, choice:3;True
+fh-h2;Heure pile et demie;heu;2;29;choice:14, ck:15;True
+fh-h3;Le quart d'heure;heu;2;28;choice:14, ck:14;True
+fh-h4;Fractions et heure;heu;1;25;choice:10, ck:15;True
+fh-h5;Mission finale;heu;1;26;choice:8, ck:16, num:2;True
+fh-lire;Lire une fraction;fra;2;25;choice:17, fr:8;True
+fh-nd;Le haut et le bas;fra;1;25;num:10, fr:15;True
+fh-sert;À quoi ça sert ?;fra;1;25;choice:8, fr:17;True
+fp-1;Problèmes : la moitié;fra;1;12;num:9, choice:3;True
+fp-2;Problèmes : le quart et le tiers;fra;1;12;num:10, choice:2;True
+fp-3;Problèmes : parts de gâteau;fra;1;12;fr:4, num:4, choice:4;True
+fp-4;Problèmes : argent, heure et mesures;fra;1;12;num:7, choice:5;True
+fp-5;Problèmes : qui a le plus ?;fra;1;10;choice:10;True
+fp-6;Problèmes à 2 étapes avec des fractions;fra;1;10;num:10;True
+fr-3;Comparer des fractions;fra;4;12;build:1, choice:11;True
+fr-4;Les fractions sur une bande;fra;10;0;;True
+fr-5;Les fractions sur une droite graduée;fra;5;10;choice:10;True
+fr-6;Les fractions dans les problèmes;fra;6;6;choice:6;True
+fr-bil;Le défi des fractions;fra;9;5;choice:4, build:1;True
+fr-fin;Mission finale : le goûter de Rico;fra;6;6;choice:6;True
+g-air;Compter les carreaux;geo;1;15;num:15;True
+g-ang;Les angles;geo;1;15;choice:15;True
+g-cer;Le cercle et le compas;geo;5;12;choice:11, sort:1;True
+g-cot;Côtés, sommets et angle droit;geo;2;16;num:3, choice:13;True
+g-cpt;Compter les figures;geo;1;15;num:15;True
+g-dep;Les déplacements;geo;1;15;choice:15;True
+g-dev;Devine la figure;geo;1;15;choice:15;True
+g-fig;Les figures planes;geo;1;16;choice:14, num:1, sort:1;True
+g-fsa;Faces, sommets et arêtes;geo;1;15;num:15;True
+g-mil;Le milieu d'un segment;geo;3;21;choice:21;True
+g-per;Le tour d'une figure;geo;1;15;num:15;True
+g-qua;Se repérer sur un quadrillage;geo;1;14;choice:13, num:1;True
+g-reg;Mesurer avec la règle;geo;1;15;num:15;True
+g-seg;Segments, droites, alignés;geo;1;15;choice:15;True
+g-sol;Les solides;geo;1;17;choice:14, num:2, sort:1;True
+g-spt;Le symétrique d'un point;geo;1;15;choice:15;True
+g-sym;La symétrie;geo;1;15;choice:14, sort:1;True
+ge-1;Je reproduis une figure sur quadrillage;geo;6;3;choice:3;True
+ge-2;Ma règle, mon outil de précision;geo;10;0;;True
+ge-3;Je vérifie avec l'équerre;geo;7;2;choice:2;True
+ge-fin;Mission finale : le plan de l'île de Rico;geo;5;0;;True
+gr-1;Lire un pictogramme;sg;3;13;choice:12, match:1;True
+gr-2;Lire un diagramme en barres;sg;3;14;choice:12, match:1, sort:1;True
+he-1;Les aiguilles de l'horloge;heu;13;3;choice:3;True
+he-2;Les heures et les quarts d'heure;heu;8;5;match:1, choice:3, build:1;True
+he-3;Combien de temps s'est écoulé ?;heu;11;3;choice:3;True
+he-4;Je lis le calendrier;heu;6;10;build:1, choice:9;True
+he-5;Matin, midi, soir, nuit;heu;3;14;choice:12, sort:1, match:1;True
+he-6;L'horloge numérique;heu;3;13;choice:12, match:1;True
+he-7;Les unités de temps;heu;3;14;choice:13, match:1;True
+he-8;Les durées plus longues;heu;3;14;choice:14;True
+he-9;Lire l'heure à 5 minutes près;heu;3;15;choice:15;True
+he-bil;Je maîtrise l'heure : bilan;heu;2;14;choice:13, match:1;True
+he-fin;Mission finale : la journée de Rico;heu;7;3;choice:2, build:1;True
+his-1;Historique du temps;heu;0;0;;False
+his-2;Historique du temps;heu;0;0;;False
+his-3;Historique du temps;heu;0;0;;False
+his-bil;Historique du temps;heu;0;0;;False
+lab-1;Je lis le labyrinthe;geo;3;15;choice:15;True
+lab-2;Je suis les flèches;geo;2;12;choice:12;True
+lab-3;Je trouve le chemin;geo;2;10;choice:10;True
+lab-bil;Le bilan des labyrinthes;geo;2;14;choice:14;True
+lg-rap;Convertir les longueurs avec Rico;geo;1;0;;True
+m-add;L'addition : pourquoi et comment;f-calc;5;12;choice:8, num:4;True
+m-addl;Additions en ligne;f-calc;3;17;num:12, choice:2, sort:1, tapmany:1, match:1;True
+m-addp;Additions posées;f-calc;4;13;col:10, choice:2, num:1;True
+m-mul;La multiplication : pourquoi et comment;f-calc;6;18;choice:14, num:4;True
+m-mult;Multiplier : les tables;f-calc;5;23;num:21, tapmany:1, match:1;True
+m-sg1;Problèmes en barres : parties et tout;sg;2;12;bpick:2, num:7, choice:2, sort:1;True
+m-sg2;Comparer et changer;sg;3;13;bpick:1, num:10, choice:1, sort:1;True
+m-sg3;Groupes égaux, fois plus et deux étapes;sg;3;16;bpick:2, num:12, choice:2;True
+m-sou;La soustraction : pourquoi et comment;f-calc;4;10;choice:6, num:4;True
+m-soul;Soustractions en ligne;f-calc;2;13;num:9, choice:2, sort:1, match:1;True
+m-soup;Soustractions posées;f-calc;3;10;col:8, choice:1, num:1;True
+me-1;Mesurer une longueur;geo;5;7;match:1, choice:5, build:1;True
+me-2;Comparer et mesurer des masses;geo;4;15;sort:1, choice:14;True
+me-3;Comprendre les contenances;geo;5;14;build:1, choice:13;True
+me-4;Quelle mesure choisir ?;geo;2;12;match:1, choice:11;True
+me-5;Convertir : m, cm, kg, g;geo;3;13;choice:12, match:1;True
+me-6;Calculer avec des unités;geo;1;14;choice:13, build:1;True
+me-7;Le pique-nique de Rico;geo;2;14;choice:14;True
+me-8;Le décimètre;geo;3;19;choice:17, sort:1, match:1;True
+me-bil;Le défi des mesures;geo;3;7;choice:7;True
+me-ce2;Introduction au CE2 : le millilitre;geo;1;8;choice:8;True
+mo-add;J'additionne des prix;sg;1;15;choice:15;True
+mo-cpt;Je compte mes pièces;sg;1;16;choice:16;True
+mo-pb;Pièces et billets;sg;1;15;num:5, choice:10;True
+mo-pr1;Les petits problèmes;sg;1;16;choice:16;True
+mo-pr2;Les grands défis;sg;1;16;choice:16;True
+mo-rend;La monnaie rendue;sg;1;15;choice:15;True
+mo-vir;La virgule dans les prix;sg;2;15;choice:12, num:3;True
+n-av;Avant et après un nombre;nb;1;20;num:20;True
+n-c100;Compter de 0 à 100;nb;1;15;num:15;True
+n-c999;Compter jusqu'à 999;nb;1;15;num:15;True
+n-cen;Les centaines;nb;1;15;num:15;True
+n-cmp;Comparer des nombres;;1;15;choice:15;True
+n-dec;Décomposer un nombre;nb;1;21;num:21;True
+n-diz;Dizaines et unités;nb;2;20;num:20;True
+n-dm;Doubles et moitiés;;1;15;num:15;True
+n-dou;Les doubles;nb;1;20;num:20;True
+n-dr;La droite numérique;nb;1;15;num:15;True
+n-ent;Entre deux dizaines;nb;1;15;num:15;True
+n-let;Les nombres en lettres;nb;1;15;choice:15;True
+n-mil;Les milliers;nb;1;15;num:15;True
+n-moi;Les moitiés;nb;1;20;num:20;True
+n-ord;Ranger les nombres;nb;1;20;build:20;True
+n-pi;Pair et impair;nb;1;15;choice:15;True
+n-s1;Compter de 1 en 1;nb, f-calc;1;15;num:15;True
+n-s10;Compter de 10 en 10;nb, f-calc;1;15;num:15;True
+n-s2;Compter de 2 en 2;nb, f-calc;1;15;num:15;True
+n-s20;Compter de 20 en 20;f-calc;1;15;num:15;True
+n-s3;Compter de 3 en 3;f-calc;1;15;num:15;True
+n-s4;Compter de 4 en 4;f-calc;1;15;num:15;True
+n-s5;Compter de 5 en 5;nb, f-calc;1;15;num:15;True
+n-uni;Les unités;nb;1;14;num:14;True
+nb-bil;Le bilan des nombres;nb;2;10;choice:9, build:1;True
+ord-1;Premier, deuxième, troisième;nb;3;12;choice:10, match:1, sort:1;True
+ord-2;Rangs et classements;nb;3;12;choice:10, match:1, sort:1;True
+p-2et;Problèmes à deux étapes;sg;1;30;num:30;True
+p-arg;Problèmes d'argent;sg;1;15;num:15;True
+p-cmp;Problèmes de comparaison;sg;1;15;num:15;True
+p-cor;Problèmes 🏆 Corsé;sg;1;32;num:32;True
+p-dbm;Doubles et moitiés en problèmes;sg;1;15;num:15;True
+p-dif;Problèmes ⭐⭐⭐ Difficile;sg;1;30;num:30;True
+p-fac;Problèmes ⭐ Facile;sg;1;15;num:15;True
+p-gre;Problèmes de groupes égaux;sg;1;15;num:15;True
+p-mes;Problèmes de mesures;sg;1;15;num:15;True
+p-moy;Problèmes ⭐⭐ Moyen;sg;1;15;num:15;True
+p-par;Problèmes de partage;sg;1;15;num:15;True
+p-tmp;Problèmes de temps;sg;1;15;num:15;True
+pav-1;Je compte les carreaux;geo;2;14;choice:14;True
+pav-2;Les motifs de couleurs;geo;2;18;choice:18;True
+pav-3;Je résous des problèmes de pavage;geo;2;10;choice:10;True
+pav-bil;Le bilan des pavages;geo;2;14;choice:14;True
+pb-bil;Le bilan des problèmes;sg;2;8;choice:8;True
+pb-et;Problèmes à plusieurs étapes;sg;1;10;num:10;True
+pb-s1;Réunir deux collections;sg;1;10;choice:5, num:5;True
+pb-s2;Ajouter quelque chose;sg;1;10;choice:5, num:5;True
+pb-s3;Chercher une partie;sg;1;10;choice:5, num:5;True
+pb-s4;Quand on enlève quelque chose;sg;1;10;choice:5, num:5;True
+pb-s5;Plusieurs fois la même collection;sg;1;10;choice:5, num:5;True
+pb-s6;Comparaison : la grande quantité;sg;1;10;choice:5, num:5;True
+pb-s7;Chercher le nombre de parts;sg;1;10;choice:5, num:5;True
+pb-s9;Chercher l'écart;sg;1;10;choice:5, num:5;True
+prg-1;Craplave suit un programme;geo;3;11;choice:9, match:1, sort:1;True
+prg-2;J'écris le programme;geo;3;10;choice:9, match:1;True
+pt-1;Je lis le tableau;sg;2;10;choice:10;True
+pt-2;Je calcule avec le tableau;sg;2;10;choice:10;True
+pt-3;Les prix dans un tableau;sg;2;14;choice:14;True
+pt-4;Le tableau à double entrée;sg;2;13;choice:13;True
+pt-bil;Le bilan des problèmes avec tableaux;sg;2;14;choice:14;True
+rem;Ma reprise ciblée;;0;0;;True
+sui-1;Les suites de nombres;nb;1;13;choice:13;True
+sui-2;Les frises;nb;1;10;choice:10;True
+sui-bil;Le bilan des suites;nb;2;7;choice:7;True
+ta-1;Passer par la dizaine;f-calc;3;19;choice:18, sort:1;True
+ta-2;Les sommes jusqu'à 20;f-calc;3;18;choice:16, sort:2;True
+tab-1;Lire un tableau;nb;1;11;choice:11;True
+tab-bil;Le bilan des tableaux;nb;2;5;choice:5;True
+tb-rap;Les tables avec Rico;f-calc;1;0;;True
+tn-1;Le tableau des nombres : facile;nb;2;5;tabnb:5;True
+tn-2;Le tableau des nombres : moyen;nb;2;5;tabnb:5;True
+tn-3;Le tableau des nombres : difficile;nb;3;5;tabnb:5;True
