@@ -31,6 +31,6 @@ function task(w,ws,kind){const opts=shuffle([w,...shuffle(ws.filter(x=>x.id!==w.
  if(kind==='key'){audio=w.example;prompt='Quel mot clé entends-tu dans ce modèle ?';options=['Mot A','Mot B','Mot C'];optionAudio=opts.map(x=>x.en)}
  if(kind==='image'){if(w.illustration){image=w.illustration;prompt='Observe puis retrouve le mot entendu.';options=['Écoute A','Écoute B','Écoute C'];optionAudio=opts.map(x=>x.en)}else return task(w,ws,'guided')}
  return {kind,audio,prompt,options,correct,word,...(optionAudio?{optionAudio}:{}),...(image?{image}:{})}}
-for(const l of L){const ws=l.words,make=(kinds,count)=>Array.from({length:count},(_,i)=>task(ws[i%ws.length],ws,kinds[(ws.length<10?Math.floor(i/ws.length):i)%kinds.length]));l.guided=make(['image','guided'],5);l.autonomous=make(['practice-match','practice-select'],10);l.banks=[make(['word','model'],10),make(['context','select'],10),make(['match','key'],10)]}
+for(const l of L){const ws=l.words,make=(kinds,count)=>Array.from({length:count},(_,i)=>task(ws[i%ws.length],ws,kinds[(ws.length<10?Math.floor(i/ws.length):i)%kinds.length]));l.guided=make(['image','practice-select'],5);l.autonomous=make(['practice-match','practice-select'],10);l.banks=[make(['word','model'],10),make(['context','select'],10),make(['match','key'],10)]}
 root.MRANG058C_DATA=L;
 })(typeof window!=='undefined'?window:globalThis);
