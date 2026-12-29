@@ -41,7 +41,12 @@ def test(br,w):
   for i,q in enumerate(items):
    assert p.locator('#ang058d details').count()==0;play();a=q['task']['answer'];click(f'[data-answer="{a if i<k else (a+1)%3}"]')
   assert p.locator('#ang058d h2').inner_text().startswith(f'{k} / 10')
-  if bank==0:click('#d-return');click('#d-test')
+  if bank==0:
+   click('#d-return');assert p.locator('#d-test').is_disabled();click('#d-remedy')
+   remedy=p.evaluate('MRANG058D_DATA.lessons.find(x=>x.id==="058D-01-S").remedy')
+   for q in remedy:
+    play();click(f'[data-answer="{q["task"]["answer"]}"]');click('#d-next')
+   assert p.locator('#ang058d h2').inner_text().startswith('5 / 5');click('#d-return');assert p.locator('#d-test').is_enabled();click('#d-test')
  assert p.evaluate("save[MRANG058D.key].courses['058D-01-S'].mastered && save[MRANG058D.key].courses['058D-01-S'].history.map(x=>x.correct).join(',')==='8,9'")
  assert p.evaluate("window.__sp.some(x=>x.lang==='en-GB'&&x.rate===.75)")
  click('#d-return');click('#d-back');click('[data-track="A"]');click('[data-world="0"]');assert p.locator('[data-course="058D-01-A"]').is_enabled();assert p.locator('[data-course="058D-02-A"]').is_disabled()
