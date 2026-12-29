@@ -52,10 +52,12 @@ def main():
    while True:
     c=p.evaluate("t=>ANNUAL.choose(t)",track)
     if c is None:break
-    result=p.evaluate("id=>ANNUAL.run(id)",c['id'])
-    assert result['status']=='passed' and result['complete'] and (result.get('score',result.get('correct'))==result['total']),(c,result)
+    # Solvers return different summaries; the common evaluation record is authoritative.
+    p.evaluate("id=>ANNUAL.run(id)",c['id'])
+    result=p.evaluate("id=>MRMATH056B.peek(save,id).last",c['id'])
+    assert result['status']=='passed' and result['complete'] and result['correct']==result['total'],(c,result)
     assert p.evaluate("id=>MRMATH056B.peek(save,id).certified===true",c['id'])
-    totals[c['period']]+=1;results.append({'id':c['id'],'track':track,'period':c['period'],'score':result.get('score',result.get('correct')),'total':result['total']})
+    totals[c['period']]+=1;results.append({'id':c['id'],'track':track,'period':c['period'],'score':result['correct'],'total':result['total']})
     print('PASS',kind,track,c['period'],c['id'],result['total'],flush=True)
     # Restore the same independently generated acquisition history periodically.
     if len(results)%50==0:
