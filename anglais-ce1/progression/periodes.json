@@ -1,0 +1,86 @@
+{
+  "periods": [
+    {
+      "number": 1,
+      "title": "My first English words",
+      "months": "Septembre–octobre",
+      "schoolOrder": [
+        "ANG-01-S",
+        "ANG-02-S",
+        "ANG-04-S",
+        "ANG-05-S",
+        "ANG-06-S",
+        "ANG-13-S"
+      ],
+      "review": "Rebrasser les thèmes des périodes précédentes, sans anticiper les acquisitions.",
+      "checkpoint": "Écouter, agir, parler et dialoguer sur des situations nouvelles; évaluation formative et bilan individualisé."
+    },
+    {
+      "number": 2,
+      "title": "My little world",
+      "months": "Novembre–décembre",
+      "schoolOrder": [
+        "ANG-03-S",
+        "ANG-07-S",
+        "ANG-08-S",
+        "ANG-09-S",
+        "ANG-11-S",
+        "ANG-12-S",
+        "ANG-21-S",
+        "ANG-10-S"
+      ],
+      "review": "Rebrasser les thèmes des périodes précédentes, sans anticiper les acquisitions.",
+      "checkpoint": "Écouter, agir, parler et dialoguer sur des situations nouvelles; évaluation formative et bilan individualisé."
+    },
+    {
+      "number": 3,
+      "title": "My everyday life",
+      "months": "Janvier–février",
+      "schoolOrder": [
+        "ANG-14-S",
+        "ANG-15-S",
+        "ANG-18-S",
+        "ANG-19-S",
+        "ANG-16-S",
+        "ANG-17-S",
+        "ANG-20-S"
+      ],
+      "review": "Rebrasser les thèmes des périodes précédentes, sans anticiper les acquisitions.",
+      "checkpoint": "Écouter, agir, parler et dialoguer sur des situations nouvelles; évaluation formative et bilan individualisé."
+    },
+    {
+      "number": 4,
+      "title": "Let’s communicate",
+      "months": "Mars–avril",
+      "schoolOrder": [
+        "ANG-22-S",
+        "ANG-23-S",
+        "ANG-24-S",
+        "ANG-25-S",
+        "ANG-26-S"
+      ],
+      "review": "Rebrasser les thèmes des périodes précédentes, sans anticiper les acquisitions.",
+      "checkpoint": "Écouter, agir, parler et dialoguer sur des situations nouvelles; évaluation formative et bilan individualisé."
+    },
+    {
+      "number": 5,
+      "title": "My English adventure",
+      "months": "Mai–juillet",
+      "schoolOrder": [
+        "ANG-27-S",
+        "ANG-28-S",
+        "ANG-29-S",
+        "ANG-30-S"
+      ],
+      "review": "Rebrasser les thèmes des périodes précédentes, sans anticiper les acquisitions.",
+      "checkpoint": "Écouter, agir, parler et dialoguer sur des situations nouvelles; évaluation formative et bilan individualisé."
+    }
+  ],
+  "dailyRitual": [
+    "salutation et émotions",
+    "date/météo lorsque déjà introduites",
+    "écoute-réponse courte",
+    "rappel d’une expression ancienne"
+  ],
+  "sessions": "10 à 20 min, courtes et fréquentes. Périodes indicatives adaptables au rythme réel."
+}

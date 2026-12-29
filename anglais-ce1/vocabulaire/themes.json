@@ -1,0 +1,1194 @@
+{
+  "themes": [
+    {
+      "id": "ANG-01",
+      "titleEn": "Hello!",
+      "titleFr": "Les salutations",
+      "period": 1,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "I04",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "Good morning! See you later!",
+      "school": {
+        "id": "ANG-01-S",
+        "prerequisites": [],
+        "objective": "Saluer puis prendre congé selon le moment.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-01-A",
+        "prerequisites": [
+          "ANG-01-S"
+        ],
+        "objective": "Adapter salutations et politesse selon deux interlocuteurs.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-02",
+      "titleEn": "My name is…",
+      "titleFr": "Se présenter",
+      "period": 1,
+      "priority": "core",
+      "competences": [
+        "S03",
+        "I01",
+        "I04",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "What’s your name? My name is Alex.",
+      "school": {
+        "id": "ANG-02-S",
+        "prerequisites": [
+          "ANG-01-S"
+        ],
+        "objective": "Se présenter puis demander le prénom d’un personnage.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-02-A",
+        "prerequisites": [
+          "ANG-02-S"
+        ],
+        "objective": "Présenter un personnage inventé et répondre à une question imprévue.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-03",
+      "titleEn": "How are you?",
+      "titleFr": "Les émotions",
+      "period": 2,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "I02",
+        "S03",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "I’m tired today. How are you?",
+      "school": {
+        "id": "ANG-03-S",
+        "prerequisites": [
+          "ANG-01-S",
+          "ANG-02-S"
+        ],
+        "objective": "Écouter et répondre avec une émotion.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-03-A",
+        "prerequisites": [
+          "ANG-03-S"
+        ],
+        "objective": "Expliquer simplement pourquoi un personnage ressent une émotion.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-04",
+      "titleEn": "The alphabet",
+      "titleFr": "L’alphabet",
+      "period": 1,
+      "priority": "core",
+      "competences": [
+        "P01",
+        "I03",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "Can you spell it? J, O, Y.",
+      "school": {
+        "id": "ANG-04-S",
+        "prerequisites": [
+          "ANG-01-S"
+        ],
+        "objective": "Écouter et épeler oralement un prénom fictif avec aide.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-04-A",
+        "prerequisites": [
+          "ANG-04-S"
+        ],
+        "objective": "Épeler des mots connus à partir d’un dialogue de clarification.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-05",
+      "titleEn": "Numbers",
+      "titleFr": "Les nombres",
+      "period": 1,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "I01",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "I have eight shells. How many have you got?",
+      "school": {
+        "id": "ANG-05-S",
+        "prerequisites": [
+          "ANG-01-S"
+        ],
+        "objective": "Comprendre et dire des quantités de 1 à 10, puis étendre progressivement à 20.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-05-A",
+        "prerequisites": [
+          "ANG-05-S"
+        ],
+        "objective": "Comprendre des nombres plus élevés et résoudre une petite enquête orale.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-06",
+      "titleEn": "Colours",
+      "titleFr": "Les couleurs",
+      "period": 1,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "L03",
+        "V01"
+      ],
+      "modelOral": "Show me the green kite.",
+      "school": {
+        "id": "ANG-06-S",
+        "prerequisites": [
+          "ANG-01-S"
+        ],
+        "objective": "Choisir puis nommer un objet coloré.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-06-A",
+        "prerequisites": [
+          "ANG-06-S"
+        ],
+        "objective": "Décrire un dessin que l’autre personnage doit reproduire.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-07",
+      "titleEn": "Shapes",
+      "titleFr": "Les formes",
+      "period": 2,
+      "priority": "support",
+      "competences": [
+        "L02",
+        "M02",
+        "V01"
+      ],
+      "modelOral": "A yellow circle and two blue stars.",
+      "school": {
+        "id": "ANG-07-S",
+        "prerequisites": [
+          "ANG-06-S",
+          "ANG-05-S"
+        ],
+        "objective": "Reconnaître les formes usuelles dans une description illustrée.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01"
+      },
+      "advanced": {
+        "id": "ANG-07-A",
+        "prerequisites": [
+          "ANG-07-S"
+        ],
+        "objective": "Donner un dessin secret par instructions, puis comparer.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-08",
+      "titleEn": "My family",
+      "titleFr": "La famille",
+      "period": 2,
+      "priority": "core",
+      "competences": [
+        "S03",
+        "I01",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "This is my uncle. Who is that?",
+      "school": {
+        "id": "ANG-08-S",
+        "prerequisites": [
+          "ANG-02-S"
+        ],
+        "objective": "Présenter les proches d’une famille imaginaire et questionner.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-08-A",
+        "prerequisites": [
+          "ANG-08-S"
+        ],
+        "objective": "Présenter plusieurs structures familiales sans jugement ni données personnelles.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-09",
+      "titleEn": "My body",
+      "titleFr": "Le corps humain",
+      "period": 2,
+      "priority": "core",
+      "competences": [
+        "L03",
+        "P01",
+        "V01"
+      ],
+      "modelOral": "Touch your knees, please.",
+      "school": {
+        "id": "ANG-09-S",
+        "prerequisites": [
+          "ANG-13-S"
+        ],
+        "objective": "Agir en écoutant puis guider un personnage.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-09-A",
+        "prerequisites": [
+          "ANG-09-S"
+        ],
+        "objective": "Enchaîner des consignes de mouvement dans un jeu collaboratif.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-10",
+      "titleEn": "My face",
+      "titleFr": "Le visage",
+      "period": 2,
+      "priority": "support",
+      "competences": [
+        "S03",
+        "L03",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "Draw two brown eyes and a small nose.",
+      "school": {
+        "id": "ANG-10-S",
+        "prerequisites": [
+          "ANG-09-S",
+          "ANG-06-S"
+        ],
+        "objective": "Montrer, nommer et décrire quelques éléments du visage.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01"
+      },
+      "advanced": {
+        "id": "ANG-10-A",
+        "prerequisites": [
+          "ANG-10-S"
+        ],
+        "objective": "Décrire un portrait pour faire retrouver un personnage.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-11",
+      "titleEn": "My school",
+      "titleFr": "L’école",
+      "period": 2,
+      "priority": "core",
+      "competences": [
+        "S02",
+        "I01",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "Here is our playground.",
+      "school": {
+        "id": "ANG-11-S",
+        "prerequisites": [
+          "ANG-01-S",
+          "ANG-13-S"
+        ],
+        "objective": "Présenter un lieu scolaire familier avec un support visuel.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-11-A",
+        "prerequisites": [
+          "ANG-11-S"
+        ],
+        "objective": "Choisir un itinéraire et faire visiter une école.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-12",
+      "titleEn": "School supplies",
+      "titleFr": "Le matériel scolaire",
+      "period": 2,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "I01",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "Can I have a pencil, please?",
+      "school": {
+        "id": "ANG-12-S",
+        "prerequisites": [
+          "ANG-13-S",
+          "ANG-06-S"
+        ],
+        "objective": "Identifier et demander un objet de la classe.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-12-A",
+        "prerequisites": [
+          "ANG-12-S"
+        ],
+        "objective": "Résoudre un échange de matériel dont les informations sont réparties.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-13",
+      "titleEn": "Classroom instructions",
+      "titleFr": "Les consignes scolaires",
+      "period": 1,
+      "priority": "core",
+      "competences": [
+        "L03",
+        "S01",
+        "M03",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "Stand up. Open your book.",
+      "school": {
+        "id": "ANG-13-S",
+        "prerequisites": [
+          "ANG-01-S"
+        ],
+        "objective": "Réagir à une consigne puis en donner une.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-13-A",
+        "prerequisites": [
+          "ANG-13-S"
+        ],
+        "objective": "Comprendre et transmettre plusieurs consignes sans geste initial.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-14",
+      "titleEn": "Animals",
+      "titleFr": "Les animaux",
+      "period": 3,
+      "priority": "core",
+      "competences": [
+        "L01",
+        "S03",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "The fox is behind the tree.",
+      "school": {
+        "id": "ANG-14-S",
+        "prerequisites": [
+          "ANG-06-S",
+          "ANG-05-S"
+        ],
+        "objective": "Identifier puis décrire un animal dans une scène.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-14-A",
+        "prerequisites": [
+          "ANG-14-S"
+        ],
+        "objective": "Faire deviner un animal avec plusieurs indices et questions.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-15",
+      "titleEn": "Food",
+      "titleFr": "Les aliments",
+      "period": 3,
+      "priority": "core",
+      "competences": [
+        "I01",
+        "I02",
+        "S03",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "Do you like rice? Yes, I do.",
+      "school": {
+        "id": "ANG-15-S",
+        "prerequisites": [
+          "ANG-03-S",
+          "ANG-05-S"
+        ],
+        "objective": "Demander et exprimer un goût avec réponse spontanée.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-15-A",
+        "prerequisites": [
+          "ANG-15-S"
+        ],
+        "objective": "Composer un menu pour deux personnages aux goûts distincts.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-16",
+      "titleEn": "Fruits and vegetables",
+      "titleFr": "Les fruits et légumes",
+      "period": 3,
+      "priority": "support",
+      "competences": [
+        "L02",
+        "L03",
+        "V01"
+      ],
+      "modelOral": "Put a pear next to the carrot.",
+      "school": {
+        "id": "ANG-16-S",
+        "prerequisites": [
+          "ANG-15-S",
+          "ANG-06-S"
+        ],
+        "objective": "Suivre une instruction illustrée sur les fruits et légumes.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01"
+      },
+      "advanced": {
+        "id": "ANG-16-A",
+        "prerequisites": [
+          "ANG-16-S"
+        ],
+        "objective": "Expliquer une préparation simple avec séquençage oral.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-17",
+      "titleEn": "Drinks",
+      "titleFr": "Les boissons",
+      "period": 3,
+      "priority": "core",
+      "competences": [
+        "I02",
+        "I04",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "I’m thirsty. Water, please.",
+      "school": {
+        "id": "ANG-17-S",
+        "prerequisites": [
+          "ANG-15-S"
+        ],
+        "objective": "Demander une boisson et remercier.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-17-A",
+        "prerequisites": [
+          "ANG-17-S"
+        ],
+        "objective": "Jouer une commande avec choix et modification de la demande.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-18",
+      "titleEn": "Clothes",
+      "titleFr": "Les vêtements",
+      "period": 3,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "S03",
+        "I01",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "I’m wearing a blue coat.",
+      "school": {
+        "id": "ANG-18-S",
+        "prerequisites": [
+          "ANG-06-S",
+          "ANG-09-S"
+        ],
+        "objective": "Identifier le vêtement décrit et décrire une tenue.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-18-A",
+        "prerequisites": [
+          "ANG-18-S"
+        ],
+        "objective": "Choisir une tenue selon météo et activité, justifier simplement.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-19",
+      "titleEn": "My house",
+      "titleFr": "La maison",
+      "period": 3,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "S02",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "The cat is in the kitchen.",
+      "school": {
+        "id": "ANG-19-S",
+        "prerequisites": [
+          "ANG-08-S"
+        ],
+        "objective": "Identifier les pièces et dire où est un objet.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": [
+          "ANG-07-S"
+        ]
+      },
+      "advanced": {
+        "id": "ANG-19-A",
+        "prerequisites": [
+          "ANG-19-S"
+        ],
+        "objective": "Décrire le trajet dans une maison fictive.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-20",
+      "titleEn": "My bedroom",
+      "titleFr": "La chambre",
+      "period": 3,
+      "priority": "support",
+      "competences": [
+        "L03",
+        "M02",
+        "V01"
+      ],
+      "modelOral": "The book is under the bed.",
+      "school": {
+        "id": "ANG-20-S",
+        "prerequisites": [
+          "ANG-19-S"
+        ],
+        "objective": "Placer un objet d’après une consigne orale.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01"
+      },
+      "advanced": {
+        "id": "ANG-20-A",
+        "prerequisites": [
+          "ANG-20-S"
+        ],
+        "objective": "Décrire une chambre afin qu’un partenaire la reconstruise.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-21",
+      "titleEn": "Days of the week",
+      "titleFr": "Les jours de la semaine",
+      "period": 2,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "S01",
+        "P01",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "It’s Tuesday today.",
+      "school": {
+        "id": "ANG-21-S",
+        "prerequisites": [
+          "ANG-05-S"
+        ],
+        "objective": "Comprendre et dire le jour dans un rituel.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-21-A",
+        "prerequisites": [
+          "ANG-21-S"
+        ],
+        "objective": "Planifier et discuter des activités sur plusieurs jours.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-22",
+      "titleEn": "Months and seasons",
+      "titleFr": "Les mois et saisons",
+      "period": 4,
+      "priority": "support",
+      "competences": [
+        "L02",
+        "S01",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "My birthday is in April.",
+      "school": {
+        "id": "ANG-22-S",
+        "prerequisites": [
+          "ANG-21-S"
+        ],
+        "objective": "Reconnaître quelques mois et saisons dans un calendrier oral.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01"
+      },
+      "advanced": {
+        "id": "ANG-22-A",
+        "prerequisites": [
+          "ANG-22-S"
+        ],
+        "objective": "Comparer les saisons selon deux hémisphères et décrire une date.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-23",
+      "titleEn": "The weather",
+      "titleFr": "La météo",
+      "period": 4,
+      "priority": "core",
+      "competences": [
+        "L02",
+        "S03",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "It’s windy and cold today.",
+      "school": {
+        "id": "ANG-23-S",
+        "prerequisites": [
+          "ANG-03-S",
+          "ANG-21-S"
+        ],
+        "objective": "Comprendre et présenter un bulletin météo très court.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-23-A",
+        "prerequisites": [
+          "ANG-23-S"
+        ],
+        "objective": "Comparer deux bulletins et conseiller une activité.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-24",
+      "titleEn": "Daily routines",
+      "titleFr": "Les habitudes quotidiennes",
+      "period": 4,
+      "priority": "core",
+      "competences": [
+        "L01",
+        "S02",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "First I get up. Then I have breakfast.",
+      "school": {
+        "id": "ANG-24-S",
+        "prerequisites": [
+          "ANG-19-S",
+          "ANG-21-S"
+        ],
+        "objective": "Raconter deux actions à partir d’images.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-24-A",
+        "prerequisites": [
+          "ANG-24-S"
+        ],
+        "objective": "Raconter une journée en choisissant les connecteurs adéquats.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-25",
+      "titleEn": "Sports and hobbies",
+      "titleFr": "Les sports et loisirs",
+      "period": 4,
+      "priority": "core",
+      "competences": [
+        "I01",
+        "S03",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "Can you swim? I like dancing.",
+      "school": {
+        "id": "ANG-25-S",
+        "prerequisites": [
+          "ANG-03-S",
+          "ANG-15-S"
+        ],
+        "objective": "Échanger sur goûts et capacités.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": []
+      },
+      "advanced": {
+        "id": "ANG-25-A",
+        "prerequisites": [
+          "ANG-25-S"
+        ],
+        "objective": "Mener une mini-enquête, restituer les préférences des personnages.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-26",
+      "titleEn": "Transport",
+      "titleFr": "Les transports",
+      "period": 4,
+      "priority": "support",
+      "competences": [
+        "L02",
+        "I01",
+        "V01",
+        "G01"
+      ],
+      "modelOral": "We go to school by bus.",
+      "school": {
+        "id": "ANG-26-S",
+        "prerequisites": [
+          "ANG-11-S",
+          "ANG-05-S"
+        ],
+        "objective": "Associer le moyen de déplacement à une situation entendue.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01"
+      },
+      "advanced": {
+        "id": "ANG-26-A",
+        "prerequisites": [
+          "ANG-26-S"
+        ],
+        "objective": "Comparer deux déplacements et expliquer un choix.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-27",
+      "titleEn": "Places in town",
+      "titleFr": "Les lieux de la ville",
+      "period": 5,
+      "priority": "support",
+      "competences": [
+        "L03",
+        "M02",
+        "I01",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "Where is the library? It’s next to the park.",
+      "school": {
+        "id": "ANG-27-S",
+        "prerequisites": [
+          "ANG-11-S",
+          "ANG-26-S"
+        ],
+        "objective": "Identifier un lieu sur un plan simple et demander où il est.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01"
+      },
+      "advanced": {
+        "id": "ANG-27-A",
+        "prerequisites": [
+          "ANG-27-S"
+        ],
+        "objective": "Donner et vérifier un itinéraire oral à plusieurs étapes.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-28",
+      "titleEn": "Shopping",
+      "titleFr": "Les achats",
+      "period": 5,
+      "priority": "support",
+      "competences": [
+        "L02",
+        "I01",
+        "I04",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "How much is it? Two pounds, please.",
+      "school": {
+        "id": "ANG-28-S",
+        "prerequisites": [
+          "ANG-05-S",
+          "ANG-15-S",
+          "ANG-17-S"
+        ],
+        "objective": "Comprendre des prix simples et jouer une commande.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01"
+      },
+      "advanced": {
+        "id": "ANG-28-A",
+        "prerequisites": [
+          "ANG-28-S"
+        ],
+        "objective": "Choisir des achats selon un budget fictif et demander une clarification.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-29",
+      "titleEn": "Celebrations",
+      "titleFr": "Les fêtes et traditions",
+      "period": 5,
+      "priority": "core",
+      "competences": [
+        "I02",
+        "I04",
+        "M01",
+        "S02",
+        "G01",
+        "V01"
+      ],
+      "modelOral": "Happy birthday! Make a wish.",
+      "school": {
+        "id": "ANG-29-S",
+        "prerequisites": [
+          "ANG-03-S",
+          "ANG-21-S"
+        ],
+        "objective": "Échanger des souhaits et observer des usages variés.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": [
+          "ANG-22-S"
+        ]
+      },
+      "advanced": {
+        "id": "ANG-29-A",
+        "prerequisites": [
+          "ANG-29-S"
+        ],
+        "objective": "Comparer deux célébrations à partir de documents contextualisés.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    },
+    {
+      "id": "ANG-30",
+      "titleEn": "English-speaking countries",
+      "titleFr": "Les pays anglophones",
+      "period": 5,
+      "priority": "core",
+      "competences": [
+        "M01",
+        "M02",
+        "M03",
+        "V01"
+      ],
+      "modelOral": "This photo is from Jamaica. What can you see?",
+      "school": {
+        "id": "ANG-30-S",
+        "prerequisites": [
+          "ANG-23-S",
+          "ANG-29-S"
+        ],
+        "objective": "Repérer plusieurs lieux anglophones et comprendre une pratique culturelle.",
+        "assessment": [
+          "listen-action",
+          "oral-task"
+        ],
+        "optionalWrittenSupport": "R01",
+        "recommendedSupport": [
+          "ANG-26-S"
+        ]
+      },
+      "advanced": {
+        "id": "ANG-30-A",
+        "prerequisites": [
+          "ANG-30-S"
+        ],
+        "objective": "Préparer un court exposé oral comparant deux pratiques et coopérer.",
+        "optional": true,
+        "writtenExtension": [
+          "R01",
+          "W01"
+        ]
+      }
+    }
+  ],
+  "note": "Thèmes choisis pour l’application : les notions centrales du parcours oral sont distinguées des contextes d’extension. Les 30 thèmes ne constituent pas une liste officielle obligatoire. Priorité 'support' : proposition de culture et vocabulaire, jamais un verrou nécessaire à la maîtrise des attendus."
+}
