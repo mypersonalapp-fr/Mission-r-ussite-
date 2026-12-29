@@ -40,15 +40,15 @@ H=r'''window.QDK={
 try:
  with sync_playwright() as pw:
   br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,channel='chrome' if os.environ.get('CI') else None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--no-zygote'])
-  p=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('https://fonts.gstatic.com/**',lambda r:r.abort());p.set_default_timeout(120000)
+  p=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('**/mr-math-lm*.js*',lambda r:r.fulfill(status=200,content_type='application/javascript',body='/* isolated prior-stage regression */'));p.route('https://fonts.gstatic.com/**',lambda r:r.abort());p.set_default_timeout(120000)
   p.add_init_script("sessionStorage.setItem('mr-skip','app');window.confirm=()=>true;if(!sessionStorage.getItem('seed056k')){sessionStorage.setItem('seed056k','1');localStorage.setItem('mr-prof',"+json.dumps(json.dumps(profile))+ ");localStorage.setItem('mgram',"+json.dumps(json.dumps(seed))+");}")
   p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHDATA056K&&!!window.MRNIV&&!!window.MRMATHFRACTIONS056H');p.evaluate(H)
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.evaluate("QDK.detail('m056k-01-s')");assert p.locator('#m6-start').is_enabled();p.evaluate("QDK.detail('m056k-03-s')");assert p.locator('#m6-start').is_disabled();p.evaluate("QDK.detail('m056k-01-a')");assert p.locator('#m6-start').is_disabled()
-  inv=p.evaluate('QDK.inventory()');assert len(inv)==816,len(inv);assert len([i for i in inv if i['id'].startswith('m056k-')])==119
+  inv=p.evaluate('QDK.inventory()');assert len(inv)==848,len(inv);assert len([i for i in inv if i['id'].startswith('m056k-')])==119
   assert p.evaluate("save['tab-1']===1&&!MRMATH056B.peek(save,'m056k-14-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='tab-1'))");assert p.evaluate("MRMATH056E.route().id==='m056k-14-s'&&cur===null")
-  print('PASS 816 cours actifs, 119 données, archives et prérequis',flush=True)
+  print('PASS 848 cours actifs, 119 données, archives et prérequis',flush=True)
   r=p.evaluate("QDK.run('m056k-01-s',[true,true])");assert r['score']==8 and r['status']=='review',r;assert not p.evaluate("MRMATH056B.peek(save,'m056k-01-s').certified")
   p.locator('#math-review').click();p.locator('#math-data-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056k-01-s'))")
   for q in p.evaluate("MRMATHDATA056K_DATA.getLevel('m056k-16-s').remedy.slice(0,2)"):

@@ -52,14 +52,14 @@ try:
  with sync_playwright() as pw:
   br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,channel='chrome' if os.environ.get('CI') else None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--no-zygote'])
   def make(prof,storage):
-   p=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('https://fonts.gstatic.com/**',lambda r:r.abort())
+   p=br.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.route('https://fonts.googleapis.com/**',lambda r:r.abort());p.route('**/mr-math-lm*.js*',lambda r:r.fulfill(status=200,content_type='application/javascript',body='/* isolated prior-stage regression */'));p.route('https://fonts.gstatic.com/**',lambda r:r.abort())
    p.add_init_script("sessionStorage.setItem('mr-skip','app');if(!sessionStorage.getItem('seed056mul')){sessionStorage.setItem('seed056mul','1');localStorage.setItem('mr-prof',"+json.dumps(json.dumps(prof))+");localStorage.setItem('mgram',"+json.dumps(json.dumps(storage))+");}")
    p.on('dialog',lambda d:d.accept());p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHMUL056D&&!!window.MRNIV&&!!window.MRMATHADD056C');p.evaluate(H);return p,errs
   p,errs=make(profile,seed)
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.locator('#mvbar [data-mv-nav="journey"]').click();p.locator('[data-mv="math-periods"]').click();assert p.locator('#mr056e [data-m6-period]').count()==5
   p.locator('[data-m6-period="1"]').click();p.locator('[data-m6-domain="calc"]').click();p.locator('[data-m6-course="m056m-01-s"]').click();assert p.locator('#m6-start').is_enabled()
-  inv=p.evaluate('QMul.inventory()');assert len(inv)==816 and len({x['id'] for x in inv})==816
+  inv=p.evaluate('QMul.inventory()');assert len(inv)==848 and len({x['id'] for x in inv})==848
   assert len([x for x in inv if x['domain']=='nb'])==51 and len([x for x in inv if x['id'].startswith('m056a-')])==60 and len([x for x in inv if x['id'].startswith('m056m-')])==61
   assert not any(x['id']=='m056m-27-s' for x in inv) and any(x['id']=='m056m-27-a' for x in inv)
   assert p.evaluate("MRMATHMUL056D_DATA.levels.every(l=>M.some(m=>m.id===l.id))&&MRMATH056E.inventory().filter(x=>MRMATHMUL056D.target(x.id)).every(x=>x.archived)")
@@ -69,7 +69,7 @@ try:
   p.evaluate("start(M.findIndex(m=>m.id==='m-mul'))");assert p.evaluate("MRMATH056E.route().id==='m056m-01-s'&&cur===null")
   p.evaluate("QMul.detail('m056m-01-a')");assert p.locator('#m6-start').is_disabled()
   p.evaluate("QMul.detail('m056m-03-s')");assert p.locator('#m6-start').is_disabled()
-  print('PASS 816 cours actifs, 61 multiplication (posée avancée seulement), 60 addition, 51 numération, 12 anciennes entrées masquées, 204 empreintes intactes et prérequis',flush=True)
+  print('PASS 848 cours actifs, 61 multiplication (posée avancée seulement), 60 addition, 51 numération, 12 anciennes entrées masquées, 204 empreintes intactes et prérequis',flush=True)
   r=p.evaluate("QMul.run('m056m-01-s',['groups','quantity'])");assert r['score']==8 and r['status']=='review' and not p.evaluate("MRMATH056B.peek(save,'m056m-01-s').certified"),r
   actual={z for i in r['items'].values() for z in i.get('errorTypes',[])};assert {'groups','quantity'}<=actual,actual
   p.locator('#math-review').click();p.locator('#math-mul-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056m-01-s'))")
