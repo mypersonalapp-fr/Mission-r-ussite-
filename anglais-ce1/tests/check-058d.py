@@ -27,7 +27,7 @@ def test(br,w):
  for _ in range(5):
   if p.get_by_role('button',name='Continuer',exact=True).count():p.get_by_role('button',name='Continuer',exact=True).first.click()
   else:break
- click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click();assert p.locator('[data-ang058b]').count()==1 and p.locator('[data-ang058c]').count()==1 and p.locator('[data-cga]').count()==5
+ click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click();assert p.locator('[data-ang058b]').count()==1 and p.locator('[data-ang058c]').count()==1 and p.locator('[data-cga]').count()==0
  click('[data-ang058d]');assert p.locator('[data-world]').count()==6
  click('[data-track="A"]');click('[data-world="0"]');assert p.locator('[data-course]').count()==7 and p.locator('[data-course]:disabled').count()==7
  click('#d-back');click('[data-track="S"]');level(1,0);click('#d-test')

@@ -1,4 +1,4 @@
-"""Read-only smoke test of the existing English UI, with synthetic local profile."""
+"""Replacement smoke test: new English only, synthetic local profile and archived scores."""
 import functools,json,os,threading
 from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
@@ -24,15 +24,17 @@ try:
                 else: break
             p.locator('[data-sub="k"]').first.click()
             p.locator('[data-cg]').filter(has_text='Anglais').first.click()
-            p.locator('[data-cga]').first.wait_for()
-            assert p.locator('[data-cga]').count()==5
-            p.locator('[data-cga="2"]').click()
-            assert p.locator('[data-ens]').count()==6
-            p.locator('[data-ens="col"]').click()
-            p.locator('#enlearn').click()
-            assert p.locator('[data-en]').count()==11
+            assert p.locator('[data-ang-new-menu]').count()==1
+            assert p.locator('[data-cga], [data-ens]').count()==0
+            assert p.evaluate("M.every(m=>m.qt!=='ang' && !/^ang-/.test(m.id))")
+            assert p.evaluate("typeof enOpen==='undefined' && typeof enVocOpen==='undefined' && typeof syOpen==='undefined'")
+            for letter in ['b','c','d','e','f','h','i']:
+                p.locator('[data-ang058'+letter+']').click()
+                p.locator('#ang058'+letter).wait_for(state='visible')
+                assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                p.evaluate('culture()')
             assert p.evaluate("save.mrfr_val_s_0===1 && save.mathScore===42 && save['ang-1']===1")
             assert not errors,errors
-            p.close();print(f'PASS {w}px : ancien menu anglais 5 rubriques, 6 jeux/collections couleur/nombres, 11 couleurs, acquis fictifs anglais/français/maths conservés.',flush=True)
+            p.close();print(f'PASS {w}px : 7 nouveaux ateliers accessibles, aucun ancien accès, aucun ancien module actif, acquis fictifs anglais/français/maths conservés.',flush=True)
         br.close()
 finally: server.shutdown()

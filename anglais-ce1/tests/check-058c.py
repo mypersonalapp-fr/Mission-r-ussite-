@@ -23,7 +23,7 @@ def recipe(br,w):
   if p.get_by_role('button',name='Continuer',exact=True).count():p.get_by_role('button',name='Continuer',exact=True).first.click()
   else:break
  click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click()
- assert p.locator('[data-ang058b]').count()==1 and p.locator('[data-cga]').count()==5
+ assert p.locator('[data-ang058b]').count()==1 and p.locator('[data-cga]').count()==0
  click('[data-ang058c]');assert p.locator('[data-theme]').count()==8
  click('#vc-coffre');assert '0 mots rencontrés' in p.locator('.vc-count').inner_text();click('#vc-back')
  click('[data-track="A"]');click('[data-theme="1"]');assert p.locator('[data-session]').first.is_disabled();click('#vc-back')

@@ -19,7 +19,7 @@ def test(br,w):
  for _ in range(5):
   if p.get_by_role('button',name='Continuer',exact=True).count():p.get_by_role('button',name='Continuer',exact=True).first.click()
   else:break
- click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click();assert all(p.locator(f'[data-ang058{x}]').count()==1 for x in ['b','c','d']);assert p.locator('[data-cga]').count()==5
+ click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click();assert all(p.locator(f'[data-ang058{x}]').count()==1 for x in ['b','c','d']);assert p.locator('[data-cga]').count()==0
  click('[data-ang058e]');assert p.locator('[data-world]').count()==8
  click('[data-track="A"]');click('[data-world="0"]');assert p.locator('[data-course]:disabled').count()==p.locator('[data-course]').count();click('#e-back');click('[data-track="S"]');click('[data-world="0"]');click('[data-course="058E-02-S"]');click('#e-guided')
  assert p.locator('#e-spoken').is_disabled();click('#e-listen');assert 'indisponible' in p.locator('#e-status').inner_text();assert p.locator('#e-spoken').is_disabled()

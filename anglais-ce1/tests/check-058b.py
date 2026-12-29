@@ -24,7 +24,7 @@ try:
                 if p.get_by_role("button",name="Continuer",exact=True).count(): p.get_by_role("button",name="Continuer",exact=True).first.click()
                 else: break
             p.locator('[data-sub="k"]').first.click();p.locator('[data-cg]').filter(has_text='Anglais').first.click()
-            assert p.locator('[data-cga]').count()==5
+            assert p.locator('[data-cga]').count()==0
             p.locator('[data-ang058b]').click();assert p.locator('[data-course]').count()==28
             p.locator('[data-track="A"]').click();assert p.locator('[data-course]:disabled').count()==28
             p.locator('[data-track="S"]').click();p.locator('[data-course="058B-07-S"]').click()
