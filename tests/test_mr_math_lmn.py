@@ -42,7 +42,7 @@ try:
       p.evaluate('GO.m()');p.locator(selector).click();assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,selector)
      p.evaluate('GO.m()');p.locator('#m6-calendar').click()
      for n in [15,20,30]:
-      p.locator('[data-m6-duration="'+str(n)+'"]').click();assert p.evaluate("MRMATHLM.dayPlan(save(),undefined,new Date(),"+str(n)+").items.reduce((s,x)=>s+x.minutes,0)<="+str(n))
+      p.locator('[data-m6-duration="'+str(n)+'"]').click();assert p.evaluate("MRMATHLM.dayPlan(save,undefined,new Date(),"+str(n)+").items.reduce((s,x)=>s+x.minutes,0)<="+str(n))
     print('PASS 24 écrans et 18 durées',flush=True)
    p.reload(wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHLM');assert p.evaluate("MRMATHLM.metrics(save).stats.s.certified===4")
    assert not err,err;p.close()
