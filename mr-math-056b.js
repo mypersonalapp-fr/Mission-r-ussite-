@@ -7,8 +7,8 @@
 (function(root){
 'use strict';
 const KEY='mr_math_056b_v1', LIMIT=20, THRESHOLD=0.9;
-const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n','m056a','m056m','m056v','m056cF','m056cG','m056cH','m056cJ','m056cK']);
-const assessed=(step)=>(step.t==='m056d'||step.t==='m056n'||step.t==='m056a'||step.t==='m056m'||step.t==='m056v'||step.t==='m056cF'||step.t==='m056cG'||step.t==='m056cH'||step.t==='m056cJ'||step.t==='m056cK')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
+const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n','m056a','m056m','m056v','m056cF','m056cG','m056cH','m056cJ','m056cK','m056cI']);
+const assessed=(step)=>(step.t==='m056d'||step.t==='m056n'||step.t==='m056a'||step.t==='m056m'||step.t==='m056v'||step.t==='m056cF'||step.t==='m056cG'||step.t==='m056cH'||step.t==='m056cJ'||step.t==='m056cK'||step.t==='m056cI')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
 const scope=()=>typeof root.MRNIV!=='undefined'&&root.MRNIV.lv()==='CE1';
 const eligible=m=>scope()&&!!m&&m.mth&&!m.cp&&!m.ce2&&!m.hist&&!m.train&&Array.isArray(m.steps)&&(!/^rem/.test(m.id)||m.id==='rem');
 const record=(s,id)=>{
