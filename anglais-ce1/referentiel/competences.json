@@ -1,0 +1,216 @@
+{
+  "version": "058A.1",
+  "schoolYear": "2026-2027",
+  "sources": {
+    "BO2020": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+    "transition2026": "https://www.education.gouv.fr/bo/2026/Hebdo12/MENE2602911A",
+    "cycle2": "https://eduscol.education.gouv.fr/4347/enseigner-au-cycle-2?menu_id=69",
+    "attendusCE1": "https://eduscol.education.gouv.fr/sites/default/files/document/2024lvattendus-de-fin-danneece1anglaispdf-105060.pdf"
+  },
+  "notes": [
+    "BO du 30 juillet 2020 applicable au CE1 2026-2027; le BO du 19 mars 2026 s’appliquera au CE1 en 2027-2028.",
+    "L’A1 oral est le cap du cycle 2; les repères CE1 combinent Pré-A1 et A1, sans exiger la certification A1 intégrale fin CE1.",
+    "Les identifiants sont propres à Mission Réussite, et les pages renvoient à la pagination imprimée du document officiel.",
+    "Le contact avec l’écrit est possible s’il soutient l’oral. Lecture autonome, dictée, rédaction et analyse grammaticale explicite ne sont pas des conditions de validation scolaire CE1."
+  ],
+  "competences": [
+    {
+      "id": "L01",
+      "axis": "listening",
+      "objective": "Comprendre une histoire illustrée courte, retrouver des personnages et l’ordre des actions",
+      "source": "attendusCE1",
+      "pages": [
+        1,
+        2
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "L02",
+      "axis": "listening",
+      "objective": "Repérer des informations familières dans des annonces, échanges et consignes ritualisés",
+      "source": "attendusCE1",
+      "pages": [
+        3,
+        4
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "L03",
+      "axis": "listening",
+      "objective": "Exécuter des actions simples après une instruction orale",
+      "source": "attendusCE1",
+      "pages": [
+        5,
+        6
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "P01",
+      "axis": "phonetics",
+      "objective": "Discriminer des contrastes sonores et reproduire rythme, accent et intonation",
+      "source": "attendusCE1",
+      "pages": [
+        6,
+        7
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "S01",
+      "axis": "speaking",
+      "objective": "Reproduire des formulations courtes et modèles oraux",
+      "source": "attendusCE1",
+      "pages": [
+        7,
+        8
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "S02",
+      "axis": "speaking",
+      "objective": "Raconter une suite d’événements à partir de supports",
+      "source": "attendusCE1",
+      "pages": [
+        8,
+        9
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "S03",
+      "axis": "speaking",
+      "objective": "Se présenter et décrire goûts, émotions et environnement familier",
+      "source": "attendusCE1",
+      "pages": [
+        10,
+        11
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "I01",
+      "axis": "interaction",
+      "objective": "Échanger des informations dans une situation familière",
+      "source": "attendusCE1",
+      "pages": [
+        11,
+        12
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "I02",
+      "axis": "interaction",
+      "objective": "Exprimer un souhait ou une émotion et réagir à autrui",
+      "source": "attendusCE1",
+      "pages": [
+        13,
+        13
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "I03",
+      "axis": "interaction",
+      "objective": "Demander de répéter, clarifier et épeler oralement",
+      "source": "attendusCE1",
+      "pages": [
+        14,
+        14
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "I04",
+      "axis": "interaction",
+      "objective": "Ouvrir, entretenir et terminer un échange avec politesse",
+      "source": "attendusCE1",
+      "pages": [
+        15,
+        16
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "M01",
+      "axis": "mediation",
+      "objective": "Comparer des pratiques culturelles familières sans stéréotypes",
+      "source": "attendusCE1",
+      "pages": [
+        17,
+        17
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "M02",
+      "axis": "mediation",
+      "objective": "Aider quelqu’un à comprendre une information illustrée ou un besoin",
+      "source": "attendusCE1",
+      "pages": [
+        17,
+        18
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "M03",
+      "axis": "mediation",
+      "objective": "Coopérer oralement en donnant des consignes et en sollicitant une contribution",
+      "source": "attendusCE1",
+      "pages": [
+        19,
+        19
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "R01",
+      "axis": "reading",
+      "objective": "Associer ponctuellement un mot ou une formule déjà connue à sa trace écrite",
+      "source": "attendusCE1",
+      "pages": [
+        1,
+        1
+      ],
+      "scope": "oral-supported-writing"
+    },
+    {
+      "id": "W01",
+      "axis": "writing",
+      "objective": "Reproduire à titre facultatif une trace écrite familière",
+      "source": "attendusCE1",
+      "pages": [
+        1,
+        1
+      ],
+      "scope": "optional-writing"
+    },
+    {
+      "id": "G01",
+      "axis": "grammar",
+      "objective": "Utiliser à l’oral des structures mémorisées dans un contexte communicatif",
+      "source": "attendusCE1",
+      "pages": [
+        3,
+        4
+      ],
+      "scope": "school-core"
+    },
+    {
+      "id": "V01",
+      "axis": "vocabulary",
+      "objective": "Mobiliser le lexique familier dans des échanges et comprendre les mots contextualisés",
+      "source": "attendusCE1",
+      "pages": [
+        1,
+        4
+      ],
+      "scope": "school-core"
+    }
+  ]
+}
