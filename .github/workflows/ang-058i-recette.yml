@@ -1,0 +1,19 @@
+name: MR-ANG-058I recette
+on:
+  push:
+    branches: [mr-ang-058i-grammaire]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recette-058i:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node anglais-ce1/tests/check-058i-data.cjs
+      - run: python -m pip install playwright==1.57.0
+      - run: python anglais-ce1/tests/check-058i.py
