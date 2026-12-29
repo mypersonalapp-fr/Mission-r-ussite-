@@ -61,7 +61,7 @@ def test(br,w):
  p.close();print(f'PASS {w}px : accès historique, 6 univers, audio absent et arrêt sans note, 8/10 puis 9/10, banque, avancé, dessin/ordre/déplacement, deux accents simulés, sauvegarde, autres acquis préservés.',flush=True)
 try:
  with sync_playwright() as pw:
-  br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,args=['--no-sandbox','--disable-dev-shm-usage'])
+  br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,channel='chrome' if os.environ.get('CI') else None,args=['--no-sandbox','--disable-dev-shm-usage'])
   for w in map(int,os.environ.get('ANG_WIDTHS','320,428').split(',')):test(br,w)
   br.close()
 finally:sv.shutdown()
