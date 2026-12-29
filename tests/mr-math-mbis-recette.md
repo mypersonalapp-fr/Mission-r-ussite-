@@ -76,7 +76,7 @@ L'audit inspecte les 846 objets de niveaux actifs et vérifie leur titre, object
 
 ### Différenciation pédagogique : ce qui est réellement prouvé
 
-L'audit compte 51 paires dont les ensembles de formes techniques d'évaluation diffèrent (kind, clés de données/visuels et type/dimension de réponse) ; 361 paires utilisent les mêmes formes techniques, avec des questions différentes, et selon les compétences des données, tailles, contraintes ou stratégies différentes. **Ce comptage ne prouve pas une difficulté ou une stratégie supérieure sur chaque question**. Il évite de confondre deux variantes d'énoncé et deux approches pédagogiques. Parmi les 361 paires de même forme technique, une seconde heuristique reproductible compare les ensembles de variantes/contrôles non numériques (opération, regroupement, reste, valeur manquante, stratégie, méthode, type de représentation…), puis les énoncés après neutralisation des nombres :
+Avant micro-correction (version 7b91ad2e), l'audit compte 51 paires dont les ensembles de formes techniques d'évaluation diffèrent (kind, clés de données/visuels et type/dimension de réponse) ; 361 paires utilisent les mêmes formes techniques, avec des questions différentes, et selon les compétences des données, tailles, contraintes ou stratégies différentes. **Ce comptage ne prouve pas une difficulté ou une stratégie supérieure sur chaque question**. Il évite de confondre deux variantes d'énoncé et deux approches pédagogiques. Parmi les 361 paires de même forme technique, une seconde heuristique reproductible compare les ensembles de variantes/contrôles non numériques (opération, regroupement, reste, valeur manquante, stratégie, méthode, type de représentation…), puis les énoncés après neutralisation des nombres :
 
 | Profil d'écart | Paires | Interprétation prudente |
 | --- | ---: | --- |
@@ -88,6 +88,70 @@ L'audit compte 51 paires dont les ensembles de formes techniques d'évaluation d
 Exemples des 7 : construire mille (m056n-05), bilan addition/soustraction (m056a-30), bilan division (m056v-29), révisions mentales (m056f-36), problèmes de masse/contenance (m056g-26), tangram (m056j-093). Exemples des 47 : signes +/−/= (m056a-03), groupes égaux (m056m-03), inventer un problème (m056g-35), tracer une longueur (m056i-04). Dans les 307, une situation de partage peut avoir des quantités et une formalisation différentes, mais le mécanisme de réponse reste le même. Les 47 ID précis sont produits par le test ; ils ne sont pas déclarés inadéquats sans examen humain et ne doivent pas être reconstruits en bloc.
 
 Vérifications représentatives : numération avec chiffres dépassant les groupements simples ; addition avec quantités plus grandes ; partage avancé avec division symbolique ; multiplication avec groupes plus grands ; mental avec nombres plus élevés ; fractions avec représentations distinctes ; géométrie avec plan plus étendu ; données avec valeurs et catégories différentes ; longueur avec conversions supplémentaires ; rang avec réponse gauche/droite. Un exemple audio/texte partagé dans la paire de quarts d'heure m056i-30 (supports d'horloge distincts) est une répétition de règle, et non une banque dupliquée. Quelques libellés de générateurs appellent une relecture linguistique (par exemple « de images » dans une question de multiplication, « de Inès » dans une addition). Les traiter dans un micro-correctif textuel ciblé en conservant tous les ID, valeurs attendues, banques et états persistés ; éviter de retoucher les générateurs de sélection/déduplication au point de renouveler inutilement les supports. Rejouer l'audit et la recette de non-régression après toute correction. Le mini-exemple d'horloge partagé peut être explicité en avancé par un exemple chiffré différent à ID constant, sans changement de compétence. Aucun niveau manquant n'est justifié par ces limites : la reconstruction serait disproportionnée. La qualité de différenciation pédagogique exhaustive reste une revue humaine, particulièrement les formes identiques.
+
+### Revue explicite des 47 paires à énoncé normalisé identique (7b91ad2e)
+
+Ce tableau examine les 30 questions classées dans les trois banques de chacun des deux niveaux. La première colonne donne l’ID scolaire ; l’ID avancé est le même avec le suffixe `-a`. Les plages décrivent les banques réellement générées, pas une promesse de difficulté individuelle. « Charge » désigne un ou plusieurs rangs/termes choix supplémentaires, sans prétendre une nouvelle stratégie ; « numérique » signale essentiellement la même procédure sur des valeurs différentes ; « contrainte » indique une différence de tâche objectivable. Les 18 + 13 + 1 + 15 lignes font bien 47.
+
+| ID scolaire | Écart observé S → A, justification |
+| --- | --- |
+| m056a-03-s | Numérique : choix du signe sur termes 10–97 → 106–957 ; mêmes signes et emplacements. |
+| m056a-06-s | Numérique : droite graduée, départs/sauts plus importants ; même mécanisme d'avance. |
+| m056a-07-s | Numérique : droite graduée, départs/reculs plus importants ; même mécanisme de recul. |
+| m056a-08-s | Charge : décomposer des nombres à deux chiffres puis à trois chiffres, avec rang des centaines ; même décomposition. |
+| m056a-09-s | Charge : retirer dizaines/unités puis centaines/dizaines/unités ; même décomposition. |
+| m056a-10-s | Charge : ajout/retrait de dizaines dans un nombre à deux puis trois chiffres ; mêmes deux opérations. |
+| m056a-11-s | Numérique : travail des centaines, premier terme 206–497 → 504–895 ; même rang. |
+| m056a-13-s | Charge : addition posée à deux puis trois colonnes, sans retenue. |
+| m056a-14-s | Charge : addition posée à deux puis trois colonnes, une retenue dans les deux banques. |
+| m056a-15-s | Numérique : plusieurs retenues et trois colonnes dans les deux cas, termes 114–294 → 254–669. |
+| m056a-16-s | Charge : addition de trois termes mixtes (un terme peut avoir trois chiffres) puis trois termes systématiquement à trois chiffres. Même nombre de termes et méthodes. |
+| m056a-18-s | Charge : soustraction posée de deux puis trois colonnes, avec zéro échange dans les deux cas. |
+| m056a-19-s | Charge : deux puis trois colonnes, avec un échange dans les deux cas. |
+| m056a-20-s | Numérique : au moins deux échanges dans les deux cas, valeurs supérieures en avancé. |
+| m056a-21-s | Numérique : zéros et échanges présents dans les deux cas, même algorithme. |
+| m056a-22-s | Charge : opération inverse addition/soustraction avec deux puis trois chiffres, même relation. |
+| m056a-23-s | Charge/contrainte numérique : terme manquant et complément à 10 ou 100 puis 1 000, même stratégie inverse. |
+| m056a-26-s | Numérique : vérification par opération inverse, différence 0–9 dans les deux cas ; calculs plus grands. |
+| m056m-03-s | Numérique : groupes égaux, second facteur jusqu'à 10 puis 12 ; même manipulation. |
+| m056m-05-s | Numérique : dessiner des rangées, second facteur jusqu'à 10 puis 12 ; même construction. |
+| m056m-06-s | Numérique : addition répétée, groupes de taille jusqu'à 10 puis 12 ; même procédure. |
+| m056m-07-s | Numérique : facteurs récupérés depuis une addition répétée ; deuxième facteur jusqu'à 12. |
+| m056m-08-s | Numérique : construire l'addition répétée ; même réponse composée et 3–4 choix. |
+| m056m-09-s | Numérique : reconnaître × ; quatre signes proposés dans les deux cas, seul le produit change (médiane même plus faible en avancé). |
+| m056m-10-s | Contrainte numérique : sauts de 1–10 puis 11–30, produit plafonné à 100 ; moins de sauts mais plus longs, même droite. |
+| m056m-11-s | Numérique : lignes/colonnes, second facteur jusqu'à 10 puis 12 ; même représentation. |
+| m056m-12-s | Numérique : inversion des dimensions et total, second facteur jusqu'à 10 puis 12 ; même commutativité. |
+| m056m-23-s | Contrainte numérique : produit voisin de tables connues puis facteurs 11–20 (hors tables usuelles), même ajout d'un groupe. |
+| m056m-24-s | Charge numérique : décomposition de 11–38 puis 40–96, multiplicateur 2–7 puis 4–10 ; même distributivité. |
+| m056m-26-s | Numérique : comparer deux produits dont les facteurs vont jusqu'à 10 puis 20 ; même comparaison. |
+| m056m-30-s | **Micro-corrigé** : même tables 0–10, mais les produits directs positifs deviennent des transferts à partir d'un produit voisin connu (+/− un groupe) en avancé, en plus des facteurs manquants existants. |
+| m056g-35-s | Contrainte de distribution : 3/30 problèmes inventés à partir d'une multiplication en scolaire, 14/30 en avancé (contre addition/soustraction) ; même grille adulte à 3 critères. |
+| m056i-04-s | Contrainte réelle : tracer sur graduation 0 puis départ 1–3 ; l'avancé doit ajouter le décalage. |
+| m056i-09-s | Numérique : comparaison m/cm, tailles plus grandes ; même conversion en centimètres. |
+| m056i-15-s | Numérique : comparaison kg/g, tailles plus grandes ; même conversion en grammes. |
+| m056i-19-s | Charge réelle : portefeuille 3–6 puis 3–8 pièces/billets, valeurs jusqu'à 500 puis 5 000 centimes. |
+| m056i-20-s | Contrainte réelle : 10 puis 12 dénominations disponibles, choix supplémentaires pour construire la somme. |
+| m056i-21-s | **Micro-corrigé** : générateur précédent identique (3 contre 4 pièces, ≤500 c). L'avancé compare après deux ajouts équivalents de décompositions différentes (billet / plusieurs billets), sans devoir recomptabiliser la somme ajoutée. |
+| m056i-22-s | Numérique : quatre prix, deux sens d'ordre dans les deux banques, montants supérieurs en avancé. |
+| m056i-23-s | Numérique : écrire euros/centimes à virgule ; 0–9 ct et deux décimales dans les deux banques, euros plus nombreux en avancé. |
+| m056i-24-s | Numérique : décomposer une somme en euros et centimes ; même division par 100, somme supérieure en avancé. |
+| m056i-26-s | Contrainte réelle : 10 → 12 dénominations pour rendre la monnaie, achats plus chers ; mêmes opérations et écart à rendre comparable. |
+| m056i-31-s | **Micro-corrigé** : générateur précédent identique. L'avancé lit un horaire de départ et calcule un second rendez-vous ±12 h en gardant les minutes ; le cadran affiche le repère initial, non la solution. |
+| m056i-32-s | **Micro-corrigé** : générateur précédent identique, réglage par quarts d'heure. L'avancé calcule un horaire relatif +45 min ou −30 min avant de régler l'horloge. |
+| m056i-34-s | Numérique : comparaison h/min sur durées plus longues ; même conversion. |
+| m056i-35-s | Charge numérique : durée 15–105 min → 15–225 min ; davantage de passages d'heure, même calcul. |
+| m056i-37-s | Charge numérique : horaire et durée par quarts d'heure jusqu'à 105 puis 225 min ; plus de passages d'heure possibles. |
+
+### Micro-corrections sans régénération des banques
+
+La sauvegarde intermédiaire est le commit `7b91ad2e379271b999963870020ce1b517489665`. Le correctif intervient après la génération déterministe : **18 supports de transfert M30, 46 supports I21, 46 I31 et 46 I32**, y compris les occurrences dans le bilan cumulatif, plus l'exemple d'horloge I30 au texte auparavant identique. Les règles mathématiques sont recalculées indépendamment dans `mr-math-mbis-micro-audit.cjs`. 85 libellés de C et 49 libellés de D ont reçu une correction d'élision française ciblée (par exemple « d'images », « d'Inès »), sans toucher l'algorithme de sélection ni les nombres.
+
+Comparatif automatisé avant/après des 9 045 tâches des trois modules modifiés : même liste ordonnée d'identifiants, mêmes résultats attendus, mêmes types, mêmes phases et mêmes emplacements de chaque banque, mêmes titres/objectifs/périodes. Aucun changement de réponse ni de clés de progression. Trois fichiers de données et leurs versions de chargement dans l'index sont les seuls changements fonctionnels. Aucun autre domaine, français, CP/CE2 ni acquis utilisateur n'est modifié.
+
+Les quatre paires visées changent désormais de structure de données, sans changer l'interface ni le type de réponse. Nouveau bilan heuristique : **55 paires de forme différente**, 357 de forme identique (7 contrôles différents, 307 consignes différentes hors nombres, **43** consignes normalisées identiques). Aucune répétition de narration d'exemple identique entre paires. Les 43 restantes comportent des procédures légitimement communes, des contraintes et des amplitudes numériques variables argumentées ci-dessus ; cela ne prouve toujours pas un approfondissement de stratégie complètement différent pour chacune. Il faut éviter d'imposer artificiellement deux stratégies à une compétence comme le signe × uniquement pour satisfaire un chiffre. Les cas « numérique » restent la cible d'une revue pédagogique humaine, pas un trou de couverture.
+
+Les audits spécialisés C/D/I et M-BIS statiques ont réussi ainsi que le comparatif de conservation. Une nouvelle recette navigateur et une simulation annuelle du commit fonctionnel corrigé sont à exécuter. Aucune clôture de production ne découle de cet audit seul.
 
 ## Cinq périodes et parcours
 
@@ -106,7 +170,7 @@ Les deux niveaux de la compétence multiplication mentale par 10 (m056f-29-s/a) 
 
 Preuves déjà disponibles (commit fonctionnel exact 2078fd19) : [QA intégrale 52473421119](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52473421119) et [parcours annuels 52473421177](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52473421177), réussies. Les 3 enfants fictifs ont effectué 1 670 validations de niveau et 16 700 réponses réelles dans les contrôles du navigateur. Les deux parcours scolaires complets ont validé 412 niveaux chacun et zéro avancé. Le troisième a validé 412 scolaires et 434 avancés séparément. Le test annuel recharge le profil après chaque tranche de 50 niveaux et relit les acquisitions ; les diagnostics insuffisants exigent une banque de remplacement. Les tests spécialisés vérifient le refus de 8/10, remédiation, conservation des acquis et nouveaux exercices ; le seuil est 90 %. Français : les 552 niveaux et leurs 10 200 réponses de non-régression ont réussi.
 
-Test complémentaire ciblé : `test_mr_math_mbis.py` reproduit le passage du scolaire vers l'avancé sur un couple de chacun des dix domaines et un complément L/M, en utilisant les contrôles du navigateur, sans certifications injectées. À l'arrêté de ce rapport, 3 couples distincts (numération, addition, multiplication) sont effectivement passés avec contrôles du verrou avant scolaire et intégrité du score après l'avancé. Le test complémentaire complet n'est pas revendiqué terminé à cet instant (exécution locale lente). Les 412/412 correspondances et les parcours annuels intégraux restent couverts par la CI antérieure portant exactement sur les mêmes fichiers fonctionnels.
+Test complémentaire ciblé : `test_mr_math_mbis.py` reproduit le passage du scolaire vers l'avancé sur un couple de chacun des dix domaines et un complément L/M, en utilisant les contrôles du navigateur, sans certifications injectées. Sur le candidat 7b91ad2e, test complémentaire effectivement terminé : 11 paires réelles (les 10 domaines et un complément L/M), 22 niveaux, 220 réponses, 434 avancés verrouillés au départ, score scolaire inchangé après l'avancé et persistance après réouverture. Ce test a été exécuté avant les quatre micro-corrections ci-dessous. La recette intégrale est relancée pour le nouveau candidat, sans publication.
 
 ## Registre des 15 actions
 
@@ -125,8 +189,8 @@ Test complémentaire ciblé : `test_mr_math_mbis.py` reproduit le passage du sco
 | 11 | Graphe acyclique, prérequis direct apparié, aucune dépendance A obligatoire pour S ; simulations réelles complètes. |
 | 12 | Compteurs s/a et acquis séparés, rechargements périodiques dans les trois simulations. |
 | 13 | Cinq périodes vérifiées ; dates de rattachement non manquantes, concordance de chaque paire. |
-| 14 | Aucune anomalie d'appariement à corriger. Les petites imperfections linguistiques et la différenciation fine sont des limites réelles de qualité signalées, pas des niveaux manquants. |
-| 15 | Ce rapport et les tests exécutables, version précédente et candidat référencés. |
+| 14 | Aucune anomalie d'appariement. Quatre paires réellement faibles renforcées ; 134 élisions corrigées et exemple d'horloge clarifié. La revue de différenciation fine reste une limite qualitative, pas un niveau manquant. |
+| 15 | Ce rapport et les tests exécutables, version précédente et candidat référencés, liste des 47 et micro-corrections documentées. |
 
 ## 057-MATH — inventaire de nettoyage, sans suppression destructive
 
@@ -143,10 +207,10 @@ Fichiers hérités effectivement chargés par `index.html` :
 | mr-math-056e-plan.js | Inventaire initial employé par le plan actif, puis filtré/augmenté par les modules B–M. |
 | mr-math-056e.js | Vue de parcours CE1, calcul des prérequis, progression distincte, historique, statut et redirections vers les missions. |
 
-Les scripts sont référencés dans l'index ; certains fournissent le moteur réellement actif. Les autres peuvent partager le même contexte de chargement, des ressources CP/CE2 ou les anciennes clés. On ne peut pas inférer de l'archivage des 232 niveaux que ces six fichiers sont obsolètes. Les tests de non-régression de la recette 056N incluent CP/CE2, français et autres matières. Le retrait **fonctionnel** de l'ancien catalogue est démontré ; l'effacement **physique** de ressources n'est ni nécessaire à ce retrait ni sûr sans analyse fine des usages et test de suppression. Aucune modification du français, aucune suppression de données ou de fichiers communs dans cette branche d'audit.
+Les scripts sont référencés dans l'index ; certains fournissent le moteur réellement actif. Les autres peuvent partager le même contexte de chargement, des ressources CP/CE2 ou les anciennes clés. On ne peut pas inférer de l'archivage des 232 niveaux que ces six fichiers sont obsolètes. Les tests de non-régression de la recette 056N incluent CP/CE2, français et autres matières. Le retrait **fonctionnel** de l'ancien catalogue est démontré ; l'effacement **physique** de ressources n'est ni nécessaire à ce retrait ni sûr sans analyse fine des usages et test de suppression. Aucune modification du français, aucune suppression de données ou de fichiers communs dans cette branche de contrôle et micro-correction.
 
 ## Décision de livraison
 
 M-BIS est concluant **pour l'existence des paires, les banques et les règles fonctionnelles**. Les revues pédagogiques et linguistiques humaines exhaustives et les appareils iPhone/Android physiques restent des limites, distinctes de la validation des travaux logiciels. Ne pas fabriquer 22 versions scolaires non exigées uniquement pour obtenir un chiffre symétrique.
 
-Les preuves 056L (progression), 056N (recette) existent déjà sur le candidat, cf. rapport 056N. Nettoyage 057-MATH : anciens niveaux hors catalogue, archives et ressources communes conservées ; une suppression physique exhaustive n'est pas affirmée. Aucun contenu, interface, profil enfant ni donnée persistée n'est modifié par cet audit complémentaire. Publication finale à autoriser et vérifier en production avant clôture et poursuite de l'anglais.
+Les preuves 056L (progression), 056N (recette) existent déjà sur le candidat, cf. rapport 056N. Nettoyage 057-MATH : anciens niveaux hors catalogue, archives et ressources communes conservées ; une suppression physique exhaustive n'est pas affirmée. Cet audit ne modifie aucun profil ni donnée persistée. Les micro-corrections fonctionnelles ci-dessus portent exclusivement sur les trois banques de mathématiques ciblées et ne changent aucune réponse attendue ou identité de support. Publication finale à autoriser et vérifier en production avant clôture et poursuite de l'anglais.

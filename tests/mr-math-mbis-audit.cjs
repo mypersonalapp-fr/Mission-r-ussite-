@@ -100,8 +100,9 @@ for(const [domain,,name] of modules){
 }
 assert.deepEqual(periodOverrides.sort(),['m056f-29-a','m056f-29-s']);
 assert.deepEqual([evals,exampleCount,allTaskIDs.size],[25380,1692,36378]);
-assert.deepEqual([distinctShape,crossSameShape,crossSameNarration],[51,361,1]);
-assert.deepEqual(Object.values(sameShapeDetails).map(x=>x.length),[7,307,47]);
+assert.deepEqual([distinctShape,crossSameShape],[55,357]);
+assert.deepEqual(Object.values(sameShapeDetails).map(x=>x.length),[7,307,43]);
+assert.equal(crossSameNarration,0); // après micro-correction de l'exemple d'horloge
 assert.deepEqual(periods,{1:{s:75,a:75},2:{s:99,a:99},3:{s:92,a:95},4:{s:78,a:86},5:{s:68,a:79}});
 let visiting=new Set(),done=new Set();
 function dfs(id){if(done.has(id))return;assert(!visiting.has(id),'cycle '+id);visiting.add(id);for(const parent of [...new Set([...(by.get(id).pre||[]),...(by.get(id).required||[])])])dfs(parent);visiting.delete(id);done.add(id)}

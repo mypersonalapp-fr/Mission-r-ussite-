@@ -1,6 +1,6 @@
 /* MR-MATH-056D pédagogique : construire le sens de la multiplication avant les automatismes. */
 (function(root){'use strict';
-const VERSION='mul-056d-1',ID=(k,m)=>'m056m-'+String(k).padStart(2,'0')+'-'+m;
+const VERSION='mul-056d-2-mbis',ID=(k,m)=>'m056m-'+String(k).padStart(2,'0')+'-'+m;
 const raw=[
 ['Comprendre la multiplication',1,'Réunir plusieurs groupes contenant la même quantité.'],
 ['Reconnaître des groupes identiques',1,'Vérifier que tous les groupes contiennent autant d’objets.'],
@@ -110,6 +110,24 @@ function level(k,mode){let spec=specs[k-1],get=(phase,sk=k,preset=null,special=n
  let ex=[get('example',k===31?1:k,mode==='s'?refs[k]:null),get('example',k===31?24:k)],guided=Array.from({length:3},(_,i)=>get('guided',k===31?[6,12,24][i]:k,null,tableFor[k]&&i===0?'construct':null)),practice=Array.from({length:5},(_,i)=>get('practice',k===31?[10,18,22,25,29][i]:k)),banks=cum.map(list=>Array.from({length:10},(_,i)=>get('assessment',k===31?(mode==='s'&&list[i]===27?28:list[i]):k))),remedy=Array.from({length:5},(_,i)=>get('remediation',k===31?[3,8,24,25,28][i]:k));
  return {id:ID(k,mode),k,mode,title:spec.title,goal:spec.goal,period:spec.period,examples:ex.map(example),guided,practice,banks,remedy}}
 for(let {skill:k} of specs){if(k!==27)levels.push(level(k,'s'));levels.push(level(k,'a'))}
+// MBIS : transfert du résultat connu en avancé, sans régénérer les banques.
+// Les anciens calculs/réponses et IDs restent valables ; seule l'approche
+// proposée change. Les facteurs manquants et produits avec zéro sont gardés.
+const mbisElision=text=>text.replace(/\bde (Inès|Amir|Oscar|Émile|Aya|Ilyes|autocollants|images)\b/g,'d’$1');
+for(const q of Object.values(tasks)){
+ q.prompt=mbisElision(q.prompt);
+ if(q.skill===30&&q.mode==='a'&&q.kind==='number'&&!q.data.missing&&q.data.a>0&&q.data.b>0){
+  const {a,b}=q.data,z=a*b,known=a===1?2:a-1,knownProduct=known*b,delta=z-knownProduct;
+  Object.assign(q.data,{known,knownProduct,mbisTransfer:true});
+  q.prompt='Automatisme : tu sais que '+display(known,b)+' = '+knownProduct+'. Utilise ce résultat pour retrouver '+display(a,b)+'.';
+  q.explain=(delta>0?'Ajoute une fois ':'Retire une fois ')+b+' : '+knownProduct+(delta>0?' + ':' − ')+b+' = '+z+'.';
+  q.hint=q.explain;q.ok='Oui. '+q.explain;q.method='mental';q.alternatives=['mental','groups','decompose'];
+ }
+ const data={...q.data};if(q.kind==='choice'||q.kind==='repeated')data.options=data.options.slice().sort();
+ q.sig=JSON.stringify([q.kind,data,q.expected,q.prompt.normalize('NFC').replace(/\s+/g,' ')]);
+}
+for(const l of levels)l.examples=l.examples.map(e=>example(tasks[e.mulExample]));
+
 const meta=levels.map(l=>({id:l.id,period:l.period,domain:[28,29].includes(l.k)?'prob':'calc',track:l.mode,pre:(l.mode==='a'?[ID(l.k===27?24:l.k,'s')]:(PRE[l.k]||[]).map(k=>ID(k,'s'))).concat(l.k===29?['m056a-29-s']:[]),required:(l.mode==='a'?[ID(l.k===27?24:l.k,'s')]:(PRE[l.k]||[]).map(k=>ID(k,'s'))),...(l.mode==='a'?{reason:l.k===27?'Découverte facultative du calcul posé, attendu au CE2. Aucune compétence scolaire n’en dépend.':'Approfondissement facultatif : nouveaux contextes, facteurs à retrouver, raisonnements et nombres plus grands.'}:{})}));
 const getLevel=id=>levels.find(x=>x.id===id);
 const mission=(l,b=0)=>({id:l.id,name:l.title+(l.mode==='a'?' · Avancé':''),sub:l.goal,cls:'gn',badge:'✖️',mth:true,mathMul056D:true,_sp:true,mathContentVersion:VERSION+'-b'+b,steps:JSON.parse(JSON.stringify([...l.examples,...l.guided,...l.practice,...l.banks[b]]))});

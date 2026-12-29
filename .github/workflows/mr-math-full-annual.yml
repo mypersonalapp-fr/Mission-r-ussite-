@@ -1,7 +1,7 @@
 name: MR-MATH-056N parcours annuels
 on:
   push:
-    branches: [mr-math-lmn-audit]
+    branches: [mr-math-lmn-audit, mr-math-mbis-audit]
   workflow_dispatch:
 jobs:
   parcours:

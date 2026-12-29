@@ -1,4 +1,4 @@
-(function(root){'use strict';const VERSION='measures-056i-1',ID=(k,m)=>'m056i-'+String(k).padStart(2,'0')+'-'+m,ADV_ONLY=new Set([39,40,41,42]);
+(function(root){'use strict';const VERSION='measures-056i-2-mbis',ID=(k,m)=>'m056i-'+String(k).padStart(2,'0')+'-'+m,ADV_ONLY=new Set([39,40,41,42]);
 const titles=['Choisir une unité de longueur','Comparer des longueurs par superposition','Mesurer avec une règle graduée','Tracer une longueur donnée','Relier mètre et centimètre','Relier kilomètre et mètre','Convertir des longueurs composées','Estimer les longueurs du quotidien','Comparer des longueurs en unités différentes','Résoudre des problèmes de longueur','Choisir entre gramme et kilogramme','Comparer des masses à la balance','Peser avec des masses étalons','Relier kilogramme et gramme','Comparer des masses exprimées différemment','Estimer une masse','Résoudre des problèmes de masse','Échanger euros et centimes','Compter des pièces et des billets','Constituer une somme','Comparer deux portemonnaies','Ranger des prix','Lire et écrire une somme à virgule','Convertir euros et centimes','Simuler un achat','Rendre la monnaie','Gérer un budget fictif','Lire les heures entières','Lire les demi-heures','Lire les quarts d’heure','Distinguer matin et après-midi','Régler les aiguilles de l’horloge','Relier heures, minutes et quarts d’heure','Comparer des durées','Calculer une durée entre deux instants','Additionner et soustraire des durées','Résoudre un problème d’horaire','Bilan des grandeurs et mesures','Millimètres et décimètres','Découvrir les contenances','Lire les minutes intermédiaires','Calendrier, secondes et semaines'];
 const goals=['Je choisis cm, m ou km selon la grandeur.','J’aligne les départs et compare les extrémités.','Je place la règle au début du segment.','Je construis un segment à partir de sa mesure.','1 m = 100 cm.','1 km = 1 000 m.','Je compose et décompose des mesures sans tableau de conversion.','Je m’appuie sur des références.','Je convertis dans la même unité avant de comparer.','Je repère les données et calcule dans une unité commune.','Je choisis g ou kg selon l’objet.','Je compare les plateaux de la balance.','Je cherche les masses qui équilibrent la balance.','1 kg = 1 000 g.','Je compare après conversion.','Je me sers de masses de référence.','Je combine des masses.','100 centimes = 1 €.','Je calcule la valeur totale des pièces.','Je forme une somme de plusieurs manières.','Je compare la valeur des sommes.','Je range les prix.','Je distingue 2,05 € de 2,50 €.','Je décompose une somme en euros et centimes.','Je prépare le paiement exact.','Je constitue la monnaie à rendre.','Je respecte un budget fictif.','Je lis les aiguilles.','Une demi-heure dure 30 minutes.','Un quart d’heure dure 15 minutes.','Je relie 3 h de l’après-midi à 15 h.','Je positionne les deux aiguilles.','Une heure dure 60 minutes.','Je ramène les durées à une même unité.','Je compte le temps écoulé dans la journée.','Je réunis ou retire des durées.','Je détermine une heure de départ ou d’arrivée.','Je réinvestis les grandeurs.','Je découvre des unités supplémentaires.','Je compose des volumes simples.','Je lis les minutes intermédiaires.','Je relie des unités de temps complémentaires.'];
 const domain=k=>k<=17||[38,39,40].includes(k)?'mes':k<=27?'money':'temps',period=k=>k<=4||[11,12,28].includes(k)?1:k<=8||[13,14,18,19,20,24,29,30].includes(k)?2:k<=17||k<=23||[25,26,31,32,33,34].includes(k)?3:k===27||[35,36,37].includes(k)?4:5;
@@ -42,6 +42,52 @@ function task(k,m,phase,level){for(let tr=0;tr<30000;tr++){let n=++serial,q=make
 const example=q=>({t:'teach',title:titles[q.skill-1]+' · Exemple illustré',say:q.prompt+' '+q.explain,html:`<div class="mi-example"><p class="big">${esc(q.prompt)}</p><div data-measure-v="${esc(q.id)}"></div><p><strong>Je comprends :</strong> ${esc(q.explain)}</p></div>`,measureExample:q.id});
 function level(k,m){let s=spec[k-1],pool=Array.from({length:37},(_,i)=>i+1).concat(m==='a'?[39,40,41,42]:[]),get=(phase,i)=>task(k===38?pool[(i+({example:0,guided:7,practice:12,assessment:3,remediation:23}[phase]||0))%pool.length]:k,m,phase,k);return {id:ID(k,m),k,mode:m,title:s.title,goal:s.goal,period:s.period,domain:s.domain,universe:s.universe,examples:[0,1].map(i=>example(get('example',i))),guided:[0,1,2].map(i=>get('guided',i)),practice:Array.from({length:5},(_,i)=>get('practice',i)),banks:Array.from({length:3},(_,j)=>Array.from({length:10},(_,i)=>get('assessment',j*10+i))),remedy:Array.from({length:5},(_,i)=>get('remediation',i))}}
 for(let k=1;k<=42;k++){if(!ADV_ONLY.has(k))levels.push(level(k,'s'));levels.push(level(k,'a'))}
+// MBIS : rendre trois couples réellement différenciés, après génération,
+// sans changer aucun ID, rang de banque ni réponse attendue d'un exercice.
+for(const q of Object.values(tasks)){
+ if(q.mode!=='a')continue;
+ const d=q.data;
+ if(q.skill===21){
+  // Deux ajouts équivalents, décomposés différemment : la comparaison
+  // initiale est invariante. Les billets/valeurs sont réellement affichés.
+  const value=[1000,2000,5000][Number(q.id.split('-').at(-1))%3],pieces=value===5000?[2000,2000,1000]:[value/2,value/2];
+  const reversed=Number(q.id.split('-').at(-1))%2===0;
+  const addedA=reversed?pieces:[value],addedB=reversed?[value]:pieces;
+  d.a=d.a.concat(addedA);d.b=d.b.concat(addedB);
+  Object.assign(d,{mbisEqualAddition:value,addedA,addedB});
+  q.prompt=`Dans les portemonnaies de ${q.person}, A reçoit ${addedA.map(fmt).join(' + ')} et B reçoit ${addedB.map(fmt).join(' + ')}. Repère les ajouts équivalents, puis compare les sommes affichées.`;
+  q.explain=`Les deux ajouts valent ${fmt(value)}. La comparaison ne change pas : ${sum(d.a)} ${q.expected>0?'>':q.expected<0?'<':'='} ${sum(d.b)} centimes.`;
+  q.hint='Vérifie que les deux ajouts représentent la même somme. Compare ce qui restait dans les deux portemonnaies.';
+ }else if(q.skill===31){
+  // Le cadran est le point de départ, et non le résultat vu d'avance.
+  const target=d.minute,source=q.kind==='number'?target:(target+720)%1440,delta=source>=720?-720:720;
+  if(q.kind==='number'){
+   q.prompt=`La montre indique ${time(source)}. Le rendez-vous du matin était douze heures plus tôt. Donne seulement son nombre entier d’heures.`;
+   q.explain=`${Math.floor(source/60)} − 12 = ${q.expected} h ; les minutes ne changent pas.`;
+  }else{
+   d.minute=source;
+   q.prompt=`La montre marque ${time(source)}. Un second rendez-vous a lieu douze heures plus ${delta>0?'tard':'tôt'}. Écris son horaire numérique sur 24 heures.`;
+   q.explain=`${time(source)} ${delta>0?'+':'−'} 12 h = ${time(target)}.`;
+  }
+  Object.assign(d,{mbisSourceMinute:source,mbisDeltaMinutes:delta,mbisTargetMinute:q.kind==='number'?source+delta:target});
+  q.hint='Le passage du matin à l’après-midi ajoute douze heures, le passage inverse les retire ; garde les minutes.';
+ }else if(q.skill===32){
+  // Placer les aiguilles après avoir trouvé un horaire relatif.
+  const target=d.target,delta=target>=45?45:-30,source=target-delta;
+  Object.assign(d,{mbisSourceMinute:source,mbisDeltaMinutes:delta,mbisTargetMinute:target});
+  q.prompt=`Il est ${time(source)}. Règle l’horloge sur l’heure qu’il est ${Math.abs(delta)} minutes plus ${delta>0?'tard':'tôt'}.`;
+  q.explain=`${time(source)} ${delta>0?'+':'−'} ${Math.abs(delta)} min = ${time(target)}. Place la petite aiguille et la grande aiguille.`;
+  q.hint='Calcule d’abord le nouvel horaire : 60 minutes font une heure. Place ensuite les deux aiguilles.';
+ }else if(q.id==='measure-30-a-3135'){
+  // Même règle, mais exemple avancé explicite de passage à l'heure.
+  q.prompt='Camille regarde l’horloge. Dans quinze minutes, la grande aiguille sera sur 12. Quelle heure entière indiquera alors le cadran du matin ?';
+  q.explain=`L’horloge indique ${time(d.minute)}. On ajoute un quart d’heure : ${time(d.minute+15)}, soit ${q.expected} heures.`;
+  q.hint='Quinze minutes complètent les 45 minutes de cette heure.';
+ }
+ q.ok='Bravo ! '+q.explain;
+}
+for(const l of levels)l.examples=l.examples.map(e=>example(tasks[e.measureExample]));
+
 const req={2:[1],3:[2],4:[3],5:[1],6:[1],7:[5],8:[1],9:[5,7],10:[7,9],12:[11],13:[12],14:[11],15:[14],16:[11],17:[13,14],19:[18],20:[18,19],21:[19],22:[21],23:[18,24],24:[18],25:[20,23],26:[25],27:[26],29:[28],30:[29],31:[30],32:[31],33:[29,30],34:[33],35:[32,33],36:[35],37:[35,36],38:[10,17,27,37]},meta=levels.map(l=>{let pre=l.mode==='a'?[ID(ADV_ONLY.has(l.k)?({39:7,40:11,41:32,42:33}[l.k]):l.k,'s')]:(req[l.k]||[]).map(k=>ID(k,'s'));return {id:l.id,track:l.mode,domain:l.domain,period:l.period,pre,required:pre.slice(),...(l.mode==='a'?{reason:ADV_ONLY.has(l.k)?'Complément facultatif hors attendus du CE1.':'Approfondissement facultatif et raisonnement.'}:null)}});
 const getLevel=id=>levels.find(l=>l.id===id),mission=(l,b=0)=>({id:l.id,name:l.title+(l.mode==='a'?' · Avancé':''),sub:l.goal,cls:'pro',badge:l.domain==='money'?'🪙':l.domain==='temps'?'🕒':'📏',mth:true,mathMeasures056I:true,_sp:true,mathContentVersion:VERSION+'-b'+b,steps:JSON.parse(JSON.stringify([...l.examples,...l.guided,...l.practice,...l.banks[b]]))});
 function install(M){for(const l of levels)if(!M.some(x=>x.id===l.id))M.push(mission(l))}function prepare(m,s){let l=getLevel(m.id);if(!l)return;let r=root.MRMATH056B?.peek(s,m.id),last=r?.active?.contentVersion||r?.last?.contentVersion,n=Number(last?.match(/-b([0-2])$/)?.[1]);Object.assign(m,mission(l,Number.isInteger(n)?(n+1)%3:0))}

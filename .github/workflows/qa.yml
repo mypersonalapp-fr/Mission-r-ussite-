@@ -150,6 +150,9 @@ jobs:
           python-version: '3.12'
       - run: node tests/mr-math-measures-056i-audit.cjs
       - run: node tests/mr-math-lmn-audit.cjs
+      - run: node tests/mr-math-mbis-audit.cjs
+      - run: node tests/mr-math-mbis-micro-audit.cjs
       - run: pip install playwright==1.57.0
       - run: python tests/test_mr_math_measures_056i.py
       - run: python tests/test_mr_math_lmn.py
+      - run: python tests/test_mr_math_mbis.py

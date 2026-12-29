@@ -1,6 +1,6 @@
 /* MR-MATH-056C pédagogique : addition et soustraction CE1, indépendant du chantier historique de variantes. */
 (function(root){'use strict';
-const VERSION='add-056c-1',ID=(k,m)=>'m056a-'+String(k).padStart(2,'0')+'-'+m;
+const VERSION='add-056c-2-mbis',ID=(k,m)=>'m056a-'+String(k).padStart(2,'0')+'-'+m;
 const raw=[
 ['Comprendre l’addition',1,'Réunir ou augmenter une quantité.'],
 ['Comprendre la soustraction',1,'Retirer, comparer ou chercher ce qui manque.'],
@@ -92,6 +92,12 @@ function level(k,mode){let spec=specs[k-1],get=(phase,sk=k,preset=null)=>{let q=
  const ex=[get('example',k===30?4:k,mode==='s'?refs[k]:k===21?[904,58]:null),get('example',k===30?18:k)],guided=Array.from({length:3},(_,i)=>get('guided',k===30?[8,14,21][i]:k)),practice=Array.from({length:5},(_,i)=>get('practice',k===30?[6,9,17,23,29][i]:k)),banks=cum.map((list,b)=>Array.from({length:10},(_,i)=>get('assessment',k===30?list[i]:k))),remedy=Array.from({length:5},(_,i)=>get('remediation',k===30?[2,12,19,25,28][i]:k));
  return {id:ID(k,mode),k,mode,title:spec.title,goal:spec.goal,period:spec.period,examples:ex.map(example),guided,practice,banks,remedy}}
 for(let {skill:k} of specs)levels.push(level(k,'s'),level(k,'a'));
+// MBIS micro-correction linguistique après génération : aucun tirage, ID,
+// ordre de banque, contenu numérique ou réponse attendue ne change.
+const elision=text=>text.replace(/\bde (Inès|Amir|Oscar|Émile|Aya|Ilyes|autocollants|images)\b/g,'d’$1');
+for(const q of Object.values(tasks))q.prompt=elision(q.prompt);
+for(const l of levels)l.examples=l.examples.map(e=>example(tasks[e.addExample]));
+
 const meta=levels.map(l=>({id:l.id,period:l.period,domain:[27,28,29].includes(l.k)?'prob':'calc',track:l.mode,pre:(l.mode==='a'?[ID(l.k,'s')]:(PRE[l.k]||[]).map(k=>ID(k,'s'))),required:(l.mode==='a'?[ID(l.k,'s')]:(PRE[l.k]||[]).map(k=>ID(k,'s'))),...(l.mode==='a'?{reason:'Approfondissement facultatif : nombres plus grands jusqu’à mille, nouveaux contextes, échanges et raisonnement plus exigeants.'}:{})}));
 const getLevel=id=>levels.find(x=>x.id===id);
 const mission=(l,b=0)=>({id:l.id,name:l.title+(l.mode==='a'?' · Avancé':''),sub:l.goal,cls:'gn',badge:'🧮',mth:true,mathAdd056C:true,_sp:true,mathContentVersion:VERSION+'-b'+b,steps:JSON.parse(JSON.stringify([...l.examples,...l.guided,...l.practice,...l.banks[b]]))});
