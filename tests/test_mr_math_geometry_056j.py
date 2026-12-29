@@ -45,10 +45,10 @@ try:
   p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHGEOMETRY056J&&!!window.MRNIV&&!!window.MRMATHFRACTIONS056H');p.evaluate(H)
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.evaluate("QGJ.detail('m056j-001-s')");assert p.locator('#m6-start').is_enabled();p.evaluate("QGJ.detail('m056j-003-s')");assert p.locator('#m6-start').is_disabled();p.evaluate("QGJ.detail('m056j-001-a')");assert p.locator('#m6-start').is_disabled()
-  inv=p.evaluate('QGJ.inventory()');assert len(inv)==816,len(inv);assert len([i for i in inv if i['id'].startswith('m056j-')])==193
+  inv=p.evaluate('QGJ.inventory()');assert len(inv)==848,len(inv);assert len([i for i in inv if i['id'].startswith('m056j-')])==193
   assert p.evaluate("save['g-fig']===1&&!MRMATH056B.peek(save,'m056j-019-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='g-fig'))");assert p.evaluate("MRMATH056E.route().id==='m056j-019-s'&&cur===null")
-  print('PASS 816 cours actifs, 193 géométrie, archives et prérequis',flush=True)
+  print('PASS 848 cours actifs, 193 géométrie, archives et prérequis',flush=True)
   r=p.evaluate("QGJ.run('m056j-001-s',[true,true])");assert r['score']==8 and r['status']=='review',r;assert not p.evaluate("MRMATH056B.peek(save,'m056j-001-s').certified")
   p.locator('#math-review').click();p.locator('#math-geometry-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056j-001-s'))")
   for q in p.evaluate("MRMATHGEOMETRY056J_DATA.getLevel('m056j-002-s').remedy.slice(0,2)"):

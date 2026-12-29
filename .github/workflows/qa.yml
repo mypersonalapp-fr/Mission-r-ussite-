@@ -35,6 +35,8 @@ on:
       - 'mr-math-geometry-*.css'
       - 'mr-math-data-*.js'
       - 'mr-math-data-*.css'
+      - 'mr-math-measures-*.js'
+      - 'mr-math-measures-*.css'
       - 'mr-numeric-input.js'
       - 'mr-ech.js'
       - 'mr-longueurs.js'
@@ -54,7 +56,7 @@ permissions:
 jobs:
   recette:
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -72,6 +74,7 @@ jobs:
       - run: node tests/mr-math-fractions-056h-audit.cjs
       - run: node tests/mr-math-geometry-056j-audit.cjs
       - run: node tests/mr-math-data-056k-audit.cjs
+      - run: node tests/mr-math-measures-056i-audit.cjs
       - run: node tests/mr-math-jk-audit.cjs
       - run: node tests/mr-fr-055j-audit.cjs
       - run: node tests/mr-fr-055i-audit.cjs
@@ -112,6 +115,7 @@ jobs:
       - run: python tests/test_mr_math_fractions_056h.py
       - run: python tests/test_mr_math_geometry_056j.py
       - run: python tests/test_mr_math_data_056k.py
+      - run: python tests/test_mr_math_measures_056i.py
 
   nettoyage-ce1:
     runs-on: ubuntu-latest

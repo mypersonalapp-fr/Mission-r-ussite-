@@ -45,10 +45,10 @@ try:
   p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHDATA056K&&!!window.MRNIV&&!!window.MRMATHFRACTIONS056H');p.evaluate(H)
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.evaluate("QDK.detail('m056k-01-s')");assert p.locator('#m6-start').is_enabled();p.evaluate("QDK.detail('m056k-03-s')");assert p.locator('#m6-start').is_disabled();p.evaluate("QDK.detail('m056k-01-a')");assert p.locator('#m6-start').is_disabled()
-  inv=p.evaluate('QDK.inventory()');assert len(inv)==816,len(inv);assert len([i for i in inv if i['id'].startswith('m056k-')])==119
+  inv=p.evaluate('QDK.inventory()');assert len(inv)==848,len(inv);assert len([i for i in inv if i['id'].startswith('m056k-')])==119
   assert p.evaluate("save['tab-1']===1&&!MRMATH056B.peek(save,'m056k-14-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='tab-1'))");assert p.evaluate("MRMATH056E.route().id==='m056k-14-s'&&cur===null")
-  print('PASS 816 cours actifs, 119 données, archives et prérequis',flush=True)
+  print('PASS 848 cours actifs, 119 données, archives et prérequis',flush=True)
   r=p.evaluate("QDK.run('m056k-01-s',[true,true])");assert r['score']==8 and r['status']=='review',r;assert not p.evaluate("MRMATH056B.peek(save,'m056k-01-s').certified")
   p.locator('#math-review').click();p.locator('#math-data-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056k-01-s'))")
   for q in p.evaluate("MRMATHDATA056K_DATA.getLevel('m056k-16-s').remedy.slice(0,2)"):

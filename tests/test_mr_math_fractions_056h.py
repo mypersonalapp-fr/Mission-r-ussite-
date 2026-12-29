@@ -27,10 +27,10 @@ try:
   p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHFRACTIONS056H&&!!window.MRNIV&&!!window.MRMATHMENTAL056F');p.evaluate(H)
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.evaluate("QFH.detail('m056h-01-s')");assert p.locator('#m6-start').is_enabled();p.evaluate("QFH.detail('m056h-03-s')");assert p.locator('#m6-start').is_disabled();p.evaluate("QFH.detail('m056h-01-a')");assert p.locator('#m6-start').is_disabled()
-  inv=p.evaluate('QFH.inventory()');assert len(inv)==816,len(inv);assert len([i for i in inv if i['id'].startswith('m056h-')])==68
+  inv=p.evaluate('QFH.inventory()');assert len(inv)==848,len(inv);assert len([i for i in inv if i['id'].startswith('m056h-')])==68
   assert p.evaluate("save['fh-eg']===1&&!MRMATH056B.peek(save,'m056h-03-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='fh-eg'))");assert p.evaluate("MRMATH056E.route().id==='m056h-03-s'&&cur===null")
-  print('PASS 816 cours actifs, 68 fractions, archives et prérequis',flush=True)
+  print('PASS 848 cours actifs, 68 fractions, archives et prérequis',flush=True)
   r=p.evaluate("QFH.run('m056h-01-s',[true,true])");assert r['score']==8 and r['status']=='review',r;assert not p.evaluate("MRMATH056B.peek(save,'m056h-01-s').certified")
   p.locator('#math-review').click();p.locator('#math-fractions-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056h-01-s'))")
   for q in p.evaluate("MRMATHFRACTIONS056H_DATA.getLevel('m056h-01-s').remedy.slice(0,2)"):
