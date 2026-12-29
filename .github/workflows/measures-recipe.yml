@@ -1,0 +1,24 @@
+name: MR-MATH-056I recette isolée
+on:
+  workflow_dispatch:
+  push:
+    branches: [mr-math-measures-056i-recette]
+    paths: ['.github/workflows/measures-recipe.yml', 'tests/capture_mr_math_measures_056i.py']
+jobs:
+  audit-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0 pillow
+      - run: node tests/mr-math-measures-056i-audit.cjs
+      - run: python tests/capture_mr_math_measures_056i.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: 056I-captures
+          path: tests/screenshots-math-measures-056i/
+      - run: python tests/test_mr_math_measures_056i.py
