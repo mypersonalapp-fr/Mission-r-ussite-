@@ -3,5 +3,25 @@
 058E-01 à 43 : titres exacts dans le catalogue; salutation, présentation, émotions/besoins/goûts, demandes, capacités, description/position/directions, routines, récit, reformulation, phrase, questions, justification, présentation, écoute de soi. Les compétences 37 et 42 n'affichent ni illustration ni modèle écrit pendant l'évaluation ; écoute de la question, aide orale adulte en cas d'indisponibilité. Les exercices sont des situations originales, illustrées par Rico, pictogrammes et certains assets existants identifiés; pas d'illustrations 3D nouvelles exhaustives.
 058E-44 : une grille d'observation adulte à six dimensions (compréhension, pertinence, vocabulaire, construction, intelligibilité, autonomie), observations qualitatives et attestation explicite. Aucune reconnaissance/vérification automatique de parole, note acoustique, chronomètre ou score fictif; le seuil 90 % n'est pas appliqué à une tâche ouverte. La validation repose sur le jugement pédagogique global pour chacune des cinq tâches, sans pénalité d'accent intelligible, hésitation ou bégaiement. L'adulte peut attester ou demander reprise; 5 tâches nouvelles obligatoires avant la série différente. Les anciennes banques ne sont pas recyclées comme nouvelles certifications. Remédiation selon la difficulté/compétence (phonétique, structures, vocabulaire, ordre, illustration, séquençage, autonomie, encouragement).
 Le micro est facultatif. Une demande de permission déclenchée par le bouton, enregistrement temporaire dans la mémoire Page, écoute via Blob local, effacement au changement d'écran/fermeture et sur demande, arrêt des pistes. Aucun envoi ni stockage permanent. L'alternative consiste à parler devant un adulte. La synthèse utilise une voix en-GB disponible, vitesse normale et ralentie 0,75. L'adulte peut lire oralement le modèle lorsque nécessaire; une prononciation réelle naturelle n'a pas encore été vérifiée sur appareil physique.
-058E-45 : audit et recette à confirmer. Clé indépendante des autres matières dans le profil actif; aucune suppression de niveaux ni modification de données réelles. Seule une entrée Anglais et trois imports ajoutés dans index.html (058B-D restent disponibles). Pas de publication. 
+058E-45 : audit et recette technique réussis sur le code exact `c9fe8a528bb5d421875fba1a499fcf902713c041`, GitHub Actions [52515330999](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52515330999), job 162470990331. Node PASS 86 parcours, 8 univers, 15 ateliers, 430 guidages, 1 290 observations, 430 remédiations et 2 150 situations distinctes par parcours, 14 images historiques existantes vérifiées. Chrome PASS 320 et 428 px ; voix et microphone simulés, pas de mesures acoustiques. Clé indépendante des autres matières dans le profil actif; aucune suppression de niveaux ni modification de données réelles. Seule une entrée Anglais et trois imports ajoutés dans index.html (058B-D restent disponibles). Pas de publication. 
 Sources : [BO 2020](https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm), [Attendus CE1 anglais](https://eduscol.education.gouv.fr/sites/default/files/document/2024lvattendus-de-fin-danneece1anglaispdf-105060.pdf). Les approfondissements avancés n'ont pas valeur d'obligation officielle.
+
+## Grille de recette technique (15 vérifications)
+
+1. Point d'entrée réel Culture générale → Anglais, accès ancien et B–D conservés : PASS.
+2. Huit univers et verrouillage avancé indépendant : PASS.
+3. Guidage Listen puis Repeat : PASS.
+4. Voix indisponible ne débloque pas une répétition ; alternative orale adulte : PASS.
+5. Paramètres voix britannique et vitesse ralentissement 0,75 : PASS simulé.
+6. Micro refusé ne bloque pas la pratique : PASS simulé.
+7. Micro facultatif et réécoute via Blob local : PASS simulé.
+8. Effacement de l'URL temporaire, arrêt des pistes à navigation : PASS simulé.
+9. Grille de six dimensions et attestation adulte requise : PASS.
+10. Compréhension/pertinence/intelligibilité non observées empêchent l'attestation : PASS.
+11. Aucune note fictive ou score de prononciation : PASS.
+12. Échec d'une observation et remédiation fondée sur la dimension à reprendre, série différente : PASS.
+13. Niveau sans image ni réponse modèle écrite (42) : PASS.
+14. Sauvegarde, réouverture, acquis fictifs FR/maths/anglais ancien/B/C/D protégés : PASS.
+15. Absence de débordement horizontal à 320 et 428 px : PASS.
+
+Limites : les 15 ateliers utilisent un moteur commun d'expression ouverte avec consignes spécifiques; ce ne sont pas quinze moteurs distincts. Le contrôle structurel ne remplace pas une relecture humaine de toutes les formulations. L'absence de stockage de la voix côté application est vérifiée avec un Blob fictif; la pile audio d'un iPhone réel reste à essayer. Les observations sont saisies par un adulte de confiance, pas une authentification biométrique ou une évaluation clinique. Les pictos et 14 assets ne constituent pas une couverture 3D intégrale.
