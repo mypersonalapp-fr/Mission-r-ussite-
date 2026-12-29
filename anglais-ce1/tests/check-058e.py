@@ -32,7 +32,10 @@ def test(br,w):
   assert p.locator('#e-next').is_disabled();adultread();click('#e-spoken');assert p.locator('[data-dim]').count()==6 and p.locator('#e-next').is_disabled()
   for x in p.locator('[data-dim]').all():x.select_option('observed')
   if out=='review':p.locator('[data-dim="2"]').select_option('review')
-  p.locator('#e-confirm').check();p.locator('#e-outcome').select_option(out);assert p.locator('#e-next').is_enabled();click('#e-next')
+  p.locator('#e-confirm').check();p.locator('#e-outcome').select_option(out)
+  if out=='achieved':
+   p.locator('[data-dim="0"]').select_option('na');assert p.locator('#e-next').is_disabled();p.locator('[data-dim="0"]').select_option('observed')
+  assert p.locator('#e-next').is_enabled();click('#e-next')
  for i in range(5):observe('review' if i==0 else 'achieved')
  assert 'À consolider' in p.locator('#ang058e h1').inner_text();assert not p.evaluate("save[MRANG058E.key].courses['058E-02-S'].mastered");click('#e-return');assert p.locator('#e-test').is_disabled();click('#e-remedy');assert 'Reviens au mot et à son sens' in p.locator('#ang058e').inner_text()
  for i in range(5):adultread();click('#e-spoken');click('#e-next')
