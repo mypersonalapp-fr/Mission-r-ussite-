@@ -35,6 +35,8 @@ on:
       - 'mr-math-geometry-*.css'
       - 'mr-math-data-*.js'
       - 'mr-math-data-*.css'
+      - 'mr-math-lm*'
+      - 'mr-math-measures-056i*'
       - 'mr-numeric-input.js'
       - 'mr-ech.js'
       - 'mr-longueurs.js'
@@ -137,3 +139,17 @@ jobs:
           MR057_REFERENCE: ${{ github.workspace }}/.mr057-reference
           MR056_MAIN_REFERENCE: ${{ github.workspace }}/.mr056-main-reference
       - run: python tests/test_mr_057_552.py
+
+  recette-annuelle-maths:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node tests/mr-math-measures-056i-audit.cjs
+      - run: node tests/mr-math-lmn-audit.cjs
+      - run: pip install playwright==1.57.0
+      - run: python tests/test_mr_math_measures_056i.py
+      - run: python tests/test_mr_math_lmn.py
