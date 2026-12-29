@@ -1,0 +1,26 @@
+name: MR-MATH-056N parcours annuels
+on:
+  push:
+    branches: [mr-math-lmn-audit]
+  workflow_dispatch:
+jobs:
+  parcours:
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [fragile, intermediate, advanced]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python tests/test_mr_math_annual_full.py
+        env:
+          MR_PROFILE: ${{ matrix.profile }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: annual-${{ matrix.profile }}
+          path: annual-${{ matrix.profile }}.json
