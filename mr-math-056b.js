@@ -7,8 +7,8 @@
 (function(root){
 'use strict';
 const KEY='mr_math_056b_v1', LIMIT=20, THRESHOLD=0.9;
-const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n','m056a','m056m','m056v','m056cF','m056cG','m056cH','m056cJ','m056cK']);
-const assessed=(step)=>(step.t==='m056d'||step.t==='m056n'||step.t==='m056a'||step.t==='m056m'||step.t==='m056v'||step.t==='m056cF'||step.t==='m056cG'||step.t==='m056cH'||step.t==='m056cJ'||step.t==='m056cK')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
+const TYPES=new Set(['choice','num','col','ck','fr','build','match','sort','tabnb','bpick','fic','fic2','tapmany','colorie','banque','forme','tap','demo','detective','swap','m056d','m056n','m056a','m056m','m056v','m056cF','m056cG','m056cH','m056cJ','m056cK','m056lm']);
+const assessed=(step)=>(step.t==='m056d'||step.t==='m056n'||step.t==='m056a'||step.t==='m056m'||step.t==='m056v'||step.t==='m056cF'||step.t==='m056cG'||step.t==='m056cH'||step.t==='m056cJ'||step.t==='m056cK'||step.t==='m056lm')?step.phase==='assessment':step.t!=='teach'||['w-pick','w-grid','w-line','w-cut','w-fl','w-tube','w-rkt'].includes(step.js)||step.js==='w-clk'&&step.mode!=='free'||step.js==='w-cal'&&!!step.target;
 const scope=()=>typeof root.MRNIV!=='undefined'&&root.MRNIV.lv()==='CE1';
 const eligible=m=>scope()&&!!m&&m.mth&&!m.cp&&!m.ce2&&!m.hist&&!m.train&&Array.isArray(m.steps)&&(!/^rem/.test(m.id)||m.id==='rem');
 const record=(s,id)=>{
@@ -63,13 +63,13 @@ function end(s,m,write){
  r.history.push(summary);r.history=r.history.slice(-LIMIT);r.last=summary;delete r.active;
  if(valid&&m.id!=='rem'){r.certified=true;r.certifiedAt=Date.now();s[m.id]=1}
  // Do not erase a prior historical completion or prior confirmed acquisition after a subsequent failure.
- delete s.last;run=null;write();return summary;
+ if(root.MRMATHLM)MRMATHLM.recordReview(s,m,summary);delete s.last;run=null;write();return summary;
 }
 function external(s,id,correct,total,write,extra={}){
  if(!scope()||!Number.isInteger(correct)||!Number.isInteger(total)||total<1||correct<0||correct>total)return null;
  const r=record(s,id),valid=passed(correct,total,true),summary={kind:'external',correct,total,complete:true,threshold:goal(total),status:valid?'passed':'review',ended:Date.now(),...extra};
  r.history.push(summary);r.history=r.history.slice(-LIMIT);r.last=summary;
- if(valid){r.certified=true;r.certifiedAt=Date.now();s[id]=1}write();return summary;
+ if(valid){r.certified=true;r.certifiedAt=Date.now();s[id]=1}if(root.MRMATHLM)MRMATHLM.recordReview(s,{id},summary);write();return summary;
 }
 function badge(s,m){
  if(!eligible(m)&&!(scope()&&m&&(m.tbl||m.lgu||m.ori||m.ech)))return s[m.id]?'★ Réussi':'';
@@ -83,7 +83,7 @@ function beforeLegacyReview(m,names){if(!run||run.m!==m||m.id!=='rem')return;con
 function safe(t){return String(t??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))}
 function summaryHTML(s,m,res){
  const v=res.status==='passed',old=!!s[m.id]&&!peek(s,m.id)?.certified;
- return '<div class="top"><button class="back" id="back">‹ Maths</button></div><div class="card done"><div class="star">'+(v?'⭐':'🎯')+'</div><h2>'+(v?'Mission validée !':'Mission terminée · à retravailler')+'</h2><p><b>'+res.correct+' / '+res.total+'</b> étapes justes au premier essai'+(res.total?' · objectif '+res.threshold+'/'+res.total:'')+'</p><p>'+(v?'Réussite mesurée sur cette série.':'Une correction guidée ne compte pas comme une réponse juste au premier essai. Reprends tes difficultés puis refais la série.')+'</p>'+(!res.complete?' <p>Certains exercices n’ont pas fourni une preuve complète : aucun nouvel acquis n’a été validé.</p>':'')+(old?'<p>Ta progression historique est conservée, mais cette tentative ne la confirme pas.</p>':'')+(res.fluency?m.mathMental056F?'<p><b>Défi personnel :</b> '+res.fluency.correctFirstMinute+' réponses justes pendant la première minute. Meilleur score : '+res.fluency.personalBest+'. Tu progresses à ton rythme, sans effet sur la validation.</p>':'<p><b>Chronomètre facultatif :</b> '+res.fluency.correctFirstMinute+' réponses justes au premier essai pendant la première minute (repère : 8). Ce résultat ne conditionne pas la validation.</p>':'')+((m.mathProblems056G||m.mathGeometry056J)&&Object.values(res.items).some(i=>i.validation==='adult')?'<p>Dont '+Object.values(res.items).filter(i=>i.validation==='adult').length+' réponses vérifiées par l’adulte accompagnant (validation déclarative, non automatique).</p>':'')+(res.misses.length?'<button class="go" id="math-review">Revoir mes difficultés ('+res.misses.length+')</button>':'')+'<button class="go" id="math-retry">Nouvel essai sur cette série</button><button class="ghost" id="menu">Retour aux missions</button></div>';
+ return '<div class="top"><button class="back" id="back">‹ Maths</button></div><div class="card done"><div class="star">'+(v?'⭐':'🎯')+'</div><h2>'+(v?'Mission validée !':'Mission terminée · à retravailler')+'</h2><p><b>'+res.correct+' / '+res.total+'</b> étapes justes au premier essai'+(res.total?' · objectif '+res.threshold+'/'+res.total:'')+'</p><p>'+(v?'Réussite mesurée sur cette série.':'Une correction guidée ne compte pas comme une réponse juste au premier essai. Reprends tes difficultés puis refais la série.')+'</p>'+(!res.complete?' <p>Certains exercices n’ont pas fourni une preuve complète : aucun nouvel acquis n’a été validé.</p>':'')+(old?'<p>Ta progression historique est conservée, mais cette tentative ne la confirme pas.</p>':'')+(res.fluency?m.mathMental056F?'<p><b>Défi personnel :</b> '+res.fluency.correctFirstMinute+' réponses justes pendant la première minute. Meilleur score : '+res.fluency.personalBest+'. Tu progresses à ton rythme, sans effet sur la validation.</p>':'<p><b>Chronomètre facultatif :</b> '+res.fluency.correctFirstMinute+' réponses justes au premier essai pendant la première minute (repère : 8). Ce résultat ne conditionne pas la validation.</p>':'')+((m.mathProblems056G||m.mathGeometry056J)&&Object.values(res.items).some(i=>i.validation==='adult')?'<p>Dont '+Object.values(res.items).filter(i=>i.validation==='adult').length+' réponses vérifiées par l’adulte accompagnant (validation déclarative, non automatique).</p>':'')+(m.mathLMCheck?'<p>Ce bilan ne valide pas automatiquement les compétences individuelles.</p>':'')+(res.misses.length?'<button class="go" id="math-review">Revoir mes difficultés ('+res.misses.length+')</button>':'')+'<button class="go" id="math-retry">Nouvel essai sur cette série</button><button class="ghost" id="menu">Retour aux missions</button></div>';
 }
 function reviewHTML(m,res){
  const rows=res.misses.map(i=>{const st=m.steps[i]||{},title=st.prompt||st.nt||st.q||('Exercice '+(i+1)),hint=st.hint||st.ko||st.tip||st.why||'Relis la leçon et refais cet exercice avec la méthode.';
