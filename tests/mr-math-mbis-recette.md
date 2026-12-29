@@ -151,7 +151,7 @@ Comparatif automatisé avant/après des 9 045 tâches des trois modules modifié
 
 Les quatre paires visées changent désormais de structure de données, sans changer l'interface ni le type de réponse. Nouveau bilan heuristique : **55 paires de forme différente**, 357 de forme identique (7 contrôles différents, 307 consignes différentes hors nombres, **43** consignes normalisées identiques). Aucune répétition de narration d'exemple identique entre paires. Les 43 restantes comportent des procédures légitimement communes, des contraintes et des amplitudes numériques variables argumentées ci-dessus ; cela ne prouve toujours pas un approfondissement de stratégie complètement différent pour chacune. Il faut éviter d'imposer artificiellement deux stratégies à une compétence comme le signe × uniquement pour satisfaire un chiffre. Les cas « numérique » restent la cible d'une revue pédagogique humaine, pas un trou de couverture.
 
-Les audits spécialisés C/D/I et M-BIS statiques ont réussi ainsi que le comparatif de conservation. Une nouvelle recette navigateur et une simulation annuelle du commit fonctionnel corrigé sont à exécuter. Aucune clôture de production ne découle de cet audit seul.
+Les audits spécialisés C/D/I et M-BIS statiques ont réussi ainsi que le comparatif de conservation. La nouvelle recette navigateur et la simulation annuelle du commit fonctionnel corrigé ont réussi (preuves ci-dessous). Aucune clôture de production ne découle de cet audit seul.
 
 ## Cinq périodes et parcours
 
@@ -170,7 +170,7 @@ Les deux niveaux de la compétence multiplication mentale par 10 (m056f-29-s/a) 
 
 Preuves déjà disponibles (commit fonctionnel exact 2078fd19) : [QA intégrale 52473421119](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52473421119) et [parcours annuels 52473421177](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52473421177), réussies. Les 3 enfants fictifs ont effectué 1 670 validations de niveau et 16 700 réponses réelles dans les contrôles du navigateur. Les deux parcours scolaires complets ont validé 412 niveaux chacun et zéro avancé. Le troisième a validé 412 scolaires et 434 avancés séparément. Le test annuel recharge le profil après chaque tranche de 50 niveaux et relit les acquisitions ; les diagnostics insuffisants exigent une banque de remplacement. Les tests spécialisés vérifient le refus de 8/10, remédiation, conservation des acquis et nouveaux exercices ; le seuil est 90 %. Français : les 552 niveaux et leurs 10 200 réponses de non-régression ont réussi.
 
-Test complémentaire ciblé : `test_mr_math_mbis.py` reproduit le passage du scolaire vers l'avancé sur un couple de chacun des dix domaines et un complément L/M, en utilisant les contrôles du navigateur, sans certifications injectées. Sur le candidat 7b91ad2e, test complémentaire effectivement terminé : 11 paires réelles (les 10 domaines et un complément L/M), 22 niveaux, 220 réponses, 434 avancés verrouillés au départ, score scolaire inchangé après l'avancé et persistance après réouverture. Ce test a été exécuté avant les quatre micro-corrections ci-dessous. La recette intégrale est relancée pour le nouveau candidat, sans publication.
+Test complémentaire ciblé : `test_mr_math_mbis.py` reproduit le passage du scolaire vers l'avancé sur un couple de chacun des dix domaines et un complément L/M, en utilisant les contrôles du navigateur, sans certifications injectées. Sur le candidat 7b91ad2e, test complémentaire effectivement terminé : 11 paires réelles (les 10 domaines et un complément L/M), 22 niveaux, 220 réponses, 434 avancés verrouillés au départ, score scolaire inchangé après l'avancé et persistance après réouverture. Ce test a été exécuté avant les quatre micro-corrections ci-dessous. La recette intégrale du nouveau candidat a réussi, sans publication.
 
 ## Registre des 15 actions
 
@@ -214,3 +214,16 @@ Les scripts sont référencés dans l'index ; certains fournissent le moteur ré
 M-BIS est concluant **pour l'existence des paires, les banques et les règles fonctionnelles**. Les revues pédagogiques et linguistiques humaines exhaustives et les appareils iPhone/Android physiques restent des limites, distinctes de la validation des travaux logiciels. Ne pas fabriquer 22 versions scolaires non exigées uniquement pour obtenir un chiffre symétrique.
 
 Les preuves 056L (progression), 056N (recette) existent déjà sur le candidat, cf. rapport 056N. Nettoyage 057-MATH : anciens niveaux hors catalogue, archives et ressources communes conservées ; une suppression physique exhaustive n'est pas affirmée. Cet audit ne modifie aucun profil ni donnée persistée. Les micro-corrections fonctionnelles ci-dessus portent exclusivement sur les trois banques de mathématiques ciblées et ne changent aucune réponse attendue ou identité de support. Publication finale à autoriser et vérifier en production avant clôture et poursuite de l'anglais.
+
+## Preuves de la nouvelle recette — 29 décembre 2026
+
+Commit runtime exact `66a2e41fb368ba90ce92650d7803fde8fcfe051d`, après les quatre micro-corrections. Les six jobs des deux CI sont **SUCCESS** : [QA générale 52480051096](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52480051096) (recette générale, recette annuelle maths, nettoyage CE1), [parcours annuels 52480051123](https://github.com/mypersonalapp-fr/Mission-r-ussite-/actions/runs/52480051123) (fragile, intermédiaire, avancé).
+
+| Profil | Niveaux scolaires | Niveaux avancés | Réponses aux évaluations |
+|---|---:|---:|---:|
+| Fragile (diagnostic 5/13, banque de remplacement) | 412 | 0 | 4 120 |
+| Intermédiaire (diagnostic 9/13, banque de remplacement) | 412 | 0 | 4 120 |
+| Avancé | 412 | 434 | 8 460 |
+| Total | 1 236 | 434 | 16 700 |
+
+Les cinq périodes ont été parcourues dans les trois profils. La QA complète a terminé après la nouvelle recette géométrie (manipulations tactiles, 192 configurations d'écran) et gestion de données (huit projets et 216 configurations d'écran). Aucun échec des tests automatisés ; les preuves de protection du français et des autres matières sont conservées. Les 43 paires aux consignes normalisées identiques ont été documentées, sans prétendre une validation pédagogique humaine exhaustive. Les appareils physiques ne sont pas testés. Aucun déploiement en production ni modification de données utilisateurs. L'autorisation explicite de livraison reste requise.
