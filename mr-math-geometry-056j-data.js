@@ -103,7 +103,9 @@ Résoudre des problèmes géométriques
 Évaluations et remédiation personnalisée`.split('\n');
 const univers=[['Île des explorateurs','🏝️'],['Cité des formes','🏙️'],['Atelier des architectes','📐'],['Jardin des miroirs','🪞'],['Planète des solides','🪐'],['Fabrique des puzzles','🧩']];
 const section=k=>k<=18?0:k<=36?1:k<=60?2:k<=72?3:k<=89?4:5;
-const ADV_ONLY=new Set([55,56,60,70,88,89,97,98,99]);
+const ADV_ONLY=new Set([60,70,88,89,97,98,99]);
+// Le BO CE1 exige le compas et le tracé du cercle. Les anciennes banques et leurs numéros sont conservés.
+const previousAdvancedOnly=new Set([55,56,...ADV_ONLY]);
 const spec=titles.map((title,i)=>({k:i+1,title,goal:title+'. Je manipule, observe et explique ma réponse.',section:section(i+1),period:[1,2,3,4,4,5][section(i+1)],advancedOnly:ADV_ONLY.has(i+1)}));
 const names=['Lina','Paul','Maya','Amir','Nora','Rico','Zoé','Inès','Mila','Lou','Hugo','Sofia','Émile','Aya','Sam','Oscar','Jade','Maël','Nina','Léo','Léa','Ali','Camille','Yanis','Emma','Noé','Rose','Adam','Lila','Tom','Aïcha','Marius','Chloé','Anna','Ilyes','Milo','Sara','Lucie','Louis','Éva'];
 const places=['dans le jardin','au musée','près du phare','dans la classe','à la bibliothèque','au parc','sur la plage','à la ferme','au marché','à la gare','dans la forêt','au château','au village','au centre sportif','dans le port','près du moulin','dans l’atelier','au camping','dans la cour','au zoo','dans le laboratoire','à l’aéroport'];
@@ -197,10 +199,12 @@ function make(k,m,i,phase,slot){
  }throw Error('Compétence '+k);}
 const levels=[],tasks={},seen=new Set();let serial=0;
 function task(k,m,phase,slot,level){for(let tr=0;tr<200000;tr++){let i=++serial,q=make(k,m,i,phase,slot),key=q.prompt.normalize('NFC').toLowerCase();if(seen.has(key))continue;seen.add(key);q={...q,id:'geo-'+k+'-'+m+'-'+i,t:'m056cJ',phase,level,nt:titles[k-1],ok:'Bravo ! '+q.explain};tasks[q.id]=q;return q;}throw Error('Banque épuisée '+k+' '+phase);}
-function exemplar(q){return {t:'teach',title:titles[q.skill-1]+' · Exemple illustré',say:q.prompt+' '+q.explain,html:'<div class="gj-example"><p class="big">'+esc(q.prompt)+'</p><div data-geometry-v="'+esc(q.id)+'"></div><p><strong>Je comprends :</strong> '+esc(q.explain)+'</p></div>',geometryExample:q.id};}
+function exemplar(q){const practical={55:'Avec un vrai compas et un adulte, place la pointe sèche sur O et le crayon sur un point A. Garde la même ouverture.',56:'Sur papier, marque deux points O et A. Trace le cercle de centre O qui passe par A, en gardant la pointe du compas sur O.',74:'Avec des carrés de carton identiques, assemble les six faces d’un cube avec un adulte.',75:'Avec six rectangles en carton, assemble un pavé droit. Vérifie que les faces opposées sont de même taille.',79:'Avec un carré et quatre triangles en carton, assemble une pyramide à base carrée. Repère ses cinq sommets.',49:'Utilise une véritable équerre sur papier : vérifie que les deux bords coïncident avec les côtés de l’angle.'}[q.skill];return {t:'teach',title:titles[q.skill-1]+' · Exemple illustré',say:q.prompt+' '+q.explain,html:'<div class="gj-example"><p class="big">'+esc(q.prompt)+'</p><div data-geometry-v="'+esc(q.id)+'"></div><p><strong>Je comprends :</strong> '+esc(q.explain)+'</p>'+(practical?'<div class="gj-practical"><strong>À manipuler en vrai :</strong> '+esc(practical)+'</div>':'')+'</div>',geometryExample:q.id};}
 const pool=[2,6,8,10,12,14,18,20,22,26,28,31,33,36,37,43,45,46,47,49,51,52,54,57,59,61,65,66,67,71,72,74,76,80,81,82,83,84,86,90,92,93,94,96,100];
 function level(k,m){let s=spec[k-1],mix=m==='s'?pool:[...pool,55,56,60,70,88,89,97,98,99],get=(p,i)=>task(k===101?mix[(i+(p==='guided'?5:p==='practice'?12:p==='remediation'?25:0))%mix.length]:k,m,p,i,k);return {id:ID(k,m),k,mode:m,title:s.title,goal:s.goal,period:s.period,section:s.section,examples:[0,1].map(i=>exemplar(get('example',i))),guided:[0,1,2].map(i=>get('guided',i)),practice:Array.from({length:5},(_,i)=>get('practice',i)),banks:Array.from({length:3},(_,b)=>Array.from({length:10},(_,i)=>get('assessment',b*10+i))),remedy:Array.from({length:5},(_,i)=>get('remediation',i))};}
-for(let k=1;k<=101;k++){if(!ADV_ONLY.has(k))levels.push(level(k,'s'));levels.push(level(k,'a'));}
+for(let k=1;k<=101;k++){if(!previousAdvancedOnly.has(k))levels.push(level(k,'s'));levels.push(level(k,'a'));}
+// Ajouter après les anciennes banques : les identifiants historiques ne changent pas.
+for(const k of [55,56])levels.push(level(k,'s'));
 const roots=[1,19,37,61,73,90],prior=k=>{let p=k-1;while(ADV_ONLY.has(p))p--;return p};
 const meta=levels.map(l=>{let pre=l.mode==='a'?[ID(ADV_ONLY.has(l.k)?prior(l.k):l.k,'s')]:(roots.includes(l.k)?[]:l.k===101?[18,36,59,87,100].map(k=>ID(k,'s')):[ID(prior(l.k),'s')]);return {id:l.id,track:l.mode,domain:'geo',period:l.period,section:l.section,universe:univers[l.section][0],pre,required:pre.slice(),...(l.mode==='a'?{reason:'Approfondissement facultatif : autonomie et situations variées, sans blocage du parcours scolaire.'}:l.section===3?{reason:'Enrichissement visuel : symétrie préparatoire au CE2.'}:null)}});
 const getLevel=id=>levels.find(x=>x.id===id);

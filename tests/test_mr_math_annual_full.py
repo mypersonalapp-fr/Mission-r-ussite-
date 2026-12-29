@@ -63,7 +63,7 @@ def main():
     if len(results)%50==0:
      before=p.evaluate("ANNUAL.count()");p.reload(wait_until='domcontentloaded');init();assert p.evaluate('ANNUAL.count()')==before
    print('PERIOD_TOTALS',kind,track,totals,flush=True)
-  stats=p.evaluate('ANNUAL.count()');assert stats['s']['certified']==410 and stats['a']['certified']==(434 if 'a' in tracks else 0),stats
+  stats=p.evaluate('ANNUAL.count()');assert stats['s']['certified']==412 and stats['a']['certified']==(434 if 'a' in tracks else 0),stats
   assert len({x['id'] for x in results})==len(results)
   assert not errs,errs
   pathlib.Path('annual-'+kind+'.json').write_text(json.dumps({'profile':kind,'stats':stats,'results':results,'note':'Answers through existing rendered DOM controls; human-judgment geometry responses simulated by test adult confirmation.'},ensure_ascii=False,indent=2))

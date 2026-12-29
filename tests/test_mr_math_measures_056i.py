@@ -40,10 +40,10 @@ try:
   p.evaluate("QMI.detail('m056i-01-s')");assert p.locator('#m6-start').is_enabled()
   p.evaluate("QMI.detail('m056i-03-s')");assert p.locator('#m6-start').is_disabled()
   p.evaluate("QMI.detail('m056i-01-a')");assert p.locator('#m6-start').is_disabled()
-  inv=p.evaluate('QMI.inventory()');assert len(inv)==848,len(inv);assert len([i for i in inv if i['id'].startswith('m056i-')])==80
+  inv=p.evaluate('QMI.inventory()');assert len(inv)==850,len(inv);assert len([i for i in inv if i['id'].startswith('m056i-')])==80
   assert p.evaluate("save['me-1']===1&&!MRMATH056B.peek(save,'m056i-05-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='me-1'))");assert p.evaluate("MRMATH056E.route().id==='m056i-05-s'&&cur===null")
-  print('PASS 848 actifs, 80 grandeurs et mesures, archives/prérequis',flush=True)
+  print('PASS 850 actifs, 80 grandeurs et mesures, archives/prérequis',flush=True)
   r=p.evaluate("QMI.run('m056i-01-s',[true,true])");assert r['score']==8 and r['status']=='review',r
   p.locator('#math-review').click();p.locator('#math-measures-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056i-01-s'))")
   for q in p.evaluate("MRMATHMEASURES056I_DATA.getLevel('m056i-01-s').remedy.slice(0,2)"):p.evaluate("q=>{QMI.respond(q);QMI.click('#next')}",q)

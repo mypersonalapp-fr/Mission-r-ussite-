@@ -2,8 +2,8 @@ const assert=require('node:assert/strict');global.window=globalThis;
 for(const f of ['mr-math-056e-courses','mr-math-056e-plan','mr-math-num-056b-data','mr-math-add-056c-data','mr-math-mul-056d-data','mr-math-div-056e-data','mr-math-mental-056f-data','mr-math-problems-056g-data','mr-math-fractions-056h-data','mr-math-geometry-056j-data','mr-math-geometry-056j-visuels','mr-math-geometry-056j'])require('../'+f+'.js');
 const D=MRMATHGEOMETRY056J_DATA,V=MRGeometryVisuals,R=MRMATHGEOMETRY056J;
 let b=MRMATH056E_PLAN.courses;for(let n of ['MRMATHNUM056B_DATA','MRMATHADD056C_DATA','MRMATHMUL056D_DATA','MRMATHDIV056E_DATA','MRMATHMENTAL056F_DATA','MRMATHPROBLEMS056G_DATA','MRMATHFRACTIONS056H_DATA'])b=global[n].plan(b);
-let all=D.plan(b);assert.equal(b.filter(c=>!c.archived).length,546);assert.equal(all.filter(c=>!c.archived).length,709);assert.equal(b.filter(c=>!c.archived&&D.target(c.id)).length,30);assert(b.filter(c=>/^m056[anmvfgh]-/.test(c.id)).every(c=>all.find(n=>n.id===c.id&&!n.archived)));
-assert.equal(D.spec.length,101);assert.equal(D.levels.length,193);assert.equal(Object.keys(D.tasks).length,8685);assert.equal(new Set(Object.values(D.tasks).map(q=>q.prompt.toLowerCase())).size,8685);
+let all=D.plan(b);assert.equal(b.filter(c=>!c.archived).length,546);assert.equal(all.filter(c=>!c.archived).length,711);assert.equal(b.filter(c=>!c.archived&&D.target(c.id)).length,30);assert(b.filter(c=>/^m056[anmvfgh]-/.test(c.id)).every(c=>all.find(n=>n.id===c.id&&!n.archived)));
+assert.equal(D.spec.length,101);assert.equal(D.levels.length,195);assert.equal(Object.keys(D.tasks).length,8775);assert.equal(new Set(Object.values(D.tasks).map(q=>q.prompt.toLowerCase())).size,8775);
 let ids=new Set(all.map(c=>c.id));assert.equal(ids.size,all.length);for(let m of D.meta){assert(m.pre.every(p=>ids.has(p)&&p!==m.id));assert(m.required.every(p=>p.endsWith('-s')));}
 for(let k of D.ADV_ONLY)assert(!D.getLevel(D.ID(k,'s')));
 let counts={},kinds={},skills={},visuals={},math=0,modes={};
@@ -17,5 +17,5 @@ function inPoly(x,y,p){let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++){le
 for(let x=.013;x<4;x+=.063)for(let y=.027;y<4;y+=.071)assert.equal(V.tangramPieces.filter(p=>inPoly(x,y,p)).length,1);
 assert.deepEqual(V.nets.map((_,i)=>V.netValid(i)),[true,true,true,false]);
 for(let l of D.levels){assert(l.examples.length===2&&l.guided.length===3&&l.practice.length===5&&l.banks.length===3&&l.banks.every(b=>b.length===10)&&l.remedy.length===5);assert.equal(new Set(l.banks.flat().map(x=>x.id)).size,30);}
-assert.deepEqual(counts,{example:386,guided:579,practice:965,assessment:5790,remediation:965});
-console.log('PASS 193 niveaux, 8685 supports, 709 actifs, 30 archives; contrôles géométriques',math,'kinds',kinds,'visuals',visuals,'modes',modes,'phases',counts)
+assert.deepEqual(counts,{example:390,guided:585,practice:975,assessment:5850,remediation:975});
+console.log('PASS 195 niveaux, 8775 supports, 711 actifs, 30 archives; contrôles géométriques',math,'kinds',kinds,'visuals',visuals,'modes',modes,'phases',counts)

@@ -22,7 +22,7 @@ try:
  with sync_playwright() as pw:
   br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,channel='chrome' if os.environ.get('CI') else None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--no-zygote'])
   for name,errors in [('Fragile fictif',8),('Intermédiaire fictif',4),('Avancé fictif',0)]:
-   p,err=make(br,name);p.evaluate('GO.m()');assert p.evaluate("MRMATHLM.metrics(save).stats.s.certified===0&&MRMATHLM.metrics(save).stats.s.total===410&&MRMATHLM.metrics(save).stats.a.total===434")
+   p,err=make(br,name);p.evaluate('GO.m()');assert p.evaluate("MRMATHLM.metrics(save).stats.s.certified===0&&MRMATHLM.metrics(save).stats.s.total===412&&MRMATHLM.metrics(save).stats.a.total===434")
    checks=p.evaluate("MRMATHLM_DATA.checks.map(c=>c.id)")
    for id in checks:
     r=p.evaluate("([id,n])=>LQA.run(id,n)",[id,errors]);assert (r['correct'],r['total'],r['complete'])==(13-errors,13,True),(id,r)

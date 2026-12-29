@@ -1,4 +1,4 @@
-"""Recette du parcours réel 056J, 193 cours, manipulations et tailles."""
+"""Recette du parcours réel 056J, 195 cours, manipulations et tailles."""
 import json,pathlib,threading,functools,os
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
@@ -45,10 +45,10 @@ try:
   p.goto(url,wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHGEOMETRY056J&&!!window.MRNIV&&!!window.MRMATHFRACTIONS056H');p.evaluate(H)
   if p.get_by_role('button',name='Continuer',exact=True).is_visible():p.get_by_role('button',name='Continuer',exact=True).click()
   p.evaluate("QGJ.detail('m056j-001-s')");assert p.locator('#m6-start').is_enabled();p.evaluate("QGJ.detail('m056j-003-s')");assert p.locator('#m6-start').is_disabled();p.evaluate("QGJ.detail('m056j-001-a')");assert p.locator('#m6-start').is_disabled()
-  inv=p.evaluate('QGJ.inventory()');assert len(inv)==848,len(inv);assert len([i for i in inv if i['id'].startswith('m056j-')])==193
+  inv=p.evaluate('QGJ.inventory()');assert len(inv)==850,len(inv);assert len([i for i in inv if i['id'].startswith('m056j-')])==195
   assert p.evaluate("save['g-fig']===1&&!MRMATH056B.peek(save,'m056j-019-s')")
   p.evaluate("start(M.findIndex(m=>m.id==='g-fig'))");assert p.evaluate("MRMATH056E.route().id==='m056j-019-s'&&cur===null")
-  print('PASS 848 cours actifs, 193 géométrie, archives et prérequis',flush=True)
+  print('PASS 850 cours actifs, 195 géométrie, archives et prérequis',flush=True)
   r=p.evaluate("QGJ.run('m056j-001-s',[true,true])");assert r['score']==8 and r['status']=='review',r;assert not p.evaluate("MRMATH056B.peek(save,'m056j-001-s').certified")
   p.locator('#math-review').click();p.locator('#math-geometry-rem').click();before=p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056j-001-s'))")
   for q in p.evaluate("MRMATHGEOMETRY056J_DATA.getLevel('m056j-002-s').remedy.slice(0,2)"):
@@ -56,12 +56,12 @@ try:
   assert p.locator('#gj-done').is_visible();assert p.evaluate("JSON.stringify(MRMATH056B.peek(save,'m056j-001-s'))")==before
   p.locator('#gj-done').click();r2=p.evaluate("QGJ.run('m056j-001-s',[],true)");assert r2['score']==10 and r2['version']!=r['version'] and not set(r2['questions'])&set(r['questions'])
   print('PASS 8/10 refusé, reprise ciblée non notée, nouvelle banque',flush=True)
-  totals={'assessment':0,'guided':0,'practice':0,'examples':0,'adult':0};ids=p.evaluate("MRMATHGEOMETRY056J_DATA.levels.filter(l=>l.mode==='s').concat(MRMATHGEOMETRY056J_DATA.levels.filter(l=>l.mode==='a')).map(l=>l.id)")
+  totals={'assessment':0,'guided':0,'practice':0,'examples':0,'adult':0};ids=p.evaluate("MRMATHGEOMETRY056J_DATA.levels.filter(l=>l.mode==='s').sort((a,b)=>a.k-b.k).concat(MRMATHGEOMETRY056J_DATA.levels.filter(l=>l.mode==='a').sort((a,b)=>a.k-b.k)).map(l=>l.id)")
   for j,id in enumerate(ids):
    q=p.evaluate('id=>QGJ.run(id)',id);assert q['examples']==2 and q['guided']==3 and q['practice']==5 and q['count']==10 and q['score']==10 and q['total']==10 and q['complete'] and q['status']=='passed',(id,q)
    totals['assessment']+=10;totals['guided']+=3;totals['practice']+=5;totals['examples']+=2;totals['adult']+=sum(i.get('validation')=='adult' for i in q['items'].values());print('PASS',id,'10/10',flush=True)
    if (j+1)%12==0:p.reload(wait_until='domcontentloaded');p.wait_for_function('!!window.MRMATHGEOMETRY056J');p.evaluate(H)
-  assert totals['assessment']==1930 and totals['guided']==579 and totals['practice']==965 and totals['examples']==386 and totals['adult']>=10
+  assert totals['assessment']==1950 and totals['guided']==585 and totals['practice']==975 and totals['examples']==390 and totals['adult']>=10
   assert p.evaluate("MRMATHGEOMETRY056J_DATA.levels.every(l=>MRMATH056B.peek(save,l.id).certified)&&save['g-fig']===1&&save['mrfr_val_s_0']===1&&['m056m-14-s','m056v-01-s','m056f-01-s','m056g-01-s','m056h-01-s'].every(x=>MRMATH056B.peek(save,x).certifiedAt===123)")
   print('PASS acquis antérieurs, validation adulte distincte',flush=True)
   q=p.evaluate("QGJ.show('m056j-008-s')");p.locator('[data-gj-dir="'+q['expected'][0]+'"]').click();assert p.evaluate('st.geometry056j.route.length')==1
