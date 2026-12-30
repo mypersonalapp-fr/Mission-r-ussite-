@@ -739,7 +739,7 @@
     "maxAge": 12,
     "kind": "short-story",
     "plannedChapters": 5,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 16,
     "minutesMin": 9,
     "minutesMax": 20,
     "audioStatus": "browser-tts",
@@ -761,10 +761,131 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch01-1-a.webp",
+        "alt": "Samuel rêve de découvrir le Grand Canyon.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch01-2-a.webp",
+        "alt": "Les amis préparent leur visite avec Joseph.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch01-3-a.webp",
+        "alt": "Samuel emporte son carnet bleu.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch02-4-a.webp",
+        "alt": "Les enfants découvrent les falaises depuis un point de vue sécurisé.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch02-5-a.webp",
+        "alt": "Sofia explique les couches de roche.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch02-6-a.webp",
+        "alt": "Lina observe un oiseau et les enfants prennent des notes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch03-7-a.webp",
+        "alt": "Le groupe prend son goûter à l’aire de repos.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch03",
         "src": "bibliotheque/lot-060c-bis/aventures/assets/av-003-interieur.webp",
         "alt": "Le carnet bleu de Samuel est tombé derrière une clôture. Joseph le retient du côté sécurisé tandis que Sofia observe calmement et que ses amis le rejoignent.",
         "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 3
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 8,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch03-8-a.webp",
+        "alt": "Nathan propose une feuille à Samuel.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch04-1-b.webp",
+        "alt": "Les enfants reconstituent ensemble leurs observations.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch04-2-b.webp",
+        "alt": "Sofia annonce que le carnet a été retrouvé.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch04-3-b.webp",
+        "alt": "Les aventuriers admirent un nouveau panorama.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch05-4-b.webp",
+        "alt": "Samuel récupère son carnet au centre des visiteurs.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch05-5-b.webp",
+        "alt": "Les enfants visitent une exposition sur le canyon.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 9,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch05-6-b.webp",
+        "alt": "Ils comparent les deux carnets.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 11,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch05-8-b.webp",
+        "alt": "Samuel affiche la nouvelle photographie du groupe.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
     ],

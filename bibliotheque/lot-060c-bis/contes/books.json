@@ -411,7 +411,7 @@
     "maxAge": 12,
     "kind": "wisdom",
     "plannedChapters": 5,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 16,
     "minutesMin": 8,
     "minutesMax": 14,
     "audioStatus": "browser-tts",
@@ -432,9 +432,130 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch01-1-a.webp",
+        "alt": "Rose travaille au moulin avec ses deux fils.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch01-2-a.webp",
+        "alt": "Daniel et Éric lisent la lettre de leur mère.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch01-3-a.webp",
+        "alt": "Éric explique son projet de réparation de bicyclettes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch02-4-a.webp",
+        "alt": "Daniel s’occupe du moulin avec le meunier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch02-5-a.webp",
+        "alt": "Éric cherche un atelier adapté à ses moyens.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch02-6-a.webp",
+        "alt": "Daniel examine les dépenses de réparation.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch03-7-a.webp",
+        "alt": "Éric retrouve Daniel dans le jardin de Rose.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch03",
         "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-038.webp",
         "alt": "Les deux frères discutent avec respect dans le jardin familial.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 3
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch03-1-b.webp",
+        "alt": "Les deux frères sollicitent les conseils de leur tante.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch04-2-b.webp",
+        "alt": "Ils examinent les possibilités avec un professionnel neutre.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch04-3-b.webp",
+        "alt": "Les frères s’entendent sur un accord clair.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 8,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch04-4-b.webp",
+        "alt": "Daniel et Éric partagent un repas.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch05-5-b.webp",
+        "alt": "Daniel tient les comptes du moulin réparé.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch05-6-b.webp",
+        "alt": "Éric répare ses premières bicyclettes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch05-7-b.webp",
+        "alt": "Les familles découvrent les deux métiers à la fête du moulin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-038/ch05-8-b.webp",
+        "alt": "Les frères se souviennent de leur mère près du moulin.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }

@@ -877,7 +877,7 @@
     "maxAge": 11,
     "kind": "short-story",
     "plannedChapters": 5,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 16,
     "minutesMin": 8,
     "minutesMax": 13,
     "audioStatus": "browser-tts",
@@ -900,9 +900,130 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch01-1-a.webp",
+        "alt": "Kito découvre les longues herbes de la savane.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch01-2-a.webp",
+        "alt": "Les herbes sèches et la poussière annoncent le départ.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 9,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch01-3-a.webp",
+        "alt": "Kito et Sana suivent le troupeau.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch02-4-a.webp",
+        "alt": "Le troupeau traverse un paysage de collines et d’acacias.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch02-5-a.webp",
+        "alt": "Kito observe les terres vertes mais reste près de sa mère.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch02-6-a.webp",
+        "alt": "Les gnous empruntent un passage plus doux.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch03-7-a.webp",
+        "alt": "Le vent de poussière traverse la plaine.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch03-8-a.webp",
+        "alt": "Kito retrouve Sana près des adultes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 8,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch03-1-b.webp",
+        "alt": "Boro marche calmement à côté des jeunes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch04-2-b.webp",
+        "alt": "Le troupeau arrive près d’un cours d’eau.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch04-3-b.webp",
+        "alt": "Kito et Sana patientent sur la rive avec les adultes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch04-4-b.webp",
+        "alt": "Le troupeau poursuit son chemin le long de la rive.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 8,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch04-5-b.webp",
+        "alt": "Les gnous découvrent une plaine verdoyante.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch05",
         "src": "bibliotheque/lot-060c-bis/animaux/AN-005/illustration.webp",
         "alt": "Kito et Sana retrouvent une plaine d’herbe fraîche avec le troupeau de gnous et quelques zèbres après leur long voyage.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 0
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch05-6-b.webp",
+        "alt": "Les deux jeunes se retrouvent près d’une touffe d’herbe fraîche.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 11,
+        "src": "bibliotheque/lot-060c-bis/animaux/assets/scenes-015/ch05-8-b.webp",
+        "alt": "Le troupeau avance ensemble à travers la savane.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }

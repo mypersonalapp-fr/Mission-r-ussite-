@@ -643,7 +643,7 @@
     "version": 1,
     "original": true,
     "plannedChapters": 5,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 15,
     "audioStatus": "browser-tts",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-003/cover.webp",
@@ -653,10 +653,123 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch01-1-a.webp",
+        "alt": "Noah remarque une lumière derrière la fenêtre.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch01-2-a.webp",
+        "alt": "Les enfants restent à l’extérieur de la clôture avec monsieur André.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 13,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch01-3-a.webp",
+        "alt": "Maya note les faits et dessine la façade.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch02-4-a.webp",
+        "alt": "Les amis remarquent des traces de pneus sur le trottoir.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch02-5-a.webp",
+        "alt": "Monsieur André lit l’annonce du chantier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch02-6-a.webp",
+        "alt": "Madame Rose consulte le dossier de la maison.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch03-7-a.webp",
+        "alt": "Madame Léonie raconte ce qu’elle a vu.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch03-8-a.webp",
+        "alt": "Madame Léonie montre le dispositif installé près de la grille.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch03-1-b.webp",
+        "alt": "Emma note les informations à vérifier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch04",
         "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-003/interior.webp",
         "alt": "Les enfants observent depuis le trottoir un technicien qui explique le voyant lumineux devant la maison.",
         "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true,
+        "paragraphIndex": 1
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch04-4-b.webp",
+        "alt": "La petite lumière bleue apparaît brièvement derrière la fenêtre.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 9,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch04-5-b.webp",
+        "alt": "Le technicien présente le camion et les caisses à outils.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch05-6-b.webp",
+        "alt": "Les habitants découvrent le projet d’atelier de quartier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch05-7-b.webp",
+        "alt": "Les enfants observent les plans avec madame Léonie.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-008/ch05-8-b.webp",
+        "alt": "Les détectives consignent leur conclusion.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
     ],
