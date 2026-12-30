@@ -21,22 +21,30 @@ with sync_playwright() as pw:
  p.goto(BASE+'/bibliotheque/preview-060a.html',wait_until='domcontentloaded',timeout=60000)
  for w in ([] if os.environ.get('MR_APP_ONLY') else [320,375,390,428,768,1024,1280,1920]):
   p.set_viewport_size({'width':w,'height':926})
-  fit(p);assert p.locator('[data-lib-col]').count()==6
+  fit(p);size=2 if w<350 else 4 if w<768 else 6
+  # Return to first page for each viewport and traverse every real universe.
+  p.locator('[data-lib-tab=home]').click();assert p.locator('[data-lib-col]').count()==size
   assert p.locator('#lib-prev').is_disabled()
-  click(p,'#lib-next');fit(p);assert p.locator('[data-lib-col]').count()==6
-  click(p,'#lib-next');fit(p);assert p.locator('[data-lib-col]').count()==6 and p.locator('#lib-next').is_disabled()
-  click(p,'#lib-prev');click(p,'[data-lib-col="sports"]');fit(p);assert p.locator('[data-lib-book]').count()==5
+  seen=[]
+  while True:
+   fit(p);seen+=p.locator('[data-lib-col]').evaluate_all('(es)=>es.map(e=>e.dataset.libCol)')
+   if p.locator('#lib-next').is_disabled():break
+   click(p,'#lib-next')
+  assert len(seen)==18 and len(set(seen))==18
+  p.locator('[data-lib-tab=home]').click()
+  while p.locator('[data-lib-col="sports"]').count()==0:click(p,'#lib-next')
+  click(p,'[data-lib-col="sports"]');fit(p);assert p.locator('[data-lib-book]').count()==min(size,5)
   click(p,'#lib-published');fit(p);assert p.locator('[data-lib-book]').count()==0
-  click(p,'#lib-all');p.locator('[data-lib-book]').filter(has_text='Le Panier de la victoire').click();fit(p);assert p.locator('.lib-chapters li').count()==8
-  if w==390:p.screenshot(path='/tmp/MR-LECTURE-060A-livre.png',full_page=True)
+  click(p,'#lib-all');p.locator('[data-lib-book]').filter(has_text='Le Panier de la victoire').click();fit(p);assert p.locator('.lib-chapters li').count()==8;assert not p.locator('.lib-chapters li').first.is_visible();click(p,'.lib-chapter-panel summary');assert p.locator('.lib-chapters li').first.is_visible();click(p,'.lib-chapter-panel summary')
+  if w==390:p.screenshot(path='/tmp/MR-LECTURE-060A-livre-court.png',full_page=False)
   click(p,'#lib-back');click(p,'#lib-back');p.locator('#lib-search').fill('tresor');assert p.locator('[data-lib-book]').count()==1
   click(p,'[data-lib-book]');assert 'En préparation' in p.locator('#mr-library').inner_text();click(p,'#lib-back');assert p.locator('#lib-search').input_value()=='tresor'
   p.locator('#lib-search').fill('zzz-inconnu');assert 'Aucun résultat' in p.locator('#mr-library').inner_text()
   p.locator('#lib-search').fill('');p.locator('#lib-search').evaluate('e=>e.blur()');fit(p)
-  click(p,'.lib-search-filters summary');p.locator('[data-lib-filter=level]').select_option('4');assert p.locator('[data-lib-book]').count()==4;fit(p)
+  click(p,'.lib-search-filters summary');p.locator('[data-lib-filter=level]').select_option('4');assert p.locator('[data-lib-book]').count()==min(size,4);fit(p)
   p.locator('[data-lib-filter=collectionId]').select_option('sports');assert p.locator('[data-lib-book]').count()==1;fit(p)
-  click(p,'#lib-clear-filters');assert p.locator('[data-lib-col]').count()==6;fit(p)
-  if w==390:p.screenshot(path='/tmp/MR-LECTURE-060A-accueil.png',full_page=True)
+  click(p,'#lib-clear-filters');assert p.locator('[data-lib-col]').count()==size;fit(p)
+  if w==390:p.screenshot(path='/tmp/MR-LECTURE-060A-accueil-court.png',full_page=False)
   for tab in ['favorites','challenges','journal']:
    click(p,f'[data-lib-tab="{tab}"]');fit(p);assert 'À venir' in p.locator('#mr-library').inner_text()
    click(p,'#lib-home')

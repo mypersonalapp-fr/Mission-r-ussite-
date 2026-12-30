@@ -89,3 +89,19 @@
 #mr-library .lib-modes>div{background:white;border-radius:14px;padding:12px;min-width:0;display:grid;gap:5px;text-align:center;box-shadow:0 2px 8px #18352b0b}
 #mr-library .lib-modes strong{font-size:14px;line-height:1.2}
 #mr-library .lib-modes small{font-size:11px;color:#425b51}
+
+#mr-library .lib-chapter-panel summary{font-weight:750;cursor:pointer;min-height:44px;padding:12px 0}
+#mr-library .lib-short-note{margin-top:5px;font-size:10px}
+@media(max-width:767px){
+#mr-library .lib-hero{margin-bottom:8px;padding:12px}
+#mr-library .lib-hero h1{font-size:clamp(22px,6.3vw,26px);line-height:1.04}
+#mr-library .lib-hero img{max-height:105px;object-fit:cover}
+#mr-library .lib-search-filters{margin:6px 0;padding:5px 10px}
+#mr-library .lib-modes{margin:7px 0;gap:8px}
+#mr-library .lib-modes>div{padding:9px}
+#mr-library .lib-current{padding:10px;margin-bottom:8px}
+#mr-library .lib-tile{min-height:100px;padding:10px}
+#mr-library .lib-section-title{margin:10px 0 7px}
+#mr-library .lib-grid{gap:10px}
+#mr-library .lib-pager{margin:8px 0 4px}
+}

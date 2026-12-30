@@ -67,3 +67,5 @@ Pour chaque texte : validation titre/collection et identifiant ; fiche de person
 
 ## 9. Recette de l'architecture candidate
 Le moteur d'origine est archivé avant remplacement. Les 38 scripts de contrôle français, mathématiques et anglais de la base candidate sont passés avant cet enrichissement ; aucune modification disciplinaire supplémentaire. Premier test de navigation sur l'application réelle : point d'entrée de la bibliothèque, retrait de la barre générale à l'intérieur de l'espace puis restauration au retour, accès Lecture scolaire/anglais, conservation des sauvegardes fictives. Les contrôles des ouvrages eux-mêmes restent à effectuer.
+
+- Ajustement validé en principe : 2 à 4 cases par page mobile selon la taille de l’écran, 6 sur grands écrans ; pagination des livres et univers, filtres et plan de chapitres repliables. Aucun long catalogue déroulant.
