@@ -15,7 +15,7 @@
   "maxAge": 12,
   "kind": "first-novel",
   "plannedChapters": 12,
-  "plannedIllustrations": 2,
+  "plannedIllustrations": 36,
   "minutesMin": 30,
   "minutesMax": 55,
   "audioStatus": "browser-tts",
@@ -40,9 +40,250 @@
   "illustrations": [
     {
       "chapterId": "ch01",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch01-salon.webp",
+      "alt": "Samuel questionne son grand-père Joseph sur ses aventures, dans le salon. Une boussole et des cartes sont posées près d’eux.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch01",
       "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/grenier.webp",
       "alt": "Samuel découvre une carte dans un grenier, Joseph l’observe.",
       "rights": "Illustration originale générée pour Mission Réussite.",
+      "consistent": true,
+      "paragraphIndex": 8
+    },
+    {
+      "chapterId": "ch01",
+      "paragraphIndex": 28,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch01-porte.webp",
+      "alt": "Joseph ouvre la porte à Victor Delmas, un homme au manteau brun. Samuel les regarde avec surprise.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch02",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch02-scene-1.webp",
+      "alt": "Victor remet une enveloppe à Joseph sous le regard de Samuel.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch02",
+      "paragraphIndex": 10,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch02-scene-2.webp",
+      "alt": "Les quatre amis étudient la carte et la lettre retrouvée.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch02",
+      "paragraphIndex": 20,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch02-scene-3.webp",
+      "alt": "Joseph photographie soigneusement les documents avec les enfants.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch03",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch03-scene-1.webp",
+      "alt": "Madame Moreau accueille la petite équipe au musée maritime.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch03",
+      "paragraphIndex": 7,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch03-scene-2.webp",
+      "alt": "Les adultes et Samuel examinent une photographie de l’ancienne expédition.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch03",
+      "paragraphIndex": 18,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch03-scene-3.webp",
+      "alt": "Samuel range la photographie dans une pochette de protection.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch04",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch04-scene-1.webp",
+      "alt": "Samuel prépare son sac avec soin avant le départ.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch04",
+      "paragraphIndex": 7,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch04-scene-2.webp",
+      "alt": "Le groupe embarque avec la capitaine Alba.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch04",
+      "paragraphIndex": 19,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch04-scene-3.webp",
+      "alt": "Les explorateurs arrivent au pied du phare.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch05",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch05-scene-1.webp",
+      "alt": "Lina observe un papillon sur le sentier de la forêt.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch05",
+      "paragraphIndex": 8,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch05-scene-2.webp",
+      "alt": "Sarah compare la photo ancienne au paysage actuel.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch05",
+      "paragraphIndex": 20,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch05-scene-3.webp",
+      "alt": "Lina repère une étoile sur un panneau du sentier.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch06",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch06-scene-1.webp",
+      "alt": "Depuis le point de vue, le groupe aperçoit le phare et le dépôt.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch06",
+      "paragraphIndex": 8,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch06-scene-2.webp",
+      "alt": "Nathan observe les symboles sur le panneau, près des adultes.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch06",
+      "paragraphIndex": 15,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch06-scene-3.webp",
+      "alt": "Samuel réfléchit aux indices pendant la pause avec ses amis.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch07",
+      "paragraphIndex": 4,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch07-scene-1.webp",
+      "alt": "Les amis sont en désaccord au sujet du carnet.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch07",
+      "paragraphIndex": 13,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch07-scene-2.webp",
+      "alt": "Joseph aide Samuel à comprendre pourquoi il faut partager les indices.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch07",
+      "paragraphIndex": 30,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch07-scene-3.webp",
+      "alt": "Les enfants travaillent ensemble et découvrent qu’un document manque.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch08",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch08-scene-1.webp",
+      "alt": "Les amis cherchent la feuille disparue près de la salle d’accueil.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch08",
+      "paragraphIndex": 12,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch08-scene-2.webp",
+      "alt": "Victor présente les papiers qu’il avait dans sa poche.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch08",
+      "paragraphIndex": 20,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch08-scene-3.webp",
+      "alt": "Samuel, déçu, écoute la conversation de Joseph et Victor.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch09",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch09-scene-1.webp",
+      "alt": "Joseph et les enfants restent derrière la barrière du sentier sécurisé.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch09",
+      "paragraphIndex": 10,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch09-scene-2.webp",
+      "alt": "Le groupe aperçoit Victor blessé derrière les arbres.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch09",
+      "paragraphIndex": 22,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch09-scene-3.webp",
+      "alt": "Joseph parle avec Victor après l’incident.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch10",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch10-scene-1.webp",
+      "alt": "Victor, blessé à la cheville, écoute Joseph.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch10",
+      "paragraphIndex": 12,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch10-scene-2.webp",
+      "alt": "Victor remet aux adultes une copie de l’ancien plan.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch10",
+      "paragraphIndex": 20,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch10-scene-3.webp",
+      "alt": "Samuel partage toutes ses observations avec le groupe.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch11",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch11-scene-1.webp",
+      "alt": "Les enfants observent l’ouverture du dépôt depuis l’endroit autorisé.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
       "consistent": true
     },
     {
@@ -50,6 +291,39 @@
       "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/coffre.webp",
       "alt": "Les enfants observent le coffre ouvert par la conservatrice, derrière un cordon.",
       "rights": "Illustration originale générée pour Mission Réussite.",
+      "consistent": true,
+      "paragraphIndex": 12
+    },
+    {
+      "chapterId": "ch11",
+      "paragraphIndex": 24,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch11-scene-2.webp",
+      "alt": "Joseph et les enfants se réjouissent de la découverte.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch12",
+      "paragraphIndex": 0,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch12-scene-1.webp",
+      "alt": "Joseph et les quatre amis regagnent le port au coucher du soleil.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch12",
+      "paragraphIndex": 6,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch12-scene-2.webp",
+      "alt": "Les enfants admirent les objets et la photographie exposés au musée.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
+      "consistent": true
+    },
+    {
+      "chapterId": "ch12",
+      "paragraphIndex": 23,
+      "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch12-scene-3.webp",
+      "alt": "Les quatre amis se penchent ensemble sur une nouvelle carte.",
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026 ; scène extraite du triptyque du chapitre.",
       "consistent": true
     }
   ],

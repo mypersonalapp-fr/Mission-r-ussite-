@@ -140,7 +140,7 @@ body:has(#mr-library){background:var(--mv-bg,#211744)!important}
 #mr-library .lib-mode-row button{border:1px solid var(--lib-line);border-radius:11px;padding:8px 12px;background:var(--lib-card);color:var(--lib-ink)}
 #mr-library .lib-mode-row button[aria-pressed=true]{background:var(--lib-accent);color:var(--lib-accent-ink)}
 #mr-library .lib-reader-sample{background:#fff;color:#1b2637;border-radius:15px;padding:18px;margin:12px 0;overflow-wrap:break-word}
-#mr-library .lib-reader-sample[data-mode=papier]{background:#fff5da;color:#372e22}
+#mr-library .lib-reader-sample[data-mode=papier]{background:#f8f8f6;color:#242b33}
 #mr-library .lib-reader-sample[data-mode=nuit]{background:#151928;color:#f5f1e8}
 #mr-library .lib-reader-sample p{font-size:inherit;line-height:inherit;margin:10px 0}
 #mr-library .lib-panel select{display:block;width:100%;margin-top:7px;padding:10px;border:1px solid var(--lib-line);background:var(--lib-card);color:var(--lib-ink);border-radius:10px;font:inherit;min-height:44px}
@@ -174,9 +174,22 @@ body:has(#mr-library){background:var(--mv-bg,#211744)!important}
 #mr-library .lib-reader-nav .lib-primary{background:var(--lib-accent);color:var(--lib-accent-ink);margin:0;width:100%}
 #mr-library .lib-real-reader{padding:14px;text-align:left}
 #mr-library .lib-real-reader p{text-align:left;margin:0 0 .7em;line-height:inherit}
-#mr-library .lib-real-reader p.lib-paragraph-speaking{background:#ffdc89;color:#222;border-radius:5px}
+#mr-library .lib-real-reader p.lib-paragraph-speaking{background:#e2e8f0;background:color-mix(in srgb,var(--lib-accent) 26%,#fff);color:#182337;border-radius:5px}
 #mr-library .lib-chapter-art{margin:0 0 10px;font-size:14px}
 #mr-library .lib-chapter-art img{display:block;width:100%;height:auto;border-radius:8px;margin-top:8px}
 
 #mr-library .lib-real-reader p{font-weight:500}
 #mr-library #lib-listen-start{width:100%;margin:8px 0}
+
+/* MR-LECTURE-060C : fill the actual reading viewport; images stay optional. */
+#mr-library .lib-real-reader p:last-child{margin-bottom:0}
+#mr-library .lib-reader-header{padding:9px 10px}
+#mr-library .lib-reader-toolbar,#mr-library .lib-reader-nav{margin:7px 0}
+#mr-library .lib-real-reader{margin:8px 0;padding:14px}
+#mr-library .lib-chapter-art summary{cursor:pointer;font-weight:800;min-height:22px}
+#mr-library .lib-story-art-grid{display:grid;gap:12px;margin:9px 0 3px}
+#mr-library .lib-story-art-grid figure{margin:0}
+#mr-library .lib-story-art-grid img{display:block;width:100%;height:auto;border-radius:10px;margin:0}
+#mr-library .lib-story-art-grid figcaption{font-size:11px;line-height:1.35;margin-top:4px;text-align:center;opacity:.8}
+#mr-library #lib-question-slot:empty{display:none}
+#mr-library #lib-question-slot .lib-primary{font-size:12px;min-height:44px;margin:0}

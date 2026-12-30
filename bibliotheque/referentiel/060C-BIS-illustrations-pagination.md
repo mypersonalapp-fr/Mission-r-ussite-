@@ -1,0 +1,10 @@
+# MR-LECTURE-060C-BIS — enrichissement du lecteur, variante
+Anomalie constatée par Ashley : espace non exploité sur les pages sans illustration, trop peu d'images pour un enfant.
+- Le lecteur mesure la hauteur disponible à partir des en-têtes et de la navigation effective. Il remplit les pages avec le texte sans changer le contenu ; les paragraphes longs peuvent continuer sur la page suivante, de préférence aux fins de phrase.
+- Enregistrement rétrocompatible des marque-pages : paragraphe plus décalage en mots. Les anciennes marques sans décalage continuent au début du paragraphe.
+- Les illustrations sont ancrées à un passage du chapitre. Les images sont facultatives, elles ne sont jamais répétées artificiellement sur les autres pages.
+- Le Trésor de l'île oubliée : 12 chapitres, 36 illustrations intérieures originales (3 par chapitre), même texte, même version narrative, mêmes personnages. 34 nouvelles scènes, deux images existantes conservées ; les nouvelles scènes ont été générées avec les références visuelles, puis les panneaux des triptyques ont été extraits et vérifiés.
+- Cible globale : au moins 252 illustrations pour les 84 chapitres de la bibliothèque, quatre maximum par chapitre. À ce stade 55 illustrations intérieures réelles au total, 197 restent à réaliser au minimum. Les 19 autres ouvrages conservent leurs visuels actuels ; le lecteur amélioré est applicable à l'ensemble des livres.
+- Aucun changement des cours, comptes ou données scolaires pour ce chantier. Publication soumise à l'autorisation d'Ashley après aperçu.
+- Retour d'Ashley : fond jaune du mode papier rejeté. Fond de lecture blanc cassé neutre (#f8f8f6), texte anthracite et surlignage audio accordé à l'accent. Fond et couleurs d'univers inchangés.
+- Recette : 20 lectures intégrales à 390 px, texte comparé à chaque chapitre (aucun mot perdu), 36 illustrations réellement accessibles dans le premier roman, audio simulé et reprise après actualisation ; contrôles supplémentaires 320×640, 375×812, 428×926 et 768×1024, navigation visible et zéro débordement horizontal constaté.
