@@ -23,7 +23,8 @@ function validate(book,collections,levels){
  const chapterIds=(book.chapters||[]).map(c=>c.id);need(new Set(chapterIds).size===chapterIds.length,'Identifiants de chapitres uniques');
  need(!['novel','first-novel','long-novel'].includes(book.kind)||(book.chapters||[]).length>=2,'Roman : chapitres véritables (relecture éditoriale indispensable)');
  need(!book.plannedChapters||book.chapters?.length===book.plannedChapters,'Nombre de chapitres prévu');
- const count=wc(book);need(band&&count>=band.minWords&&(band.maxWords===null||count<=band.maxWords),'Longueur cohérente avec niveau');
+ const count=wc(book),lengthMatches=band&&count>=band.minWords&&(band.maxWords===null||count<=band.maxWords);
+ need(lengthMatches||!!(band&&book.classification&&typeof book.classification.exceptionReason==='string'&&book.classification.exceptionReason.trim().length>20&&book.classification.reviewed===true),'Longueur cohérente avec niveau ou exception éditoriale motivée');
  need(Array.isArray(book.illustrations)&&book.illustrations.length>0&&book.illustrations.every(i=>present(i.src)&&present(i.alt)&&present(i.rights)&&i.consistent===true),'Illustrations, droits et cohérence visuelle');
  const review=book.review||{};
  for(const flag of ['language','age','charter','originality','narrative','visual','accessibility','noCopy'])need(review[flag]===true,'Relecture : '+flag);

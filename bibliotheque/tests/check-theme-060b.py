@@ -24,7 +24,7 @@ with sync_playwright() as pw:
   p.goto(BASE+'/bibliotheque/preview-060a.html?univers='+t);check(p,t);p.screenshot(path='/tmp/MR-bibliotheque-'+t+'.png',full_page=False)
   for w in [320,428]:
    p.set_viewport_size({'width':w,'height':926});p.locator('[data-lib-tab=home]').click();check(p,t)
-  p.locator('#lib-levels').click();assert p.locator('#mr-library').evaluate('(e)=>getComputedStyle(e).backgroundColor')==themes[t][0];p.locator('#lib-diagnostic').click();assert p.locator('.lib-diag-passage').evaluate('(e)=>getComputedStyle(e).backgroundColor')==themes[t][1]
+  p.locator('#lib-levels').click();assert p.locator('#mr-library').evaluate('(e)=>getComputedStyle(e).backgroundColor')==themes[t][0];p.locator('#lib-diagnostic').click();assert p.locator('.lib-diag-head').evaluate('(e)=>getComputedStyle(e).backgroundColor')==themes[t][1]
   assert not errs,errs;print('PASS '+t+' : 320/390/428, bibliothèque et diagnostic',flush=True);p.close();br.close()
  br=launch(pw);p=br.new_page(viewport={'width':390,'height':926},is_mobile=True,has_touch=True);errs=[];p.on('pageerror',lambda e:errs.append(str(e)))
  p.route('https://**/*',lambda r:r.fulfill(body='',content_type='text/css') if 'fonts.googleapis.com' in r.request.url else r.abort())

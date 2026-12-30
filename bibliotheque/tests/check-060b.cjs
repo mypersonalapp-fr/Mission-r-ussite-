@@ -1,10 +1,11 @@
-const assert=require('node:assert/strict'),D=require('../niveaux-lecture/data-060b.js'),R=require('../niveaux-lecture/diagnostic-060b.js');
-assert.equal(D.bands.length,10);assert.equal(D.diagnostic.length,10);assert.equal(D.diagnostic.flatMap(d=>d.questions).length,30);
-assert.equal(new Set(D.diagnostic.flatMap(d=>d.questions.map(q=>q.id))).size,30);
-for(const d of D.diagnostic){assert(d.passage);for(const q of d.questions){assert(q.options.length===3&&new Set(q.options).size===3&&q.answer>=0&&q.answer<3)}}
-function run(stop){let s=R.initial();while(!s.complete){const d=D.diagnostic[s.level-1];for(const q of d.questions){const r=R.answer(s,q.id,s.level===stop?(q.answer+1)%3:q.answer);assert(!r.error);s=r.state;}}return R.result(s)}
-assert.equal(run(1).level,1);assert.equal(run(5).level,4);assert.equal(run(99).level,10);for(const n of [1,5,99])assert.equal(run(n).bookAccess,'all');
+const assert=require('node:assert/strict'),D=require('../niveaux-lecture/data-060b.js'),R=require('../niveaux-lecture/diagnostic-060b.js'),CAT=require('../catalogue/catalogue-060a.js');
+assert.equal(D.bands.length,10);assert.equal(D.domains.length,6);assert.deepEqual(D.domains.map(d=>d.items.length),[10,10,10,10,10,5]);assert.equal(D.targets.reduce((a,b)=>a+b),1000);
+const all=D.domains.flatMap(d=>d.items);assert.equal(new Set(all.map(q=>q.id)).size,55);assert.deepEqual(D.bands.map(b=>b.label),CAT.levelBands.map(b=>b.label));
+for(const q of all)if(q.kind==='objective')assert(q.options.length===3&&new Set(q.options).size===3&&q.answer>=0&&q.answer<3);
+function run(wrong,skip){let s=R.initial(),n=0;while(!s.complete){const q=R.current(s),v=q.kind==='observation'||skip?null:wrong?(q.answer+1)%3:q.answer;let r=R.answer(s,q.id,v);assert(!r.error);s=r.state;n++}return {result:R.result(s),n,s}}
+assert.equal(run(false,false).n,55);assert.equal(run(false,false).result.level,10);assert.equal(run(true,false).n,15);assert.equal(run(true,false).result.level,1);assert.equal(run(false,true).result.level,null);assert.equal(run(false,false).result.metrics[5].percent,null);assert.equal(run(true,false).result.bookAccess,'all');
 let save={french:12,math:7,english:4},actual=save,second={},write=true;
-let store=R.createStore(()=>actual,()=>write);const q=D.diagnostic[0].questions[0];assert(store.submit(q.id,q.answer));assert(!store.submit(q.id,q.answer));assert.equal(store.read().attempt.answers[q.id],q.answer);
-actual=second;assert.deepEqual(store.read().attempt.answers,{});write=false;assert(!store.adultRecommendation(4));assert.equal(R.KEY in second,false);write=true;assert(store.adultRecommendation(4));assert.equal(store.read().recommendation.level,4);actual=save;assert.equal(store.read().recommendation,null);assert.equal(save.french,12);assert.equal(save.math,7);assert.equal(save.english,4);
-console.log('PASS 10 niveaux, 30 questions originales, orientation provisoire adaptative, aucun verrou, profil isolé et échec de sauvegarde.');
+let st=R.createStore(()=>actual,()=>write);const q=R.current(st.read().attempt);assert(st.submit(q.id,q.answer));assert(!st.submit(q.id,q.answer));
+assert(st.settings({mode:'nuit',font:22,spacing:1.9,syllables:true}));assert(!st.settings({font:99}));assert(st.addWord('savane'));assert(st.addWord('savane'));assert.equal(st.read().words.length,1);assert(st.preferences({minutes:20,collection:'sports',pleasureOnly:false}));assert.deepEqual(R.daily(20,false),[5,8,4,3]);assert.deepEqual(R.daily(20,true),[0,20,0,0]);assert(R.recommend(CAT.books,'sports',4).every(b=>b.collectionId==='sports'));
+actual=second;assert.deepEqual(st.read().attempt.answers,{});write=false;assert(!st.adultRecommendation(4));assert.equal(R.KEY in second,false);write=true;assert(st.adultRecommendation(4));assert.equal(st.read().recommendation.level,4);actual=save;assert.equal(st.read().recommendation,null);assert.equal(save.french,12);assert.equal(save.math,7);assert.equal(save.english,4);assert.equal(st.read().settings.mode,'nuit');
+console.log('PASS 55 activités, 6 dimensions, adaptation, lecture libre, coffre sans doublons, réglages, recommandations, sauvegardes isolées.');

@@ -17,6 +17,7 @@ assert(E.canTransition(fixture,'published',D.collections,D.levelBands));
 assert(!E.canTransition({...fixture,review:{...fixture.review,charter:false}},'published',D.collections,D.levelBands));
 assert(E.validate({...fixture,status:'published',chapters:[]},D.collections,D.levelBands).length);
 assert(E.validate({...fixture,status:'published',kind:'historical'},D.collections,D.levelBands).includes('Vérification factuelle'));
+const offBand={...fixture,level:5};assert(E.validate(offBand,D.collections,D.levelBands).some(x=>x.includes('Longueur cohérente')));assert(!E.validate({...offBand,classification:{exceptionReason:'Un extrait scientifique bref mais exigeant vérifié par le relecteur.',reviewed:true}},D.collections,D.levelBands).some(x=>x.includes('Longueur cohérente')));
 const published={...fixture,status:'published'};
 assert.equal(E.published([published,{...published,id:'MR-LIV-400',cover:null}],D.collections,D.levelBands).length,1);
 assert.deepEqual(E.duplicateManuscripts([fixture,{...fixture,id:'MR-LIV-401'}]),[[fixture.id,'MR-LIV-401']]);
