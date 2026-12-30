@@ -3,14 +3,14 @@ const D=require('../catalogue/catalogue-060a.js'),E=require('../editorial/valida
 const root=path.resolve(__dirname,'../..');
 assert.equal(D.collections.length,18);assert.equal(D.books.length,90);assert.equal(D.collections.reduce((t,c)=>t+c.target,0),1000);
 assert.equal(new Set(D.books.map(b=>b.id)).size,90);assert.equal(new Set(D.books.map(b=>D.norm(b.title))).size,90);
-assert.equal(D.levelBands.length,10);assert.equal(D.values.length,24);assert.equal(D.emotions.length,18);assert.equal(D.stages.length,24);
+assert.equal(D.levelBands.length,10);assert.equal(D.values.length,32);assert.equal(D.emotions.length,24);assert.equal(D.stages.length,24);
 for(const c of D.collections)assert.equal(D.byCollection(c.id).length,5);
 for(const b of D.books){assert.equal(b.status,'planned');assert.deepEqual(E.validate(b,D.collections,D.levelBands),[]);assert(!b.chapters);assert(!E.canTransition(b,'published',D.collections,D.levelBands));}
 assert.equal(E.published(D.books,D.collections,D.levelBands).length,0);
-assert.equal(D.search('Tresor').length,1);assert.equal(D.search('jalousie').length,1);assert.equal(D.search('Basket').length,1);assert.equal(D.search('trophée').length,1);
+assert.equal(D.filterBooks({level:4}).length,4);assert.equal(D.filterBooks({collectionId:'sports',level:4}).length,1);assert.equal(D.filterBooks({audio:'available'}).length,0);assert.equal(D.formats.length,15);assert.equal(D.characters[0].status,'proposed');assert.equal(D.productionPhases.reduce((a,b)=>a+b),1000);assert.equal(D.plotSteps.length,10);assert.equal(D.endings.length,10);assert.equal(D.productionSteps.length,16);assert.equal(D.search('Tresor').length,1);assert.equal(D.search('jalousie').length,1);assert.equal(D.search('Basket').length,1);assert.equal(D.search('trophée').length,1);
 const target=D.books.find(b=>b.title==='Le Panier de la victoire');assert.equal(target.chapterPlan.length,8);assert.equal(target.status,'planned');
 // Fictional technical fixture only: never part of catalogue or UI.
-const c=D.books[0],sentence='Un enfant observe les fleurs du jardin. Il aide son ami à arroser les plantes. Ils rangent ensemble les outils et remercient leur voisin.';
+const c=D.books[1],sentence='Un enfant observe les fleurs du jardin. Il aide son ami à arroser les plantes. Ils rangent ensemble les outils et remercient leur voisin.';
 const fixture={...c,status:'approved',version:1,level:1,minAge:6,kind:'fiction',synopsis:'Exemple fictif uniquement destiné au test.',structure:'Début, résolution, fin',vocabularyNotes:'mots usuels',cover:{src:'test/cover.png',alt:'Illustration fictive',original:true,rights:'test-fixture'},characters:[{id:'p1',name:'Enfant',bible:'Fiche visuelle fictive'}],chapters:[{id:'ch01',title:'Chapitre de test',paragraphs:[sentence]}],illustrations:[{src:'test/illustration.png',alt:'Scène fictive',rights:'test-fixture',consistent:true}],review:{language:true,age:true,charter:true,originality:true,narrative:true,visual:true,accessibility:true,noCopy:true,reviewer:'Fixture automatisée',date:'2026-12-30'}};
 assert(E.wc(fixture)>=20);assert(E.wc(fixture)<=80);assert.deepEqual(E.validate(fixture,D.collections,D.levelBands),[]);
 assert(E.canTransition(fixture,'published',D.collections,D.levelBands));
@@ -33,4 +33,4 @@ assert(!html.includes('LC.start()'));assert(!html.includes('const LC='));
 assert(html.includes('MRBOOK060.open'));assert(html.includes('MRLECT055D.open'));assert(html.includes('anglais-ce1/progression/module-058l.js'));
 assert(nav.includes("var HAS={CP:['g','m','j','v'],CE1:['g','v','c','m','j','s','k','l','f','r','o','p'],CE2:['g'],CM1:[],CM2:[],'Collège':[]}"));
 assert(nav.includes("if(k==='s'){GO.s();return}"));assert(fs.existsSync(path.join(root,'mr-hist.js'))&&fs.existsSync(path.join(root,'hist.html')));
-console.log('PASS 18 collections, 90 titres planifiés, objectif 1000, 10 niveaux, 24 valeurs, 18 émotions, 24 chantiers ; gate éditoriale, isolation, reprise, identité et accès ancien retiré.');
+console.log('PASS 18 collections, 90 titres planifiés, objectif 1000, 10 niveaux, 32 valeurs, 24 émotions, 24 chantiers ; gate éditoriale, isolation, reprise, identité et accès ancien retiré.');

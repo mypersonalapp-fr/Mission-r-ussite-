@@ -27,8 +27,22 @@ Object.assign(sample,{minAge:7,plannedChapters:8,tags:['Amitié','Jalousie','Per
 const levelBands=[
 [1,'Apprenti lecteur',20,80],[2,'Lecteur débutant',80,200],[3,'Petit lecteur',200,400],[4,'Lecteur en progression',400,800],[5,'Lecteur autonome',800,1500],[6,'Lecteur confirmé',1500,3000],[7,'Jeune romancier',3000,6000],[8,'Grand lecteur',6000,12000],[9,'Lecteur expérimenté',12000,25000],[10,'Lecteur expert',25000,null]
 ].map(([level,label,minWords,maxWords])=>Object.freeze({level,label,minWords,maxWords}));
-const emotions=['Joie','Tristesse','Colère','Peur','Surprise','Jalousie','Déception','Honte','Inquiétude','Frustration','Soulagement','Fierté','Affection','Solitude','Culpabilité','Admiration','Espoir','Sérénité'];
-const values=['Honnêteté','Respect','Courage','Patience','Fidélité','Loyauté','Pardon','Générosité','Humilité','Discipline','Persévérance','Responsabilité','Justice','Bienveillance','Gratitude','Sagesse','Maîtrise de soi','Empathie','Solidarité','Prudence','Travail','Confiance','Engagement','Discernement'];
+const emotions=['Joie','Tristesse','Colère','Peur','Surprise','Jalousie','Déception','Honte','Inquiétude','Frustration','Soulagement','Fierté','Affection','Solitude','Culpabilité','Admiration','Espoir','Sérénité','Ennui','Confusion','Découragement','Réconfort','Étonnement','Nervosité'];
+const values=['Amour','Honnêteté','Respect','Courage','Patience','Fidélité','Loyauté','Pardon','Générosité','Humilité','Discipline','Persévérance','Responsabilité','Justice','Bienveillance','Gratitude','Sagesse','Maîtrise de soi','Empathie','Solidarité','Prudence','Travail','Confiance','Engagement','Discernement','Tolérance','Écoute','Intégrité','Dignité','Coopération','Altruisme','Espérance'];
+// Niveaux et métadonnées proposés par le cahier des charges, jamais des livres terminés.
+const editorialSamples=[
+['Le Trésor de l’île oubliée',4,7,9],['Le Panier de la victoire',4,7,9],['Destination Mars',5],['Le Petit Lion courageux',2],['Le Mystère du cartable disparu',3],['Le Roi et le jeune berger',3],['Pourquoi suis-je jaloux ?',2],['Le Courage de dire la vérité',3],['Une semaine au Japon',4],['Le Fossile mystérieux',4],['Le Robot qui ne fonctionnait pas',3],['Un enfant au temps des pharaons',5]];
+for(const [title,level,minAge,maxAge] of editorialSamples){let b=planned.find(b=>b.title===title);Object.assign(b,{level,...(minAge?{minAge,maxAge}:{}),metadataProvisional:true})}
+Object.assign(planned[0],{plannedChapters:8,plannedIllustrations:16,minutesMin:45,minutesMax:60,tags:['Aventure','Mystère','Courage','Loyauté','Prudence','Honnêteté'],synopsis:'Trois amis découvrent une ancienne carte dans le grenier de leur grand-père. Elle semble indiquer l’emplacement d’un trésor oublié. Mais un homme malhonnête cherche lui aussi à mettre la main dessus.',kind:'novel',audioStatus:'planned'});
+const ageBands=[{min:4,max:6,label:'4–6 ans'},{min:7,max:9,label:'7–9 ans'},{min:10,max:12,label:'10–12 ans'},{min:13,max:16,label:'13–16 ans'}];
+const formats=[['mini','Mini-histoire',50,200],['illustrated','Histoire illustrée',200,800],['fable','Fable',100,600],['wisdom','Conte de sagesse',500,2000],['short-story','Nouvelle jeunesse',1000,4000],['first-novel','Premier roman',3000,8000],['novel','Roman jeunesse',8000,25000],['long-novel','Grand roman',25000,50000],['series','Série littéraire',null,null],['documentary','Documentaire',null,null],['biography','Biographie',null,null],['travel-diary','Journal de voyage',null,null],['comic','Bande dessinée',null,null],['theatre','Théâtre jeunesse',null,null],['poetry','Poésie jeunesse',null,null]].map(([id,label,minWords,maxWords])=>({id,label,minWords,maxWords}));
+const characters=[{id:'MR-PERS-001',name:'Samuel',status:'proposed',age:8,personality:'Curieux, observateur, courageux',flaws:'Impatient, parfois trop sûr de lui',interests:['Enquêtes','Sciences','Sport'],goal:'Vérifier les faits avant d’accuser quelqu’un.',visualReference:null,voiceReference:null,chronology:[],relationships:[],continuity:'Visage, yeux, coiffure, morphologie et voix stables ; personnalité et âge évoluent selon la chronologie.'}];
+const characterRoles=['Héros','Antagoniste','Allié','Mentor','Personnage en difficulté','Personnage humoristique'];
+const endings=['Heureuse','Victoire','Défaite constructive','Réparation','Justice','Transformation','Réaliste','Émouvante','Ouverte','Suspense'];
+const plotSteps=['Situation initiale','Événement déclencheur','Problème','Premières tentatives','Complications','Choix décisif','Conséquences','Résolution','Évolution','Réflexion'];
+const productionSteps=['Concept','Synopsis','Fiches des personnages','Construction de l’intrigue','Plan des chapitres','Rédaction intégrale','Relecture littéraire','Correction orthographique','Contrôle de la charte éditoriale','Vérification factuelle si nécessaire','Couverture','Illustrations intérieures','Production audio','Activités de compréhension','Intégration numérique','Recette et publication'];
+const productionPhases=[90,160,250,250,250];
+const modes=[{id:'pleasure',label:'Lecture plaisir',mandatoryAssessment:false},{id:'learning',label:'Lecture pédagogique',mandatoryAssessment:false}];
 const stages=['Charte éditoriale et architecture','Niveaux de lecture et progression','Aventures','Mystères et enquêtes','Animaux et dinosaures','Espace et astronomie','Sciences et inventions','Sports','Contes de sagesse et fables','Vie quotidienne et famille','Géographie et cultures','Histoire et civilisations','Émotions humaines','Valeurs et morale','Humour','Métiers et environnement','Romans jeunesse et séries','Lecteur numérique et audio','Compréhension et vocabulaire','Fluence et lecture à voix haute','Carnet de lecteur','Défis et programme quotidien','Suivi parental','Contrôle éditorial et recette générale'].map((title,i)=>({id:'MR-LECTURE-060'+String.fromCharCode(65+i),title}));
 // Manuscripts are separate versioned files; matching a planned ID does not imply publication.
 function assemble(manuscripts=[]){
@@ -46,6 +60,18 @@ const books=assemble(root.MRBOOK060_MANUSCRIPTS||[]);
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,' ').replace(/\s+/g,' ').trim();
 const byCollection=id=>books.filter(b=>b.collectionId===id);
 const search=(term='',collectionId=null,status=null)=>{const q=norm(term);return books.filter(b=>(!collectionId||b.collectionId===collectionId)&&(!status||b.status===status)&&(!q||norm([b.title,collections.find(c=>c.id===b.collectionId)?.name,collections.find(c=>c.id===b.collectionId)?.series,b.synopsis,...(b.tags||[])].join(' ')).includes(q)))};
-const data=Object.freeze({schemaVersion:1,collections:Object.freeze(collections),books:Object.freeze(books.map(b=>Object.freeze(b))),levelBands:Object.freeze(levelBands),emotions:Object.freeze(emotions),values:Object.freeze(values),stages:Object.freeze(stages),assemble,norm,byCollection,search});
+function filterBooks(filters={}){return search(filters.query||'',filters.collectionId||null,filters.status||null).filter(b=>{
+ if(filters.level&&b.level!==Number(filters.level))return false;
+ if(filters.age&&(!b.minAge||Number(filters.age)<b.minAge||b.maxAge&&Number(filters.age)>b.maxAge))return false;
+ if(filters.collection&&b.collectionId!==filters.collection)return false;
+ if(filters.value&&!(b.tags||[]).some(t=>norm(t)===norm(filters.value)))return false;
+ if(filters.emotion&&!(b.tags||[]).some(t=>norm(t)===norm(filters.emotion)))return false;
+ if(filters.character&&!(b.characters||[]).some(c=>norm(c.name||c.id)===norm(filters.character)))return false;
+ if(filters.minutes&&(!b.minutesMax||b.minutesMax>Number(filters.minutes)))return false;
+ if(filters.chapters&&((b.chapters?.length||b.plannedChapters||0)!==Number(filters.chapters)))return false;
+ if(filters.audio==='available'&&!(b.status==='published'&&b.audioStatus==='available'))return false;
+ return true;
+})}
+const data=Object.freeze({schemaVersion:2,ageBands,formats,characters,characterRoles,endings,plotSteps,productionSteps,productionPhases,modes,filterBooks,collections:Object.freeze(collections),books:Object.freeze(books.map(b=>Object.freeze(b))),levelBands:Object.freeze(levelBands),emotions:Object.freeze(emotions),values:Object.freeze(values),stages:Object.freeze(stages),assemble,norm,byCollection,search});
 root.MRBOOK060_DATA=data;if(typeof module!=='undefined')module.exports=data;
 })(typeof window==='undefined'?globalThis:window);
