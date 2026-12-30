@@ -2,7 +2,7 @@
 (function(){
   'use strict';
   const d=document;
-  const buttonSelector='#mr-annual-return,#h-detailback,#h-periodback,#h-backperiod,#j-back,#j-menu,[data-year],#mrfr-courseback,#mrfr-back,#mrfr-sections,#mrfr-domainback,#mrfr-root,#f-skills-back,#f-network-back,#f-netgroups,#mr55-fl-back,[data-home],.top button.back,.top button[onclick*="LC.go"],#app > .back';
+  const buttonSelector='#lib-back,#mr-annual-return,#h-detailback,#h-periodback,#h-backperiod,#j-back,#j-menu,[data-year],#mrfr-courseback,#mrfr-back,#mrfr-sections,#mrfr-domainback,#mrfr-root,#f-skills-back,#f-network-back,#f-netgroups,#mr55-fl-back,[data-home],.top button.back,.top button[onclick*="LC.go"],#app > .back';
   const activeSelector='#mrfr-lesson,#mrfr-submit,#mrfr-back:not(#mrfr-lesson #mrfr-back),#h-bilan-response,#e-write,#o-feedback,#mr55-feedback,#f-feedback,#mr055e textarea,#app canvas,#app input:not([type=hidden]),#app textarea';
   const style=d.createElement('style');style.textContent=`
     #app .mr-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 12px}
