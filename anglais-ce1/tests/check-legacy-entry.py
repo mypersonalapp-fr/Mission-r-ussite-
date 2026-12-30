@@ -28,13 +28,13 @@ try:
             assert p.locator('[data-cga], [data-ens]').count()==0
             assert p.evaluate("M.every(m=>m.qt!=='ang' && !/^ang-/.test(m.id))")
             assert p.evaluate("typeof enOpen==='undefined' && typeof enVocOpen==='undefined' && typeof syOpen==='undefined'")
-            for letter in ['b','c','d','e','f','h','i']:
+            for letter in ['b','c','d','e','f','h','i','j']:
                 p.locator('[data-ang058'+letter+']').click()
                 p.locator('#ang058'+letter).wait_for(state='visible')
                 assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
                 p.evaluate('culture()')
             assert p.evaluate("save.mrfr_val_s_0===1 && save.mathScore===42 && save['ang-1']===1")
             assert not errors,errors
-            p.close();print(f'PASS {w}px : 7 nouveaux ateliers accessibles, aucun ancien accès, aucun ancien module actif, acquis fictifs anglais/français/maths conservés.',flush=True)
+            p.close();print(f'PASS {w}px : 8 nouveaux ateliers accessibles, aucun ancien accès, aucun ancien module actif, acquis fictifs anglais/français/maths conservés.',flush=True)
         br.close()
 finally: server.shutdown()

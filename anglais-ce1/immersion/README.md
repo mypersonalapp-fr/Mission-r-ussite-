@@ -1,0 +1,7 @@
+# MR-ANG-058J — Immersion linguistique CE1
+- `data-058j.js` : 99 supports originaux, 8 univers, 40 objectifs × 2 cursus. Les supports peuvent être réinvestis entre les compétences ; ils ne sont pas comptés deux fois comme œuvres différentes.
+- `tasks-058j.js` : moteur de tâches contextualisées (compréhension, choix, ordre, rythme, prise de parole, embranchement, création). 2 entraînements, 1 remédiation et 3 banques de 3 situations par cursus.
+- `module-058j.js` : navigation, progression isolée, écoute normale/lente/segmentée, accompagnements instrumentaux originaux, ville navigable par bâtiments, routes indépendantes, sauvegarde de mission, observation adulte pour la voix et création.
+- `style-058j.css` : styles limités à cet atelier ; visuels 3D existants réutilisés, animations de déplacement de position discrètes et réductibles.
+- Les paroles originales sont **lues** par la synthèse vocale anglaise disponible (britannique prioritaire). Les motifs instrumentaux sont des compositions originales jouées via Web Audio, pas des enregistrements vocaux chantés. Aucun emprunt de mélodie, paroles ou enregistrement commercial. Aucun micro ni enregistrement vocal.
+- Le seuil de 90 % porte uniquement sur les activités objectivement évaluables. Toute formulation orale pertinente reste acceptable, selon les observations d'un adulte. Les banques déjà jouées ne sont pas présentées comme inédites.
