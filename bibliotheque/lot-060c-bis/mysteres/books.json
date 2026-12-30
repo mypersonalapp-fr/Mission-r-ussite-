@@ -783,7 +783,7 @@
     "version": 1,
     "original": true,
     "plannedChapters": 3,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 9,
     "audioStatus": "browser-tts",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/cover.webp",
@@ -793,10 +793,75 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/mr-liv-009-ch01-scene-1.webp",
+        "alt": "Monsieur André pose l’enveloppe sur la table.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/mr-liv-009-ch01-scene-2.webp",
+        "alt": "Noah ouvre l’enveloppe et découvre une feuille mystérieuse.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/mr-liv-009-ch01-scene-3.webp",
+        "alt": "Emma, Maya, Gabriel et Noah examinent ensemble la règle du code.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/mr-liv-009-ch02-scene-4.webp",
+        "alt": "Maya découvre l’atlas sur une étagère.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/interior.webp",
         "alt": "Noah et Maya ouvrent un atlas illustré, tandis qu’Emma et Gabriel examinent un signet représentant une boussole.",
         "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true,
+        "paragraphIndex": 6
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/mr-liv-009-ch02-scene-5.webp",
+        "alt": "Noah lit le dernier indice derrière le signet.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/mr-liv-009-ch03-scene-6.webp",
+        "alt": "Les amis découvrent quatre marque-pages dans la boîte.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/mr-liv-009-ch03-scene-7.webp",
+        "alt": "Monsieur André félicite les quatre détectives.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/mr-liv-009-ch03-scene-8.webp",
+        "alt": "Les enfants rangent l’atlas et inventent un nouveau message.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
     ],

@@ -151,7 +151,7 @@
     "maxAge": 9,
     "kind": "illustrated",
     "plannedChapters": 3,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 9,
     "minutesMin": 4,
     "minutesMax": 7,
     "audioStatus": "browser-tts",
@@ -173,9 +173,74 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-002/mr-liv-012-ch01-scene-1.webp",
+        "alt": "Amara conduit Milo et Nala à travers la savane.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-002/mr-liv-012-ch01-scene-2.webp",
+        "alt": "Milo, impatient de boire, voudrait courir devant sa famille.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-002/mr-liv-012-ch01-scene-3.webp",
+        "alt": "Amara demande à Milo de rester auprès de Nala.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-002/mr-liv-012-ch02-scene-4.webp",
+        "alt": "Nala glisse dans la boue au bord de l’eau ; Milo la remarque.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/animaux/AN-002/illustration.webp",
         "alt": "Amara guide la petite Nala vers le sol ferme ; Milo reste près de sa sœur.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 3
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-002/mr-liv-012-ch02-scene-5.webp",
+        "alt": "La famille boit et asperge doucement ses pattes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-002/mr-liv-012-ch03-scene-6.webp",
+        "alt": "Nala se rapproche de Milo pour le remercier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-002/mr-liv-012-ch03-scene-7.webp",
+        "alt": "Amara rassemble les jeunes éléphants près d’un arbre ombragé.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-002/mr-liv-012-ch03-scene-8.webp",
+        "alt": "Milo marche au rythme de Nala sur le chemin du retour.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }

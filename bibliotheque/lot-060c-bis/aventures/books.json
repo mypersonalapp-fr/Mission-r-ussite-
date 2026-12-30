@@ -16,7 +16,7 @@
     "maxAge": 12,
     "kind": "illustrated",
     "plannedChapters": 3,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 9,
     "minutesMin": 3,
     "minutesMax": 6,
     "audioStatus": "browser-tts",
@@ -38,10 +38,75 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch01-scene-1.webp",
+        "alt": "Zoé, Malik et Camille admirent les sommets sur le sentier de montagne.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch01-scene-2.webp",
+        "alt": "Camille observe les nuages gris et montre le refuge.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch01-scene-3.webp",
+        "alt": "La pluie tombe ; les trois marcheurs rejoignent le refuge en sécurité.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch02-scene-4.webp",
+        "alt": "Le gardien apporte du chocolat chaud ; Camille avertit les parents.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/aventures/assets/av-021-interieur.webp",
         "alt": "Zoé prête son bonnet à Malik près de la fenêtre du refuge, pendant que Camille parle avec le gardien.",
         "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 4
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch02-scene-5.webp",
+        "alt": "Malik et Zoé dessinent le sommet dans le refuge.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch03-scene-6.webp",
+        "alt": "Camille et le gardien vérifient les conditions après la pluie.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch03-scene-8.webp",
+        "alt": "Zoé et Malik admirent leur dessin accroché dans la chambre.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch03-scene-9.webp",
+        "alt": "Quelques jours plus tard, la famille choisit une nouvelle promenade avec Camille.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
     ],
