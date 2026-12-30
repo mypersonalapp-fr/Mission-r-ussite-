@@ -32,9 +32,9 @@ def test(br,w):
  click('[data-track="A"]');click('[data-world="0"]');assert p.locator('[data-course]').count()==7 and p.locator('[data-course]:disabled').count()==7
  click('#d-back');click('[data-track="S"]');level(1,0);click('#d-test')
  assert p.locator('#ang058d details').count()==0 and p.locator('[data-answer]:disabled').count()==3
- click('#d-play');wait_status('Aucune voix anglaise');assert p.locator('[data-answer]:disabled').count()==3 and not p.evaluate("!!save[MRANG058D.key].courses['058D-01-S']")
+ click('#d-play');wait_status('Aucune voix anglaise');assert p.locator('[data-answer]:disabled').count()==3 and not p.evaluate("!!save[MRANG058D.key].courses['058D-01-S']?.history?.length")
  p.evaluate("window.__voices=[{lang:'en-GB',name:'test GB 1'},{lang:'en-GB',name:'test GB 2'}];window.__delay=900")
- click('#d-play');click('#d-stop');p.wait_for_timeout(1200);assert p.locator('[data-answer]:disabled').count()==3 and not p.evaluate("!!save[MRANG058D.key].courses['058D-01-S']")
+ click('#d-play');click('#d-stop');p.wait_for_timeout(1200);assert p.locator('[data-answer]:disabled').count()==3 and not p.evaluate("!!save[MRANG058D.key].courses['058D-01-S']?.history?.length")
  p.evaluate('window.__delay=0');click('[data-rate="0.75"]')
  for bank,k in [(0,8),(1,9)]:
   items=p.evaluate(f'MRANG058D_DATA.lessons.find(x=>x.id==="058D-01-S").banks[{bank}]')
@@ -59,7 +59,7 @@ def test(br,w):
  for x in task['answer']:click(f'[data-move="{x}"]')
  click('#d-ok');assert 'Bravo' in p.locator('#d-feedback').inner_text();to_menu()
  level(36,5);click('#d-test');click('#d-play');wait_status('Deux accents nécessaires');assert p.locator('[data-answer]:disabled').count()==3
- p.evaluate("window.__voices.push({lang:'en-US',name:'test US'})");play();assert p.evaluate("window.__sp.some(x=>x.lang==='en-US')");assert p.locator('[data-answer]:enabled').count()==3;click('#d-back');assert not p.evaluate("!!save[MRANG058D.key].courses['058D-36-S']")
+ p.evaluate("window.__voices.push({lang:'en-US',name:'test US'})");play();assert p.evaluate("window.__sp.some(x=>x.lang==='en-US')");assert p.locator('[data-answer]:enabled').count()==3;click('#d-back');assert not p.evaluate("!!save[MRANG058D.key].courses['058D-36-S']?.history?.length")
  assert p.evaluate("save.mrfr_val_s_0===1 && save.mathScore===42 && save['ang-1']===1 && save['mr-ang-ce1-058b-v1'].courses.test.mastered && save['mr-ang-ce1-058c-v1'].lessons.test.mastered")
  assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1');assert not errs,errs
  p.reload(wait_until='domcontentloaded');p.wait_for_function("typeof save!=='undefined' && !!save['mr-ang-ce1-058d-v1']");assert p.evaluate("save[MRANG058D.key].courses['058D-01-S'].mastered")

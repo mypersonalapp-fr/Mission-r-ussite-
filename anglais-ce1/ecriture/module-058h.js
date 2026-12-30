@@ -21,16 +21,16 @@ function lesson(){view='lesson';let p=entry(course.id);
  render('<h1>'+esc(course.title)+'</h1><section class="h-card"><p>'+esc(course.lesson)+'</p><div class="h-example">'+esc(course.example)+'</div><p>Découvre le modèle, pratique, puis écris seul. La compréhension et la communication orales restent prioritaires.</p></section><div class="h-grid">'+button('h-guided','📖 Entraînement guidé')+button('h-practice','✏️ Écrire seul')+(p.pending?button('h-remedy','🛠️ Remédiation'):'')+button('h-test',p.failed?'Nouvelle évaluation':p.mastered?'Révision':course.objective?'Évaluation':'Observation avec un adulte',p.pending?'disabled':'')+(p.active?button('h-resume','▶ Reprendre ma séance'):'')+'</div><p class="h-note">'+(course.objective?'Validation à 90 % sur les réponses objectivement évaluables.':'Production libre : aucun score automatique. Une observation qualitative de l’adulte est nécessaire.')+'</p>');
  on('h-guided',()=>start('guided'));on('h-practice',()=>start('practice'));on('h-remedy',()=>start('remedy'));on('h-test',()=>start('test'));on('h-resume',resume);
 }
-function stash(){put(course.id,{active:{phase:run.phase,bank:run.bank,reused:run.reused,pos:run.pos,results:run.results,locked:run.locked||null}})}
+function stash(){put(course.id,{active:{phase:run.phase,bank:run.bank,reused:run.reused,recovery:!!run.recovery,pos:run.pos,results:run.results,locked:run.locked||null}})}
 function itemsFor(phase,bank){return phase==='test'?course.banks[bank]:course[phase]}
 function start(phase){
  const p=entry(course.id);
  if(phase==='test'&&p.pending)return;
  let bank=phase==='test'?(p.nextBank||0):0,reused=false;
- if(phase==='test'&&bank>=course.banks.length){view='summary';render('<h1>Révisions</h1><section class="h-card"><p>Les trois banques inédites ont été utilisées. Une série déjà présentée est une révision, pas une nouvelle validation.</p>'+button('h-review','Réviser la première banque')+button('h-return','Retour au cours')+'</section>');on('h-return',lesson);on('h-review',()=>beginRun(phase,0,true));return}
+ if(phase==='test'&&bank>=course.banks.length){view='summary';render('<h1>Révisions</h1><section class="h-card"><p>Les trois banques inédites ont été utilisées. Une reprise accompagnée sur une banque connue est possible après la remédiation. Ce n’est pas une banque nouvelle.</p>'+button('h-review','Réviser la première banque')+button('h-return','Retour au cours')+'</section>');on('h-return',lesson);on('h-review',()=>{const recovery=!p.mastered;if(recovery&&!confirm('Un adulte confirme-t-il que l’enfant a terminé la remédiation et refait cette évaluation sans les réponses sous les yeux ?'))return;beginRun(phase,0,true,recovery)});return}
  beginRun(phase,bank,reused||!!p.mastered&&phase==='test');
 }
-function beginRun(phase,bank,reused){run={phase,bank,reused,items:itemsFor(phase,bank),pos:0,results:[]};stash();question()}
+function beginRun(phase,bank,reused,recovery=false){run={recovery,phase,bank,reused,items:itemsFor(phase,bank),pos:0,results:[]};stash();question()}
 function resume(){let a=entry(course.id).active;if(!a)return;run={...a,items:itemsFor(a.phase,a.bank)};if(run.pos>=run.items.length)finish();else question()}
 const normalize=s=>String(s).trim().normalize('NFC').replace(/[’‘]/g,"'");
 const letters=s=>normalize(s).toLowerCase().replace(/[^a-z]/g,'');
@@ -72,7 +72,7 @@ function status(s){if($('h-audio-status'))$('h-audio-status').textContent=s}
 function enable(){if($('h-check'))$('h-check').disabled=(!$('h-text')?.value.trim()||!heard||!memoryHidden)}
 function question(){
  view='question';let q=current(),p=record(q.id);heard=!q.audio;memoryHidden=q.mode!=='memory';checked=false;last='';
- let title=(testing()?(run.reused?'Révision':'Évaluation'):run.phase==='remedy'?'Remédiation':run.phase==='guided'?'Guidé':'Autonome');
+ let title=(testing()?(run.recovery?'Reprise accompagnée':run.reused?'Révision':'Évaluation'):run.phase==='remedy'?'Remédiation':run.phase==='guided'?'Guidé':'Autonome');
  render('<h1>'+esc(course.title)+'</h1><p class="h-note">'+title+' · '+(run.pos+1)+'/'+run.items.length+'</p><section class="h-card">'+(q.picture?'<div class="h-picture" role="img" aria-label="Illustration">'+esc(q.picture)+'</div>':'')+'<p class="h-prompt">'+esc(q.prompt)+'</p>'+(q.model?'<div id="h-model" class="h-example">'+esc(q.model)+'</div>':'')+(q.mode==='memory'?button('h-hide','Cacher le modèle'):'')+(!testing()&&q.hint?'<details><summary>Un exemple pour m’aider</summary><p>'+esc(q.hint)+'</p></details>':'')+audioControls(q)+'<label for="h-text">Ta production</label><textarea id="h-text" rows="'+(q.mode==='free'?4:2)+'" lang="en" spellcheck="false" autocorrect="off" autocomplete="off" autocapitalize="off" placeholder="Write here…">'+esc(p.draft||'')+'</textarea><p id="h-count" class="h-note" aria-live="polite"></p>'+button('h-check',q.mode==='free'?'Relire et vérifier':'Vérifier ma réponse')+'<div id="h-feedback" aria-live="polite"></div></section>');
  const field=$('h-text');if(q.mode==='memory')field.disabled=true;
  function count(){let t=field.value.trim();$('h-count').textContent=(t?t.split(/\s+/).length:0)+' mot(s) · Brouillon sauvegardé sur cet appareil'}
@@ -99,10 +99,10 @@ function review(q,v){
 }
 function finish(){
  view='summary';let p=entry(course.id),score=course.objective?Math.round(run.results.filter(r=>r.pass).length*100/run.results.length):null,ok=course.objective?score>=90:run.results.every(r=>r.pass===true),test=testing();
- if(test){put(course.id,{active:null,mastered:!!p.mastered||(!run.reused&&ok),failed:!ok,pending:!ok,nextBank:run.reused?(p.nextBank||0):Math.max(p.nextBank||0,run.bank+1),history:[...(p.history||[]),{bank:run.bank,reused:run.reused,score,observation:course.objective?null:ok?'Attesté':'À travailler',results:run.results,date:new Date().toISOString()}]})}
+ if(test){put(course.id,{active:null,mastered:!!p.mastered||((!run.reused||run.recovery)&&ok),failed:!ok,pending:!ok,nextBank:run.reused?(p.nextBank||0):Math.max(p.nextBank||0,run.bank+1),history:[...(p.history||[]),{bank:run.bank,reused:run.reused,recovery:!!run.recovery,score,observation:course.objective?null:ok?'Attesté':'À travailler',results:run.results,date:new Date().toISOString()}]})}
  else put(course.id,{active:null,...(run.phase==='remedy'?{pending:false,remedyAt:new Date().toISOString()}:{} )});
  let title=test?(ok?'Bravo !':'À consolider'):'Atelier terminé';
- render('<h1>'+title+'</h1><section class="h-card"><p>'+(test?(course.objective?score+' % · '+(ok?'Seuil atteint':'Remédiation nécessaire'):(ok?'Production attestée par l’adulte':'Production à retravailler')):'Tes productions sont conservées dans le carnet.')+'</p>'+(test&&run.reused?'<p>Révision, non comptée comme une validation nouvelle.</p>':'')+(!ok&&test?'<p>Reprends la remédiation. Les questions de la prochaine banque seront différentes tant qu’une banque inédite reste disponible.</p>':'')+button('h-return','Retour au cours')+button('h-to-journal','Voir mon carnet')+'</section>');
+ render('<h1>'+title+'</h1><section class="h-card"><p>'+(test?(course.objective?score+' % · '+(ok?'Seuil atteint':'Remédiation nécessaire'):(ok?'Production attestée par l’adulte':'Production à retravailler')):'Tes productions sont conservées dans le carnet.')+'</p>'+(test&&run.reused&&!run.recovery?'<p>Révision, non comptée comme une validation nouvelle.</p>':'')+(!ok&&test?'<p>Reprends la remédiation. Les questions de la prochaine banque seront différentes tant qu’une banque inédite reste disponible.</p>':'')+button('h-return','Retour au cours')+button('h-to-journal','Voir mon carnet')+'</section>');
  on('h-return',lesson);on('h-to-journal',journal);
 }
 function journal(){

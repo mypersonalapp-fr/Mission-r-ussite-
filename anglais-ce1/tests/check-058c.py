@@ -37,7 +37,12 @@ def recipe(br,w):
    click('details summary');click('#vc-adult-q');a=q['correct'] if i<k else (q['correct']+1)%3;click(f'[data-answer="{a}"]')
   assert p.locator('#ang058c h2').inner_text().startswith(f'{k} / 10')
   click('#vc-return')
-  if bank==0:click('#vc-test')
+  if bank==0:
+   click('#vc-test')
+   tasks=p.evaluate("()=>{let l=MRANG058C_DATA.find(x=>x.id==='058C-01-S-1'),p=save[MRANG058C.key].lessons[l.id],t=new Set(p.missedWords),a=l.guided.concat(l.autonomous);return [...a.filter(q=>t.has(q.word)),...a.filter(q=>!t.has(q.word))].slice(0,5)}")
+   for q in tasks:
+    click('details summary');click('#vc-adult-q');click(f'[data-answer="{q["correct"]}"]');click('#vc-continue')
+   click('#vc-return');click('#vc-test')
  assert p.evaluate("save[MRANG058C.key].lessons['058C-01-S-1'].mastered===true && save[MRANG058C.key].lessons['058C-01-S-1'].history.map(x=>x.score).join(',')==='8,9'")
  click('#vc-games');click('#vc-build');click('#vc-gamesback');click('#vc-back');click('#vc-back');click('#vc-back');click('#vc-coffre')
  assert '5 mots rencontrés' in p.locator('.vc-count').inner_text();first=p.evaluate("Object.values(save[MRANG058C.key].words).find(x=>x.stage===1)");assert first and first['due']=='2026-12-30'
