@@ -1,0 +1,81 @@
+{
+  "validatedAt": "2026-12-30",
+  "scope": "Contrôles structurels automatisés, relecture assistée, cohérence visuelle inspectée. Validation éditoriale humaine et recette lecteur à réaliser. Les cinq sources originales ont été créées via ImageGen, chacune en deux scènes indépendantes, puis séparées au centre pour obtenir deux fichiers webp par livre.",
+  "books": [
+    {
+      "id": "MR-LIV-006",
+      "editorialId": "MY-001",
+      "title": "Le Mystère du cartable disparu",
+      "words": 1451,
+      "chapters": 8,
+      "level": 5,
+      "questions": 4,
+      "originalSource": "exec-45f9bc5c-89c9-49ca-b9aa-15dd10d1e281.png",
+      "sourceSHA256": "4b7ddeb29c54300c634bfd75ccbdda5371717a4140a4bc908000b16f98052927",
+      "coverSHA256": "a0f86708ecf0b788d6bebd245f7e8a1c40228237b513fa24d89ce8db37874425",
+      "interiorSHA256": "6dfebee0f0524d5d3806c1b6f72fdf39c0e4ca242a22442d0e11b41163c9c985",
+      "status": "editorial_review",
+      "readerAccessibilityTested": false
+    },
+    {
+      "id": "MR-LIV-007",
+      "editorialId": "MY-002",
+      "title": "Qui a volé le trophée ?",
+      "words": 627,
+      "chapters": 4,
+      "level": 4,
+      "questions": 3,
+      "originalSource": "exec-8c8b02c6-cd01-4633-a98a-f6403bc7af40.png",
+      "sourceSHA256": "6735dd0c0521715179974d486caf4931952dea5d6ae6fb2acbceacd6b156f75a",
+      "coverSHA256": "9f644e492002ba2fd7fe5c2c1155520294f718dd6522187574b348023647ba25",
+      "interiorSHA256": "2bbcd6556d9f16f864f333388d7d6db00d0480323bf48f44981a54b5dfef3d2b",
+      "status": "editorial_review",
+      "readerAccessibilityTested": false
+    },
+    {
+      "id": "MR-LIV-008",
+      "editorialId": "MY-003",
+      "title": "Le Secret de la maison abandonnée",
+      "words": 954,
+      "chapters": 5,
+      "level": 5,
+      "questions": 3,
+      "originalSource": "exec-b8d0fb24-a178-4d7d-8abe-66e834e22524.png",
+      "sourceSHA256": "2a8574f664bdea580262b672ef1b2dea3a0828bcfd32cc0831e8c288b8873881",
+      "coverSHA256": "fd20ec85677b935bcc4883018ab31a619e0db13681f33333eea16723efdd3053",
+      "interiorSHA256": "cfe819e06c18b89c1bfdddb0a46ebcd4c55cfd5b542983ac3e54ae17ac0ffde2",
+      "status": "editorial_review",
+      "readerAccessibilityTested": false
+    },
+    {
+      "id": "MR-LIV-009",
+      "editorialId": "MY-004",
+      "title": "L’Énigme du message codé",
+      "words": 301,
+      "chapters": 3,
+      "level": 3,
+      "questions": 3,
+      "originalSource": "exec-bbe3d592-3d08-41e6-b536-c7822dcf38c4.png",
+      "sourceSHA256": "8206b050437f3a85aaa316002762e8e9de4080c3c30ff3369417168d628e650e",
+      "coverSHA256": "c56446bb79960fd0af02a69157b4e75d516feb82267db59870226323bdcf0cb6",
+      "interiorSHA256": "750c92f52b1e35a4540606d62817827b47a2b08554178ed9a1561e9901402de7",
+      "status": "editorial_review",
+      "readerAccessibilityTested": false
+    },
+    {
+      "id": "MR-LIV-010",
+      "editorialId": "MY-005",
+      "title": "Le Mensonge de trop",
+      "words": 161,
+      "chapters": 2,
+      "level": 2,
+      "questions": 3,
+      "originalSource": "exec-18d364e8-fd99-48b6-ad01-c7bd48399b31.png",
+      "sourceSHA256": "4426dce45547da4aa418911d6e77ca2fe01a63324ec54968a252130e27d26eb9",
+      "coverSHA256": "5416207b9b411c9acd8bbedc4087e2d9e398320e7159565c4a89fdf27a2c91f8",
+      "interiorSHA256": "03a0540f822f1f0133dbe669a7b3edeebee893686f089a7ffcb6fe82d630223b",
+      "status": "editorial_review",
+      "readerAccessibilityTested": false
+    }
+  ]
+}

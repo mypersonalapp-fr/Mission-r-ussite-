@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "MR-LIV-006",
+    "title": "Le Mystère du cartable disparu",
+    "level": 5,
+    "minAge": 7,
+    "maxAge": 12,
+    "kind": "first-novel",
+    "minutesMin": 12,
+    "minutesMax": 25,
+    "tags": [
+      "Mystère",
+      "Amitié",
+      "Discernement",
+      "Justice",
+      "Écoute"
+    ],
+    "synopsis": "Le cartable bleu de Noah disparaît avant son concours scientifique. Gabriel accuse Hugo, mais Emma et Maya lui rappellent que les apparences ne sont pas des preuves. Les quatre amis examinent une étiquette détachée et des témoignages avec leur maîtresse, jusqu’à retrouver le cartable et comprendre la vérité.",
+    "structure": "Huit chapitres, mise en place, disparition, accusation, témoignage, indice, recherche encadrée, vérité rationnelle et réparation publique.",
+    "vocabularyNotes": "Indice, preuve, témoin, hypothèse, registre, rumeur, injustice : mots utiles pour distinguer faits et suppositions.",
+    "reflection": [
+      "Pourquoi une remarque blessante ne prouve-t-elle pas que quelqu’un a volé un objet ?",
+      "Comment Gabriel répare-t-il son erreur ?",
+      "Que peux-tu faire si un camarade est accusé sans preuve ?"
+    ],
+    "editorialId": "MY-001",
+    "collectionId": "mysteres",
+    "seriesId": "club-petits-detectives",
+    "series": "Le Club des petits détectives",
+    "volume": 1,
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "plannedChapters": 8,
+    "plannedIllustrations": 1,
+    "audioStatus": "browser-tts",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-001/cover.webp",
+      "alt": "Noah inquiet, Gabriel, Emma et Maya devant une chaise vide avec une étiquette bleue retrouvée près du bureau.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch06",
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-001/interior.webp",
+        "alt": "Madame Lenoir et Monsieur Paul accompagnent les enfants jusqu’au cartable bleu étoilé retrouvé dans la réserve.",
+        "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-021",
+        "name": "Gabriel",
+        "age": 9,
+        "bible": "Garçon noir, peau brun foncé, cheveux noirs courts et crépus, yeux marron, veste bleue, carnet de détective. Observateur et courageux, parfois trop pressé de conclure."
+      },
+      {
+        "id": "MR-PERS-022",
+        "name": "Emma",
+        "age": 9,
+        "bible": "Fille à peau brune claire, cheveux noirs en deux tresses, lunettes rondes violettes, pull jaune moutarde, carnet, attentive aux faits et à la méthode."
+      },
+      {
+        "id": "MR-PERS-023",
+        "name": "Noah",
+        "age": 8,
+        "bible": "Garçon à peau claire, cheveux châtains bouclés, yeux verts, sweat vert, cartable bleu marqué d’une étoile blanche. Passionné de logique et de sciences, manque parfois de confiance."
+      },
+      {
+        "id": "MR-PERS-024",
+        "name": "Maya",
+        "age": 8,
+        "bible": "Fille à peau noire, cheveux en deux chignons bouclés, yeux marron, sweat violet, attentive aux émotions et aux autres."
+      },
+      {
+        "id": "MR-PERS-025",
+        "name": "Monsieur André",
+        "age": 58,
+        "bible": "Homme brun, peau hâlée, cheveux poivre et sel, lunettes fines, veste beige, ancien enquêteur devenu mentor, patient et prudent."
+      },
+      {
+        "id": "MR-PERS-026",
+        "name": "Hugo",
+        "age": 10,
+        "bible": "Garçon à peau claire, cheveux roux, écharpe rouge, pull gris, compétitif et parfois indiscret ; il peut être innocent et injustement accusé."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Le Cartable disparu",
+        "paragraphs": [
+          "Ce vendredi matin, Noah était particulièrement heureux. Depuis trois semaines, il préparait une petite maquette de pont pour le concours scientifique de son école.",
+          "— Aujourd’hui, je vais enfin présenter mon invention ! annonça-t-il à Gabriel.",
+          "— Tu vas sûrement gagner, répondit son ami.",
+          "Noah posa son cartable bleu près de sa chaise. À l’intérieur, il avait rangé sa maquette, son cahier et les dessins de son projet.",
+          "La maîtresse demanda aux enfants de rejoindre la cour pour la récréation.",
+          "Quelques minutes plus tard, Noah revint dans la classe.",
+          "Son cartable avait disparu.",
+          "Il regarda sous sa table, derrière sa chaise et près de l'armoire.",
+          "Rien.",
+          "— Gabriel ! Mon cartable n'est plus là !",
+          "Emma et Maya s’approchèrent immédiatement.",
+          "— Tu es certain de l’avoir laissé ici ? demanda Emma.",
+          "— Oui ! Toute ma maquette est dedans !",
+          "Noah avait les larmes aux yeux.",
+          "Hugo, qui se trouvait près de la porte, éclata de rire.",
+          "— Dommage ! Tu ne pourras peut-être pas participer au concours !",
+          "Gabriel se retourna brusquement.",
+          "— C’est toi qui l’as pris !",
+          "— Quoi ? Mais je n’ai rien fait ! protesta Hugo.",
+          "— Tu es jaloux parce que Noah a une meilleure invention que toi !",
+          "Hugo serra les poings.",
+          "Emma intervint.",
+          "— Attendez ! Gabriel, tu n’as aucune preuve.",
+          "— Mais tu as entendu ce qu’il vient de dire ?",
+          "— Oui. Ce n’est pas gentil. Mais cela ne prouve pas qu’il a pris le cartable.",
+          "Maya remarqua alors quelque chose près du bureau de la maîtresse : une petite étiquette bleue portant le prénom de Noah.",
+          "— Venez voir !",
+          "Les quatre amis se penchèrent.",
+          "Gabriel sortit son carnet.",
+          "Leur première enquête venait de commencer."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Le Premier Suspect",
+        "paragraphs": [
+          "La maîtresse, madame Lenoir, les rejoignit. Elle regarda le cartable absent, puis écouta Noah sans l’interrompre.",
+          "— Vous pouvez chercher des indices dans la classe, dit-elle, mais vous ne toucherez aux affaires de personne sans sa permission.",
+          "Emma ouvrit son carnet et dessina deux colonnes.",
+          "Dans la première, elle écrivit : « Ce que nous savons ». Dans la seconde : « Ce que nous pensons ».",
+          "— Hugo a ri, annonça Gabriel.",
+          "— C’est un fait, répondit Emma.",
+          "— Il voulait que Noah perde le concours.",
+          "— C’est une supposition. Nous ne savons pas ce qu’il pense.",
+          "Hugo était resté près de la porte. Il regardait le sol.",
+          "— J’ai fait une blague idiote, dit-il. Mais je n’ai pas pris le cartable.",
+          "Gabriel n’était pas convaincu. Pourtant, il accepta d’écrire les deux phrases dans les bonnes colonnes.",
+          "Maya demanda à Noah de décrire exactement son cartable.",
+          "— Il est bleu, avec un écusson en forme d’étoile. Une des attaches de la poignée est usée.",
+          "Madame Lenoir leur rappela que l’exposition ouvrirait après le déjeuner. Il restait du temps, à condition de rester calmes."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Une accusation trop rapide",
+        "paragraphs": [
+          "Pendant que Noah vérifiait son casier, Gabriel annonça à deux camarades que Hugo était probablement responsable de la disparition.",
+          "Les deux garçons répétèrent la nouvelle dans la cour. En moins de cinq minutes, plusieurs élèves regardaient Hugo d’un air méfiant.",
+          "Hugo se leva brusquement.",
+          "— Vous croyez tous que je suis un voleur !",
+          "Maya remarqua ses mains tremblantes. Elle pensait qu’il avait peur de ce que les autres allaient dire.",
+          "— Il est nerveux, murmura Gabriel. C’est un indice.",
+          "— Ou bien il est blessé, répondit Maya. Tu serais peut-être énervé si tout le monde t’accusait à tort.",
+          "La maîtresse demanda le silence et rappela qu’une rumeur n’était pas une preuve. Elle calma Hugo et proposa de reprendre les faits dans l’ordre.",
+          "Gabriel aurait voulu défendre son idée. Il se souvint pourtant que l’étiquette bleue n’avait aucun lien certain avec Hugo.",
+          "— D’accord, dit-il. Je vais vérifier avant de parler.",
+          "Il nota un point d’interrogation à côté du nom de Hugo."
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "Le Témoignage de Maya",
+        "paragraphs": [
+          "Maya se remémora la sortie en récréation.",
+          "— Il y avait une personne près du bureau, dit-elle. Elle portait un gilet gris et une pile de cartons.",
+          "— C’était Hugo ? demanda Gabriel.",
+          "— Non, je n’ai pas vu son visage. Je ne peux pas affirmer qui c’était.",
+          "Emma inscrivit ses mots exactement comme elle les avait entendus.",
+          "La maîtresse expliqua qu’une autre classe préparait aussi le concours. Monsieur Paul, l’agent de l’école, avait apporté des cartons vides pour transporter les projets jusqu’à la salle polyvalente. Plusieurs adultes avaient circulé entre les classes.",
+          "— Peut-être que quelqu’un a déplacé le sac pour le ranger, suggéra Noah.",
+          "Gabriel regarda le carnet.",
+          "— Ce n’est pas encore une preuve.",
+          "Emma lui sourit.",
+          "Le club demanda à la maîtresse si elle pouvait se renseigner auprès de monsieur Paul.",
+          "Elle accepta de les accompagner à la salle des maîtres. Les enfants n’avaient pas le droit de quitter seuls les espaces de la classe.",
+          "Monsieur Paul n’était pas encore revenu de sa tournée. Ils décidèrent d’examiner l’étiquette bleue avec leur enseignante."
+        ]
+      },
+      {
+        "id": "ch05",
+        "title": "L’Indice oublié",
+        "paragraphs": [
+          "L’étiquette de Noah était un petit rectangle bleu, accroché normalement à la poignée du cartable par une ficelle. Elle portait une marque rouge, comme une trace de crayon.",
+          "Emma observa la ficelle. Elle était cassée.",
+          "— L’attache du cartable était déjà usée, rappela Noah.",
+          "Gabriel se rappela alors une chose. Quand ils étaient partis en récréation, madame Lenoir avait demandé de dégager l’allée près du bureau, parce que les adultes transporteraient des projets.",
+          "— Peut-être qu’un adulte a soulevé ton cartable et que l’étiquette s’est détachée, proposa-t-il.",
+          "La maîtresse vérifia le planning du concours. Les objets des autres classes avaient été rassemblés dans le vestiaire voisin de la salle polyvalente.",
+          "— Nous allons demander à monsieur Paul, dit-elle. Lui seul saura ce qu’il a déplacé.",
+          "À ce moment-là, l’agent de l’école arriva avec son gilet gris sur les épaules.",
+          "Emma reconnut le détail décrit par Maya, sans conclure pour autant.",
+          "— Avez-vous vu un cartable bleu avec une étoile ? lui demanda-t-elle.",
+          "Monsieur Paul réfléchit.",
+          "— Attendez… J’en ai déplacé un ce matin."
+        ]
+      },
+      {
+        "id": "ch06",
+        "title": "Une nouvelle piste",
+        "paragraphs": [
+          "Monsieur Paul expliqua qu’il avait trouvé le cartable près du passage, entre plusieurs grands cartons destinés à l’exposition.",
+          "— Je pensais qu’il appartenait aux participants dont les projets étaient déjà prêts. Je l’ai porté dans la salle de rangement pour éviter qu’un objet soit abîmé.",
+          "— Mais l’étiquette était ici ! s’écria Noah.",
+          "— Je n’ai pas vu d’étiquette. Elle a dû tomber au moment où j’ai soulevé le sac.",
+          "Les enfants avaient enfin une hypothèse solide, mais ils ne savaient toujours pas si le cartable qu’il décrivait était celui de Noah.",
+          "Madame Lenoir ouvrit la porte du vestiaire avec monsieur Paul. Les quatre amis attendirent près d’elle.",
+          "Dans le coin, trois sacs bleus reposaient côte à côte.",
+          "— Lequel est à toi ? demanda Gabriel.",
+          "Noah montra du doigt une étoile cousue sur le côté.",
+          "— Celui-là !",
+          "Il ouvrit le cartable avec l’accord de la maîtresse. Son carnet et les dessins étaient à leur place. La maquette du pont était intacte.",
+          "Noah poussa un cri de joie.",
+          "Gabriel, lui, pensa aussitôt à Hugo."
+        ]
+      },
+      {
+        "id": "ch07",
+        "title": "La Vérité inattendue",
+        "paragraphs": [
+          "Ils retournèrent en classe avec le cartable.",
+          "Madame Lenoir expliqua ce qui s’était passé. Monsieur Paul avait rendu service, mais il aurait dû vérifier le nom sur le sac et prévenir l’enseignante. Il s’excusa auprès de Noah.",
+          "— J’aurais évité toute cette inquiétude si j’avais noté le déplacement.",
+          "Noah le remercia d’avoir protégé sa maquette.",
+          "Emma reprit son carnet. Dans la colonne des faits, elle ajouta que monsieur Paul avait déplacé le sac et qu’ils l’avaient retrouvé là où il l’avait rangé.",
+          "Gabriel barra l’hypothèse qui accusait Hugo.",
+          "— Donc Hugo n’a pas pris le cartable.",
+          "— Exactement, répondit Maya.",
+          "Hugo les regarda. Il avait l’air soulagé, mais il ne souriait pas.",
+          "— J’avais juste fait une remarque méchante, dit-il. Je ne voulais pas que Noah perde vraiment son projet.",
+          "Noah répondit qu’il avait été blessé par cette remarque.",
+          "Hugo baissa les yeux.",
+          "— Je suis désolé, Noah.",
+          "Le mystère était résolu. Il restait pourtant une chose importante à faire."
+        ]
+      },
+      {
+        "id": "ch08",
+        "title": "Le Courage de s’excuser",
+        "paragraphs": [
+          "Gabriel demanda à madame Lenoir s’il pouvait parler à la classe.",
+          "— J’ai accusé Hugo sans preuve, dit-il à ses camarades. Je n’avais pas raison. Le cartable avait été déplacé par un adulte pour le protéger. J’ai répété mon hypothèse comme si elle était vraie, et j’ai fait du mal à Hugo.",
+          "Puis il se tourna vers lui.",
+          "— Je suis désolé.",
+          "Hugo hocha lentement la tête.",
+          "— D’accord. Merci de l’avoir dit devant tout le monde.",
+          "À midi, les enfants aidèrent Noah à transporter sa maquette jusqu’à la table du concours. Noah était un peu inquiet. Gabriel lui rappela qu’il avait travaillé dur et que cela comptait, quel que soit le résultat.",
+          "Lorsque les portes de l’exposition s’ouvrirent, son pont était prêt.",
+          "Emma ferma son carnet.",
+          "— Première affaire du Club des petits détectives : résolue !",
+          "Gabriel écrivit une règle sur la première page : « Une accusation n’est pas une preuve. Vérifie avant de parler. »",
+          "Maya ajouta : « Et respecte la personne, même si tu n’aimes pas son comportement. »",
+          "Ils signèrent tous les quatre sous les deux phrases. Noah posa son cartable bleu bien en vue près de sa table, puis sourit à ses amis.",
+          "Ils avaient retrouvé bien plus qu’un sac : ils avaient appris à chercher la vérité sans oublier la justice."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Quel objet a disparu ?",
+        "options": [
+          "Le cartable de Noah",
+          "Le cahier de Maya",
+          "Le trophée"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Quel détail Emma note-t-elle dans les deux colonnes ?",
+        "options": [
+          "Les couleurs",
+          "Les faits et les suppositions",
+          "Les notes du concours"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch06",
+        "question": "Qui avait déplacé le cartable ?",
+        "options": [
+          "Hugo",
+          "Emma",
+          "Monsieur Paul"
+        ],
+        "answer": 2
+      },
+      {
+        "chapterId": "ch08",
+        "question": "Que fait Gabriel à la fin ?",
+        "options": [
+          "Il accuse encore Hugo",
+          "Il s’excuse devant la classe",
+          "Il cache le cartable"
+        ],
+        "answer": 1
+      }
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-007",
+    "title": "Qui a volé le trophée ?",
+    "level": 4,
+    "minAge": 7,
+    "maxAge": 11,
+    "kind": "illustrated",
+    "minutesMin": 5,
+    "minutesMax": 12,
+    "tags": [
+      "Mystère",
+      "Honnêteté",
+      "Discernement",
+      "Justice",
+      "Observation"
+    ],
+    "synopsis": "Une vitrine vide, un fil rouge et un trophée disparu inquiètent le club. Les enfants confrontent les indices et les informations du registre avec les adultes, sans accuser Hugo. Ils retrouvent la coupe dans un carton destiné à la cérémonie.",
+    "structure": "Quatre chapitres : problème, fausse piste, recherche d’un témoignage, résolution rationnelle.",
+    "vocabularyNotes": "Vitrine, registre, témoignage, indice, cérémonie.",
+    "reflection": [
+      "En quoi le fil rouge est-il un indice, mais pas une preuve ?",
+      "Comment les adultes peuvent-ils éviter un nouveau malentendu ?"
+    ],
+    "editorialId": "MY-002",
+    "collectionId": "mysteres",
+    "seriesId": "club-petits-detectives",
+    "series": "Le Club des petits détectives",
+    "volume": 2,
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "plannedChapters": 4,
+    "plannedIllustrations": 1,
+    "audioStatus": "browser-tts",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-002/cover.webp",
+      "alt": "Gabriel, Emma et Noah observent la vitrine vide du trophée dans le hall de l’école.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch03",
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-002/interior.webp",
+        "alt": "Le directeur et les enfants retrouvent le trophée enveloppé dans un carton de décorations.",
+        "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-021",
+        "name": "Gabriel",
+        "age": 9,
+        "bible": "Garçon noir, peau brun foncé, cheveux noirs courts et crépus, yeux marron, veste bleue, carnet de détective. Observateur et courageux, parfois trop pressé de conclure."
+      },
+      {
+        "id": "MR-PERS-022",
+        "name": "Emma",
+        "age": 9,
+        "bible": "Fille à peau brune claire, cheveux noirs en deux tresses, lunettes rondes violettes, pull jaune moutarde, carnet, attentive aux faits et à la méthode."
+      },
+      {
+        "id": "MR-PERS-023",
+        "name": "Noah",
+        "age": 8,
+        "bible": "Garçon à peau claire, cheveux châtains bouclés, yeux verts, sweat vert, cartable bleu marqué d’une étoile blanche. Passionné de logique et de sciences, manque parfois de confiance."
+      },
+      {
+        "id": "MR-PERS-024",
+        "name": "Maya",
+        "age": 8,
+        "bible": "Fille à peau noire, cheveux en deux chignons bouclés, yeux marron, sweat violet, attentive aux émotions et aux autres."
+      },
+      {
+        "id": "MR-PERS-025",
+        "name": "Monsieur André",
+        "age": 58,
+        "bible": "Homme brun, peau hâlée, cheveux poivre et sel, lunettes fines, veste beige, ancien enquêteur devenu mentor, patient et prudent."
+      },
+      {
+        "id": "MR-PERS-026",
+        "name": "Hugo",
+        "age": 10,
+        "bible": "Garçon à peau claire, cheveux roux, écharpe rouge, pull gris, compétitif et parfois indiscret ; il peut être innocent et injustement accusé."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "La vitrine vide",
+        "paragraphs": [
+          "La fête sportive de l’école devait commencer le lendemain. Dans le hall, le grand trophée doré brillait habituellement derrière une vitre.",
+          "Mais lorsque Gabriel passa devant la vitrine, il s’arrêta.",
+          "— Le trophée a disparu !",
+          "Emma et Maya le rejoignirent. La porte de la vitrine était ouverte. Noah aperçut un petit fil rouge sur l’étagère.",
+          "— Hugo porte une écharpe rouge, remarqua Gabriel.",
+          "Il hésita. Depuis l’affaire du cartable, il faisait attention à ne pas accuser quelqu’un sans preuve.",
+          "Madame Lenoir arriva et leur demanda de rester près du hall.",
+          "— Nous allons prévenir le directeur. Vous pouvez nous aider à noter ce que vous voyez. Ne touchez pas aux objets.",
+          "Emma dessina la vitrine dans son carnet. Noah nota le fil rouge. Maya écrivit l’heure à laquelle ils avaient remarqué l’absence.",
+          "Le directeur vint les écouter. Il avait prévu de présenter le trophée pendant la cérémonie. Il n'avait pourtant donné à personne l’autorisation de le déplacer."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Le fil rouge",
+        "paragraphs": [
+          "Hugo entra dans le hall, portant son écharpe rouge.",
+          "— Pourquoi vous me regardez comme ça ?",
+          "— Nous avons trouvé un fil rouge dans la vitrine, expliqua Noah.",
+          "Hugo montra son écharpe.",
+          "— Vous pouvez vérifier, si vous voulez. Elle n’est pas déchirée.",
+          "Emma observa l’écharpe sans la lui prendre. Le tissu était fait de grosses mailles de laine. Le fil de la vitrine était beaucoup plus fin.",
+          "— Ce fil ne suffit pas à identifier quelqu’un, conclut-elle.",
+          "Le directeur consulta le registre des clés. Mme Alice, responsable du matériel sportif, avait signé le registre ce matin-là. Elle revenait justement de la cour.",
+          "— J’ai ouvert la vitrine pour nettoyer le trophée, expliqua-t-elle. Mais j’ai été appelée pour une urgence et je n’ai pas terminé.",
+          "— Avez-vous laissé le trophée à sa place ? demanda Maya.",
+          "Mme Alice réfléchit.",
+          "— Je crois que oui. Je n’en suis plus certaine.",
+          "Elle leur montra son chiffon de nettoyage, fait de tissu rouge.",
+          "Emma nota un nouvel élément. Le fil pouvait provenir du chiffon, mais il restait à comprendre où était la coupe."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Le carton oublié",
+        "paragraphs": [
+          "Monsieur André, qui aidait à organiser la fête, examina les notes des enfants.",
+          "— Quand on ne sait plus ce qui s’est passé, il faut rechercher un témoignage précis, dit-il.",
+          "Ils demandèrent au directeur de regarder avec eux le planning des préparatifs. À dix heures, les décorations avaient été déplacées dans le gymnase.",
+          "Noah se souvint d’un grand carton blanc près de la vitrine.",
+          "— J’ai vu un carton marqué « Cérémonie ». Il était ouvert.",
+          "Le directeur demanda à l’adulte chargé des décorations, monsieur Karim, s’il avait déplacé le carton.",
+          "— Oui. Je l’ai rangé dans la réserve du gymnase.",
+          "Ils allèrent ensemble à la réserve. Le carton contenait des rubans, des fanions et une coupe enveloppée dans un torchon.",
+          "— Le trophée ! s’exclama Gabriel.",
+          "Monsieur Karim posa le carton sur une table.",
+          "— Je pensais que Mme Alice l’avait préparé pour la cérémonie. Je n’avais pas vérifié.",
+          "Le directeur constata que le trophée n’avait pas été volé. Mme Alice avait dû le poser dans le carton pendant son nettoyage, puis l’oublier lorsqu’elle avait été appelée. Le registre et les témoignages concordaient."
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "Un trophée qui appartient à tous",
+        "paragraphs": [
+          "Le lendemain, le trophée retrouva sa place pour la cérémonie.",
+          "Mme Alice et monsieur Karim s’étaient excusés pour le malentendu. Ils avaient convenu de noter chaque déplacement du matériel dans le registre.",
+          "Gabriel expliqua à Hugo ce qui s’était passé.",
+          "— Au début, j’ai pensé à ton écharpe. Mais le fil venait du chiffon et nous avons retrouvé la coupe dans un carton.",
+          "Hugo lui répondit :",
+          "— Merci de ne pas m’avoir accusé cette fois.",
+          "Les enfants applaudissaient les équipes. Le directeur souleva le trophée et le tendit aux gagnants.",
+          "Gabriel sourit : leur enquête n’avait pas désigné de voleur. Elle avait simplement permis de retrouver la vérité.",
+          "Emma écrivit la conclusion dans son carnet.",
+          "« Un indice peut nous aider, mais il faut le comparer à d’autres faits. »"
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Que trouve Noah dans la vitrine ?",
+        "options": [
+          "Un fil rouge",
+          "Un bracelet",
+          "Une clé"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "À qui appartenait vraisemblablement le fil rouge ?",
+        "options": [
+          "À l’écharpe de Hugo",
+          "Au chiffon de Mme Alice",
+          "Au manteau de Gabriel"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Où est retrouvé le trophée ?",
+        "options": [
+          "Dans un jardin",
+          "Dans le casier de Hugo",
+          "Dans un carton de décorations"
+        ],
+        "answer": 2
+      }
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-008",
+    "title": "Le Secret de la maison abandonnée",
+    "level": 5,
+    "minAge": 7,
+    "maxAge": 12,
+    "kind": "first-novel",
+    "minutesMin": 8,
+    "minutesMax": 18,
+    "tags": [
+      "Mystère",
+      "Prudence",
+      "Observation",
+      "Esprit critique",
+      "Respect"
+    ],
+    "synopsis": "Une lumière bleue derrière la fenêtre d’une maison fermée éveille la curiosité des détectives. Accompagnés de monsieur André, ils consultent la mairie, écoutent un témoin et découvrent qu’un appareil de surveillance de l’humidité explique la lumière.",
+    "structure": "Cinq chapitres : observation initiale, démarches autorisées, témoignage, vérification technique, conclusion et rénovation future.",
+    "vocabularyNotes": "Chantier, rénovation, dispositif, voyant, humidité, autorisation.",
+    "reflection": [
+      "Pourquoi les enfants ne doivent-ils pas entrer dans un bâtiment fermé ?",
+      "Que faire lorsqu’une explication semble étrange mais que tu ne connais pas les faits ?"
+    ],
+    "editorialId": "MY-003",
+    "collectionId": "mysteres",
+    "seriesId": "club-petits-detectives",
+    "series": "Le Club des petits détectives",
+    "volume": 3,
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "plannedChapters": 5,
+    "plannedIllustrations": 1,
+    "audioStatus": "browser-tts",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-003/cover.webp",
+      "alt": "Gabriel, Noah, Emma et Maya regardent avec monsieur André une vieille maison clôturée sur une place ensoleillée.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch04",
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-003/interior.webp",
+        "alt": "Les enfants observent depuis le trottoir un technicien qui explique le voyant lumineux devant la maison.",
+        "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-021",
+        "name": "Gabriel",
+        "age": 9,
+        "bible": "Garçon noir, peau brun foncé, cheveux noirs courts et crépus, yeux marron, veste bleue, carnet de détective. Observateur et courageux, parfois trop pressé de conclure."
+      },
+      {
+        "id": "MR-PERS-022",
+        "name": "Emma",
+        "age": 9,
+        "bible": "Fille à peau brune claire, cheveux noirs en deux tresses, lunettes rondes violettes, pull jaune moutarde, carnet, attentive aux faits et à la méthode."
+      },
+      {
+        "id": "MR-PERS-023",
+        "name": "Noah",
+        "age": 8,
+        "bible": "Garçon à peau claire, cheveux châtains bouclés, yeux verts, sweat vert, cartable bleu marqué d’une étoile blanche. Passionné de logique et de sciences, manque parfois de confiance."
+      },
+      {
+        "id": "MR-PERS-024",
+        "name": "Maya",
+        "age": 8,
+        "bible": "Fille à peau noire, cheveux en deux chignons bouclés, yeux marron, sweat violet, attentive aux émotions et aux autres."
+      },
+      {
+        "id": "MR-PERS-025",
+        "name": "Monsieur André",
+        "age": 58,
+        "bible": "Homme brun, peau hâlée, cheveux poivre et sel, lunettes fines, veste beige, ancien enquêteur devenu mentor, patient et prudent."
+      },
+      {
+        "id": "MR-PERS-026",
+        "name": "Hugo",
+        "age": 10,
+        "bible": "Garçon à peau claire, cheveux roux, écharpe rouge, pull gris, compétitif et parfois indiscret ; il peut être innocent et injustement accusé."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Une lumière derrière la fenêtre",
+        "paragraphs": [
+          "Sur la place des Tilleuls, une vieille maison attendait depuis longtemps d’être rénovée. Ses volets étaient fermés et un panneau indiquait que l’entrée était interdite.",
+          "Un matin, Noah remarqua une lumière derrière une fenêtre du premier étage.",
+          "— Quelqu’un habite là ? demanda-t-il à Maya.",
+          "Gabriel leva les yeux.",
+          "— C’est étrange. La maison est vide depuis des années.",
+          "Deux enfants du quartier prétendaient avoir entendu des bruits dans le jardin le soir précédent. Gabriel brûlait d’envie de résoudre le mystère. Il proposa de regarder par-dessus la clôture.",
+          "Emma secoua la tête.",
+          "— Pas question de franchir la clôture. Le bâtiment pourrait être dangereux.",
+          "Monsieur André, qui promenait son chien sur la place, les entendit. Il leur rappela que même une maison vide appartenait à quelqu’un.",
+          "— Si vous avez remarqué quelque chose d’inhabituel, nous pouvons en parler à la mairie. Il ne faut jamais entrer dans un bâtiment fermé sans autorisation.",
+          "Gabriel regarda encore la fenêtre. La lumière avait disparu.",
+          "Maya ouvrit leur carnet d’enquête.",
+          "— Écrivons seulement les faits : Noah a vu une lumière à cette fenêtre, ce matin. Nous ne savons pas encore d’où elle venait.",
+          "Elle nota l’heure et dessina la façade de loin.",
+          "Les quatre amis s’éloignèrent avec monsieur André."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Des traces sur le trottoir",
+        "paragraphs": [
+          "Lorsqu’ils repassèrent devant la maison avec monsieur André l’après-midi, ils remarquèrent deux traces de pneus sur le trottoir humide. Un camion avait manifestement stationné près de la grille.",
+          "Noah aperçut un papier accroché au panneau. Monsieur André le lut : un chantier de rénovation avait été autorisé. Les travaux devaient commencer la semaine suivante.",
+          "— Peut-être que les ouvriers ont déjà préparé quelques outils, suggéra Emma.",
+          "Gabriel se demanda pourquoi personne n’en avait parlé. Il imagina un inconnu cachant une caisse mystérieuse dans le grenier.",
+          "— Cela ferait une bonne histoire, dit-il.",
+          "— Mais pas encore une bonne explication, lui rappela Maya.",
+          "Ils entrèrent à la mairie, accompagnés de monsieur André. La secrétaire, madame Rose, consulta le dossier de la maison lorsqu'il lui expliqua leur observation.",
+          "— L’ancien propriétaire a donné la maison à la commune avant de déménager, dit-elle. Elle sera transformée en atelier de quartier. Pour le moment, seuls les professionnels autorisés peuvent y entrer.",
+          "— Des ouvriers sont-ils venus ce matin ? demanda Noah.",
+          "La secrétaire vérifia son planning.",
+          "— Pas aujourd’hui, mais une inspection du bâtiment s'est terminée hier.",
+          "Elle promit de prévenir le responsable du chantier.",
+          "Les enfants remercièrent madame Rose. Ils disposaient d'une nouvelle information, mais elle n'expliquait pas encore la lumière du matin."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Un témoin inattendu",
+        "paragraphs": [
+          "Une dame âgée, madame Léonie, habitait la maison voisine. Monsieur André la connaissait bien. Il lui demanda si elle avait remarqué la visite des professionnels la veille.",
+          "— Bien sûr, répondit-elle. Un technicien a contrôlé les fenêtres et les anciennes installations. Il m’a demandé si je pouvais lui signaler tout bruit inhabituel pendant les travaux.",
+          "Elle leur montra, depuis son jardin, une petite boîte installée au-dessus de la grille de la maison à rénover.",
+          "— Le technicien a laissé un appareil de surveillance temporaire. Il mesure les ouvertures de la porte et transmet une alerte en cas de problème. Il m’a dit que son équipement fonctionnait avec des piles.",
+          "Gabriel s’interrogea.",
+          "— Est-ce que cet appareil pourrait avoir produit la lumière ?",
+          "— Je ne sais pas, répondit madame Léonie. Je n’ai rien vu ce matin.",
+          "Emma écrivit : « Appareil signalé par une habitante. Fonction exacte à vérifier. »",
+          "Le lendemain, la mairie rappela monsieur André. Le responsable du chantier avait demandé au technicien de contrôler le dispositif. Il proposait de leur expliquer son fonctionnement depuis le trottoir, lorsque l'équipe reviendrait.",
+          "— Nous pourrons enfin savoir d’où venait la lumière, dit Noah."
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "Une explication toute simple",
+        "paragraphs": [
+          "Mardi matin, ils se retrouvèrent devant la maison avec monsieur André. Le technicien était là, accompagné du responsable des travaux.",
+          "Il leur montra une photographie prise à l’intérieur du bâtiment pendant l’inspection.",
+          "Près de la fenêtre se trouvait un appareil qui surveillait l’humidité. Chaque matin, l’appareil affichait brièvement un voyant lumineux pour indiquer qu'il transmettait la mesure enregistrée la nuit précédente.",
+          "— C’est ce petit voyant qui a dû attirer votre attention, expliqua le technicien. Il est puissant et son reflet apparaît sur la vitre.",
+          "Noah regarda la photographie et reconnut la fenêtre.",
+          "— La lumière était bleue !",
+          "Le technicien ouvrit l’application de contrôle sur son téléphone. Il lança, avec l’accord du responsable, un test à distance.",
+          "Les enfants restèrent derrière la clôture, avec monsieur André. La fenêtre brilla brièvement d’une petite lumière bleue, puis s’éteignit.",
+          "— Voilà exactement ce que j’ai vu ! s’écria Noah.",
+          "Restait à expliquer les bruits du jardin. Le technicien leur montra le camion utilisé la veille et les caisses d'outils déplacées pendant l'inspection.",
+          "Gabriel fit une grimace.",
+          "— Pas de caisse mystérieuse ?",
+          "— Seulement des outils de travail ! répondit le technicien en riant."
+        ]
+      },
+      {
+        "id": "ch05",
+        "title": "La maison reprend vie",
+        "paragraphs": [
+          "Quelques semaines plus tard, la commune organisa une petite présentation du projet sur la place, à l’extérieur du chantier. Un panneau montrait à quoi ressemblerait l’atelier de quartier.",
+          "Emma observa les dessins de la future bibliothèque, de la salle d’activités et du jardin partagé.",
+          "— Je pensais que cette maison resterait triste pour toujours, dit Maya.",
+          "Madame Léonie sourit.",
+          "— Une maison peut avoir plusieurs vies. Il faut parfois du temps pour lui redonner une place.",
+          "Gabriel relut leur carnet. Ils avaient vérifié le chantier auprès de la mairie, interrogé une personne qui avait réellement vu les techniciens et confirmé la source de la lumière.",
+          "Noah dessina un petit voyant bleu.",
+          "Maya écrivit leur conclusion : « Un mystère peut avoir une explication ordinaire. Ne prends pas un risque pour vérifier une supposition. Demande à un adulte qui connaît les lieux. »",
+          "Ils n’avaient jamais franchi la clôture. Pourtant, leur enquête était bien terminée.",
+          "Lorsque l’atelier ouvrirait, ils pourraient y entrer avec leurs parents et découvrir la maison en toute sécurité.",
+          "Gabriel referma son carnet.",
+          "— Et si notre Club des petits détectives y organisait une journée d’énigmes ?",
+          "Tous les amis approuvèrent."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Que les enfants observent-ils dans la maison ?",
+        "options": [
+          "Une lumière derrière la fenêtre",
+          "Un animal",
+          "Une musique"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Qui renseigne les enfants sur le chantier ?",
+        "options": [
+          "Un inconnu",
+          "Madame Rose à la mairie",
+          "Hugo"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Qu’est-ce qui a produit le voyant bleu ?",
+        "options": [
+          "Une lampe oubliée",
+          "Un téléphone",
+          "Un appareil qui mesure l’humidité"
+        ],
+        "answer": 2
+      }
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-009",
+    "title": "L’Énigme du message codé",
+    "level": 3,
+    "minAge": 6,
+    "maxAge": 10,
+    "kind": "illustrated",
+    "minutesMin": 3,
+    "minutesMax": 7,
+    "tags": [
+      "Énigme",
+      "Logique",
+      "Coopération",
+      "Persévérance"
+    ],
+    "synopsis": "Monsieur André propose aux détectives un message composé de nombres. En reliant les lettres à leur place dans l’alphabet, ils trouvent un atlas et quatre marque-pages.",
+    "structure": "Trois chapitres, énigme alphabétique accessible et résoluble, résolution collaborative.",
+    "vocabularyNotes": "Message codé, alphabet, atlas, marque-page.",
+    "reflection": [
+      "Pourquoi les amis ont-ils réussi plus facilement en coopérant ?",
+      "Quel mot pourrais-tu encoder avec la même règle ?"
+    ],
+    "editorialId": "MY-004",
+    "collectionId": "mysteres",
+    "seriesId": "club-petits-detectives",
+    "series": "Le Club des petits détectives",
+    "volume": 4,
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "plannedChapters": 3,
+    "plannedIllustrations": 1,
+    "audioStatus": "browser-tts",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/cover.webp",
+      "alt": "Les quatre détectives et monsieur André découvrent une feuille de signes dans une enveloppe.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch02",
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-004/interior.webp",
+        "alt": "Noah et Maya ouvrent un atlas illustré, tandis qu’Emma et Gabriel examinent un signet représentant une boussole.",
+        "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-021",
+        "name": "Gabriel",
+        "age": 9,
+        "bible": "Garçon noir, peau brun foncé, cheveux noirs courts et crépus, yeux marron, veste bleue, carnet de détective. Observateur et courageux, parfois trop pressé de conclure."
+      },
+      {
+        "id": "MR-PERS-022",
+        "name": "Emma",
+        "age": 9,
+        "bible": "Fille à peau brune claire, cheveux noirs en deux tresses, lunettes rondes violettes, pull jaune moutarde, carnet, attentive aux faits et à la méthode."
+      },
+      {
+        "id": "MR-PERS-023",
+        "name": "Noah",
+        "age": 8,
+        "bible": "Garçon à peau claire, cheveux châtains bouclés, yeux verts, sweat vert, cartable bleu marqué d’une étoile blanche. Passionné de logique et de sciences, manque parfois de confiance."
+      },
+      {
+        "id": "MR-PERS-024",
+        "name": "Maya",
+        "age": 8,
+        "bible": "Fille à peau noire, cheveux en deux chignons bouclés, yeux marron, sweat violet, attentive aux émotions et aux autres."
+      },
+      {
+        "id": "MR-PERS-025",
+        "name": "Monsieur André",
+        "age": 58,
+        "bible": "Homme brun, peau hâlée, cheveux poivre et sel, lunettes fines, veste beige, ancien enquêteur devenu mentor, patient et prudent."
+      },
+      {
+        "id": "MR-PERS-026",
+        "name": "Hugo",
+        "age": 10,
+        "bible": "Garçon à peau claire, cheveux roux, écharpe rouge, pull gris, compétitif et parfois indiscret ; il peut être innocent et injustement accusé."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Un drôle de papier",
+        "paragraphs": [
+          "Monsieur André posa une enveloppe sur la table du club.",
+          "— J’ai préparé une énigme pour vous. Elle vous indique où se trouve un petit cadeau, ici, dans la salle.",
+          "Noah ouvrit l’enveloppe. Sur une feuille, il lut :",
+          "« 12 – 9 – 22 – 18 – 5 »",
+          "— Ce ne sont que des nombres !",
+          "Emma remarqua un dessin de l’alphabet au dos de la feuille. Sous A, on voyait le nombre 1. Sous B, le nombre 2.",
+          "— Peut-être que chaque nombre correspond à une lettre de l’alphabet, proposa Gabriel.",
+          "Maya recopia les lettres en les numérotant jusqu’à Z. Noah chercha la douzième lettre.",
+          "— C’est L !",
+          "Ils continuèrent ensemble : 9 donnait I, 22 donnait V, 18 donnait R et 5 donnait E.",
+          "Sur le carnet, ils écrivirent L I V R E."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Le deuxième indice",
+        "paragraphs": [
+          "— Le mot est « LIVRE » ! s’écria Noah.",
+          "La salle contenait beaucoup de livres. Gabriel voulait tous les ouvrir immédiatement, mais Emma lui montra une phrase écrite au-dessous des nombres.",
+          "« Choisis celui qui t’apprend à lire les cartes. »",
+          "Maya regarda les couvertures. Elle trouva un petit atlas illustré, placé à portée de main sur une étagère.",
+          "— Celui-ci parle des cartes du monde !",
+          "Monsieur André leur confirma qu’ils pouvaient prendre l’atlas.",
+          "Noah l’ouvrit et découvrit un signet représentant une boussole.",
+          "Derrière le signet, un dernier message indiquait : « Regarde dans la boîte des crayons. »"
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Le cadeau des détectives",
+        "paragraphs": [
+          "Dans la boîte des crayons, les amis trouvèrent quatre petits marque-pages.",
+          "Chacun portait la même phrase : « Un bon détective vérifie ses idées. »",
+          "— J’aurais mis longtemps à résoudre cette énigme tout seul, reconnut Gabriel.",
+          "— Moi aussi, répondit Noah. Emma a trouvé la règle, Maya a préparé l’alphabet et nous avons vérifié ensemble les lettres.",
+          "Monsieur André les félicita pour leur méthode.",
+          "Le club rangea l’atlas et remit la boîte des crayons à sa place. Puis les enfants inventèrent ensemble un nouveau message que leurs parents pourraient déchiffrer."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Quel mot forment les cinq lettres ?",
+        "options": [
+          "LIVRE",
+          "MARCHÉ",
+          "PISTE"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Quel ouvrage les enfants choisissent-ils ?",
+        "options": [
+          "Un dictionnaire",
+          "Un atlas",
+          "Un livre de cuisine"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Quel cadeau trouvent-ils ?",
+        "options": [
+          "Un jouet",
+          "Une médaille",
+          "Quatre marque-pages"
+        ],
+        "answer": 2
+      }
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-010",
+    "title": "Le Mensonge de trop",
+    "level": 2,
+    "minAge": 6,
+    "maxAge": 9,
+    "kind": "illustrated",
+    "minutesMin": 2,
+    "minutesMax": 5,
+    "tags": [
+      "Honnêteté",
+      "Intégrité",
+      "Amitié",
+      "Réparation"
+    ],
+    "synopsis": "Gabriel abîme une affiche et accuse Noah. En osant reconnaître son erreur, il retrouve une relation honnête avec ses amis et répare le dessin.",
+    "structure": "Deux chapitres courts, faute reconnue, réparation collective et vérité.",
+    "vocabularyNotes": "Tache, avouer, honte, réparer, mensonge.",
+    "reflection": [
+      "Pourquoi Gabriel a-t-il menti ?",
+      "Que peux-tu faire quand tu as peur d’avouer une erreur ?"
+    ],
+    "editorialId": "MY-005",
+    "collectionId": "mysteres",
+    "seriesId": "club-petits-detectives",
+    "series": "Le Club des petits détectives",
+    "volume": 5,
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "plannedChapters": 2,
+    "plannedIllustrations": 1,
+    "audioStatus": "browser-tts",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/cover.webp",
+      "alt": "Gabriel tient un feutre, près d’une affiche tachée ; Emma, Maya et Noah l’observent.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch02",
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/interior.webp",
+        "alt": "Les quatre amis réparent l’affiche en dessinant une loupe sur la tache.",
+        "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-021",
+        "name": "Gabriel",
+        "age": 9,
+        "bible": "Garçon noir, peau brun foncé, cheveux noirs courts et crépus, yeux marron, veste bleue, carnet de détective. Observateur et courageux, parfois trop pressé de conclure."
+      },
+      {
+        "id": "MR-PERS-022",
+        "name": "Emma",
+        "age": 9,
+        "bible": "Fille à peau brune claire, cheveux noirs en deux tresses, lunettes rondes violettes, pull jaune moutarde, carnet, attentive aux faits et à la méthode."
+      },
+      {
+        "id": "MR-PERS-023",
+        "name": "Noah",
+        "age": 8,
+        "bible": "Garçon à peau claire, cheveux châtains bouclés, yeux verts, sweat vert, cartable bleu marqué d’une étoile blanche. Passionné de logique et de sciences, manque parfois de confiance."
+      },
+      {
+        "id": "MR-PERS-024",
+        "name": "Maya",
+        "age": 8,
+        "bible": "Fille à peau noire, cheveux en deux chignons bouclés, yeux marron, sweat violet, attentive aux émotions et aux autres."
+      },
+      {
+        "id": "MR-PERS-025",
+        "name": "Monsieur André",
+        "age": 58,
+        "bible": "Homme brun, peau hâlée, cheveux poivre et sel, lunettes fines, veste beige, ancien enquêteur devenu mentor, patient et prudent."
+      },
+      {
+        "id": "MR-PERS-026",
+        "name": "Hugo",
+        "age": 10,
+        "bible": "Garçon à peau claire, cheveux roux, écharpe rouge, pull gris, compétitif et parfois indiscret ; il peut être innocent et injustement accusé."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "La feuille abîmée",
+        "paragraphs": [
+          "Emma avait dessiné une grande affiche pour le club.",
+          "Gabriel prit un feutre pour ajouter son prénom. Il fit une tache sur le dessin.",
+          "— Oh non !",
+          "Il eut peur d’avouer son erreur. Quand Emma revint, il dit :",
+          "— Je crois que Noah a fait cette tache.",
+          "Noah ouvrit de grands yeux.",
+          "— Mais je n’étais même pas là !",
+          "Maya remarqua le feutre dans la main de Gabriel. Elle ne l’accusa pas. Elle demanda :",
+          "— Gabriel, sais-tu ce qui s’est passé ?",
+          "Le garçon regarda l’affiche. Il avait honte."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Dire la vérité",
+        "paragraphs": [
+          "— C’est moi, avoua Gabriel. J’ai menti parce que j’avais peur que tu sois fâchée.",
+          "Emma était déçue.",
+          "— Tu pouvais me le dire. Noah n’avait rien fait.",
+          "Gabriel s’excusa auprès de son ami et d’Emma.",
+          "Puis ils réparèrent l’affiche ensemble. À l’endroit de la tache, Maya proposa de dessiner une loupe.",
+          "Le dessin devint encore plus joli.",
+          "Gabriel comprit qu’une petite erreur pouvait être réparée. Un mensonge, lui, pouvait blesser quelqu’un.",
+          "— La prochaine fois, je dirai la vérité."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Qui a fait la tache ?",
+        "options": [
+          "Gabriel",
+          "Emma",
+          "Noah"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Que fait Gabriel ensuite ?",
+        "options": [
+          "Il jette l’affiche",
+          "Il avoue et s’excuse",
+          "Il accuse Maya"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Que dessinent les enfants sur la tache ?",
+        "options": [
+          "Un ballon",
+          "Un bateau",
+          "Une loupe"
+        ],
+        "answer": 2
+      }
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  }
+]

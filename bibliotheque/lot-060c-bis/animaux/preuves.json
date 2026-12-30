@@ -1,0 +1,166 @@
+{
+  "books": [
+    {
+      "id": "MR-LIV-011",
+      "title": "Le Petit Lion courageux",
+      "level": 2,
+      "words": 129,
+      "chapters": 2,
+      "originalBoard": {
+        "path": "/workspace/scratch/c33275608c26/generated_images/exec-251df7af-b3e9-4345-9575-b9ce5da42a42.png",
+        "sha256": "f9c9be33a54b8ab4ba102f9bec09b2665737defad16b1cc7b98a32b74c719bc7",
+        "width": 1536,
+        "height": 1024,
+        "creation": "ImageGen, deux visuels originaux dans un diptyque par livre"
+      },
+      "assets": [
+        {
+          "path": "AN-001/couverture.webp",
+          "sha256": "4ebd62884841f0fb35c83f62441d89491f31436e71d0a6582dcda10c1d9f5adb",
+          "bytes": 113332,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        },
+        {
+          "path": "AN-001/illustration.webp",
+          "sha256": "d751b0de2f7641f56d571ebccb5f00a1ce9bb06d0e4d68f1d2dd5eb66c26726c",
+          "bytes": 104674,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        }
+      ]
+    },
+    {
+      "id": "MR-LIV-012",
+      "title": "L’Éléphant qui protégeait les siens",
+      "level": 3,
+      "words": 259,
+      "chapters": 3,
+      "originalBoard": {
+        "path": "/workspace/scratch/c33275608c26/generated_images/exec-6b751fb9-66bb-4d22-827c-d0355b08992a.png",
+        "sha256": "57bd5a391be8f6bcd32d9b5cbcc1e13ed24a61ee659ffbe21b3e243026facd0a",
+        "width": 1536,
+        "height": 1024,
+        "creation": "ImageGen, deux visuels originaux dans un diptyque par livre"
+      },
+      "assets": [
+        {
+          "path": "AN-002/couverture.webp",
+          "sha256": "755772570082356239df78234f3d1949b34dfb692b5d575b434000a3bfd13f87",
+          "bytes": 103478,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        },
+        {
+          "path": "AN-002/illustration.webp",
+          "sha256": "49565ec0a2130829fdfb3bf901644d682f08f574aa4333136dca2536b628b14d",
+          "bytes": 127862,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        }
+      ]
+    },
+    {
+      "id": "MR-LIV-013",
+      "title": "Le Retour des hirondelles",
+      "level": 4,
+      "words": 452,
+      "chapters": 4,
+      "originalBoard": {
+        "path": "/workspace/scratch/c33275608c26/generated_images/exec-0b0fb080-8dd6-4afb-9e8e-2cbb04ee1274.png",
+        "sha256": "3460ca0af304950f8969bcaca0a6fe5eda08fd872f4d383afad1ccf433f6468c",
+        "width": 1536,
+        "height": 1024,
+        "creation": "ImageGen, deux visuels originaux dans un diptyque par livre"
+      },
+      "assets": [
+        {
+          "path": "AN-003/couverture.webp",
+          "sha256": "ea682261cef45b6d28de920e07419cbdbbcaaf7676e4c27b31c9638c84ee9463",
+          "bytes": 109716,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        },
+        {
+          "path": "AN-003/illustration.webp",
+          "sha256": "35fa614270e557fa2f0534ebe56bb43b2e1f23ac7b3e3e72486665a439e6e6d1",
+          "bytes": 132270,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        }
+      ]
+    },
+    {
+      "id": "MR-LIV-014",
+      "title": "Le Dauphin perdu",
+      "level": 3,
+      "words": 265,
+      "chapters": 3,
+      "originalBoard": {
+        "path": "/workspace/scratch/c33275608c26/generated_images/exec-41b0faeb-9feb-42fe-83b2-743a555f051f.png",
+        "sha256": "0240e150b96d4667ad675f66c1de6fc2416457a26c84da0802c00e5dbe772c31",
+        "width": 1536,
+        "height": 1024,
+        "creation": "ImageGen, deux visuels originaux dans un diptyque par livre"
+      },
+      "assets": [
+        {
+          "path": "AN-004/couverture.webp",
+          "sha256": "4eb34b6b7f946d7a7436c5e5ebc2b6d357054b4cf94f48001e7096513643989e",
+          "bytes": 66900,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        },
+        {
+          "path": "AN-004/illustration.webp",
+          "sha256": "1269e3d031966ce8d85759dcbc140d702b9f2067557a30e51f10d5f7a6558c08",
+          "bytes": 51128,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        }
+      ]
+    },
+    {
+      "id": "MR-LIV-015",
+      "title": "La Grande Migration",
+      "level": 5,
+      "words": 850,
+      "chapters": 5,
+      "originalBoard": {
+        "path": "/workspace/scratch/c33275608c26/generated_images/exec-b84cc619-cf9e-4fed-b66e-2286e0f59319.png",
+        "sha256": "461c6773cf455afbc1a3c02691f0a826a173c4b669a23f0c9c7c63b7db712e2e",
+        "width": 1536,
+        "height": 1024,
+        "creation": "ImageGen, deux visuels originaux dans un diptyque par livre"
+      },
+      "assets": [
+        {
+          "path": "AN-005/couverture.webp",
+          "sha256": "7427519d56fd9659969966531ef09684aa18ba38ebc4bc859c1bc929f177c8a1",
+          "bytes": 103624,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        },
+        {
+          "path": "AN-005/illustration.webp",
+          "sha256": "31dc1073d1f7e1d112fa38a98c958cf6f00ff684db9b1ffa9f8e79c604f95889",
+          "bytes": 153156,
+          "width": 660,
+          "height": 880,
+          "processing": "Découpe technique du panneau et compression WebP"
+        }
+      ]
+    }
+  ],
+  "technicalValidation": "5 livres valident les règles de structure en simulation isolée : statut approuvé et accessibilité activée uniquement en mémoire pour le test, sans publication ni modification des métadonnées réelles. 15 questions valides, zéro doublon exact, dix fichiers WebP distincts vérifiés visuellement.",
+  "limits": "Fictions animalières personnifiées. Aucun document scientifique ni vérification documentaire exhaustive ; contrôles qualitatifs assistés. Validation humaine, audio et accessibilité sur application encore nécessaires."
+}

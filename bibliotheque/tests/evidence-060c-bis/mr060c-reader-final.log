@@ -1,0 +1,4 @@
+PASS 320px : couverture, chapitre et pagination sans débordement horizontal
+PASS 390px : 12 chapitres, 120 actions Suivant, narration simulée, reprise après rechargement, livre terminé, audio distinct.
+PASS 428px : couverture, chapitre et pagination sans débordement horizontal
+PASS application réelle locale, fixture publiée temporaire : Histoires à lire, vrai manuscrit, reprise, sauvegardes scolaires préservées.

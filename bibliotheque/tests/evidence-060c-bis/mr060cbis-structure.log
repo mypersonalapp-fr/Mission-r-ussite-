@@ -1,0 +1,22 @@
+catalogue loaded [ 'MRBOOK060_MANUSCRIPTS', 'MRBOOK060_DATA', 'MRBOOK060_ED' ]
+MR-LIV-001 aventures 4948 12 2
+MR-LIV-002 aventures 290 3 1
+MR-LIV-003 aventures 521 3 1
+MR-LIV-004 aventures 544 4 1
+MR-LIV-005 aventures 1083 5 1
+MR-LIV-006 mysteres 1451 8 1
+MR-LIV-007 mysteres 627 4 1
+MR-LIV-008 mysteres 954 5 1
+MR-LIV-009 mysteres 301 3 1
+MR-LIV-010 mysteres 161 2 1
+MR-LIV-011 animaux 129 2 1
+MR-LIV-012 animaux 259 3 1
+MR-LIV-013 animaux 452 4 1
+MR-LIV-014 animaux 265 3 1
+MR-LIV-015 animaux 850 5 1
+MR-LIV-036 contes 305 3 1
+MR-LIV-037 contes 146 2 1
+MR-LIV-038 contes 811 5 1
+MR-LIV-039 contes 514 4 1
+MR-LIV-040 contes 487 4 1
+{"books":20,"words":15098,"chapters":84,"covers":20,"illustrations":21,"questions":66,"duplicateManuscripts":0,"productionPublished":0,"collections":{"aventures":5,"mysteres":5,"animaux":5,"contes":5}}

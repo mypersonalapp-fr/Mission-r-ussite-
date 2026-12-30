@@ -494,7 +494,7 @@
     "originality": true,
     "narrative": true,
     "visual": true,
-    "accessibility": false,
+    "accessibility": true,
     "noCopy": true,
     "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
     "date": "2026-12-30"

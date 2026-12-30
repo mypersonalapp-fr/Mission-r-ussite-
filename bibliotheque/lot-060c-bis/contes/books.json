@@ -1,0 +1,831 @@
+[
+  {
+    "id": "MR-LIV-036",
+    "editorialId": "CO-001",
+    "collectionId": "contes",
+    "seriesId": "contes-vieux-sage",
+    "series": "Les Contes du vieux sage",
+    "volume": 1,
+    "title": "Le Roi et le jeune berger",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 3,
+    "minAge": 6,
+    "maxAge": 12,
+    "kind": "wisdom",
+    "plannedChapters": 3,
+    "plannedIllustrations": 1,
+    "minutesMin": 3,
+    "minutesMax": 6,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Sagesse",
+      "Humilité",
+      "Générosité"
+    ],
+    "synopsis": "Un jeune berger fait découvrir au roi Elias la sagesse du partage.",
+    "structure": "Rencontre, épreuve de sagesse et décision collective.",
+    "vocabularyNotes": "Olivier, récolte, conseiller, excédentaire, sagesse.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-036.webp",
+      "alt": "Un jeune berger et le roi Elias près d’un olivier, avec les moutons.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch02",
+        "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-036.webp",
+        "alt": "Le berger choisit des pommes et le roi l’observe au palais.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-061",
+        "name": "Elias",
+        "bible": "Roi à la peau brune, barbe sombre, couronne, manteau bleu-vert et or ; apprend à écouter les modestes.",
+        "age": 46
+      },
+      {
+        "id": "MR-PERS-062",
+        "name": "Le jeune berger",
+        "bible": "Garçon châtain, taches de rousseur, gilet vert et tunique beige ; attentionné envers ses voisins.",
+        "age": 9
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Une réponse inattendue",
+        "paragraphs": [
+          "Dans un royaume de collines et de champs, le roi Elias aimait se promener loin du palais. Un matin, il aperçut un jeune berger assis sous un olivier.",
+          "— Pourquoi n’as-tu que dix moutons ? demanda le roi. Si tu travaillais davantage, tu pourrais en avoir vingt !",
+          "— Peut-être, répondit le garçon. Mais je dois laisser assez d’herbe pour le troupeau de mon voisin.",
+          "Le roi se mit à rire.",
+          "— Tu penses même à tes voisins ?",
+          "— Oui. Nous avons tous besoin des collines.",
+          "Elias n’avait jamais entendu une réponse pareille. Il invita le berger à lui rendre visite le lendemain."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Les deux paniers",
+        "paragraphs": [
+          "Au palais, les serviteurs présentaient des paniers débordant de fruits. Le jeune berger reconnut les pommes de sa région.",
+          "Le roi lui tendit le plus grand panier.",
+          "— Choisis les fruits que tu veux.",
+          "Le garçon prit deux pommes, puis s’arrêta.",
+          "— Le reste ne te plaît pas ?",
+          "— Si, mais deux pommes me suffisent. Ma petite sœur sera heureuse d’en recevoir une.",
+          "Elias regarda silencieusement les fruits. Il se souvint que, la veille, les serviteurs avaient jeté plusieurs aliments restés sur sa table.",
+          "— Pourquoi ai-je besoin de tant de choses, alors que d’autres en manquent ? murmura-t-il."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Une décision pour le village",
+        "paragraphs": [
+          "De retour dans sa salle de réunion, Elias appela ses conseillers. Il leur demanda d’organiser un partage des récoltes excédentaires, avec l’accord des agriculteurs. Les familles qui le souhaitaient pourraient venir chercher des aliments au marché, sans avoir à justifier leur situation devant tout le monde.",
+          "Le jeune berger retrouva ses moutons sur les collines.",
+          "Quelques semaines plus tard, il aperçut le roi au marché. Celui-ci discutait avec les marchands au lieu de porter une couronne brillante.",
+          "— Tu m’as appris à réfléchir autrement, dit Elias.",
+          "Le garçon sourit.",
+          "Il avait découvert qu’un roi pouvait apprendre d’un simple berger. Et Elias avait compris que la sagesse ne dépendait ni d’un titre ni d’une grande richesse."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Pourquoi le berger ne veut-il pas davantage de moutons ?",
+        "options": [
+          "Il laisse de l’herbe aux voisins",
+          "Il n’aime pas les moutons",
+          "Il préfère les chiens"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Combien de pommes prend-il ?",
+        "options": [
+          "Une",
+          "Deux",
+          "Dix"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Que demande le roi aux conseillers ?",
+        "options": [
+          "Fermer le marché",
+          "Augmenter ses richesses",
+          "Organiser le partage des surplus"
+        ],
+        "answer": 2
+      }
+    ],
+    "reflection": [
+      "Que pourrait apprendre un adulte d’un enfant ?",
+      "Pourquoi le partage doit-il rester respectueux de chacun ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-037",
+    "editorialId": "CO-002",
+    "collectionId": "contes",
+    "seriesId": "contes-vieux-sage",
+    "series": "Les Contes du vieux sage",
+    "volume": 2,
+    "title": "Le Marchand malhonnête",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 2,
+    "minAge": 6,
+    "maxAge": 12,
+    "kind": "wisdom",
+    "plannedChapters": 2,
+    "plannedIllustrations": 1,
+    "minutesMin": 2,
+    "minutesMax": 4,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Honnêteté",
+      "Intégrité",
+      "Confiance"
+    ],
+    "synopsis": "Anna observe une balance faussée ; le marchand Simon apprend à réparer sa faute.",
+    "structure": "Observation, intervention d’un adulte, réparation et reconstruction de la confiance.",
+    "vocabularyNotes": "Balance, plateau, étal, honnêteté.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-037.webp",
+      "alt": "Anna, sa mère et Simon devant les pommes du marché.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch02",
+        "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-037.webp",
+        "alt": "Simon pèse désormais les pommes d’Anna avec soin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-063",
+        "name": "Simon",
+        "bible": "Marchand brun moustachu, tablier bleu ; malhonnête au début, répare sa faute.",
+        "age": 43
+      },
+      {
+        "id": "MR-PERS-064",
+        "name": "Anna",
+        "bible": "Cheveux foncés, pull jaune, jupe bleu marine ; observatrice et courageuse.",
+        "age": 7
+      },
+      {
+        "id": "MR-PERS-065",
+        "name": "La mère d’Anna",
+        "bible": "Vêtement vert ; écoute sa fille et contacte le responsable du marché.",
+        "age": 33
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "La balance",
+        "paragraphs": [
+          "Au marché, Simon vendait des pommes. Il utilisait une balance dont un plateau était plus lourd que l’autre. Ainsi, ses clients payaient trop cher.",
+          "Une petite fille, Anna, observa la balance.",
+          "— Monsieur, elle ne revient pas au milieu quand elle est vide.",
+          "Simon rougit.",
+          "— Tu vas me faire perdre mes clients !",
+          "Anna appela sa mère. Ensemble, elles demandèrent au responsable du marché de vérifier l’instrument."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Le retour des clients",
+        "paragraphs": [
+          "Simon dut rendre l’argent qu’il avait pris en trop. Il remplaça sa balance et afficha les vrais prix.",
+          "Pendant quelques jours, presque personne ne vint à son étal.",
+          "Un matin, Anna s’arrêta devant ses pommes. Simon pesa le sac avec soin et lui montra le résultat.",
+          "— Cette fois, la quantité est juste, dit-elle.",
+          "Simon lui sourit.",
+          "Il n’avait pas retrouvé immédiatement la confiance de tous. Mais il savait désormais que l’honnêteté demande parfois du courage, surtout lorsqu’il faut reconnaître une faute."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Que vend Simon ?",
+        "options": [
+          "Des poires",
+          "Des pommes",
+          "Des fleurs"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Qui Anna appelle-t-elle ?",
+        "options": [
+          "Sa mère",
+          "Le roi",
+          "Son instituteur"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Que fait Simon pour réparer sa faute ?",
+        "options": [
+          "Il quitte le marché",
+          "Il change de prénom",
+          "Il rend l’argent pris en trop"
+        ],
+        "answer": 2
+      }
+    ],
+    "reflection": [
+      "Comment peut-on reconnaître une erreur ?",
+      "Pourquoi la confiance revient-elle parfois lentement ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-038",
+    "editorialId": "CO-003",
+    "collectionId": "contes",
+    "seriesId": "contes-vieux-sage",
+    "series": "Les Contes du vieux sage",
+    "volume": 3,
+    "title": "Les Deux Frères et leur héritage",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 5,
+    "minAge": 8,
+    "maxAge": 12,
+    "kind": "wisdom",
+    "plannedChapters": 5,
+    "plannedIllustrations": 1,
+    "minutesMin": 8,
+    "minutesMax": 14,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Justice",
+      "Respect",
+      "Coopération",
+      "Discernement"
+    ],
+    "synopsis": "Daniel et Éric héritent d’un moulin mais souhaitent suivre des voies différentes. Ils cherchent un accord respectueux.",
+    "structure": "Divergence, difficulté financière, écoute, aide professionnelle puis solutions concrètes.",
+    "vocabularyNotes": "Héritage, meunier, ressources, accord, transparent, léser.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-038.webp",
+      "alt": "Daniel et Éric près du moulin de leur mère Rose.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch03",
+        "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-038.webp",
+        "alt": "Les deux frères discutent avec respect dans le jardin familial.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-066",
+        "name": "Daniel",
+        "bible": "Peau brune, cheveux noirs courts bouclés, chemise bleu marine et tablier brun ; veut continuer au moulin.",
+        "age": 31
+      },
+      {
+        "id": "MR-PERS-067",
+        "name": "Éric",
+        "bible": "Peau brune, cheveux courts bouclés, chemise crème, cardigan orange ; rêve d’un atelier de bicyclettes.",
+        "age": 28
+      },
+      {
+        "id": "MR-PERS-068",
+        "name": "Rose",
+        "bible": "Mère des frères, ancienne meunière ; souvenir familial, décédée avant les événements principaux."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Le moulin près de la rivière",
+        "paragraphs": [
+          "Au bord d’une rivière, un vieux moulin tournait dès que le vent se levait. Il appartenait à une femme nommée Rose. Pendant des années, elle avait travaillé avec ses deux fils, Daniel et Éric, pour préparer la farine des habitants du village.",
+          "Lorsque Rose mourut paisiblement, ses fils découvrirent une lettre qu’elle leur avait laissée. Elle avait confié le moulin à ses deux enfants, à parts égales.",
+          "— Nous allons continuer comme avant, annonça Daniel.",
+          "Éric ne répondit pas. Il regarda les grandes roues du moulin et les sacs empilés.",
+          "— J’aimerais vendre ma part. Je rêve depuis toujours d’ouvrir un atelier de réparation de bicyclettes.",
+          "Daniel se sentit blessé.",
+          "— Tu veux abandonner ce que maman nous a laissé ?",
+          "— Non. J’aimerais simplement construire autre chose.",
+          "Ils se quittèrent ce soir-là sans se saluer."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Des comptes difficiles",
+        "paragraphs": [
+          "Le lendemain, Daniel commença à travailler seul. Il chargea les sacs, nota les commandes et entretint le matériel avec le meunier qui les aidait depuis longtemps.",
+          "Éric, de son côté, chercha un local pour son futur atelier. Il trouva un petit bâtiment près de l’école, mais le loyer était plus élevé qu’il ne l’avait imaginé. Il calcula ses dépenses et comprit qu’il aurait besoin d’économiser davantage.",
+          "À la fin de la semaine, Daniel avait gagné moins d’argent que prévu. Deux pièces du moulin devaient être remplacées. Il voulait réparer le matériel, mais il n’avait pas suffisamment de ressources pour racheter immédiatement la part de son frère.",
+          "— Éric ne pense qu’à lui, confia Daniel au meunier.",
+          "— Lui as-tu expliqué tes difficultés ? demanda celui-ci.",
+          "Daniel baissa les yeux.",
+          "Il réalisa qu’il avait surtout exprimé sa colère, sans dire à son frère ce dont il avait réellement besoin."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Une rencontre au jardin",
+        "paragraphs": [
+          "Un dimanche, Éric revint au jardin de leur mère. Il fut étonné de voir Daniel assis près du petit bassin.",
+          "— Nous devons nous parler, dit Daniel.",
+          "Éric s’assit à côté de lui.",
+          "Daniel expliqua qu’il aimait le moulin, mais qu’il ne pouvait pas acheter toute la part de son frère d’un seul coup. Éric raconta son projet d’atelier, le prix du local et son inquiétude de ne jamais pouvoir réaliser son rêve.",
+          "— Je ne voulais pas te laisser tomber, dit-il. Je pensais que tu souhaitais simplement me retenir ici.",
+          "— J’avais peur de perdre le moulin, répondit Daniel.",
+          "Pour la première fois depuis plusieurs jours, ils écoutèrent chacun jusqu’au bout ce que l’autre avait à dire.",
+          "Ils décidèrent de demander l’aide d’une personne compétente pour comprendre leurs possibilités. Leur tante, qui connaissait bien les démarches administratives, leur conseilla de faire établir la valeur du moulin et de consulter un professionnel neutre.",
+          "Il ne s’agissait pas de deviner une somme ni de décider sous le coup de la colère."
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "Une solution à construire",
+        "paragraphs": [
+          "Après avoir reçu les renseignements nécessaires, les deux frères examinèrent plusieurs solutions. Éric pouvait garder temporairement sa part, la vendre plus tard, ou convenir d’un autre arrangement avec Daniel.",
+          "Aucune solution n’était parfaite.",
+          "— Je pourrais chercher un atelier plus petit pour commencer, proposa Éric. Cela me laisserait du temps.",
+          "— Et moi, je peux mettre de côté une somme chaque mois, ajouta Daniel. Nous devons faire un accord clair, pour qu’aucun de nous ne soit lésé.",
+          "Avec l’aide du professionnel, ils choisirent de conserver provisoirement le moulin ensemble. Ils définiraient les dépenses et les revenus de manière transparente. Plus tard, lorsque Daniel pourrait financer l’achat, ils examineraient la vente de la part d’Éric dans les conditions convenues.",
+          "Éric tenait néanmoins à préciser une chose.",
+          "— Si le projet ne fonctionne pas, nous devrons en reparler. Je ne veux pas que tu promettes quelque chose d’impossible.",
+          "Daniel acquiesça.",
+          "L’accord ne réglait pas tout, mais il permettait à chacun de continuer à avancer. Ce soir-là, ils dînèrent ensemble au lieu de continuer à se disputer dans leurs propres maisons."
+        ]
+      },
+      {
+        "id": "ch05",
+        "title": "Deux portes ouvertes",
+        "paragraphs": [
+          "Les mois passèrent. Le moulin reprit son rythme grâce aux réparations. Daniel gardait soigneusement les comptes et envoyait les informations à Éric.",
+          "Éric, lui, loua un emplacement modeste à l’intérieur d’un atelier partagé avec d’autres artisans. Il répara d’abord quelques bicyclettes, puis acheta progressivement les outils dont il avait besoin. Il n’avait pas abandonné son rêve pour son frère ; il avait accepté de l’adapter à sa situation réelle.",
+          "Un jour, le moulin organisa une petite fête. Éric installa un stand de réparation devant la porte. Des enfants vinrent faire vérifier leurs vélos, tandis que Daniel présentait la fabrication de la farine aux familles.",
+          "Une petite fille leur demanda :",
+          "— Vous travaillez ensemble ?",
+          "— Nous avons deux métiers différents, répondit Daniel.",
+          "— Mais nous sommes toujours frères, ajouta Éric.",
+          "Ils regardèrent le moulin et se souvinrent de Rose.",
+          "— Maman nous a laissé un moulin, dit Daniel.",
+          "Éric sourit.",
+          "— Et elle nous a surtout donné des années pour apprendre à nous connaître.",
+          "Leur héritage avait une valeur matérielle, et ils avaient fait attention à la respecter. Pourtant, leur relation comptait aussi. Ils avaient compris qu’il était possible de défendre ses intérêts sans mépriser ceux de quelqu’un qu’on aime."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Que souhaite ouvrir Éric ?",
+        "options": [
+          "Une boulangerie",
+          "Une librairie",
+          "Un atelier de réparation de bicyclettes"
+        ],
+        "answer": 2
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Pourquoi les frères demandent-ils une aide extérieure ?",
+        "options": [
+          "Pour comprendre les possibilités et la valeur du moulin",
+          "Pour cacher de l’argent",
+          "Pour fermer le moulin"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch05",
+        "question": "Qu’ont fait les deux frères à la fin ?",
+        "options": [
+          "Ils ne se parlent plus",
+          "Ils ont deux métiers et restent proches",
+          "Ils ont vendu toutes leurs affaires"
+        ],
+        "answer": 1
+      }
+    ],
+    "reflection": [
+      "Est-il possible d’aimer sa famille et de poursuivre un rêve différent ?",
+      "Qu’est-ce qu’un accord juste pour les deux frères ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-039",
+    "editorialId": "CO-004",
+    "collectionId": "contes",
+    "seriesId": "contes-vieux-sage",
+    "series": "Les Contes du vieux sage",
+    "volume": 4,
+    "title": "Le Village qui avait oublié le partage",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 4,
+    "minAge": 7,
+    "maxAge": 12,
+    "kind": "wisdom",
+    "plannedChapters": 4,
+    "plannedIllustrations": 1,
+    "minutesMin": 5,
+    "minutesMax": 9,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Générosité",
+      "Solidarité",
+      "Dignité"
+    ],
+    "synopsis": "Inès propose aux habitants de Bellecombe une table de dons volontaires quand les livraisons sont retardées.",
+    "structure": "Une difficulté concrète, une proposition réfléchie, entraide progressive et rendez-vous durable.",
+    "vocabularyNotes": "Farine, livraison, don, volontaire, solidarité.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-039.webp",
+      "alt": "Inès et les habitants de Bellecombe au village.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch03",
+        "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-039.webp",
+        "alt": "Les habitants se retrouvent autour d’une table et partagent leurs aliments.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-069",
+        "name": "Inès",
+        "bible": "Peau brune, cheveux tressés, imperméable rouge ; attentive aux besoins des voisins.",
+        "age": 8
+      },
+      {
+        "id": "MR-PERS-070",
+        "name": "Grand-mère d’Inès",
+        "bible": "Cheveux argentés, vêtement lavande ; conseille à Inès de rencontrer le comité.",
+        "age": 65
+      },
+      {
+        "id": "MR-PERS-071",
+        "name": "Jeanne",
+        "bible": "Dame âgée portant un panier ; reçoit de l’aide puis partage ses talents de couture.",
+        "age": 72
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Les portes fermées",
+        "paragraphs": [
+          "Dans le village de Bellecombe, les rues étaient propres et les jardins remplis de légumes. Pourtant, les voisins se parlaient de moins en moins. Chacun gardait soigneusement ce qu’il possédait.",
+          "Quand la vieille Jeanne demandait un peu de farine, on lui répondait :",
+          "— Je n’en ai pas assez.",
+          "Quand un enfant oubliait son crayon, personne ne voulait lui en prêter un.",
+          "La petite Inès trouvait cela triste. Elle se souvenait des anciennes fêtes du village, pendant lesquelles tout le monde préparait ensemble de grandes tables.",
+          "Un jour, une forte pluie empêcha plusieurs marchands de livrer leurs produits. Le village n’était pas en danger, mais beaucoup de familles devaient attendre quelques jours avant de refaire leurs courses.",
+          "Certains habitants découvrirent qu’ils avaient acheté trop de légumes, d’autres qu’il leur manquait du pain. Personne n’osait demander de l’aide."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "La proposition d’Inès",
+        "paragraphs": [
+          "Inès raconta la situation à sa grand-mère, qui lui suggéra d’en parler au comité du village.",
+          "À leur prochaine réunion, Inès leva la main.",
+          "— Si chacun apportait ce qu’il peut partager, nous aurions moins besoin de jeter de la nourriture.",
+          "Un marchand protesta :",
+          "— Je travaille dur. Je ne veux pas donner tout ce que je possède.",
+          "— Personne ne te demande de tout donner, répondit Inès. Seulement de proposer les choses dont tu n’as pas besoin.",
+          "Le boulanger réfléchit. Il avait préparé davantage de pains que d’habitude.",
+          "— Je pourrais apporter le pain restant de ma boutique, proposa-t-il.",
+          "Une horticultrice accepta de donner quelques légumes. Un homme qui n’avait presque rien à partager proposa de transporter les paniers.",
+          "Le comité prépara une table de dons à l’abri de la pluie. Les adultes veillèrent à ce que les aliments soient propres et adaptés, et chacun était libre de participer."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Un panier sans étiquette",
+        "paragraphs": [
+          "La première journée, Inès observa les gens déposer des produits, puis repartir avec ce dont ils avaient besoin.",
+          "Elle vit Jeanne s’approcher. La vieille dame tenait un petit panier.",
+          "— Je n’ai rien à apporter aujourd’hui, murmura-t-elle.",
+          "— Ce n’est pas obligatoire, dit le boulanger. Tu peux prendre du pain.",
+          "Jeanne sourit et choisit deux morceaux. Le lendemain, elle revint avec une pile de petits sachets en tissu qu’elle avait cousus. Les habitants s’en servirent pour transporter les légumes.",
+          "Un garçon qui avait reçu un crayon la semaine précédente décida d’en apporter deux à l’école.",
+          "Les gestes étaient minuscules, mais ils changeaient peu à peu l’ambiance du village."
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "Le nouveau rendez-vous",
+        "paragraphs": [
+          "Lorsque les livraisons reprirent, personne ne souhaita fermer la table de partage.",
+          "Le comité décida d’organiser un rendez-vous chaque mois. Les dons resteraient volontaires et seraient organisés par les adultes. Une pancarte rappelait qu’une personne ne devait jamais se sentir obligée de donner ce qui lui était nécessaire.",
+          "Inès observa des voisins s’entraider. Certains donnaient des aliments, d’autres réparaient un panier, rangeaient les tables ou donnaient du temps.",
+          "Elle comprit qu’il existait plusieurs façons de partager. Une personne pouvait avoir besoin d’aide aujourd’hui et devenir une aide précieuse demain.",
+          "Les jardins de Bellecombe étaient toujours aussi beaux. Mais, désormais, la porte de plusieurs maisons restait souvent ouverte pour une conversation amicale.",
+          "Le village avait retrouvé une richesse que personne ne pouvait enfermer dans un placard : la solidarité."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Pourquoi les livraisons sont-elles retardées ?",
+        "options": [
+          "À cause d’une forte pluie",
+          "À cause d’une fête",
+          "À cause d’une panne de crayon"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Que proposent les habitants ?",
+        "options": [
+          "D’obliger chacun à tout donner",
+          "Une table de dons volontaires",
+          "D’interdire les achats"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Que rapporte Jeanne le lendemain ?",
+        "options": [
+          "Des pommes",
+          "Un livre",
+          "Des sachets en tissu"
+        ],
+        "answer": 2
+      }
+    ],
+    "reflection": [
+      "Comment peut-on aider si l’on n’a pas d’objet à donner ?",
+      "Pourquoi peut-on recevoir de l’aide sans avoir à rendre quelque chose immédiatement ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-040",
+    "editorialId": "CO-005",
+    "collectionId": "contes",
+    "seriesId": "contes-vieux-sage",
+    "series": "Les Contes du vieux sage",
+    "volume": 5,
+    "title": "Le Prince qui devait apprendre à écouter",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 4,
+    "minAge": 7,
+    "maxAge": 12,
+    "kind": "wisdom",
+    "plannedChapters": 4,
+    "plannedIllustrations": 1,
+    "minutesMin": 4,
+    "minutesMax": 9,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Écoute",
+      "Humilité",
+      "Responsabilité"
+    ],
+    "synopsis": "Le prince Malik organise une fête sans écouter les personnes qui l’entourent, puis apprend à décider avec elles.",
+    "structure": "Décision précipitée, difficulté, écoute des personnes concernées, nouvelle organisation.",
+    "vocabularyNotes": "Altesse, préparatifs, exposé, proposition, concertation.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-040.webp",
+      "alt": "Malik, jeune prince, dans le jardin du palais.",
+      "original": true,
+      "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch04",
+        "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-040.webp",
+        "alt": "Malik prête attention aux explications du jardinier et aux autres participants.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-072",
+        "name": "Malik",
+        "bible": "Jeune prince, vêtements bleu et or ; impatient puis attentif aux idées des autres.",
+        "age": 10
+      },
+      {
+        "id": "MR-PERS-073",
+        "name": "Le jardinier",
+        "bible": "Adulte expérimenté du palais ; conseille sur les plantes et le vent.",
+        "age": 55
+      },
+      {
+        "id": "MR-PERS-074",
+        "name": "La reine",
+        "bible": "Mère de Malik, tenue indigo ; encourage son fils à écouter.",
+        "age": 38
+      },
+      {
+        "id": "MR-PERS-075",
+        "name": "Nour",
+        "bible": "Petite fille en robe rose ; explique son besoin de jeux adaptés.",
+        "age": 6
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Le prince pressé",
+        "paragraphs": [
+          "Le jeune prince Malik avait toujours une idée avant que les autres aient terminé de parler.",
+          "Lorsqu’un jardinier présentait ses plans, Malik décidait où planter les arbres sans écouter la fin de son explication. Quand les serviteurs lui proposaient de préparer une fête, il choisissait aussitôt la date et les activités.",
+          "— Je sais déjà ce qui est le mieux, disait-il.",
+          "Un printemps, Malik décida d’organiser une grande fête dans la cour du palais. Il rêvait d’une longue table, de musique et de jeux.",
+          "Le jardinier vint lui parler.",
+          "— Votre Altesse, il faut tenir compte…",
+          "— Pas maintenant ! répondit Malik. J’ai beaucoup à faire.",
+          "Le prince choisit une place devant les arbres et demanda que toutes les décorations y soient installées."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Une fête compliquée",
+        "paragraphs": [
+          "Le matin de la fête, le vent se leva. Les grandes décorations en tissu bougèrent fortement. Les adultes mirent les installations en sécurité et décidèrent de déplacer une partie des activités.",
+          "Malik se mit en colère.",
+          "— Pourquoi personne ne m’a prévenu ?",
+          "Le jardinier s’approcha.",
+          "— J’ai essayé de vous expliquer que cette cour est exposée au vent.",
+          "Le prince se tut.",
+          "Il se rappela l’avoir interrompu, mais il avait déjà oublié la raison pour laquelle le jardinier souhaitait lui parler.",
+          "La fête continua dans une salle abritée. Elle fut agréable, mais plusieurs préparatifs durent être refaits.",
+          "Le soir, la reine, sa mère, lui demanda ce qu’il avait appris.",
+          "— Que le vent peut tout compliquer !",
+          "— Et que les personnes qui connaissent leur métier ont parfois des informations que tu ne connais pas, répondit-elle."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Une journée différente",
+        "paragraphs": [
+          "Le lendemain, Malik invita le jardinier à se promener avec lui.",
+          "— Cette fois, je vais t’écouter jusqu’au bout, promit-il.",
+          "Le jardinier lui expliqua comment choisir les endroits les plus adaptés aux plantations et comment observer le temps.",
+          "Malik posa des questions. Parfois, il savait déjà une partie de la réponse, mais il attendit que le jardinier termine sa phrase.",
+          "Ils rencontrèrent ensuite la cuisinière. Elle lui expliqua qu’une fête devait aussi tenir compte du nombre de personnes et des aliments disponibles.",
+          "Plus tard, une petite fille nommée Nour lui raconta qu’elle avait été déçue par l’absence de jeux adaptés aux plus jeunes.",
+          "— Je croyais que tout le monde avait aimé les mêmes jeux, avoua le prince."
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "La prochaine invitation",
+        "paragraphs": [
+          "Pour la fête suivante, Malik organisa une réunion avant de prendre ses décisions. Il écouta les propositions des adultes et celles des enfants. Il nota les besoins et expliqua les choix retenus.",
+          "Toutes les idées ne furent pas réalisées. Certaines coûtaient trop cher, d’autres n’étaient pas possibles. Mais les personnes comprirent mieux les décisions du prince, parce qu’elles avaient pu s’exprimer.",
+          "Le jardinier sourit lorsque Malik lui demanda son avis sur le lieu.",
+          "— Vous commencez à écouter pour de vrai.",
+          "Malik se sentait fier, sans avoir besoin d’être celui qui parlait le plus.",
+          "Il avait compris que diriger ne signifie pas décider avant d’entendre les autres. Une bonne décision peut être construite à plusieurs, et personne ne possède toutes les réponses."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Que fait Malik quand quelqu’un parle ?",
+        "options": [
+          "Il écoute attentivement",
+          "Il interrompt souvent",
+          "Il écrit tout"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi certaines activités doivent-elles être déplacées ?",
+        "options": [
+          "À cause du vent",
+          "À cause de la neige",
+          "À cause d’un animal"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Que fait Malik pour la fête suivante ?",
+        "options": [
+          "Il décide seul",
+          "Il annule la fête",
+          "Il écoute les propositions avant de décider"
+        ],
+        "answer": 2
+      }
+    ],
+    "reflection": [
+      "Pourquoi faut-il laisser quelqu’un terminer sa phrase ?",
+      "Comment prendre une décision si toutes les idées ne sont pas réalisables ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  }
+]

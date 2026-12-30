@@ -1,0 +1,737 @@
+[
+  {
+    "id": "MR-LIV-002",
+    "editorialId": "AV-021",
+    "collectionId": "aventures",
+    "seriesId": "au-dela-sommets",
+    "series": "Au-delà des sommets",
+    "volume": 1,
+    "title": "Prisonniers de la montagne",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 3,
+    "minAge": 7,
+    "maxAge": 12,
+    "kind": "illustrated",
+    "plannedChapters": 3,
+    "plannedIllustrations": 1,
+    "minutesMin": 3,
+    "minutesMax": 6,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Aventure",
+      "Montagne",
+      "Courage",
+      "Prudence",
+      "Solidarité"
+    ],
+    "synopsis": "La pluie surprend Zoé et son frère Malik sur un sentier de montagne. Leur accompagnatrice les met à l’abri. Zoé découvre que savoir attendre peut aussi demander du courage.",
+    "structure": "Situation initiale, obstacle réaliste, choix réfléchi avec des adultes, résolution et évolution des personnages.",
+    "vocabularyNotes": "Refuge : abri en montagne. Grelotter : trembler de froid. Praticable : où l’on peut passer en sécurité.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/aventures/assets/av-021-couverture.webp",
+      "alt": "Zoé en rouge, Malik en bleu et Camille devant un refuge de montagne, sous un ciel gris.",
+      "original": true,
+      "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch02",
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/av-021-interieur.webp",
+        "alt": "Zoé prête son bonnet à Malik près de la fenêtre du refuge, pendant que Camille parle avec le gardien.",
+        "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-021",
+        "name": "Zoé",
+        "age": 8,
+        "bible": "Cheveux châtains attachés, anorak rouge, pantalon gris, petit sac jaune. Impatiente, puis courageuse."
+      },
+      {
+        "id": "MR-PERS-022",
+        "name": "Malik",
+        "age": 7,
+        "bible": "Peau brune, cheveux bouclés noirs, anorak bleu et sac orange. Sensible au froid, observateur."
+      },
+      {
+        "id": "MR-PERS-023",
+        "name": "Camille",
+        "age": 35,
+        "bible": "Guide de montagne, cheveux noirs courts, veste vert sapin, sac professionnel gris. Calme et prudente."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Un nuage sur le sommet",
+        "paragraphs": [
+          "Zoé et Malik découvraient la montagne avec Camille, une guide. Les sommets semblaient toucher le ciel.",
+          "— On arrivera en haut avant midi ! annonça Zoé.",
+          "Camille regarda les nuages gris qui s’accumulaient. Elle leur proposa de rejoindre un petit refuge gardé, un peu plus bas.",
+          "La pluie commença à tomber. Sur le sentier, ils aperçurent de l’eau qui coulait entre les pierres.",
+          "— Nous ne poursuivons pas, décida Camille. Nous allons attendre au refuge.",
+          "Zoé avait tant rêvé du sommet qu’elle n’eut pas envie de répondre. Malik, lui, grelottait."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Une attente utile",
+        "paragraphs": [
+          "Dans le refuge, le gardien leur apporta du chocolat chaud. Camille avertit les parents que la sortie serait plus courte que prévu.",
+          "Malik regardait les grosses gouttes sur la vitre.",
+          "— Et si on restait prisonniers ici ?",
+          "— Nous sommes à l’abri, répondit Camille. Le gardien et moi surveillons la situation.",
+          "Zoé tapa du pied. Puis elle vit son frère trembler. Elle lui prêta son bonnet.",
+          "— Tu veux qu’on dessine le sommet ? demanda-t-elle.",
+          "Bientôt, leurs crayons transformèrent une feuille blanche en paysage immense. Malik retrouva son sourire.",
+          "Le gardien apporta aussi un jeu. L’attente devint plus agréable."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Un sommet à retrouver",
+        "paragraphs": [
+          "En début d’après-midi, la pluie se calma. Camille vérifia les conditions avec le gardien. Le chemin du village était de nouveau praticable.",
+          "À leur arrivée, les parents serrèrent les enfants dans leurs bras.",
+          "— Tu n’es pas triste de ne pas avoir atteint le sommet ? demanda maman.",
+          "Zoé regarda Malik.",
+          "— Un peu. Mais il est rentré au chaud, et moi aussi. Le sommet nous attendra.",
+          "Elle accrocha son dessin dans sa chambre. Sous les montagnes, Malik avait écrit : « Notre aventure courageuse ».",
+          "Quelques jours plus tard, la famille choisit une nouvelle promenade avec Camille. Zoé comprit qu’un sommet n’est pas le seul endroit où l’on peut être fier de soi."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture assistée ; validation éditoriale humaine requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Pourquoi Camille décide-t-elle de s’arrêter ?",
+        "options": [
+          "La météo change et le chemin devient humide.",
+          "Elle a oublié le refuge.",
+          "Zoé ne veut plus marcher."
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Comment Zoé aide-t-elle Malik ?",
+        "options": [
+          "En partant sans lui.",
+          "En lui prêtant son bonnet et en dessinant avec lui.",
+          "En criant."
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Que découvre Zoé ?",
+        "options": [
+          "Il faut toujours atteindre le sommet.",
+          "Attendre est inutile.",
+          "La prudence et l’entraide comptent autant que la réussite."
+        ],
+        "answer": 2
+      }
+    ],
+    "reflection": [
+      "Pourquoi est-il parfois courageux de renoncer à un objectif ?",
+      "Comment peux-tu réconforter quelqu’un sans partager exactement sa peur ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-003",
+    "editorialId": "AV-031",
+    "collectionId": "aventures",
+    "seriesId": "survivants-nature",
+    "series": "Les Survivants de la nature",
+    "volume": 1,
+    "title": "La Traversée du désert",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 4,
+    "minAge": 7,
+    "maxAge": 12,
+    "kind": "short-story",
+    "plannedChapters": 3,
+    "plannedIllustrations": 1,
+    "minutesMin": 5,
+    "minutesMax": 12,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Aventure",
+      "Désert",
+      "Endurance",
+      "Adaptation",
+      "Partage"
+    ],
+    "synopsis": "Yanis et Inès découvrent le désert lors d’une excursion encadrée. Une route fermée les oblige à revoir leur programme et à partager ce qu’ils ont avec une autre famille.",
+    "structure": "Situation initiale, obstacle réaliste, choix réfléchi avec des adultes, résolution et évolution des personnages.",
+    "vocabularyNotes": "Dune : colline formée de sable. Itinéraire : chemin prévu pour rejoindre un lieu. Ressource : élément utile à la vie. Adaptation : changer son plan selon la situation.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/aventures/assets/av-031-couverture.webp",
+      "alt": "Yanis et Inès avec leurs chapeaux près d’un minibus et d’Amir, devant des dunes dorées.",
+      "original": true,
+      "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch02",
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/av-031-interieur.webp",
+        "alt": "Dans un centre d’accueil frais, Yanis partage son paquet de biscuits avec une petite fille et sa mère, pendant qu’Inès sourit.",
+        "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-031",
+        "name": "Yanis",
+        "age": 9,
+        "bible": "Garçon à peau mate, cheveux noirs courts, chemise sable, sac turquoise. Très enthousiaste, aime les cartes."
+      },
+      {
+        "id": "MR-PERS-032",
+        "name": "Inès",
+        "age": 8,
+        "bible": "Fille à peau brune, cheveux noirs en deux tresses, chemise rose pâle et chapeau crème. Observatrice et généreuse."
+      },
+      {
+        "id": "MR-PERS-033",
+        "name": "Leïla",
+        "age": 39,
+        "bible": "Mère de Yanis et Inès, peau mate, cheveux noirs attachés, chemise blanche et veste beige. Rassurante."
+      },
+      {
+        "id": "MR-PERS-034",
+        "name": "Amir",
+        "age": 42,
+        "bible": "Accompagnateur local, peau brune, barbe courte, chemise bleue et chapeau de soleil. Professionnel attentif."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Les dunes dorées",
+        "paragraphs": [
+          "Yanis n’avait jamais vu autant de sable. Par la fenêtre du minibus, les dunes ressemblaient à des vagues dorées. Sa sœur Inès comptait les quelques arbres qui apparaissaient au loin.",
+          "Ils participaient à une visite organisée avec leur mère Leïla et Amir, un accompagnateur de la région. Amir expliquait les paysages et signalait les emplacements où les visiteurs pouvaient descendre avec lui.",
+          "— Comment les plantes arrivent-elles à vivre ici ? demanda Inès.",
+          "Amir leur montra un arbuste dont les petites feuilles perdaient peu d’eau. Les enfants furent étonnés : le désert n’était pas un endroit vide. Il abritait des êtres vivants qu’il fallait respecter.",
+          "Le minibus devait rejoindre une halte aménagée avant les heures les plus chaudes. Yanis imagina le goûter qu’ils prendraient là-bas. Il avait apporté des biscuits qu’il adorait."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Le chemin fermé",
+        "paragraphs": [
+          "Arrivés près d’un croisement, Amir s’arrêta. Un panneau signalait que l’accès à leur halte avait été fermé temporairement. Des travaux de sécurisation étaient en cours après des vents violents.",
+          "— Oh non ! s’exclama Yanis. Nous allons rater notre promenade !",
+          "Amir appela le responsable de l’excursion. Ils choisirent un itinéraire différent, vérifié par l’équipe. Leïla rappela aux enfants qu’une excursion pouvait changer si les conditions l’exigeaient.",
+          "Yanis croisa les bras. Il voulait voir les grandes dunes promises sur le programme.",
+          "À quelques kilomètres, le véhicule rejoignit un petit centre d’accueil. Il y avait une salle fraîche, des toilettes et un point d’information. Plusieurs voyageurs attendaient également que les organisateurs réaménagent leurs visites.",
+          "Une petite fille assise près de sa maman avait oublié son goûter. Inès montra discrètement la scène à Yanis.",
+          "— Tu pourrais lui proposer un biscuit, chuchota-t-elle.",
+          "Yanis hésita. Il n’avait pris que son paquet préféré, et il pensait le garder pour lui.",
+          "Puis il vit le sourire d’Inès, qui partageait déjà ses propres biscuits.",
+          "Avec l’accord de leur mère, il tendit le paquet à la fillette et à sa maman.",
+          "— Merci ! répondit la petite fille.",
+          "Yanis fut surpris de découvrir qu’il se sentait mieux."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Une autre découverte",
+        "paragraphs": [
+          "Dans le centre, Amir repéra une exposition sur les animaux du désert. Une maquette permettait de voir leur vie sous le sable et près des rochers.",
+          "Yanis découvrit la gerboise, un petit animal aux grandes pattes. Inès observa des photographies d’oiseaux et posa mille questions.",
+          "Ils rencontrèrent aussi une personne qui expliquait comment les habitants recueillaient et protégeaient leurs ressources en eau. Yanis nota dans son carnet que le désert demandait beaucoup d’attention, pas seulement de l’endurance.",
+          "L’organisateur confirma qu’ils pourraient visiter une autre zone, en fin d’après-midi. L’équipe attendit que l’accompagnateur donne son accord avant de repartir.",
+          "Quand ils atteignirent enfin le point de vue autorisé, les dunes prenaient une teinte orangée. La lumière faisait briller le sable.",
+          "— Ce n’est pas exactement ce qu’on avait prévu, dit Yanis.",
+          "— Et pourtant, qu’est-ce que c’est beau ! répondit Inès.",
+          "Yanis pensa à la petite fille, aux animaux et à la patience d’Amir. Pour la première fois depuis le matin, il ne regrettait plus le changement d’itinéraire.",
+          "Au retour, il dessina deux chemins dans son carnet : celui qu’il avait imaginé et celui qu’ils avaient réellement suivi.",
+          "Il écrivit sous le second : « Une aventure réussie n’est pas toujours celle qu’on avait prévue. »"
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture assistée ; validation éditoriale humaine requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Qui accompagne les enfants dans le désert ?",
+        "options": [
+          "Ils sont seuls.",
+          "Leur mère et Amir, un accompagnateur.",
+          "Un animal."
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi la halte prévue est-elle inaccessible ?",
+        "options": [
+          "L’accès est fermé pour des travaux de sécurisation.",
+          "Il fait nuit.",
+          "Le minibus est perdu."
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Que découvre Yanis ?",
+        "options": [
+          "Qu’un autre programme peut aussi être enrichissant.",
+          "Qu’il faut ignorer les panneaux.",
+          "Qu’il ne faut jamais partager."
+        ],
+        "answer": 0
+      }
+    ],
+    "reflection": [
+      "Comment réagis-tu quand un projet change ?",
+      "Pourquoi Yanis se sent-il mieux après avoir partagé ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-004",
+    "editorialId": "AV-025",
+    "collectionId": "aventures",
+    "seriesId": "au-dela-sommets",
+    "series": "Au-delà des sommets",
+    "volume": 5,
+    "title": "Le Pont de la dernière chance",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 4,
+    "minAge": 7,
+    "maxAge": 12,
+    "kind": "short-story",
+    "plannedChapters": 4,
+    "plannedIllustrations": 1,
+    "minutesMin": 5,
+    "minutesMax": 12,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Aventure",
+      "Confiance",
+      "Persévérance",
+      "Coopération"
+    ],
+    "synopsis": "Lors d’un séjour en montagne, Zoé veut prouver qu’elle peut tout réussir seule. Un pont fermé met les plans du groupe à l’épreuve. Une rencontre et un changement de trajet lui apprennent la confiance.",
+    "structure": "Situation initiale, obstacle réaliste, choix réfléchi avec des adultes, résolution et évolution des personnages.",
+    "vocabularyNotes": "Moulin : installation où les grains sont transformés en farine. Crue : montée du niveau de l’eau. Détour : chemin différent du chemin prévu. Inspection : vérification par une personne compétente.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/aventures/assets/av-025-couverture.webp",
+      "alt": "Zoé, Malik, Émilie et Camille sur un sentier devant un vieux pont en bois fermé par une barrière, avec un moulin de l’autre côté.",
+      "original": true,
+      "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch02",
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/av-025-interieur.webp",
+        "alt": "Près du pont fermé, les trois enfants et Camille consultent le panneau et le plan sans franchir la barrière.",
+        "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-021",
+        "name": "Zoé",
+        "age": 8,
+        "bible": "Cheveux châtains attachés, anorak rouge, pantalon gris, petit sac jaune. Impatiente, puis courageuse."
+      },
+      {
+        "id": "MR-PERS-022",
+        "name": "Malik",
+        "age": 7,
+        "bible": "Peau brune, cheveux bouclés noirs, anorak bleu et sac orange. Sensible, observateur."
+      },
+      {
+        "id": "MR-PERS-023",
+        "name": "Camille",
+        "age": 35,
+        "bible": "Guide de montagne, cheveux noirs courts, veste vert sapin, sac professionnel gris. Calme et prudente."
+      },
+      {
+        "id": "MR-PERS-024",
+        "name": "Émilie",
+        "age": 10,
+        "bible": "Peau claire, cheveux roux, polaire violette et sac marron. Passionnée de dessin."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Un défi pour Zoé",
+        "paragraphs": [
+          "Après leur aventure sous la pluie, Zoé et Malik retrouvaient Camille pour une promenade autour du village. Le groupe devait rejoindre un vieux moulin, transformé en petit musée. Il était situé sur l’autre rive.",
+          "Une autre famille les accompagnait. Émilie, une fille de dix ans, avait apporté un carnet pour dessiner les roues du moulin. Zoé aimait bien son enthousiasme, mais elle craignait que tout le monde la trouve plus courageuse qu’elle.",
+          "Sur le chemin, Camille leur montra le pont qui figurait sur une ancienne photographie. Il était construit en bois et traversait un ruisseau.",
+          "— Je pourrai marcher la première ! lança Zoé.",
+          "— Nous choisirons ensemble le bon chemin, répondit Camille.",
+          "Zoé se promit de ne pas demander d’aide de toute la journée. Elle voulait montrer qu’elle pouvait accomplir de grandes choses toute seule."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "La barrière",
+        "paragraphs": [
+          "Quand ils arrivèrent près du pont, une barrière empêchait de passer. Un panneau expliquait qu’une inspection était nécessaire après la crue récente du ruisseau.",
+          "Zoé regarda le moulin, si proche. Elle sentit toute sa motivation disparaître.",
+          "— On est arrivés trop tard ! s’écria-t-elle.",
+          "Camille rappela calmement que personne ne devait franchir la barrière. Elle consulta le plan des sentiers et demanda par téléphone des informations au musée. Un autre passage autorisé existait, mais il demandait une marche supplémentaire.",
+          "Malik soupira.",
+          "— Je commence à être fatigué.",
+          "Émilie proposa de faire une pause avant de décider. Zoé, elle, voulait profiter de la dernière heure d’ouverture du musée.",
+          "— On va perdre du temps !",
+          "Émilie baissa les yeux, déçue.",
+          "Camille invita tout le monde à s’installer sur un banc. Elle leur rappela que l’objectif était de passer un bon moment ensemble, pas d’arriver les premiers."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Le secret du carnet",
+        "paragraphs": [
+          "Émilie ouvrit son carnet. Elle avait dessiné des ponts dans plusieurs villages. À côté du dessin d’un pont en pierre, elle avait écrit : « Quelqu’un a imaginé ce passage pour que les gens puissent se rencontrer. »",
+          "Zoé regarda longtemps cette phrase.",
+          "— Tu dessines très bien, dit-elle.",
+          "— Merci. Mais je ne connais pas les cartes comme Camille. Et toi, tu observes très bien le paysage.",
+          "Zoé sourit. Elle comprit qu’Émilie n’essayait pas de la dépasser.",
+          "Quand ils reprirent la marche, elle demanda à Camille de lui expliquer les symboles du plan. Malik l’aida à repérer sur la carte le petit pont autorisé plus loin sur le sentier. Les adultes vérifièrent leur proposition.",
+          "Ensemble, ils découvrirent une aire de pique-nique et un panneau racontant l’histoire des anciens meuniers.",
+          "Même si le détour ajoutait des pas, leurs découvertes rendaient le trajet intéressant."
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "Le passage retrouvé",
+        "paragraphs": [
+          "Ils atteignirent le second pont avant la fermeture du musée. Camille en vérifia l’accès puis ils traversèrent tranquillement, en restant avec les adultes.",
+          "Au moulin, Émilie dessina une grande roue. Malik observa comment elle faisait tourner les machines. Zoé posa au guide du musée plusieurs questions sur l’eau et le travail des meuniers.",
+          "À la sortie, le groupe prit une photographie.",
+          "— Sans Émilie et Malik, j’aurais cru que notre visite était ratée, dit Zoé.",
+          "— Et sans Camille, répondit Malik, on n’aurait pas trouvé le bon chemin !",
+          "Zoé ajouta dans le carnet d’Émilie : « Le pont n’était pas notre dernière chance. Nous avions encore la possibilité de nous entraider. »",
+          "En rentrant au village, elle ne chercha plus à marcher la première. Elle marcha à côté d’Émilie, en racontant les autres aventures qu’elles pourraient vivre ensemble."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture assistée ; validation éditoriale humaine requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Où le groupe doit-il aller ?",
+        "options": [
+          "À la mer.",
+          "Au moulin transformé en musée.",
+          "Au sommet d’une montagne."
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi ne peuvent-ils pas emprunter le premier pont ?",
+        "options": [
+          "Il est fermé pour une inspection.",
+          "Il est trop neuf.",
+          "Ils n’ont pas de billets."
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Qu’est-ce qui a permis la réussite de la sortie ?",
+        "options": [
+          "Traverser malgré l’interdiction.",
+          "Attendre seuls au pont.",
+          "Un détour autorisé et l’entraide."
+        ],
+        "answer": 2
+      }
+    ],
+    "reflection": [
+      "Pourquoi Zoé voulait-elle tout faire seule ?",
+      "Peut-on être fier d’accomplir quelque chose avec l’aide des autres ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  },
+  {
+    "id": "MR-LIV-005",
+    "editorialId": "AV-003",
+    "collectionId": "aventures",
+    "seriesId": "aventuriers-horizon",
+    "series": "Les Aventuriers de l’horizon",
+    "volume": 3,
+    "title": "L’Expédition du grand canyon",
+    "language": "fr",
+    "status": "editorial_review",
+    "version": 1,
+    "original": true,
+    "level": 5,
+    "minAge": 8,
+    "maxAge": 12,
+    "kind": "short-story",
+    "plannedChapters": 5,
+    "plannedIllustrations": 1,
+    "minutesMin": 9,
+    "minutesMax": 20,
+    "audioStatus": "browser-tts",
+    "tags": [
+      "Aventure",
+      "Nature",
+      "Persévérance",
+      "Prudence",
+      "Écoute"
+    ],
+    "synopsis": "Samuel, Sarah, Nathan et Lina partent avec Joseph découvrir un canyon. Samuel souhaite terminer une mission d’observation, mais une difficulté inattendue le pousse à modifier son objectif et écouter les conseils de ses amis.",
+    "structure": "Situation initiale, obstacle réaliste, choix réfléchi avec des adultes, résolution et évolution des personnages.",
+    "vocabularyNotes": "Canyon : vallée profonde aux parois escarpées. Couche de roche : ensemble de roche disposé en bande ou en strate. Rafale : coup de vent soudain. Géologue : spécialiste qui étudie les roches. Observation : ce que l’on remarque. Persévérer : continuer malgré une difficulté, parfois en changeant sa méthode.",
+    "cover": {
+      "src": "bibliotheque/lot-060c-bis/aventures/assets/av-003-couverture.webp",
+      "alt": "Les quatre Aventuriers de l’horizon, Joseph et Sofia devant le panorama immense d’un canyon, depuis un point de vue sécurisé.",
+      "original": true,
+      "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026."
+    },
+    "illustrations": [
+      {
+        "chapterId": "ch03",
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/av-003-interieur.webp",
+        "alt": "Le carnet bleu de Samuel est tombé derrière une clôture. Joseph le retient du côté sécurisé tandis que Sofia observe calmement et que ses amis le rejoignent.",
+        "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      }
+    ],
+    "characters": [
+      {
+        "id": "MR-PERS-001",
+        "name": "Samuel",
+        "age": 8,
+        "bible": "Peau noire, cheveux courts très bouclés, sweat bleu, short beige et baskets rouges. Curieux et courageux, impatient, apprend à partager les preuves et à écouter."
+      },
+      {
+        "id": "MR-PERS-002",
+        "name": "Sarah",
+        "age": 9,
+        "bible": "Peau brune, tresses, veste jaune, carnet. Observatrice et organisée ; accepte qu’une hypothèse puisse changer."
+      },
+      {
+        "id": "MR-PERS-003",
+        "name": "Nathan",
+        "age": 8,
+        "bible": "Cheveux bruns, t-shirt orange, short vert. Dynamique, sportif, généreux ; apprend à prendre son temps."
+      },
+      {
+        "id": "MR-PERS-004",
+        "name": "Lina",
+        "age": 7,
+        "bible": "Cheveux bouclés bruns, veste violette, jumelles. Sensible, curieuse de la nature."
+      },
+      {
+        "id": "MR-PERS-005",
+        "name": "Grand-père Joseph",
+        "age": 65,
+        "bible": "Homme noir, barbe grise, lunettes, gilet kaki, chapeau dehors. Mentor et ancien explorateur."
+      },
+      {
+        "id": "MR-PERS-035",
+        "name": "Sofia",
+        "age": 34,
+        "bible": "Ranger-guide, peau mate, cheveux foncés attachés, chemise olive et casquette beige. Connaît les lieux, pédagogue et attentive."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "Promesse de découverte",
+        "paragraphs": [
+          "Samuel avait affiché dans sa chambre une photographie du Grand Canyon. Depuis qu’il avait lu un livre sur les paysages américains, il rêvait d’observer ces immenses falaises colorées. Il voulait comprendre comment un paysage aussi grand avait pu se former.",
+          "Quand Joseph leur annonça qu’une visite organisée du canyon était possible avec leurs familles, les amis bondirent de joie. Sarah prépara un carnet de voyage, Nathan voulut connaître la distance de la promenade et Lina choisit ses jumelles.",
+          "— Nous allons faire une mission d’observation, déclara Samuel. Je veux noter cinq découvertes importantes avant de rentrer !",
+          "Sarah sourit.",
+          "— On pourrait chacun ajouter notre propre question.",
+          "Lina voulait comprendre comment les oiseaux vivaient au milieu des rochers. Nathan se demandait pourquoi les parois présentaient différentes couleurs. Joseph leur expliqua que les visiteurs devaient respecter les règles du parc naturel. Ils seraient accompagnés par Sofia, une personne chargée de faire découvrir la région aux visiteurs.",
+          "Le jour du départ, Samuel plaça son carnet dans son sac. À l’intérieur, il avait écrit en grosses lettres : « Objectif : réussir les cinq observations ».",
+          "Il était persuadé qu’il y arriverait facilement."
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Les couches de pierre",
+        "paragraphs": [
+          "Devant le panorama, les enfants restèrent silencieux pendant un long moment. Au-dessous d’eux, le paysage s’étendait à perte de vue. Des bandes de roches rouges, orange et brunes dessinaient les reliefs.",
+          "Sofia leur montra une photographie ancienne et leur demanda de comparer les couleurs visibles.",
+          "— Chaque couche de roche représente une partie de l’histoire de ce paysage, expliqua-t-elle. Pendant très longtemps, l’eau et d’autres phénomènes naturels ont contribué à façonner le canyon.",
+          "Elle précisa que ces changements s’étaient produits sur une très longue durée, et non en quelques années.",
+          "Nathan tenta de compter les différentes bandes. Lina remarqua un oiseau au loin et Sofia lui montra une affiche expliquant les espèces de la région.",
+          "Samuel nota deux découvertes dans son carnet. Puis Sarah lui proposa d’en écrire une troisième sur les couches de roche.",
+          "— Attends, répondit Samuel. Je veux trouver mes propres découvertes.",
+          "Sarah rangea son crayon sans insister.",
+          "Le groupe continua vers un point d’information. Le chemin était clairement délimité. Joseph rappela aux enfants de rester sur le parcours autorisé, même s’ils pensaient apercevoir quelque chose d’intéressant un peu plus loin.",
+          "Samuel comprit l’avertissement, mais il regardait déjà le prochain panneau : son objectif lui paraissait plus important que jamais."
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Un carnet qui s’envole",
+        "paragraphs": [
+          "À l’aire de repos, les familles prirent leur goûter. Une brise souleva quelques miettes de pain. Samuel posa son carnet sur la table et se pencha vers son sac pour prendre une bouteille.",
+          "Une rafale fit glisser le carnet. Il tomba de la table, sur la partie du sol qui se trouvait derrière une clôture.",
+          "— Mon carnet ! cria Samuel.",
+          "Il se précipita vers la clôture. Joseph l’arrêta immédiatement.",
+          "— Nous ne franchissons pas cette limite. Viens avec moi prévenir Sofia.",
+          "Samuel sentit ses joues devenir brûlantes. Toutes ses notes étaient dans ce carnet ! Il avait préparé sa mission depuis plusieurs jours.",
+          "— On ne peut pas le récupérer ? demanda-t-il, inquiet.",
+          "Sofia observa la situation sans franchir la clôture. Elle expliqua qu’elle devait signaler l’objet à l’équipe compétente du parc. Elle ne pouvait pas promettre qu’il serait récupéré aussitôt.",
+          "Samuel s’assit, les mains serrées. Il avait envie de pleurer. Nathan s’approcha et lui tendit une feuille de son propre carnet.",
+          "— Tu peux recommencer ici.",
+          "— Mais tout était déjà écrit !",
+          "— On était ensemble, répondit Sarah. Je me souviens de plusieurs observations.",
+          "Lina ajouta qu’elle pouvait refaire le petit dessin de l’oiseau.",
+          "Joseph laissa Samuel respirer un instant. Il lui expliqua qu’un objet, même très important, ne valait pas la peine de se mettre en danger.",
+          "Samuel baissa les yeux. Il savait que Joseph avait raison, même si sa colère ne disparaissait pas d’un seul coup."
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "Une autre mission",
+        "paragraphs": [
+          "Les amis se retrouvèrent autour d’une table, à l’abri du vent. Sarah écrivit le titre « Nos observations ». Puis elle demanda à chacun ce dont il se souvenait.",
+          "Nathan parla des différentes couleurs des roches. Lina décrivit l’oiseau qu’elle avait vu, sans prétendre connaître son nom exact. Samuel se rappela l’explication de Sofia sur l’action de l’eau pendant de très longues périodes.",
+          "Joseph leur proposa de distinguer ce qu’ils avaient observé directement et ce que Sofia leur avait expliqué. Sarah traça deux colonnes.",
+          "Samuel fut étonné : en réunissant leurs souvenirs, ils avaient déjà retrouvé presque toutes ses notes.",
+          "Sofia revint et leur expliqua qu’un membre du personnel avait pu retrouver le carnet dans une zone accessible aux personnes autorisées. Elle leur demanda néanmoins d’être patients : ils le récupéreraient au centre des visiteurs au retour.",
+          "Samuel sourit timidement. Mais avant de repartir, il proposa de poursuivre aussi leur carnet commun.",
+          "— Finalement, je ne veux pas seulement réussir ma mission. Je voudrais qu’on réussisse la nôtre.",
+          "Le groupe termina sa visite en observant un autre panorama depuis un emplacement aménagé. Sarah nota une question à vérifier une fois rentrés : « Comment reconnaît-on l’âge des roches ? »",
+          "Sofia leur répondit qu’ils pourraient découvrir les méthodes utilisées par les géologues dans les ressources du parc, en compagnie de leurs adultes. Les enfants avaient trouvé une véritable question scientifique, et non simplement une réponse toute prête."
+        ]
+      },
+      {
+        "id": "ch05",
+        "title": "À chacun sa découverte",
+        "paragraphs": [
+          "Au centre des visiteurs, Samuel récupéra enfin son carnet. Il était un peu froissé mais presque intact.",
+          "Il remercia Sofia et la personne qui l’avait retrouvé. Il ajouta qu’il ferait plus attention à ses affaires près des espaces protégés.",
+          "Les enfants découvrirent une exposition sur le canyon. Nathan admira une maquette, Lina regarda des photographies d’animaux et Sarah copia le nom d’un livre documentaire qu’elle souhaitait lire plus tard.",
+          "Samuel ouvrit son carnet. Il relut son objectif : « Réussir cinq observations ».",
+          "Au-dessous, il ajouta : « Écouter. Partager. Vérifier. »",
+          "— Ce ne sont pas des paysages, remarqua Nathan en riant.",
+          "— Non, mais c’est ce que j’ai découvert aujourd’hui.",
+          "Joseph lui sourit.",
+          "— Tu as appris que persévérer ne signifie pas s’obstiner à faire les choses exactement comme on l’avait prévu.",
+          "Avant de quitter le centre, Sarah et Samuel comparèrent leur nouveau carnet avec le premier. Ils retrouvèrent les cinq observations, et bien d’autres questions. Lina ajouta une petite image de l’oiseau qu’elle avait dessinée au crayon. Nathan proposa d’appeler le prochain carnet « Les découvertes du club ».",
+          "Sur la route du retour, Samuel repensa au moment où il avait perdu son carnet. Il avait cru que son aventure était terminée. En réalité, c’était à ce moment-là que ses amis lui avaient permis de découvrir quelque chose de plus précieux : il n’avait pas besoin de réussir seul.",
+          "En rentrant, il accrocha une nouvelle photographie à côté de la première. Celle-ci montrait tous les aventuriers, ensemble, devant le canyon."
+        ]
+      }
+    ],
+    "review": {
+      "language": true,
+      "age": true,
+      "charter": true,
+      "originality": true,
+      "narrative": true,
+      "visual": true,
+      "accessibility": true,
+      "noCopy": true,
+      "reviewer": "Relecture assistée ; validation éditoriale humaine requise",
+      "date": "2026-12-30"
+    },
+    "questions": [
+      {
+        "chapterId": "ch01",
+        "question": "Quel objectif Samuel se fixe-t-il ?",
+        "options": [
+          "Courir le plus vite possible.",
+          "Noter cinq découvertes.",
+          "Chercher de l’or."
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Que fait Joseph quand le carnet tombe derrière la clôture ?",
+        "options": [
+          "Il empêche Samuel de franchir la limite et prévient Sofia.",
+          "Il saute la clôture.",
+          "Il demande à Nathan d’aller chercher le carnet."
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Comment les enfants retrouvent-ils les observations ?",
+        "options": [
+          "En les inventant.",
+          "En s’énervant.",
+          "En réunissant leurs souvenirs et en vérifiant les faits."
+        ],
+        "answer": 2
+      },
+      {
+        "chapterId": "ch05",
+        "question": "Que comprend Samuel ?",
+        "options": [
+          "Il faut toujours réussir seul.",
+          "Persévérer peut aussi vouloir dire adapter son objectif avec les autres.",
+          "Il faut échouer à chaque aventure."
+        ],
+        "answer": 1
+      }
+    ],
+    "reflection": [
+      "Pourquoi Samuel était-il triste de perdre son carnet ?",
+      "Quelle différence existe entre persévérance et obstination ?",
+      "Comment les amis ont-ils partagé leurs connaissances ?"
+    ],
+    "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
+  }
+]

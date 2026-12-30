@@ -1,0 +1,16 @@
+{
+  "method": "Imagegen : scènes originales avec référence de couverture pour continuité visuelle; conversion WebP depuis PNG conservés.",
+  "date": "2026-12-30",
+  "originals": {
+    "couverture-036.webp": "exec-149cb1a9-6b94-473a-bd0a-4a90c18a7ccb.png",
+    "illustration-036.webp": "exec-0c52efa1-a64c-4c0f-b332-87a51b3e9402.png",
+    "couverture-037.webp": "exec-8e200485-2d2b-48fa-9a33-0926148b5715.png",
+    "illustration-037.webp": "exec-0357c756-79cf-46d7-be0e-94bc4749ad5d.png",
+    "couverture-038.webp": "exec-8c9c26bf-cb2e-48ac-9fef-462f117b729a.png",
+    "illustration-038.webp": "exec-8175c10b-4cb8-420b-815b-c9e682ef125c.png",
+    "couverture-039.webp": "exec-e137af2c-8afe-4162-bafe-bfb63cfc47cb.png",
+    "illustration-039.webp": "exec-5fdc2d87-1a58-4a4f-ae8b-2264a3543e4e.png",
+    "couverture-040.webp": "exec-7fffd84d-2b89-425a-a8d5-53b703d1bc8d.png",
+    "illustration-040.webp": "exec-c2802a5b-1593-4c52-9f10-45ebb566df40.png"
+  }
+}

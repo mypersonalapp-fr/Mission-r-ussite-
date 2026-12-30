@@ -60,7 +60,7 @@ with sync_playwright() as pw:
    if found:found.click(timeout=30000)
    else:break
   p.wait_for_function("document.querySelector('[data-sub=s]')!==null",timeout=60000);click(p,'[data-sub=s]')
- p.goto(BASE+'/',wait_until='domcontentloaded',timeout=120000);enter();click(p,'#lib-available');assert 'Disponible' in p.locator('#mr-library').inner_text();p.screenshot(path='/tmp/MR-060C-histoires-a-lire.png',full_page=False)
+ p.goto(BASE+'/',wait_until='domcontentloaded',timeout=120000);enter();assert p.locator('[data-lib-col]').count()==1;p.locator('#lib-search').fill('Prisonniers');assert 'Aucun résultat' in p.locator('#mr-library').inner_text();p.locator('#lib-search').fill('');click(p,'#lib-available');assert 'Disponible' in p.locator('#mr-library').inner_text();p.screenshot(path='/tmp/MR-060C-histoires-a-lire.png',full_page=False)
  click(p,'[data-lib-book="MR-LIV-001"]');p.screenshot(path='/tmp/MR-060C-fiche.png',full_page=False);click(p,'#lib-read-start');advance_one(p);old=p.locator('.lib-reader-header').inner_text()
  p.reload(wait_until='domcontentloaded');enter();click(p,'#lib-resume');assert p.locator('.lib-reader-header').inner_text()==old
  assert p.evaluate("save.mrfr_val_s_0===1 && save.mathScore===42 && save['ang-1']===1 && save['hist-cle']===1")

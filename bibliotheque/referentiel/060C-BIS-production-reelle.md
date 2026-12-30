@@ -18,3 +18,13 @@ Les questions et réflexions ne sont jamais obligatoires. La bibliothèque n'éc
 - Les 19 autres ouvrages du lot sont en production littéraire/visuelle. Ils ne seront comptés qu'une fois leurs textes et visuels complets et testés. Aucun catalogue de titres n'est un livre fini.
 
 Production finale soumise à autorisation de l'utilisateur, après preuve de recette. Les données réelles de Miguel ne sont jamais utilisées dans les tests.
+
+## Lot intégral — 30 décembre 2026
+Les 20 ouvrages réels sont rédigés : 5 aventures, 5 mystères, 5 animaux et 5 contes. 15 098 mots, 84 chapitres, 20 couvertures et 21 illustrations originales distinctes, 66 questions facultatives de compréhension. 0 doublon intégral détecté. Pour le détail par identifiant, voir le rapport structurel.
+- Les 20 lecteurs complets ont été parcourus du début à la fin par de vraies interactions Chromium à 390 px : chaque fin, chaque couverture, chaque illustration et au moins une page de narration simulée par livre. 20 marque-pages indépendants, 20 états d'écoute distincts, aucune erreur JS et aucun débordement horizontal constaté.
+- Le scénario local de l'application réelle a montré les 20 couvertures et les quatre univers, la recherche d’un titre non publié ne retourne aucune fiche, la reprise après rechargement fonctionne et les données de test français/mathématiques/anglais restent inchangées. Autorisation temporaire de publication injectée uniquement dans les réponses HTTP du test ; aucun acquis réel manipulé.
+- Le premier roman a aussi été testé à 320 et 428 px. Les quatre artefacts autonomes (5 livres chacun) ont été ouverts et leur premier lecteur testé.
+- La relecture et les contrôles d'accessibilité technique (navigation, alt, pagination, absence de débordement, alternative sans audio) ont été effectués par l'assistant ; les appareils physiques, lecteur d’écran et voix réelles n'ont pas fait l’objet d’une certification. La validation humaine éditoriale reste à obtenir. Toutes les versions demeurent en `editorial_review`.
+- Chaque livre fournit la narration Web Speech par voix française du système, pas un enregistrement audio livré. Les tests utilisent une voix simulée. La base officielle ne comporte pas encore ce lot.
+
+Preuves : `bibliotheque/tests/evidence-060c-bis/`.
