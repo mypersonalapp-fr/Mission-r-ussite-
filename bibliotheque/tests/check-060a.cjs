@@ -1,0 +1,36 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const D=require('../catalogue/catalogue-060a.js'),E=require('../editorial/validate-book.js'),R=require('../lecteur/reader-contract.js');
+const root=path.resolve(__dirname,'../..');
+assert.equal(D.collections.length,18);assert.equal(D.books.length,90);assert.equal(D.collections.reduce((t,c)=>t+c.target,0),1000);
+assert.equal(new Set(D.books.map(b=>b.id)).size,90);assert.equal(new Set(D.books.map(b=>D.norm(b.title))).size,90);
+assert.equal(D.levelBands.length,10);assert.equal(D.values.length,24);assert.equal(D.emotions.length,18);assert.equal(D.stages.length,24);
+for(const c of D.collections)assert.equal(D.byCollection(c.id).length,5);
+for(const b of D.books){assert.equal(b.status,'planned');assert.deepEqual(E.validate(b,D.collections,D.levelBands),[]);assert(!b.chapters);assert(!E.canTransition(b,'published',D.collections,D.levelBands));}
+assert.equal(E.published(D.books,D.collections,D.levelBands).length,0);
+assert.equal(D.search('Tresor').length,1);assert.equal(D.search('jalousie').length,1);assert.equal(D.search('Basket').length,1);assert.equal(D.search('trophée').length,1);
+const target=D.books.find(b=>b.title==='Le Panier de la victoire');assert.equal(target.chapterPlan.length,8);assert.equal(target.status,'planned');
+// Fictional technical fixture only: never part of catalogue or UI.
+const c=D.books[0],sentence='Un enfant observe les fleurs du jardin. Il aide son ami à arroser les plantes. Ils rangent ensemble les outils et remercient leur voisin.';
+const fixture={...c,status:'approved',version:1,level:1,minAge:6,kind:'fiction',synopsis:'Exemple fictif uniquement destiné au test.',structure:'Début, résolution, fin',vocabularyNotes:'mots usuels',cover:{src:'test/cover.png',alt:'Illustration fictive',original:true,rights:'test-fixture'},characters:[{id:'p1',name:'Enfant',bible:'Fiche visuelle fictive'}],chapters:[{id:'ch01',title:'Chapitre de test',paragraphs:[sentence]}],illustrations:[{src:'test/illustration.png',alt:'Scène fictive',rights:'test-fixture',consistent:true}],review:{language:true,age:true,charter:true,originality:true,narrative:true,visual:true,accessibility:true,noCopy:true,reviewer:'Fixture automatisée',date:'2026-12-30'}};
+assert(E.wc(fixture)>=20);assert(E.wc(fixture)<=80);assert.deepEqual(E.validate(fixture,D.collections,D.levelBands),[]);
+assert(E.canTransition(fixture,'published',D.collections,D.levelBands));
+assert(!E.canTransition({...fixture,review:{...fixture.review,charter:false}},'published',D.collections,D.levelBands));
+assert(E.validate({...fixture,status:'published',chapters:[]},D.collections,D.levelBands).length);
+assert(E.validate({...fixture,status:'published',kind:'historical'},D.collections,D.levelBands).includes('Vérification factuelle'));
+const published={...fixture,status:'published'};
+assert.equal(E.published([published,{...published,id:'MR-LIV-400',cover:null}],D.collections,D.levelBands).length,1);
+assert.deepEqual(E.duplicateManuscripts([fixture,{...fixture,id:'MR-LIV-401'}]),[[fixture.id,'MR-LIV-401']]);
+assert.equal(D.assemble([published]).length,90);assert.throws(()=>D.assemble([published,published]));assert.throws(()=>D.assemble([{...published,title:'Identité changée'}]));
+let current={mrfr_val_s_0:1,mathScore:42,'ang-1':1},second={mrfr_val_s_0:0},before=JSON.stringify(current),confirm=true;
+const store=R.createStore(()=>current,()=>confirm);
+assert.equal(store.toggleFavorite(c),false);assert.equal(JSON.stringify(current),before);
+assert.equal(store.saveBookmark(published,'ch01',0,true),true);assert.equal(store.toggleFavorite(published),true);
+assert.equal(current.mrfr_val_s_0,1);assert.equal(current.mathScore,42);assert.equal(current['ang-1'],1);
+assert.equal(store.read().books[published.id].bookmark.paragraph,0);assert.equal(store.read().books[published.id].completedChapters.length,1);
+const primary=current;current=second;assert.equal(store.read().favorites.length,0);confirm=false;assert.equal(store.toggleFavorite(published),false);assert.equal(R.key in second,false);current=primary;assert.equal(store.read().favorites.length,1);
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),nav=fs.readFileSync(path.join(root,'mr-niveaux.js'),'utf8');
+assert(!html.includes('LC.start()'));assert(!html.includes('const LC='));
+assert(html.includes('MRBOOK060.open'));assert(html.includes('MRLECT055D.open'));assert(html.includes('anglais-ce1/progression/module-058l.js'));
+assert(nav.includes("var HAS={CP:['g','m','j','v'],CE1:['g','v','c','m','j','s','k','l','f','r','o','p'],CE2:['g'],CM1:[],CM2:[],'Collège':[]}"));
+assert(nav.includes("if(k==='s'){GO.s();return}"));assert(fs.existsSync(path.join(root,'mr-hist.js'))&&fs.existsSync(path.join(root,'hist.html')));
+console.log('PASS 18 collections, 90 titres planifiés, objectif 1000, 10 niveaux, 24 valeurs, 18 émotions, 24 chantiers ; gate éditoriale, isolation, reprise, identité et accès ancien retiré.');
