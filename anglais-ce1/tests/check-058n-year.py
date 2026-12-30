@@ -65,6 +65,12 @@ with sync_playwright() as pw:
  print('START',profile,'restored',len(save_status()),flush=True)
  flush()
  for period,date in enumerate(dates,1):
+  required_tracks=['S','A'] if profile=='C' else ['S']
+  existing_daily=any(x.get('period')==period and x.get('completed') for x in report.get('daily',[]))
+  existing_review=period==1 or any(x.get('period')==period and x.get('answers',0)>0 for x in report.get('reviews',[]))
+  existing_bilans=all(any(x['period']==period and x['track']==t and x['result'].get('passed') for x in report['periods']) for t in required_tracks)
+  if resume and existing_daily and existing_review and existing_bilans and all(c['id'] in completed for c in inventory if c['period']==period and c['track'] in required_tracks):
+   print(profile,'period',period,'checkpoint complete; preserved',flush=True);continue
   p.evaluate("(d)=>window.__date=d+'T12:00:00'",date)
   if not os.environ.get('MR_SMOKE') and not os.environ.get('MR_MAX'):
    try:
@@ -72,8 +78,8 @@ with sync_playwright() as pw:
     if period>1 and not resume:assert 'Reprise douce' in p.locator('#ang058l').inner_text()
     p.evaluate("()=>{if(document.querySelector('#l-start'))MR058N_UI.click('#l-start');for(let i=0;i<5&&document.querySelector('#l-step');i++)MR058N_UI.click('#l-step')}")
     report.setdefault('daily',[]).append({'period':period,'completed':True})
-    if period>1:
-     p.evaluate("()=>{MRANG058L.open();MR058N_UI.click('#l-reviews');MR058N_UI.click('#l-words')}")
+    if period>1 and not (resume and existing_review):
+     p.evaluate("()=>{MRANG058L.open();MR058N_UI.click('#l-review');MR058N_UI.click('#l-words')}")
      due=p.locator('.vc-count').inner_text()
      p.evaluate("()=>MR058N_UI.click('#vc-review-now')")
      count=p.evaluate("""()=>{let u=MR058N_UI,n=0;while(document.querySelector('[data-answer]')&&n<10){let audio=document.querySelector('#vc-adult-text').textContent,w=MRANG058C_DATA.flatMap(l=>l.words).find(x=>x.en===audio);if(!w)throw Error('Mot de révision absent '+audio);u.click('details summary');u.click('#vc-adult-q');let e=[...document.querySelectorAll('[data-answer]')].find(x=>x.textContent===w.fr);if(!e)throw Error('Réponse de révision absente');u.click(e);u.click('#vc-continue');n++;}return n}""")

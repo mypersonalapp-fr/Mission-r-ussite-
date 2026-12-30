@@ -1,0 +1,266 @@
+{
+  "version": "058N",
+  "fictionalProfiles": true,
+  "noInjectedMastery": true,
+  "profiles": [
+    {
+      "profile": "A",
+      "levels": 425,
+      "bilans": 5,
+      "diagnostic": {
+        "date": "2026-09-10",
+        "domains": {
+          "B": {
+            "correct": 2,
+            "total": 5,
+            "unobserved": 0
+          },
+          "C": {
+            "correct": 5,
+            "total": 10,
+            "unobserved": 0
+          },
+          "D": {
+            "correct": 5,
+            "total": 10,
+            "unobserved": 0
+          },
+          "E": {
+            "correct": 3,
+            "total": 5,
+            "unobserved": 0
+          },
+          "G": {
+            "correct": 2,
+            "total": 5,
+            "unobserved": 0
+          },
+          "I": {
+            "correct": 3,
+            "total": 5,
+            "unobserved": 0
+          },
+          "K": {
+            "correct": 2,
+            "total": 5,
+            "unobserved": 0
+          }
+        }
+      },
+      "reviews": [
+        {
+          "period": 2,
+          "before": "478 mots rencontrés · 71 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 3,
+          "before": "478 mots rencontrés · 238 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 4,
+          "before": "478 mots rencontrés · 337 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 5,
+          "before": "478 mots rencontrés · 448 à revoir aujourd’hui",
+          "answers": 10
+        }
+      ],
+      "dailyPeriods": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "counts": {
+        "levelActions": 16176,
+        "levelQuestions": 3336
+      },
+      "historicalDriverErrors": 4,
+      "resolvedDriverErrors": 4,
+      "unresolvedErrors": 0,
+      "pageErrors": 0,
+      "sha256": "c32eba958b39b88b0fe298cb4cc9ecd44d730a5c7a6c6334b68a570d29a277c3"
+    },
+    {
+      "profile": "B",
+      "levels": 425,
+      "bilans": 5,
+      "diagnostic": {
+        "date": "2026-09-10",
+        "domains": {
+          "B": {
+            "correct": 4,
+            "total": 5,
+            "unobserved": 0
+          },
+          "C": {
+            "correct": 8,
+            "total": 10,
+            "unobserved": 0
+          },
+          "D": {
+            "correct": 8,
+            "total": 10,
+            "unobserved": 0
+          },
+          "E": {
+            "correct": 4,
+            "total": 5,
+            "unobserved": 0
+          },
+          "G": {
+            "correct": 4,
+            "total": 5,
+            "unobserved": 0
+          },
+          "I": {
+            "correct": 4,
+            "total": 5,
+            "unobserved": 0
+          },
+          "K": {
+            "correct": 4,
+            "total": 5,
+            "unobserved": 0
+          }
+        }
+      },
+      "reviews": [
+        {
+          "period": 2,
+          "before": "478 mots rencontrés · 71 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 3,
+          "before": "478 mots rencontrés · 238 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 4,
+          "before": "478 mots rencontrés · 337 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 5,
+          "before": "478 mots rencontrés · 448 à revoir aujourd’hui",
+          "answers": 10
+        }
+      ],
+      "dailyPeriods": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "counts": {
+        "levelActions": 15203,
+        "levelQuestions": 3100
+      },
+      "historicalDriverErrors": 4,
+      "resolvedDriverErrors": 4,
+      "unresolvedErrors": 0,
+      "pageErrors": 0,
+      "sha256": "7b47ff331b2c98ec1407830d1487bc5855afd491a1ec71fbd7f262e80af613e6"
+    },
+    {
+      "profile": "C",
+      "levels": 809,
+      "bilans": 10,
+      "diagnostic": {
+        "date": "2026-09-10",
+        "domains": {
+          "B": {
+            "correct": 4,
+            "total": 5,
+            "unobserved": 0
+          },
+          "C": {
+            "correct": 9,
+            "total": 10,
+            "unobserved": 0
+          },
+          "D": {
+            "correct": 10,
+            "total": 10,
+            "unobserved": 0
+          },
+          "E": {
+            "correct": 4,
+            "total": 5,
+            "unobserved": 0
+          },
+          "G": {
+            "correct": 5,
+            "total": 5,
+            "unobserved": 0
+          },
+          "I": {
+            "correct": 4,
+            "total": 5,
+            "unobserved": 0
+          },
+          "K": {
+            "correct": 5,
+            "total": 5,
+            "unobserved": 0
+          }
+        }
+      },
+      "reviews": [
+        {
+          "period": 2,
+          "before": "341 mots rencontrés · 71 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 3,
+          "before": "341 mots rencontrés · 241 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 4,
+          "before": "341 mots rencontrés · 341 à revoir aujourd’hui",
+          "answers": 10
+        },
+        {
+          "period": 5,
+          "before": "449 mots rencontrés · 449 à revoir aujourd’hui",
+          "answers": 10
+        }
+      ],
+      "dailyPeriods": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "counts": {
+        "levelActions": 30697,
+        "levelQuestions": 5780
+      },
+      "historicalDriverErrors": 2,
+      "resolvedDriverErrors": 2,
+      "unresolvedErrors": 0,
+      "pageErrors": 0,
+      "sha256": "4568f7129294efac5664760afb0d60c6af2149293de492bbd67ec0b0d0635ee1"
+    }
+  ],
+  "totalLevels": 1659,
+  "totalBilans": 20,
+  "levelActions": 62076,
+  "levelQuestions": 12216,
+  "reviewActions": 120,
+  "audits": 39,
+  "screenChecks": 32,
+  "physicalDevicesCertified": false,
+  "realChildPronunciationCertified": false,
+  "productionPublished": false
+}

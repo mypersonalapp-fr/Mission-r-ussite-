@@ -1,0 +1,137 @@
+{
+  "profile": "A",
+  "levels": [
+    {
+      "id": "058B-01-S",
+      "actions": 8,
+      "questions": 0,
+      "history": 0,
+      "mastered": true
+    },
+    {
+      "id": "058C-01-S-1",
+      "actions": 35,
+      "questions": 10,
+      "history": 1,
+      "mastered": true
+    },
+    {
+      "id": "058D-01-S",
+      "actions": 25,
+      "questions": 10,
+      "history": 1,
+      "mastered": true
+    },
+    {
+      "id": "058E-01-S",
+      "actions": 55,
+      "questions": 5,
+      "history": 1,
+      "mastered": true
+    },
+    {
+      "id": "058F-01-S",
+      "actions": 65,
+      "questions": 3,
+      "history": 1,
+      "mastered": true
+    },
+    {
+      "id": "058G-01-S",
+      "actions": 35,
+      "questions": 10,
+      "history": 1,
+      "mastered": true
+    },
+    {
+      "id": "058H-01-S",
+      "actions": 35,
+      "questions": 10,
+      "history": 1,
+      "mastered": true
+    },
+    {
+      "id": "058I-01-S",
+      "actions": 35,
+      "questions": 10,
+      "history": 1,
+      "mastered": true
+    },
+    {
+      "id": "058J-01-S",
+      "actions": 17,
+      "questions": 3,
+      "history": 1,
+      "mastered": true
+    },
+    {
+      "id": "058K-01-S",
+      "actions": 11,
+      "questions": 3,
+      "history": 1,
+      "mastered": true
+    }
+  ],
+  "errors": [],
+  "periods": [],
+  "diagnostic": {
+    "date": "2026-09-10",
+    "domains": {
+      "B": {
+        "correct": 2,
+        "total": 5,
+        "unobserved": 0
+      },
+      "C": {
+        "correct": 10,
+        "total": 10,
+        "unobserved": 0
+      },
+      "D": {
+        "correct": 10,
+        "total": 10,
+        "unobserved": 0
+      },
+      "E": {
+        "correct": 5,
+        "total": 5,
+        "unobserved": 0
+      },
+      "G": {
+        "correct": 5,
+        "total": 5,
+        "unobserved": 0
+      },
+      "I": {
+        "correct": 5,
+        "total": 5,
+        "unobserved": 0
+      },
+      "K": {
+        "correct": 5,
+        "total": 5,
+        "unobserved": 0
+      }
+    }
+  },
+  "layout": [],
+  "speech": "fixture",
+  "adult": "simulated",
+  "mastered": [
+    "058B-01-S",
+    "058C-01-S-1",
+    "058D-01-S",
+    "058E-01-S",
+    "058F-01-S",
+    "058G-01-S",
+    "058H-01-S",
+    "058I-01-S",
+    "058J-01-S",
+    "058K-01-S"
+  ],
+  "pageerrors": [],
+  "counts": {
+    "actions": 440,
+    "questions": 109
+  }
+}

@@ -1,0 +1,1139 @@
+=== anglais-ce1/tests/check-058b-data.cjs
+PASS 28 paires, 38 parcours objectifs et 18 oraux accompagnés, 1140 items contrôlés, banques distinctes dans chaque parcours, modèles imposés et prérequis.
+=== anglais-ce1/tests/check-058c-data.cjs
+PASS 40 thèmes, 134 séances (94 S / 40 A), 477 expressions scolaires uniques + 400 avancées, 30 illustrations, 4020 items, banques distinctes.
+=== anglais-ce1/tests/check-058d-data.cjs
+PASS 76 parcours, six univers, 380 guidages, 380 remédiations, 2280 évaluations, 3040 IDs, banques d’audio distinctes intra-parcours, 16 types; 13 fichiers images existants contrôlés.
+=== anglais-ce1/tests/check-058e-data.cjs
+PASS 86 parcours, 8 univers, 15 ateliers, 430 guidages, 1290 observations, 430 remédiations, 2150 situations sans duplication exacte intra-parcours, 14 fichiers images existants.
+=== anglais-ce1/tests/check-058f-data.cjs
+PASS 84 parcours, 12 univers, 168 guidages, 756 dialogues évalués, 168 remédiations, 1092 situations, 49062 chemins finis explorés, scolaires 3–5 tours et avancés 9 tours (hors mode inversion).
+=== anglais-ce1/tests/check-058g-data.cjs
+PASS 20 reading levels, 900 unique question signatures (including examples), 150 separate advanced cumulative questions, 3 banks per period, correct ratios and separate pathways
+=== anglais-ce1/tests/check-058h-data.cjs
+{"levels":92,"training":1104,"evaluation":1824,"remedy":368,"objective":1840,"free":1456,"unique":3296}
+=== anglais-ce1/tests/check-058i-data.cjs
+{"levels":89,"training":1195,"evaluation":2562,"remedy":356,"unique":4113,"modes":{"choice":2610,"order":710,"text":569,"move":47,"free":177}}
+=== anglais-ce1/tests/check-058j-data.cjs
+{
+  "supports": 99,
+  "worlds": 8,
+  "paths": 80,
+  "activityInstances": 960,
+  "uniqueTaskSignatures": 924,
+  "objectiveInstances": 420,
+  "qualitativeInstances": 540,
+  "originalInstrumentalMotifs": 12
+}
+=== anglais-ce1/tests/check-058k-data.cjs
+{
+  "countries": 13,
+  "subdivisions": 4,
+  "courses": 92,
+  "worlds": 12,
+  "projects": 12,
+  "counts": {
+    "practice": 236,
+    "remedy": 144,
+    "test": 1374
+  },
+  "uniqueSignatures": 1116,
+  "objective": 1574,
+  "observed": 180
+}
+=== anglais-ce1/tests/check-058l-data.cjs
+809 levels / 425 S + 384 A; periods [ 164, 185, 167, 180, 113 ] 45 diagnostic tasks; 150 cumulative questions; 3 synthetic annual profiles; calendar and review logic OK
+=== anglais-ce1/tests/check-058m-data.cjs
+PAIRS [{"module":"B","school":28,"advanced":28,"advancedOnly":0},{"module":"C","school":94,"advanced":40,"advancedOnly":0},{"module":"D","school":38,"advanced":38,"advancedOnly":0},{"module":"E","school":43,"advanced":43,"advancedOnly":0},{"module":"F","school":42,"advanced":42,"advancedOnly":0},{"module":"G","school":10,"advanced":10,"advancedOnly":0},{"module":"H","school":46,"advanced":46,"advancedOnly":0},{"module":"I","school":38,"advanced":51,"advancedOnly":13},{"module":"J","school":40,"advanced":40,"advancedOnly":0},{"module":"K","school":46,"advanced":46,"advancedOnly":0}]
+AUDIT B {"total":1140,"local":0,"across":0,"crossTrack":0,"countBanks":{"10/10/10":38},"remedyMin":56,"trainMin":56}
+AUDIT C {"total":4020,"local":0,"across":0,"crossTrack":0,"countBanks":{"10/10/10":134},"remedyMin":134,"trainMin":0}
+AUDIT D {"total":2280,"local":0,"across":0,"crossTrack":0,"countBanks":{"10/10/10":76},"remedyMin":0,"trainMin":76}
+AUDIT E {"total":1290,"local":0,"across":0,"crossTrack":0,"countBanks":{"5/5/5":86},"remedyMin":0,"trainMin":86}
+AUDIT F {"total":756,"local":0,"across":0,"crossTrack":0,"countBanks":{"3/3/3":84},"remedyMin":84,"trainMin":84}
+AUDIT G {"total":600,"local":0,"across":0,"crossTrack":0,"countBanks":{"10/10/10":20},"remedyMin":0,"trainMin":0}
+AUDIT H {"total":1824,"local":0,"across":0,"crossTrack":0,"countBanks":{"10/10/10":40,"4/4/4":52},"remedyMin":92,"trainMin":0}
+AUDIT I {"total":2562,"local":0,"across":0,"crossTrack":0,"countBanks":{"10/10/10":83,"4/4/4":6},"remedyMin":89,"trainMin":0}
+=== anglais-ce1/tests/check-058n-inventory.cjs
+{
+  "school": 425,
+  "advanced": 384,
+  "pairedAdvanced": 371,
+  "extensions": 13,
+  "schoolLinks": 425,
+  "periods": [
+    {
+      "period": 1,
+      "school": 86,
+      "advanced": 78
+    },
+    {
+      "period": 2,
+      "school": 103,
+      "advanced": 82
+    },
+    {
+      "period": 3,
+      "school": 88,
+      "advanced": 79
+    },
+    {
+      "period": 4,
+      "school": 92,
+      "advanced": 88
+    },
+    {
+      "period": 5,
+      "school": 56,
+      "advanced": 57
+    }
+  ],
+  "modules": {
+    "B": {
+      "school": 28,
+      "advanced": 28,
+      "lessonEntries": 56,
+      "guided": 0,
+      "autonomous": 0,
+      "bankSituations": 1140,
+      "remedyStored": 0,
+      "observedLevels": 18,
+      "exampleModels": 336,
+      "audioTextFields": 0
+    },
+    "C": {
+      "school": 94,
+      "advanced": 40,
+      "lessonEntries": 134,
+      "guided": 670,
+      "autonomous": 1340,
+      "bankSituations": 4020,
+      "remedyStored": 0,
+      "observedLevels": 0,
+      "exampleModels": 883,
+      "audioTextFields": 0
+    },
+    "D": {
+      "school": 38,
+      "advanced": 38,
+      "lessonEntries": 76,
+      "guided": 380,
+      "autonomous": 0,
+      "bankSituations": 2280,
+      "remedyStored": 380,
+      "observedLevels": 0,
+      "exampleModels": 0,
+      "audioTextFields": 0
+    },
+    "E": {
+      "school": 43,
+      "advanced": 43,
+      "lessonEntries": 86,
+      "guided": 430,
+      "autonomous": 0,
+      "bankSituations": 1290,
+      "remedyStored": 430,
+      "observedLevels": 86,
+      "exampleModels": 0,
+      "audioTextFields": 0
+    },
+    "F": {
+      "school": 42,
+      "advanced": 42,
+      "lessonEntries": 84,
+      "guided": 168,
+      "autonomous": 0,
+      "bankSituations": 756,
+      "remedyStored": 168,
+      "observedLevels": 84,
+      "exampleModels": 0,
+      "audioTextFields": 0
+    },
+    "G": {
+      "school": 10,
+      "advanced": 10,
+      "lessonEntries": 20,
+      "guided": 60,
+      "autonomous": 100,
+      "bankSituations": 600,
+      "remedyStored": 100,
+      "observedLevels": 0,
+      "exampleModels": 40,
+      "audioTextFields": 0
+    },
+    "H": {
+      "school": 46,
+      "advanced": 46,
+      "lessonEntries": 92,
+      "guided": 552,
+      "autonomous": 552,
+      "bankSituations": 1824,
+      "remedyStored": 368,
+      "observedLevels": 52,
+      "exampleModels": 92,
+      "audioTextFields": 0
+    },
+    "I": {
+      "school": 38,
+      "advanced": 51,
+      "lessonEntries": 89,
+      "guided": 623,
+      "autonomous": 572,
+      "bankSituations": 2562,
+      "remedyStored": 356,
+      "observedLevels": 6,
+      "exampleModels": 89,
+      "audioTextFields": 0
+    },
+    "J": {
+      "school": 40,
+      "advanced": 40,
+      "lessonEntries": 80,
+      "guided": 0,
+      "autonomous": 160,
+      "bankSituations": 720,
+      "remedyStored": 80,
+      "observedLevels": 0,
+      "exampleModels": 0,
+      "audioTextFields": 0
+    },
+    "K": {
+      "school": 46,
+      "advanced": 46,
+      "lessonEntries": 92,
+      "guided": 0,
+      "autonomous": 236,
+      "bankSituations": 1374,
+      "remedyStored": 144,
+      "observedLevels": 0,
+      "exampleModels": 0,
+      "audioTextFields": 0
+    }
+  },
+  "totals": {
+    "lessonEntries": 809,
+    "guided": 2883,
+    "autonomous": 2960,
+    "bankSituations": 16566,
+    "remedyStored": 2026
+  },
+  "diagnostic": 45,
+  "cumulative": 300,
+  "cumulativeRemedies": 90,
+  "immersion": {
+    "supports": 99,
+    "stories": 12,
+    "adventures": 12,
+    "nursery": 12,
+    "songs": 12
+  },
+  "culture": {
+    "countries": 13,
+    "nations": 4
+  },
+  "audio": "Text-to-speech and existing original instrumentals; no claims about physical voice quality or number of stored audio recordings.",
+  "dynamicRemedy": "B and C guided recovery reuses targeted existing items; not counted as new unique exercises."
+}
+=== tests/mr-fr-055a-bis-audit.cjs
+Themes 44 Poly 40 Clues 40 Clues2 40 Lists 40
+{ count: 2800, unique: 2800, duplicateCount: 0 }
+[]
+=== tests/mr-fr-055c-audit.cjs
+{"training":4400,"orthographyTrainAndAssessment":1400,"dictationTraining":600,"review":63,"evaluation":1200,"syntax":"OK","exactOverlap":0}
+=== tests/mr-fr-055d-audit.cjs
+{"competences":14,"parcours":2,"entrainements":280,"evaluations":280,"reevaluations":140,"supportsUniques":700,"seancesMotsHistoriques":20,"syntax":"OK"}
+=== tests/mr-fr-055e-audit.cjs
+{"competences":16,"parcours":2,"train":160,"test":160,"retry":96,"exact":52,"flex":26,"correct":26,"open":312,"formulationsAutomatiques":247,"syntaxe":"OK"}
+=== tests/mr-fr-055f-audit.cjs
+{"competences":12,"niveaux":24,"supports":312,"types":{"choice":282,"order":20,"write":10},"reseaux":25,"anciens":18,"fiches":291}
+=== tests/mr-fr-055g-audit.cjs
+{"competences":14,"niveaux":28,"supports":364,"types":{"choice":104,"sequence":26,"speech":234},"dialogues":26}
+=== tests/mr-fr-055i-audit.cjs
+{"trainingsPreserved":4400,"distinctCoreAssessmentSupports":4800,"orthographyRetrySupports":700,"lessonExamples":720,"distinctExampleTexts":634,"exactOverlap":0}
+=== tests/mr-fr-055j-audit.cjs
+{"counts":{"D":700,"E":416,"F":312,"G":364},"longReadingQuestions":12,"periodQuestions":100,"crossModuleSignatures":1904,"collisions":[]}
+=== tests/mr-fr-reset-audit.cjs
+PASS : périmètres, clés connues, refus de stockage, préservation des activités et idempotence.
+=== tests/mr-math-056c-audit.cjs
+{
+  "variants": 106,
+  "kinds": {
+    "maze": 14,
+    "tiles": 9,
+    "pattern": 2,
+    "arith": 23,
+    "table": 12,
+    "double": 2,
+    "dayPart": 2,
+    "hour12": 1,
+    "dayMatch": 1,
+    "digital": 2,
+    "minute": 1,
+    "unit": 1,
+    "timeEnd": 2,
+    "duration": 2,
+    "sequencePattern": 1,
+    "seq": 2,
+    "line": 5,
+    "alignment": 5,
+    "ruler": 3,
+    "perimeter": 4,
+    "area": 4,
+    "solid": 3,
+    "angle": 1,
+    "productChoice": 1,
+    "fractionCount": 2,
+    "fractionTap": 1
+  },
+  "correct": 106
+}
+=== tests/mr-math-056d-audit.cjs
+{
+  "courses": 5,
+  "practice": 20,
+  "evals": 150,
+  "unique": 170,
+  "integratedEvaluation": 10,
+  "zero": 3,
+  "whole": 12
+}
+=== tests/mr-math-056e-audit.cjs
+PASS 204 IDs historiques, 28 nouveaux cours, 187 scolaires, 45 avancés, 280 supports distincts, prérequis acycliques et scolaires seulement. Types : { num: 146, build: 4, choice: 112, col: 12, ck: 6 }
+=== tests/mr-math-add-056c-audit.cjs
+PASS {"levels":60,"supports":2700,"phase":{"example":120,"guided":180,"practice":300,"assessment":1800,"remediation":300},"kinds":{"story":372,"choice":114,"number":1186,"fields":376,"column":652},"traces":{"plus":1373,"minus":1231},"retired":28,"active":277,"uniquePrompts":2700}
+=== tests/mr-math-data-056k-audit.cjs
+PASS 119 niveaux, 5355 supports, 653 actifs, 12 anciens archivés ; 5355 réponses et états initiaux, 3421 graphiques exacts, 644 tableaux double entrée, 734 collections, {"choice":586,"survey":186,"select":90,"classify":94,"sortObjects":90,"number":1833,"tableBuild":276,"cell":551,"matrixCell":366,"matrixBuild":92,"compare":185,"pictBuild":92,"axis":92,"barsBuild":282,"order":180,"categories":90,"multi":180,"projectBuild":90} {"example":238,"guided":357,"practice":595,"assessment":3570,"remediation":595}
+=== tests/mr-math-div-056e-audit.cjs
+PASS {
+  example: 110,
+  guided: 165,
+  practice: 275,
+  assessment: 1650,
+  remediation: 275
+} 55 niveaux, 2475 supports, 100100 divisions entières, prérequis, réponses et symboles
+=== tests/mr-math-fractions-056h-audit.cjs
+PASS 68 niveaux, 3060 supports, 546 actifs, {"color":940,"construct":186,"equal":94,"fraction":816,"number":278,"read":92,"picture":94,"compare":94,"order":94,"line":47,"collection":325} rationnels 1470 visuels { pizza: 1029, band: 1471, comparison: 282, collection: 325, line: 47 } par phase {
+  example: 136,
+  guided: 204,
+  practice: 340,
+  assessment: 2040,
+  remediation: 340
+}
+=== tests/mr-math-geometry-056j-audit.cjs
+PASS 195 niveaux, 8775 supports, 711 actifs, 30 archives; contrôles géométriques 5187 kinds {
+  grid: 769,
+  choice: 3559,
+  text: 274,
+  route: 456,
+  destination: 94,
+  compass: 210,
+  select: 182,
+  number: 501,
+  multi: 180,
+  trace: 824,
+  angle: 184,
+  adult: 45,
+  symmetry: 687,
+  solidselect: 270,
+  net: 90,
+  assembly: 300,
+  cubeassembly: 60,
+  tangram: 90
+} visuals {
+  grid: 2789,
+  figures: 2102,
+  compass: 210,
+  measure: 112,
+  angle: 364,
+  symmetry: 961,
+  solid: 1252,
+  solids: 90,
+  net: 90,
+  assembly: 300,
+  cubeassembly: 60,
+  tangram: 90,
+  frieze: 180,
+  scale: 90,
+  perimeter: 85
+} modes { s: 4230, a: 4545 } phases {
+  example: 390,
+  guided: 585,
+  practice: 975,
+  assessment: 5850,
+  remediation: 975
+}
+=== tests/mr-math-jk-audit.cjs
+PASS 818 actifs : 546 + 195−30 +119−12 ; archives disjointes, 314 nouveaux niveaux, 14 130 supports ; prérequis existants, B–H conservés.
+=== tests/mr-math-lmn-audit.cjs
+PASS 846 actifs, 412 scolaire/434 avancé, 412 correspondances, zéro cycle/période future/prérequis manquant ou obligatoire avancé. 702 réponses indépendantes, banques sans doublon exact ni répétition interne des faits ; 495 supports complémentaires.
+PASS compas obligatoire CE1 et suites ordinales : 27 motifs répétitifs, 18 suites évolutives, 90 supports de rang vérifiés.
+=== tests/mr-math-mbis-audit.cjs
+Archives: 232 avec correspondance active explicite: 232
+{
+  "active": 846,
+  "archived": 232,
+  "school": 412,
+  "advanced": 434,
+  "exactPairs": 412,
+  "extensions": [
+    {
+      "id": "m056m-27-a",
+      "title": "Découvrir la multiplication posée",
+      "prereq": [
+        "m056m-24-s"
+      ],
+      "reason": "Découverte facultative du calcul posé, attendu au CE2. Aucune compétence scolaire n’en dépend."
+    },
+    {
+      "id": "m056v-11-a",
+      "title": "Comprendre le signe ÷",
+      "prereq": [
+        "m056v-10-s"
+      ],
+      "reason": "Approfondissement facultatif : raisonnement autonome, nouvelles situations et nombres plus grands."
+    },
+    {
+      "id": "m056v-12-a",
+      "title": "Transformer un partage en division",
+      "prereq": [
+        "m056v-07-s"
+      ],
+      "reason": "Approfondissement facultatif : raisonnement autonome, nouvelles situations et nombres plus grands."
+    },
+    {
+      "id": "m056v-24-a",
+      "title": "Dividende, diviseur et quotient",
+      "prereq": [
+        "m056v-23-s"
+      ],
+      "reason": "Approfondissement facultatif : raisonnement autonome, nouvelles situations et nombres plus grands."
+    },
+    {
+      "id": "m056g-28-a",
+      "title": "Résoudre un problème à plusieurs étapes",
+      "prereq": [
+        "m056g-27-s"
+      ],
+      "reason": "Approfondissement facultatif : trois étapes (au-delà de l’objectif CE1 de deux étapes)."
+    },
+    {
+      "id": "m056h-27-a",
+      "title": "Découvrir les fractions supérieures à 1",
+      "prereq": [
+        "m056h-26-s"
+      ],
+      "reason": "Approfondissement facultatif : fractions supérieures à une unité (hors attendus CE1)."
+    },
+    {
+      "id": "m056h-28-a",
+      "title": "Placer des fractions sur une droite graduée",
+      "prereq": [
+        "m056h-19-s"
+      ],
+      "reason": "Approfondissement facultatif : droite graduée fractionnaire (formalisation CE2)."
+    },
+    {
+      "id": "m056j-060-a",
+      "title": "Rédiger un programme de construction",
+      "prereq": [
+        "m056j-059-s"
+      ],
+      "reason": "Approfondissement facultatif : autonomie et situations variées, sans blocage du parcours scolaire."
+    },
+    {
+      "id": "m056j-070-a",
+      "title": "Reconnaître un axe oblique",
+      "prereq": [
+        "m056j-069-s"
+      ],
+      "reason": "Approfondissement facultatif : autonomie et situations variées, sans blocage du parcours scolaire."
+    },
+    {
+      "id": "m056j-088-a",
+      "title": "Découvrir les patrons",
+      "prereq": [
+        "m056j-087-s"
+      ],
+      "reason": "Approfondissement facultatif : autonomie et situations variées, sans blocage du parcours scolaire."
+    },
+    {
+      "id": "m056j-089-a",
+      "title": "Construire un cube à partir de son patron",
+      "prereq": [
+        "m056j-087-s"
+      ],
+      "reason": "Approfondissement facultatif : autonomie et situations variées, sans blocage du parcours scolaire."
+    },
+    {
+      "id": "m056j-097-a",
+      "title": "Agrandir une figure sur quadrillage",
+      "prereq": [
+        "m056j-096-s"
+      ],
+      "reason": "Approfondissement facultatif : autonomie et situations variées, sans blocage du parcours scolaire."
+    },
+    {
+      "id": "m056j-098-a",
+      "title": "Réduire une figure sur quadrillage",
+      "prereq": [
+        "m056j-096-s"
+      ],
+      "reason": "Approfondissement facultatif : autonomie et situations variées, sans blocage du parcours scolaire."
+    },
+    {
+      "id": "m056j-099-a",
+      "title": "Découvrir le périmètre par manipulation",
+      "prereq": [
+        "m056j-096-s"
+      ],
+      "reason": "Approfondissement facultatif : autonomie et situations variées, sans blocage du parcours scolaire."
+    },
+    {
+      "id": "m056k-36-a",
+      "title": "Découvrir les graphiques d’évolution",
+      "prereq": [
+        "m056k-29-s"
+      ],
+      "reason": "Approfondissement facultatif hors attendus CE1 : représentation plus complexe."
+    },
+    {
+      "id": "m056k-37-a",
+      "title": "Découvrir les diagrammes circulaires",
+      "prereq": [
+        "m056k-25-s"
+      ],
+      "reason": "Approfondissement facultatif hors attendus CE1 : représentation plus complexe."
+    },
+    {
+      "id": "m056k-38-a",
+      "title": "Choisir une représentation adaptée",
+      "prereq": [
+        "m056k-34-s"
+      ],
+      "reason": "Approfondissement facultatif hors attendus CE1 : représentation plus complexe."
+    },
+    {
+      "id": "m056i-39-a",
+      "title": "Millimètres et décimètres",
+      "prereq": [
+        "m056i-07-s"
+      ],
+      "reason": "Complément facultatif hors attendus du CE1."
+    },
+    {
+      "id": "m056i-40-a",
+      "title": "Découvrir les contenances",
+      "prereq": [
+        "m056i-11-s"
+      ],
+      "reason": "Complément facultatif hors attendus du CE1."
+    },
+    {
+      "id": "m056i-41-a",
+      "title": "Lire les minutes intermédiaires",
+      "prereq": [
+        "m056i-32-s"
+      ],
+      "reason": "Complément facultatif hors attendus du CE1."
+    },
+    {
+      "id": "m056i-42-a",
+      "title": "Calendrier, secondes et semaines",
+      "prereq": [
+        "m056i-33-s"
+      ],
+      "reason": "Complément facultatif hors attendus du CE1."
+    },
+    {
+      "id": "m056lm-aire-a",
+      "title": "Compter les carreaux d’une surface",
+      "prereq": [
+        "m056j-057-s"
+      ],
+      "reason": "Approfondissement facultatif hors attendus obligatoires CE1."
+    }
+  ],
+  "periods": {
+    "1": {
+      "s": 75,
+      "a": 75
+    },
+    "2": {
+      "s": 99,
+      "a": 99
+    },
+    "3": {
+      "s": 92,
+      "a": 95
+    },
+    "4": {
+      "s": 78,
+      "a": 86
+    },
+    "5": {
+      "s": 68,
+      "a": 79
+    }
+  },
+  "summary": [
+    {
+      "domain": "B Numération",
+      "school": 24,
+      "advanced": 24,
+      "exactPairs": 24,
+      "extension": 0,
+      "levels": 48,
+      "supports": 2160,
+      "evaluation": 1440,
+      "assessmentShapeDifferent": 4,
+      "assessmentShapeSame": 20,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "C Addition et soustraction",
+      "school": 30,
+      "advanced": 30,
+      "exactPairs": 30,
+      "extension": 0,
+      "levels": 60,
+      "supports": 2700,
+      "evaluation": 1800,
+      "assessmentShapeDifferent": 1,
+      "assessmentShapeSame": 29,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "D Multiplication",
+      "school": 30,
+      "advanced": 31,
+      "exactPairs": 30,
+      "extension": 1,
+      "levels": 61,
+      "supports": 2745,
+      "evaluation": 1830,
+      "assessmentShapeDifferent": 12,
+      "assessmentShapeSame": 18,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "E Division et partage",
+      "school": 26,
+      "advanced": 29,
+      "exactPairs": 26,
+      "extension": 3,
+      "levels": 55,
+      "supports": 2475,
+      "evaluation": 1650,
+      "assessmentShapeDifferent": 0,
+      "assessmentShapeSame": 26,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "F Calcul mental",
+      "school": 37,
+      "advanced": 37,
+      "exactPairs": 37,
+      "extension": 0,
+      "levels": 74,
+      "supports": 3330,
+      "evaluation": 2220,
+      "assessmentShapeDifferent": 1,
+      "assessmentShapeSame": 36,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "G Résolution de problèmes",
+      "school": 37,
+      "advanced": 38,
+      "exactPairs": 37,
+      "extension": 1,
+      "levels": 75,
+      "supports": 3375,
+      "evaluation": 2250,
+      "assessmentShapeDifferent": 1,
+      "assessmentShapeSame": 36,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "H Fractions",
+      "school": 33,
+      "advanced": 35,
+      "exactPairs": 33,
+      "extension": 2,
+      "levels": 68,
+      "supports": 3060,
+      "evaluation": 2040,
+      "assessmentShapeDifferent": 9,
+      "assessmentShapeSame": 24,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "J Espace et géométrie",
+      "school": 94,
+      "advanced": 101,
+      "exactPairs": 94,
+      "extension": 7,
+      "levels": 195,
+      "supports": 8775,
+      "evaluation": 5850,
+      "assessmentShapeDifferent": 9,
+      "assessmentShapeSame": 85,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "K Données",
+      "school": 58,
+      "advanced": 61,
+      "exactPairs": 58,
+      "extension": 3,
+      "levels": 119,
+      "supports": 5355,
+      "evaluation": 3570,
+      "assessmentShapeDifferent": 5,
+      "assessmentShapeSame": 53,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "I Grandeurs et mesures",
+      "school": 38,
+      "advanced": 42,
+      "exactPairs": 38,
+      "extension": 4,
+      "levels": 80,
+      "supports": 3600,
+      "evaluation": 2400,
+      "assessmentShapeDifferent": 8,
+      "assessmentShapeSame": 30,
+      "exampleNarrationSame": 0
+    },
+    {
+      "domain": "L/M Compléments",
+      "school": 5,
+      "advanced": 6,
+      "exactPairs": 5,
+      "extension": 1,
+      "levels": 11,
+      "supports": 495,
+      "evaluation": 330,
+      "assessmentShapeDifferent": 5,
+      "assessmentShapeSame": 0,
+      "exampleNarrationSame": 0
+    }
+  ],
+  "periodOverrides": [
+    "m056f-29-a",
+    "m056f-29-s"
+  ],
+  "sameShapeDetails": {
+    "control": [
+      "m056n-05-s",
+      "m056a-30-s",
+      "m056v-29-s",
+      "m056f-36-s",
+      "m056g-26-s",
+      "m056g-37-s",
+      "m056j-093-s"
+    ],
+    "context": [
+      "m056n-01-s",
+      "m056n-02-s",
+      "m056n-03-s",
+      "m056n-04-s",
+      "m056n-06-s",
+      "m056n-07-s",
+      "m056n-08-s",
+      "m056n-09-s",
+      "m056n-10-s",
+      "m056n-11-s",
+      "m056n-12-s",
+      "m056n-13-s",
+      "m056n-16-s",
+      "m056n-17-s",
+      "m056n-18-s",
+      "m056n-19-s",
+      "m056n-20-s",
+      "m056n-22-s",
+      "m056n-23-s",
+      "m056a-01-s",
+      "m056a-02-s",
+      "m056a-04-s",
+      "m056a-05-s",
+      "m056a-12-s",
+      "m056a-17-s",
+      "m056a-25-s",
+      "m056a-27-s",
+      "m056a-28-s",
+      "m056a-29-s",
+      "m056m-01-s",
+      "m056m-02-s",
+      "m056m-04-s",
+      "m056m-13-s",
+      "m056m-28-s",
+      "m056m-29-s",
+      "m056v-01-s",
+      "m056v-02-s",
+      "m056v-03-s",
+      "m056v-04-s",
+      "m056v-05-s",
+      "m056v-06-s",
+      "m056v-07-s",
+      "m056v-08-s",
+      "m056v-09-s",
+      "m056v-10-s",
+      "m056v-13-s",
+      "m056v-14-s",
+      "m056v-15-s",
+      "m056v-16-s",
+      "m056v-17-s",
+      "m056v-18-s",
+      "m056v-19-s",
+      "m056v-20-s",
+      "m056v-21-s",
+      "m056v-22-s",
+      "m056v-23-s",
+      "m056v-25-s",
+      "m056v-26-s",
+      "m056v-27-s",
+      "m056v-28-s",
+      "m056f-01-s",
+      "m056f-02-s",
+      "m056f-03-s",
+      "m056f-04-s",
+      "m056f-05-s",
+      "m056f-06-s",
+      "m056f-07-s",
+      "m056f-08-s",
+      "m056f-09-s",
+      "m056f-10-s",
+      "m056f-11-s",
+      "m056f-12-s",
+      "m056f-13-s",
+      "m056f-14-s",
+      "m056f-15-s",
+      "m056f-16-s",
+      "m056f-17-s",
+      "m056f-18-s",
+      "m056f-19-s",
+      "m056f-20-s",
+      "m056f-21-s",
+      "m056f-22-s",
+      "m056f-23-s",
+      "m056f-24-s",
+      "m056f-25-s",
+      "m056f-26-s",
+      "m056f-27-s",
+      "m056f-28-s",
+      "m056f-29-s",
+      "m056f-30-s",
+      "m056f-31-s",
+      "m056f-32-s",
+      "m056f-33-s",
+      "m056f-34-s",
+      "m056f-35-s",
+      "m056g-01-s",
+      "m056g-02-s",
+      "m056g-03-s",
+      "m056g-04-s",
+      "m056g-05-s",
+      "m056g-06-s",
+      "m056g-07-s",
+      "m056g-08-s",
+      "m056g-09-s",
+      "m056g-10-s",
+      "m056g-11-s",
+      "m056g-12-s",
+      "m056g-13-s",
+      "m056g-14-s",
+      "m056g-15-s",
+      "m056g-16-s",
+      "m056g-17-s",
+      "m056g-18-s",
+      "m056g-19-s",
+      "m056g-20-s",
+      "m056g-21-s",
+      "m056g-22-s",
+      "m056g-23-s",
+      "m056g-24-s",
+      "m056g-25-s",
+      "m056g-27-s",
+      "m056g-29-s",
+      "m056g-30-s",
+      "m056g-31-s",
+      "m056g-32-s",
+      "m056g-33-s",
+      "m056g-34-s",
+      "m056g-36-s",
+      "m056h-01-s",
+      "m056h-02-s",
+      "m056h-03-s",
+      "m056h-11-s",
+      "m056h-12-s",
+      "m056h-13-s",
+      "m056h-14-s",
+      "m056h-15-s",
+      "m056h-16-s",
+      "m056h-17-s",
+      "m056h-18-s",
+      "m056h-19-s",
+      "m056h-20-s",
+      "m056h-21-s",
+      "m056h-22-s",
+      "m056h-23-s",
+      "m056h-24-s",
+      "m056h-25-s",
+      "m056h-26-s",
+      "m056h-29-s",
+      "m056h-30-s",
+      "m056h-31-s",
+      "m056h-32-s",
+      "m056h-33-s",
+      "m056j-001-s",
+      "m056j-002-s",
+      "m056j-003-s",
+      "m056j-004-s",
+      "m056j-005-s",
+      "m056j-006-s",
+      "m056j-007-s",
+      "m056j-009-s",
+      "m056j-010-s",
+      "m056j-011-s",
+      "m056j-012-s",
+      "m056j-017-s",
+      "m056j-018-s",
+      "m056j-019-s",
+      "m056j-020-s",
+      "m056j-021-s",
+      "m056j-022-s",
+      "m056j-023-s",
+      "m056j-024-s",
+      "m056j-025-s",
+      "m056j-026-s",
+      "m056j-027-s",
+      "m056j-028-s",
+      "m056j-029-s",
+      "m056j-030-s",
+      "m056j-031-s",
+      "m056j-032-s",
+      "m056j-033-s",
+      "m056j-034-s",
+      "m056j-035-s",
+      "m056j-036-s",
+      "m056j-037-s",
+      "m056j-038-s",
+      "m056j-039-s",
+      "m056j-040-s",
+      "m056j-041-s",
+      "m056j-042-s",
+      "m056j-043-s",
+      "m056j-044-s",
+      "m056j-045-s",
+      "m056j-046-s",
+      "m056j-047-s",
+      "m056j-048-s",
+      "m056j-049-s",
+      "m056j-050-s",
+      "m056j-051-s",
+      "m056j-052-s",
+      "m056j-053-s",
+      "m056j-054-s",
+      "m056j-057-s",
+      "m056j-058-s",
+      "m056j-059-s",
+      "m056j-061-s",
+      "m056j-062-s",
+      "m056j-063-s",
+      "m056j-064-s",
+      "m056j-065-s",
+      "m056j-066-s",
+      "m056j-067-s",
+      "m056j-068-s",
+      "m056j-069-s",
+      "m056j-071-s",
+      "m056j-072-s",
+      "m056j-073-s",
+      "m056j-074-s",
+      "m056j-075-s",
+      "m056j-076-s",
+      "m056j-077-s",
+      "m056j-078-s",
+      "m056j-079-s",
+      "m056j-081-s",
+      "m056j-082-s",
+      "m056j-083-s",
+      "m056j-084-s",
+      "m056j-085-s",
+      "m056j-086-s",
+      "m056j-087-s",
+      "m056j-091-s",
+      "m056j-094-s",
+      "m056j-095-s",
+      "m056j-096-s",
+      "m056j-100-s",
+      "m056j-055-s",
+      "m056j-056-s",
+      "m056k-01-s",
+      "m056k-02-s",
+      "m056k-06-s",
+      "m056k-07-s",
+      "m056k-08-s",
+      "m056k-09-s",
+      "m056k-10-s",
+      "m056k-11-s",
+      "m056k-12-s",
+      "m056k-13-s",
+      "m056k-14-s",
+      "m056k-15-s",
+      "m056k-16-s",
+      "m056k-17-s",
+      "m056k-18-s",
+      "m056k-19-s",
+      "m056k-20-s",
+      "m056k-21-s",
+      "m056k-22-s",
+      "m056k-23-s",
+      "m056k-24-s",
+      "m056k-25-s",
+      "m056k-26-s",
+      "m056k-27-s",
+      "m056k-28-s",
+      "m056k-29-s",
+      "m056k-30-s",
+      "m056k-31-s",
+      "m056k-32-s",
+      "m056k-33-s",
+      "m056k-34-s",
+      "m056k-35-s",
+      "m056k-39-s",
+      "m056k-40-s",
+      "m056k-41-s",
+      "m056k-42-s",
+      "m056k-43-s",
+      "m056k-44-s",
+      "m056k-45-s",
+      "m056k-46-s",
+      "m056k-47-s",
+      "m056k-48-s",
+      "m056k-49-s",
+      "m056k-50-s",
+      "m056k-51-s",
+      "m056k-52-s",
+      "m056k-53-s",
+      "m056k-54-s",
+      "m056k-55-s",
+      "m056k-56-s",
+      "m056k-58-s",
+      "m056k-59-s",
+      "m056k-60-s",
+      "m056i-02-s",
+      "m056i-03-s",
+      "m056i-05-s",
+      "m056i-06-s",
+      "m056i-07-s",
+      "m056i-10-s",
+      "m056i-12-s",
+      "m056i-13-s",
+      "m056i-14-s",
+      "m056i-17-s",
+      "m056i-18-s",
+      "m056i-25-s",
+      "m056i-27-s",
+      "m056i-28-s",
+      "m056i-29-s",
+      "m056i-30-s",
+      "m056i-33-s",
+      "m056i-36-s"
+    ],
+    "numberOnlyCandidate": [
+      "m056a-03-s",
+      "m056a-06-s",
+      "m056a-07-s",
+      "m056a-08-s",
+      "m056a-09-s",
+      "m056a-10-s",
+      "m056a-11-s",
+      "m056a-13-s",
+      "m056a-14-s",
+      "m056a-15-s",
+      "m056a-16-s",
+      "m056a-18-s",
+      "m056a-19-s",
+      "m056a-20-s",
+      "m056a-21-s",
+      "m056a-22-s",
+      "m056a-23-s",
+      "m056a-26-s",
+      "m056m-03-s",
+      "m056m-05-s",
+      "m056m-06-s",
+      "m056m-07-s",
+      "m056m-08-s",
+      "m056m-09-s",
+      "m056m-10-s",
+      "m056m-11-s",
+      "m056m-12-s",
+      "m056m-23-s",
+      "m056m-24-s",
+      "m056m-26-s",
+      "m056g-35-s",
+      "m056i-04-s",
+      "m056i-09-s",
+      "m056i-15-s",
+      "m056i-19-s",
+      "m056i-20-s",
+      "m056i-22-s",
+      "m056i-23-s",
+      "m056i-24-s",
+      "m056i-26-s",
+      "m056i-34-s",
+      "m056i-35-s",
+      "m056i-37-s"
+    ]
+  },
+  "evals": 25380,
+  "exampleCount": 1692,
+  "exactOverlaps": 0,
+  "distinctShape": 55,
+  "crossSameShape": 357,
+  "crossSameNarration": 0
+}
+PASS M-BIS : 412 paires ID/titre/objectif/compétence/période, prérequis direct et banques indépendantes, 22 extensions facultatives ; aucun niveau scolaire manquant.
+=== tests/mr-math-mbis-micro-audit.cjs
+PASS contraintes réelles, calculs et invariance des corrections { m30: 18, i21: 46, i31: 46, i32: 46, example: 1 }
+=== tests/mr-math-measures-056i-audit.cjs
+PASS 850 actifs, 48 anciens archivés, 80 niveaux, 3600 supports sans doublon par permutation, instruments vérifiés {
+  choice: 399,
+  number: 1441,
+  compare: 554,
+  ruler: 92,
+  multi: 410,
+  balance: 94,
+  money: 307,
+  order: 92,
+  clock: 183,
+  capacity: 28
+} {
+  example: 160,
+  guided: 240,
+  practice: 400,
+  assessment: 2400,
+  remediation: 400
+} { charts: 507, balances: 94, money: 307, len: 182 }
+=== tests/mr-math-mental-056f-audit.cjs
+PASS {
+  example: 148,
+  guided: 222,
+  practice: 370,
+  assessment: 2220,
+  remediation: 370
+} 74 niveaux, 3330 supports, 119880 traces, échéances et isolation de profils
+=== tests/mr-math-mul-056d-audit.cjs
+PASS {"levels":61,"supports":2745,"phase":{"example":122,"guided":183,"practice":305,"assessment":1830,"remediation":305},"kinds":{"kit":832,"choice":291,"fields":445,"repeated":160,"story":277,"number":694,"written":46},"traces":{"simple":1017,"compare":92,"multi":94,"written":46,"table":18},"retired":12,"active":326,"uniquePrompts":2745}
+=== tests/mr-math-num-056b-audit.cjs
+PASS 48 niveaux, 2160 supports indépendants, 1440 évaluations en trois banques, 144 guidages, 240 entraînements, 96 exemples, 240 reprises. 1001 graphies. 35 anciennes entrées inactives, 3 distinctes et toutes les clés préservées.
+=== tests/mr-math-problems-056g-audit.cjs
+PASS 75 niveaux, 3375 supports, 506 actifs, {"number":1584,"adult":360,"select":462,"build":180,"fields":417,"equation":186,"strategy":94,"sentence":92} arithmétique 3283 visuels 2457 groupes 549 validations adultes 452 par phase {
+  example: 150,
+  guided: 225,
+  practice: 375,
+  assessment: 2250,
+  remediation: 375
+}

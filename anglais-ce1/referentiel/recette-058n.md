@@ -1,6 +1,6 @@
-# MR-ANG-058N — rapport de recette en cours
+# MR-ANG-058N — rapport final de la recette candidate
 
-**Version de référence :** `cd6d7dbd207ca0ff2844ae7ea273a2a1817ac501` (058M publiée). Le présent rapport concerne la préparation de 058N. La clôture n'est pas acquise tant que les résultats des trois simulations annuelles et l'autorisation de publication ne sont pas obtenus.
+**Version de référence :** `cd6d7dbd207ca0ff2844ae7ea273a2a1817ac501` (058M publiée). Le présent rapport concerne la version candidate 058N. Les trois simulations annuelles sont terminées ; la publication officielle reste soumise à autorisation.
 
 ## Inventaire extrait du code
 
@@ -33,14 +33,23 @@ Le programme CE1 applicable en 2026–2027 reste celui en vigueur avant l'arrêt
 
 ## Premières preuves de recette
 
-- Les 38 scripts de données/audit de référence ont terminé avec code 0, dont les contrôles de français et mathématiques ; inventaire 552 français et 846 mathématiques.
+- Les 38 scripts de données/audit de référence et les 39 scripts de la candidate ont terminé avec code 0, dont les contrôles de français et mathématiques ; inventaire 552 français et 846 mathématiques.
 - Scénario navigateur candidat : une compétence complète dans chacun des dix modules B–K, dix maîtrises sans erreur de page. Les choix sont effectués sur les vrais contrôles de l'application ; profil fictif et voix de test.
 - Scénario spécifique B : interruption après trois réponses, rechargement et reprise à la quatrième, scores 5/10, 8/10, 8/10, remédiations, reprise accompagnée 9/10. C : échec, remédiation ciblée puis deuxième banque et validation.
 - Écrans simulés : 32 vérifications sans débordement (accueil annuel, périodes, domaines et niveaux sur 320/375/390/428/768/1024/1280/1920 px). Ce ne sont pas des appareils physiques.
 
-## Contrôles en cours / non clôturés
+## Recette annuelle terminée le 30 décembre 2026 à 15 h 39 (heure de Paris)
 
-Les simulations annuelles complètes A, B, C sont exécutées avec de vrais clics/saisies sur les écrans de l'application, sans écrire artificiellement des validations dans les sauvegardes. Une initiative de test peut consulter les réponses attendues pour produire un scénario déterministe ; ce n'est pas la preuve des connaissances d'un enfant. Les voix et attestations sont fictives. Les bilans cumulatifs, reprises, révisions et interruptions font partie du scénario. Ne pas annoncer trois simulations réussies tant que les rapports ne le prouvent pas.
+| Profil fictif | Niveaux validés via interface | Bilans réussis | Révisions rejouées | Diagnostic | Erreurs de page finales |
+|---|---:|---:|---:|---|---:|
+| A, difficultés et aides | 425/425 scolaires | 5/5 | 40 réponses | 45 activités | 0 |
+| B, parcours normal | 425/425 scolaires | 5/5 | 40 réponses | 45 activités | 0 |
+| C, scolaire + avancé | 809/809 (425+384) | 10/10 | 40 réponses | 45 activités | 0 |
+| Total | **1 659/1 659 passages** | **20/20** | **120 réponses sur 12 séances** | 135 activités | 0 |
+
+Les compteurs des niveaux comprennent 62 076 actions et 12 216 réponses/questions comptabilisées par les pilotes de parcours. Tous les identifiants de maîtrise correspondent exactement aux niveaux effectivement parcourus. Les cinq séances quotidiennes, les cinq périodes, les retours après rechargement et les bilans attendus sont attestés dans les traces. Les profils A/B/C sont fictifs, les voix et observations adultes sont simulées, et aucune maîtrise n'a été injectée. La reprise des sessions du cloud s'effectue à partir des stockages réellement produits par les interactions.
+
+Dix erreurs historiques du **pilote de test** (4 A, 4 B, 2 C : sélecteur incorrect `#l-reviews` au lieu de `#l-review`) ont été conservées dans les traces ; les quatre périodes de révision ont ensuite été rejouées avec dix réponses chacune pour les trois profils. Elles sont résolues, aucune anomalie de ce type n'est attribuée à l'application. Les traces exactes, l'inventaire, la recette ciblée et le journal des 39 audits candidats sont disponibles sous `anglais-ce1/tests/evidence-058n/` ; `summary.json` contient les empreintes des trois rapports et les vérifications consolidées. Le pilote corrigé est reproductible.
 
 Les évaluations orales et ouvertes nécessitent une observation humaine. L'audit automatique de données ne certifie pas l'absence de toute erreur linguistique, la qualité de prononciation, la pertinence de tous les exemples ou la différenciation pédagogique exhaustive. Les banques B–I ont été comparées en 058M (14 472 situations, aucun doublon exact dans ce périmètre) ; J/K réutilisent volontairement des supports et leur unicité globale ne doit pas être confondue avec celle des banques de chaque parcours. Certains ateliers proposent des supports riches plutôt que dix questions et les volumes de remédiation varient. Le nombre de chansons réellement chantées n'est pas celui des paroles parlées ; aucun enregistrement vocal d'enfant n'est conservé par défaut. Recette sur iOS/Android physiques et écoute humaine restant à faire.
 
@@ -52,4 +61,4 @@ Si une régression est constatée, revenir au contenu de la version 058M via un 
 
 ## État de clôture
 
-Inventaire et correspondances vérifiés ; cadre officiel identifié ; contrôles automatiques et scénarios initiaux disponibles ; simulations exhaustives et vérification de production 058N en attente. Aucun score de 100 % ni « zéro anomalie » global ne peut encore être certifié.
+Inventaire et correspondances vérifiés ; cadre officiel identifié ; contrôles automatiques et trois simulations annuelles exhaustives réussis dans le périmètre simulé. Aucun défaut bloquant non résolu n’est observé dans cette recette. Les contrôles humains d’oral et les appareils physiques ne sont pas certifiés. Production 058N : non publiée ; autorisation, sauvegarde et vérification de la version servie restent nécessaires. Aucun « zéro anomalie » global ne peut être garanti hors du périmètre testé.

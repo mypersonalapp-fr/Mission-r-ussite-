@@ -1,0 +1,321 @@
+{
+  "profile": "A",
+  "levels": [],
+  "errors": [],
+  "periods": [],
+  "diagnostic": null,
+  "layout": [
+    {
+      "width": 320,
+      "route": "home",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 320,
+      "route": "periods",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 320,
+      "route": "domain",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 320,
+      "route": "levels",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 375,
+      "route": "home",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 375,
+      "route": "periods",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 375,
+      "route": "domain",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 375,
+      "route": "levels",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 390,
+      "route": "home",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 390,
+      "route": "periods",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 390,
+      "route": "domain",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 390,
+      "route": "levels",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 428,
+      "route": "home",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 428,
+      "route": "periods",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 428,
+      "route": "domain",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 428,
+      "route": "levels",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 768,
+      "route": "home",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 768,
+      "route": "periods",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 768,
+      "route": "domain",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 768,
+      "route": "levels",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1024,
+      "route": "home",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1024,
+      "route": "periods",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1024,
+      "route": "domain",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1024,
+      "route": "levels",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1280,
+      "route": "home",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1280,
+      "route": "periods",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1280,
+      "route": "domain",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1280,
+      "route": "levels",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1920,
+      "route": "home",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1920,
+      "route": "periods",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1920,
+      "route": "domain",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    },
+    {
+      "width": 1920,
+      "route": "levels",
+      "fit": {
+        "doc": true,
+        "part": true
+      }
+    }
+  ],
+  "speech": "fixture",
+  "adult": "simulated",
+  "phonetics": {
+    "draft": null,
+    "mastered": true,
+    "best": 9,
+    "bank": 2,
+    "failed": false,
+    "pendingRemedy": false,
+    "missed": [
+      0
+    ],
+    "history": [
+      {
+        "correct": 5,
+        "total": 10,
+        "bank": 0,
+        "recovery": false,
+        "reused": false,
+        "date": "2026-09-10T10:00:00.000Z"
+      },
+      {
+        "correct": 8,
+        "total": 10,
+        "bank": 1,
+        "recovery": false,
+        "reused": false,
+        "date": "2026-09-10T10:00:00.000Z"
+      },
+      {
+        "correct": 8,
+        "total": 10,
+        "bank": 2,
+        "recovery": false,
+        "reused": false,
+        "date": "2026-09-10T10:00:00.000Z"
+      },
+      {
+        "correct": 9,
+        "total": 10,
+        "bank": 0,
+        "recovery": true,
+        "reused": true,
+        "date": "2026-09-10T10:00:00.000Z"
+      }
+    ],
+    "remedyStep": 0
+  },
+  "vocabulary": {
+    "id": "058C-01-S-1",
+    "actions": 89,
+    "questions": 25,
+    "history": 2,
+    "mastered": true
+  },
+  "pageerrors": []
+}
