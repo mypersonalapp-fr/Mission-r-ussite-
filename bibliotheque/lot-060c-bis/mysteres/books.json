@@ -33,7 +33,7 @@
     "version": 1,
     "original": true,
     "plannedChapters": 8,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 24,
     "audioStatus": "browser-tts",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-001/cover.webp",
@@ -43,10 +43,195 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch01-1-a.webp",
+        "alt": "Noah présente fièrement sa maquette de pont à Gabriel.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch01-2-a.webp",
+        "alt": "Noah cherche son cartable près de sa chaise.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 25,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch01-3-a.webp",
+        "alt": "Maya remarque une petite étiquette bleue près du bureau.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch02-4-a.webp",
+        "alt": "Madame Lenoir écoute Noah et ses amis.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch02-5-a.webp",
+        "alt": "Emma distingue les faits des suppositions dans son carnet.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 11,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch02-6-a.webp",
+        "alt": "Noah décrit le cartable bleu marqué d’une étoile.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch03-7-a.webp",
+        "alt": "Gabriel fait part de sa supposition à deux camarades.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch03-8-a.webp",
+        "alt": "Hugo est blessé par les regards méfiants.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch03-1-b.webp",
+        "alt": "La maîtresse rappelle à la classe qu’une rumeur n’est pas une preuve.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch04-2-b.webp",
+        "alt": "Maya raconte ce qu’elle a vu près du bureau.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch04-3-b.webp",
+        "alt": "Emma consigne les paroles de Maya.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 11,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch04-4-b.webp",
+        "alt": "Madame Lenoir accompagne les quatre amis.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch05-5-b.webp",
+        "alt": "Emma observe l’étiquette et sa ficelle cassée.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch05-6-b.webp",
+        "alt": "La maîtresse vérifie le planning du concours.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch05",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch05-7-b.webp",
+        "alt": "Monsieur Paul arrive avec son gilet gris.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch06",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch06-1-c.webp",
+        "alt": "La maîtresse et monsieur Paul ouvrent la salle de rangement.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch06",
         "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-001/interior.webp",
         "alt": "Madame Lenoir et Monsieur Paul accompagnent les enfants jusqu’au cartable bleu étoilé retrouvé dans la réserve.",
         "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true,
+        "paragraphIndex": 8
+      },
+      {
+        "chapterId": "ch06",
+        "paragraphIndex": 10,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch06-2-c.webp",
+        "alt": "Noah retrouve sa maquette intacte dans le cartable.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch07",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch07-3-c.webp",
+        "alt": "Monsieur Paul s’excuse auprès de Noah.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch07",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch07-4-c.webp",
+        "alt": "Les détectives mettent à jour les faits de leur enquête.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch07",
+        "paragraphIndex": 12,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch07-5-c.webp",
+        "alt": "Hugo présente ses excuses à Noah.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch08",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch08-6-c.webp",
+        "alt": "Gabriel reconnaît son erreur devant la classe.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch08",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch08-7-c.webp",
+        "alt": "Gabriel présente ses excuses à Hugo.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch08",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch08-8-c.webp",
+        "alt": "Les quatre amis présentent la maquette de Noah au concours.",
+        "rights": "Illustration originale générée pour Mission Réussite, 31 décembre 2026.",
         "consistent": true
       }
     ],
