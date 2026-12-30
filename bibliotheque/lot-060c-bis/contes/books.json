@@ -165,7 +165,7 @@
     "maxAge": 12,
     "kind": "wisdom",
     "plannedChapters": 2,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 6,
     "minutesMin": 2,
     "minutesMax": 4,
     "audioStatus": "browser-tts",
@@ -185,11 +185,52 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-1.webp",
+        "alt": "Simon vend des pommes avec une balance faussée.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-2.webp",
+        "alt": "Anna montre la balance déséquilibrée à Simon.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-3.webp",
+        "alt": "Le responsable du marché vérifie la balance en présence d’Anna et sa mère.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch02-scene-4.webp",
+        "alt": "Simon rend les pièces à un client et utilise une balance équilibrée.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch02-scene-5.webp",
+        "alt": "Simon réfléchit devant son étal désert.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-037.webp",
         "alt": "Simon pèse désormais les pommes d’Anna avec soin.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
-        "consistent": true
+        "consistent": true,
+        "paragraphIndex": 2
       }
     ],
     "characters": [

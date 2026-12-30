@@ -961,7 +961,7 @@
     "version": 1,
     "original": true,
     "plannedChapters": 2,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 7,
     "audioStatus": "browser-tts",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/cover.webp",
@@ -971,10 +971,59 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/mr-liv-010-ch01-scene-1.webp",
+        "alt": "Emma dessine une affiche pour le club des détectives.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/mr-liv-010-ch01-scene-2.webp",
+        "alt": "Gabriel fait accidentellement une tache bleue sur le dessin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/mr-liv-010-ch01-scene-3.webp",
+        "alt": "Maya remarque le feutre dans la main de Gabriel et l’interroge.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/mr-liv-010-ch02-scene-4.webp",
+        "alt": "Gabriel reconnaît son erreur devant Emma et Noah.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/mr-liv-010-ch02-scene-5.webp",
+        "alt": "Gabriel présente ses excuses à Noah.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/interior.webp",
         "alt": "Les quatre amis réparent l’affiche en dessinant une loupe sur la tache.",
         "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true,
+        "paragraphIndex": 4
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-005/mr-liv-010-ch02-scene-6.webp",
+        "alt": "Les quatre amis présentent leur affiche réparée.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
     ],
