@@ -26,3 +26,34 @@ La grille de 25 contrôles reste une grille de recette, pas un score global de 1
 
 ### Résultats de recette candidate
 Deux scripts unitaires ont réussi ; tests de navigateur 320, 390 et 428 px, arrêt adaptatif et accès libre vérifiés. Dans l’application intégrée, les 50 réponses et 5 activités orales passées ont été réalisées via les contrôles, avec reprise après rechargement ; le niveau conseillé est resté provisoire et les clés français, mathématiques et anglais de la fixture n’ont pas changé. Réglage nuit, ajout au coffre depuis l’extrait, rendez-vous, adaptation et recommandations ont été contrôlés. Les quatre thèmes suivent MR-VOYAGE ; aucune publication de la bibliothèque vide.
+
+### Grille des 25 contrôles — état de la candidate, pas de certification de publication
+| # | Contrôle | État vérifié |
+|---|---|---|
+| 1 | Dix niveaux définis | OK candidate |
+| 2 | Classification des ouvrages | Partiel : contrat, métadonnées et exception justifiée ; manuscrits à classer |
+| 3 | Diagnostic adaptatif | OK candidate |
+| 4 | Diagnostic facultatif | OK candidate |
+| 5 | Sans microphone | OK candidate |
+| 6 | Profil personnalisé | OK candidate, données objectives et observations séparées |
+| 7 | Décodage et compréhension | Partiel : axes séparés, observation du décodage réel à compléter |
+| 8 | Taille du texte | OK candidate sur extrait |
+| 9 | Espacement | OK candidate sur extrait |
+| 10 | Aide syllabique | Partiel : extrait vérifié, pas moteur universel |
+| 11 | Mode nuit | OK candidate sur extrait |
+| 12 | Synchronisation audio mot à mot | Non intégré, 060R |
+| 13 | Dictionnaire intégré | Partiel : quatre entrées et ouverture depuis extrait |
+| 14 | Coffre des mots | OK candidate, persistance et déduplication |
+| 15 | Recommandations | Partiel : catalogue planifié, disponibilité réelle à intégrer |
+| 16 | Accès libre | OK candidate, aucune condition de réussite |
+| 17 | Sans pression de vitesse | OK candidate |
+| 18 | Remédiation ciblée | Partiel : conseils par axe, exercices dédiés à relier |
+| 19 | Programme quotidien ajustable | OK candidate |
+| 20 | Sauvegarde progression | OK candidate, rechargement et isolation contrôlés |
+| 21 | Statistiques fiables | Partiel : compteurs de diagnostic observés, livres réels à produire |
+| 22 | Charte éditoriale | Partiel : extraits originaux et garde-fou, relecture de chaque livre à venir |
+| 23 | Protection français | OK candidate dans le périmètre des tests et fichiers protégés |
+| 24 | Protection mathématiques/anglais | OK candidate dans le périmètre des tests et fichiers protégés |
+| 25 | Formats d'écran | OK candidate, 320/390/428 px simulés |
+
+**16 contrôles opérationnels vérifiés dans la candidate, 8 partiels, 1 à développer.** Les contrôles partiels ne sont pas déclarés définitivement validés. La lecture audio complète, la fluence et le suivi parental approfondi restent des chantiers distincts.
