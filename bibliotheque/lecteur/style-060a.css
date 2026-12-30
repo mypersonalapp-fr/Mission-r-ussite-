@@ -116,3 +116,22 @@
 #mr-library .lib-diag-options{display:grid;gap:10px;margin-top:12px}
 #mr-library .lib-diag-options button{min-height:44px;background:white;border:1px solid #b9d5bd;border-radius:12px;padding:10px;font-size:15px;text-align:center;color:#244738}
 #mr-library #lib-diag-error{color:#8e2626}
+
+/* The library follows the selected profile's MR-VOYAGE palette. No green preset. */
+#mr-library{--lib-ink:var(--mv-ink,#f7f5ff);--lib-muted:var(--mv-muted,#d9d7f9);--lib-line:var(--mv-line,#7767b2);--lib-canvas:var(--mv-bg,#211744);--lib-card:var(--mv-card,#322957);--lib-accent:var(--mv-primary,#c2a7ff);--lib-accent-ink:var(--mv-primary-ink,#29194b);--lib-green:var(--lib-accent);background:var(--lib-canvas);border-radius:24px}
+body:has(#mr-library){background:var(--mv-bg,#211744)!important}
+#mr-library :is(.lib-back,.lib-search-label,.lib-current,.lib-tile,.lib-book,.lib-pager button,.lib-tabs,.lib-filter button,.lib-panel,.lib-empty,.lib-search-filters,.lib-modes>div,.lib-modes>button,.lib-diag-options button){background:var(--lib-card);color:var(--lib-ink);border:1px solid var(--lib-line)}
+#mr-library .lib-hero{background:linear-gradient(135deg,var(--lib-card),var(--lib-canvas));border-color:var(--lib-line)}
+#mr-library .lib-hero p:last-child,#mr-library .lib-modes small{color:var(--lib-muted)}
+#mr-library .lib-hero img{border-color:var(--lib-line);object-fit:cover}
+#mr-library :is(.lib-current-icon,.lib-badge,.lib-tabs button[aria-current=page],.lib-filter button[aria-pressed=true],.lib-primary,.lib-chips span,.lib-level-result){background:var(--lib-accent);color:var(--lib-accent-ink)}
+#mr-library .lib-level-result p{color:inherit}
+#mr-library :is(.lib-collection-hero,.lib-book-hero,.lib-level-card){background:var(--lib-card);border:1px solid var(--lib-line);color:var(--lib-ink)}
+#mr-library .lib-filter-grid select{background:var(--lib-card);color:var(--lib-ink);border-color:var(--lib-line)}
+#mr-library .lib-spine small{color:#273b49}
+#mr-library :is(button,input,select,summary):focus-visible{outline:3px solid var(--lib-accent);outline-offset:3px}
+#mr-library .lib-diag-options button{border-color:var(--lib-line)}
+#mr-library .lib-primary{border-color:var(--lib-accent)}
+#mr-library .lib-diag-passage{background:var(--lib-card);color:var(--lib-ink)}
+#mr-library .lib-search-label input::placeholder{color:var(--lib-muted);opacity:1}
+#mr-library .lib-short-note{display:none}

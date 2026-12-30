@@ -5,6 +5,7 @@ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let host,diagnosticStore,view='home',collection=null,book=null,query='',page=0,returnView='home',statusFilter='all',filters={};
 const pageSize=()=>innerWidth<350||innerHeight<760?2:innerWidth<768?4:6,byId=id=>D.books.find(b=>b.id===id),coll=id=>D.collections.find(c=>c.id===id),actual=()=>E.published(D.books,D.collections,D.levelBands);
 const preview=()=>!!host?.preview,asset=name=>(host.assetBase||'')+name;
+const themes=['galaxie','iles','avion','terre-etoiles'],selectedTheme=()=>themes.includes(document.documentElement.dataset.voyage)?document.documentElement.dataset.voyage:'galaxie';
 const btn=(id,label,cls='')=>'<button type="button" class="'+cls+'" id="'+id+'">'+esc(label)+'</button>';
 const main=()=>host.app.querySelector('#mr-library'),$=id=>main().querySelector('#'+id),all=s=>[...main().querySelectorAll(s)],bind=(id,fn)=>{const b=$(id);if(b)b.onclick=fn};
 function stop(){try{speechSynthesis.cancel()}catch(e){}}
@@ -17,7 +18,7 @@ function frame(html,{back=null}={}){
 function openTab(tab){if(tab==='home'){filters={};query='';collection=null;book=null;page=0;home()}else{view=tab;emptyTab(tab)}}
 function collectionTile(c){let a=D.byCollection(c.id),published=actual().filter(b=>b.collectionId===c.id).length;return '<button type="button" class="lib-tile" data-lib-col="'+c.id+'"><span class="lib-disc" style="--tint:'+c.tint+'" aria-hidden="true">'+c.icon+'</span><strong>'+esc(c.name)+'</strong><small>'+published+' disponible'+(published>1?'s':'')+' · '+a.length+' prévu'+(a.length>1?'s':'')+'</small></button>'}
 function home(){view='home';page=0;frame(
- '<section class="lib-hero"><div><p class="lib-kicker">LE PLAISIR DE LIRE</p><h1>Mon monde<br>de lecture</h1><p>Quelle histoire vas-tu découvrir aujourd’hui ?</p></div><img src="'+asset('img/nv/home/histoires.jpg')+'" alt="Bibliothèque dans un arbre et livre ouvert"></section>'+
+ '<section class="lib-hero"><div><p class="lib-kicker">LE PLAISIR DE LIRE</p><h1>Mon monde<br>de lecture</h1><p>Quelle histoire vas-tu découvrir aujourd’hui ?</p></div><img src="'+asset('img/voyage/fonds/'+selectedTheme()+'.webp')+'" alt="Illustration de ton univers de voyage"></section>'+
  '<label class="lib-search-label" for="lib-search"><span aria-hidden="true">⌕</span><input id="lib-search" type="search" placeholder="Rechercher un livre, un thème…" maxlength="80"></label>'+
  filterMarkup()+'<section id="lib-home-content">'+homeContent()+'</section>');
  $('lib-search').value=query;$('lib-search').oninput=e=>{query=e.target.value;page=0;drawHomeContent()};all('[data-lib-filter]').forEach(e=>{e.value=filters[e.dataset.libFilter]||'';e.onchange=()=>{filters[e.dataset.libFilter]=e.value;page=0;drawHomeContent()}});bind('lib-clear-filters',()=>{filters={};query='';home()});bindHomeContent();
