@@ -57,3 +57,6 @@ Deux scripts unitaires ont réussi ; tests de navigateur 320, 390 et 428 px, arr
 | 25 | Formats d'écran | OK candidate, 320/390/428 px simulés |
 
 **16 contrôles opérationnels vérifiés dans la candidate, 8 partiels, 1 à développer.** Les contrôles partiels ne sont pas déclarés définitivement validés. La lecture audio complète, la fluence et le suivi parental approfondi restent des chantiers distincts.
+
+### Régressions obligatoires sur les observations insuffisantes
+Les 55 activités passées sans réponse et le parcours avec seulement une dernière réponse correcte dans trois axes sont rejoués via l’interface. Aucun niveau n’est recommandé ; le retour aux niveaux et l’accès aux livres fonctionnent. Un niveau chiffré exige au moins deux observations dans chacun des axes mots, phrases, histoire et inférences. Le niveau proposé s’appuie sur les réponses successives suffisamment renseignées, pas sur une réponse isolée à un item difficile. Le cas tout correctement répondu reste une orientation provisoire, jamais une certification.
