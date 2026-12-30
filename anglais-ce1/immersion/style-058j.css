@@ -46,3 +46,11 @@
 @media (prefers-reduced-motion:reduce){#ang058j *,#ang058j *::before,#ang058j *::after{animation:none!important;transition:none!important}}
 @media(max-width:350px){#ang058j{padding:8px}#ang058j header{grid-template-columns:64px 1fr 64px}#ang058j .j-world-grid .j-tile{grid-template-rows:51px auto auto;min-height:97px}#ang058j .j-world-grid img{height:51px}}
 #ang058j #j-back{font-size:12px;white-space:nowrap;min-height:44px;padding:7px 5px}
+#ang058j .j-answers button:last-child:nth-child(odd){grid-column:1/-1}
+#ang058j .j-music-page .j-scene img,#ang058j.j-music-page .j-scene img{height:104px}
+#ang058j .j-segment-detail{margin:2px 0}
+#ang058j .j-segment-detail summary{min-height:26px;padding:4px 6px}
+#ang058j.j-music-page .j-audio{margin:7px 0;padding:7px}
+#ang058j.j-music-page .j-audio p{margin:3px 0}
+#ang058j.j-music-page .j-prompt{margin:7px 0}
+#ang058j.j-music-page .j-answers button{min-height:44px;font-size:13px}
