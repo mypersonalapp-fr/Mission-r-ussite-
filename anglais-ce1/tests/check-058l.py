@@ -20,7 +20,7 @@ def test(br,w):
   assert p.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),p.evaluate("[innerWidth,document.documentElement.scrollWidth]")
   assert p.locator(selector).evaluate('(e)=>e.scrollWidth<=e.clientWidth+1')
  def enter():
-  click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click();assert p.locator('[data-ang-new-menu] > button').count()==10;click('[data-ang058l]')
+  click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click();assert p.locator('[data-ang-new-menu] > button').count()==11;click('[data-ang058l]')
  for _ in range(5):
   c=p.get_by_role('button',name='Continuer',exact=True)
   if c.count():c.first.click()
@@ -35,14 +35,14 @@ def test(br,w):
  click('#l-back');click('#l-back');click('#l-back');click('#l-school');click('#l-week');click('#l-min20');assert '120 min' in p.locator('#ang058l').inner_text();click('#l-back')
  click('#l-day');click('#l-start');click('#l-step');assert '2/5' in p.locator('#ang058l').inner_text();click('#l-back');click('#l-day');assert '2/5' in p.locator('#ang058l').inner_text()
  click('#l-back');click('#l-diag');click('#l-diagnose');assert p.locator('[data-answer]').first.is_disabled();click('#l-listen');assert p.locator('[data-answer]').first.is_disabled();click('#l-skip');assert '2/45' in p.locator('#ang058l').inner_text();click('#l-back');click('#l-diagnose');assert '2/45' in p.locator('#ang058l').inner_text();click('#l-back');click('#l-back')
- click('#l-parent');fit('#ang058l');assert 'Atelier autonome à développer' in p.locator('#ang058l').inner_text()
+ click('#l-parent');fit('#ang058l');assert 'Lecture complémentaire' in p.locator('#ang058l').inner_text()
  if w==390:p.screenshot(path='/tmp/MR-058L-parent.png',full_page=False)
  click('#l-back')
  if w!=390:
   assert not errors,errors;print(w,'px navigation and layouts OK',flush=True);return
  click('#l-checks');click('#l-check1');p.on('dialog',lambda d:d.accept());click('#l-test')
  def ans(wrong=False):
-  q=p.evaluate("""()=>{let a=save['mr-ang-ce1-058l-v1'].assessment;return (a.kind==='remedy'?MRANG058L_ASSESS.remedy(a.period,a.bank):MRANG058L_ASSESS.periodBank(a.period,a.bank))[a.index]}""")
+  q=p.evaluate("""()=>{let a=save['mr-ang-ce1-058l-v1'].assessment;return (a.track==='A'?(a.kind==='remedy'?MRANG058M_ADV.remedy(a.period,a.bank):MRANG058M_ADV.bank(a.period,a.bank)):(a.kind==='remedy'?MRANG058L_ASSESS.remedy(a.period,a.bank):MRANG058L_ASSESS.periodBank(a.period,a.bank)))[a.index]}""")
   if q.get('audio'):click('#ang058l details summary');click('#l-adultread')
   if q['type']=='order':
    for i in (list(reversed(range(len(q['words'])))) if wrong else range(len(q['words']))):click('[data-word="'+str(i)+'"]')
@@ -57,6 +57,15 @@ def test(br,w):
  for i in range(10):ans()
  assert 'Bravo' in p.locator('#ang058l h1').inner_text()
  assert p.evaluate("save['mr-ang-ce1-058l-v1'].checks[1].passed && save.mrfr_val_s_0===1 && save.mathScore===42 && save['ang-1']===1 && save['mr-ang-ce1-058j-v1'].courses.test.mastered")
+ click('#l-return');click('#l-back');click('#l-advanced');click('#l-check1');click('#l-test');assert p.evaluate("save['mr-ang-ce1-058l-v1'].assessment.track==='A'")
+ for i in range(10):ans(i<2)
+ assert p.evaluate("save['mr-ang-ce1-058l-v1'].checks[1].passed && save['mr-ang-ce1-058l-v1'].advancedChecks[1].pending")
+ click('#l-return');click('#l-test')
+ for i in range(3):ans()
+ click('#l-return');click('#l-test')
+ for i in range(10):ans()
+ assert p.evaluate("save['mr-ang-ce1-058l-v1'].checks[1].passed && save['mr-ang-ce1-058l-v1'].advancedChecks[1].passed")
+ p.screenshot(path='/tmp/MR-058M-bilan-avance.png',full_page=False)
  assert not errors,errors;print(w,'px complete browser route, diagnosis resume, cumulative failure/remediation/second bank, protected profile',flush=True)
 if __name__=='__main__':
  with sync_playwright() as pw:

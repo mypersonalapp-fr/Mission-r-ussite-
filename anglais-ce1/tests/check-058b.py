@@ -12,7 +12,7 @@ profile={"cur":"p1","list":[{"id":"p1","name":"Recette anglais fictive","av":"ri
 seed={"seen":[7],"mrfr_val_s_0":1,"mathScore":42,"ang-1":1}
 try:
     with sync_playwright() as pw:
-        br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,args=['--no-sandbox','--disable-dev-shm-usage'])
+        br=pw.chromium.launch(executable_path=os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE') or None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--single-process','--no-zygote'])
         for w in map(int,os.environ.get("ANG_WIDTHS","320,390,428").split(",")):
             p=br.new_page(viewport={'width':w,'height':926},has_touch=True,is_mobile=True)
             errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
@@ -44,7 +44,16 @@ try:
                 assert p.locator('#ang058b h2').inner_text().startswith(f'{k} / 10')
                 if bank==0:
                     p.locator('#ang-next').click();p.locator('#ang-start').click()
-            p.locator('#ang-next').click();p.locator('[data-track="A"]').click();assert p.locator('[data-course="058B-07-A"]').is_enabled()
+                    assert 'Je retravaille les sons' in p.locator('#ang058b h1').inner_text()
+                    misses=p.evaluate("save[MRANG058B.key].courses['058B-07-S'].missed")
+                    for j in range(5):
+                        q=questions[misses[j%len(misses)]]
+                        p.locator('details summary').click();p.locator('#ang-rem-adult').click()
+                        p.locator(f'[data-rem-answer="{q["correct"]}"]').click()
+                        p.locator('#ang-rem-continue').click()
+                    assert not p.evaluate("save[MRANG058B.key].courses['058B-07-S'].pendingRemedy")
+                    p.locator('#ang-start').click()
+            p.locator('#ang-next').click();p.locator('#ang-back').click();p.locator('[data-track="A"]').click();assert p.locator('[data-course="058B-07-A"]').is_enabled()
             p.locator('[data-track="S"]').click();p.locator('[data-course="058B-28-S"]').click();p.locator('#ang-oral').click()
             p.locator('#ang-rec').click();p.locator('#ang-micstatus').get_by_text('Enregistrement en cours',exact=False).wait_for();p.locator('#ang-stop').click();p.locator('#ang-audio').wait_for(state='visible');assert p.locator('#ang-audio').get_attribute('src').startswith('blob:')
             p.locator('#ang-delete').click();assert p.locator('#ang-audio').is_hidden();assert p.evaluate('window.__stopped===true')
@@ -53,6 +62,7 @@ try:
             assert p.evaluate("save[MRANG058B.key].courses['058B-07-S'].history.map(x=>x.correct).join(',')==='8,9'")
             assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1');assert not errors,errors
             if os.environ.get('ANG_ALL_LEVELS')=='1':
+                p.locator('#ang-back').click()
                 for c in p.evaluate('MRANG058B_DATA.filter(c=>c.track==="S")'):
                     p.locator(f'[data-course="{c["id"]}"]').click();assert p.locator('#ang058b h1').inner_text()==c['title'];assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1');p.locator('#ang-back').click()
             p.close();print(f'PASS {w}px : navigation, 28 compétences, avancé verrouillé/débloqué, 8/10 refusé, 9/10 validé, banque différente, débit britannique simulé, micro mock effacé, acquis préservés.',flush=True)
