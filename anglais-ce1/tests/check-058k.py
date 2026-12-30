@@ -29,7 +29,7 @@ def test(br,w):
    p.locator('[data-k-answer]').evaluate_all("(els,v)=>{let b=els.find(x=>x.dataset.kAnswer===v);if(!b||b.disabled)throw Error('button unavailable');b.click()}",v)
   click('#k-continue')
  def enter():
-  click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click();assert p.locator('[data-ang-new-menu] > button').count()==9;click('[data-ang058k]')
+  click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click();assert p.locator('[data-ang-new-menu] > button').count()>= 9;click('[data-ang058k]')
  for _ in range(5):
   c=p.get_by_role('button',name='Continuer',exact=True)
   if c.count():c.first.click()

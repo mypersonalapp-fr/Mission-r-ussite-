@@ -4,6 +4,7 @@ const {lessons,worlds,icons}=window.MRANG058H_DATA,KEY='mr-ang-ce1-058h-v1',byId
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), $=id=>document.getElementById(id),all=s=>[...document.querySelectorAll('#ang058h '+s)],on=(id,f)=>{if($(id))$(id).onclick=f},button=(id,t,attrs='')=>'<button type="button" id="'+id+'" '+attrs+'>'+esc(t)+'</button>';
 const pad=n=>String(n).padStart(2,'0'),state=()=>{save[KEY]??={courses:{},journal:{}};return save[KEY]},entry=id=>state().courses[id]||{},allowed=l=>l.track==='S'||entry('058H-'+pad(l.number)+'-S').mastered,
 put=(id,v)=>{state().courses[id]={...entry(id),...v};persist()},record=id=>state().journal[id]||{},saveRecord=(id,v)=>{state().journal[id]={...record(id),...v};persist()};
+let annualBack=null;
 let track='S',world=0,course=null,view='menu',run=null,observ=null,epoch=0,heard=false,memoryHidden=false,checked=false,last='',audioRate=1;
 const checkItems=['J’ai répondu à la consigne.','J’ai vérifié les majuscules.','J’ai choisi les bons mots.','J’ai vérifié l’ordre des mots.','J’ai relu l’orthographe.','J’ai vérifié la ponctuation.','J’ai relu ma production.'];
 const current=()=>run.items[run.pos], testing=()=>run.phase==='test';
@@ -11,7 +12,7 @@ function stop(){epoch++;try{speechSynthesis.cancel()}catch{}}
 window.addEventListener('pagehide',stop);
 function render(html){
  stop();app.innerHTML=tabs('k')+'<main id="ang058h"><header>'+button('h-back','‹ Retour')+'<strong>English · CE1</strong><small>'+(track==='S'?'Scolaire':'Avancé')+'</small></header>'+html+'</main>';
- bindTabs();on('h-back',()=>{if(view==='menu'){CG.ka=null;culture()}else if(view==='world'||view==='journal')menu();else if(view==='lesson')worldMenu();else lesson()});
+ bindTabs();on('h-back',()=>{if((view==='lesson')&&annualBack){const fn=annualBack;annualBack=null;fn();return;}if(view==='menu'){CG.ka=null;culture()}else if(view==='world'||view==='journal')menu();else if(view==='lesson')worldMenu();else lesson()});
  observ?.disconnect();observ=new MutationObserver(()=>{if(!$('ang058h')){stop();observ.disconnect()}});observ.observe(app,{childList:true});
 }
 function menu(){view='menu';render('<h1>My writing workshop</h1><div class="h-hero"><img src="img/nv/rico.jpg" alt="Rico"><p>Découvre les mots écrits et exprime tes idées. Atelier facultatif, en complément de l’oral.</p></div><div class="h-grid">'+button('h-school','Scolaire','aria-pressed="'+(track==='S')+'"')+button('h-advanced','Avancé · facultatif','aria-pressed="'+(track==='A')+'"')+'</div><div class="h-grid">'+worlds.map((w,i)=>{let l=lessons.filter(x=>x.track===track&&x.world===i);return '<button data-world="'+i+'"><span class="h-icon">'+icons[i]+'</span><b>'+esc(w)+'</b><small>'+l.filter(x=>entry(x.id).mastered).length+' / '+l.length+' acquis</small></button>'}).join('')+'</div>'+button('h-journal','📒 Mon carnet d’écrivain'));on('h-school',()=>{track='S';menu()});on('h-advanced',()=>{track='A';menu()});on('h-journal',journal);all('[data-world]').forEach(b=>b.onclick=()=>{world=+b.dataset.world;worldMenu()})}
@@ -108,5 +109,5 @@ function journal(){
  view='journal';let list=Object.entries(state().journal).filter(([id,r])=>r.course&&byId.get(r.course)?.track===track);
  render('<h1>My writing journal</h1><div class="h-grid"><div class="h-stat"><b>'+list.length+'</b><small>Productions et brouillons</small></div><div class="h-stat"><b>'+list.filter(([id,r])=>r.status==='Attesté'||r.status==='Correct'||r.status==='Relu').length+'</b><small>Terminées</small></div></div>'+(list.length?list.sort((a,b)=>(b[1].updated||'').localeCompare(a[1].updated||'')).map(([id,r])=>'<details class="h-card"><summary>'+esc(byId.get(r.course)?.title||'Atelier')+' · '+esc(r.status||'Brouillon')+'</summary><p>'+esc(r.prompt||'Brouillon en cours')+'</p><p class="h-example">'+esc(r.draft)+'</p>'+ (r.versions||[]).map((v,i)=>'<section><h3>Version '+(i+1)+'</h3><p class="h-example">'+esc(v.text)+'</p><ul>'+v.notes.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul></section>').join('')+'</details>').join(''):'<p>Tu n’as encore rien écrit.</p>'));
 }
-window.MRANG058H={open:menu,checkObjective};
+window.MRANG058H={openCourse(id,back){const c=byId.get(id);if(!c||!(allowed(c)))return false;annualBack=back;track=c.track;world=c.world;course=c;lesson();return true},open(){annualBack=null;track='S';menu()},checkObjective};
 })();

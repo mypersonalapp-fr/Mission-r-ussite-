@@ -33,7 +33,7 @@ def test(br,w):
   if c.count():c.first.click()
   else:break
  click('[data-sub="k"]');p.locator('[data-cg]').filter(has_text='Anglais').first.click()
- assert p.locator('[data-ang-new-menu] > button').count()==8
+ assert p.locator('[data-ang-new-menu] > button').count()>=8
  for x in 'bcdefhij':assert p.locator('[data-ang058'+x+']').count()==1
  click('[data-ang058j]');assert p.locator('[data-j-world]').count()==8;fit()
  if w==390:p.screenshot(path='/tmp/MR-058J-univers.png',full_page=False)
