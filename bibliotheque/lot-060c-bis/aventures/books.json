@@ -472,7 +472,7 @@
     "maxAge": 12,
     "kind": "short-story",
     "plannedChapters": 4,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 12,
     "minutesMin": 5,
     "minutesMax": 12,
     "audioStatus": "browser-tts",
@@ -493,10 +493,99 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-01.webp",
+        "alt": "Le groupe marche vers le vieux moulin du village.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-02.webp",
+        "alt": "Émilie montre son carnet à Zoé, Malik et Camille.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-03.webp",
+        "alt": "Camille leur montre le pont sur le ruisseau.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-04.webp",
+        "alt": "Les enfants découvrent que le pont est fermé et restent derrière la barrière.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/aventures/assets/av-025-interieur.webp",
         "alt": "Près du pont fermé, les trois enfants et Camille consultent le panneau et le plan sans franchir la barrière.",
         "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 3
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 9,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-05.webp",
+        "alt": "Sur un banc, Camille rappelle que le groupe passe avant la vitesse.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-06.webp",
+        "alt": "Zoé admire les dessins de ponts dans le carnet d’Émilie.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-07.webp",
+        "alt": "Malik aide le groupe à repérer un autre passage autorisé sur le plan.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-08.webp",
+        "alt": "Une aire de pique-nique et un panneau permettent de découvrir l’histoire du moulin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-09.webp",
+        "alt": "Le groupe traverse un autre pont autorisé avec Camille.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-10.webp",
+        "alt": "Les enfants découvrent le mécanisme de la grande roue du moulin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/004-scenes/scene-11.webp",
+        "alt": "Le groupe se réunit pour une photographie à la sortie du moulin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
     ],

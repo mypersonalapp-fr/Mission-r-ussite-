@@ -16,7 +16,7 @@
     "maxAge": 8,
     "kind": "illustrated",
     "plannedChapters": 2,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 6,
     "minutesMin": 2,
     "minutesMax": 4,
     "audioStatus": "browser-tts",
@@ -39,8 +39,49 @@
     "illustrations": [
       {
         "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-001/scenes/scene-01.webp",
+        "alt": "Tano dort près de sa mère sous un acacia.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-001/scenes/scene-02.webp",
+        "alt": "Le lionceau entend un bruit et observe les hautes herbes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
         "src": "bibliotheque/lot-060c-bis/animaux/AN-001/illustration.webp",
         "alt": "Tano, près de sa mère, regarde un insecte qui s’envole au-dessus de l’herbe, lumière du soir.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 5
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-001/scenes/scene-03.webp",
+        "alt": "La lionne rassure son petit sous l’arbre.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-001/scenes/scene-04.webp",
+        "alt": "Tano se repose près de sa mère au coucher du soleil.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-001/scenes/scene-05.webp",
+        "alt": "Le lendemain, Tano pourra de nouveau explorer la savane avec sa mère.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
@@ -366,7 +407,7 @@
     "maxAge": 10,
     "kind": "short-story",
     "plannedChapters": 4,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 13,
     "minutesMin": 6,
     "minutesMax": 9,
     "audioStatus": "browser-tts",
@@ -388,9 +429,106 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-01.webp",
+        "alt": "Plume et Ciel prennent la route du retour vers le nord.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-02.webp",
+        "alt": "Les deux hirondelles poursuivent leur long trajet au-dessus des collines.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-03.webp",
+        "alt": "Les hirondelles font étape près d’une prairie pour reprendre des forces.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-04.webp",
+        "alt": "Le vent se lève et les nuages deviennent gris.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-05.webp",
+        "alt": "Les hirondelles se reposent ensemble à l’abri sous une corniche de pierre.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-06.webp",
+        "alt": "Au matin, les hirondelles reprennent des forces au-dessus des champs.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-07.webp",
+        "alt": "Plume et Ciel retrouvent le village, son clocher et son ruisseau.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-08.webp",
+        "alt": "Les hirondelles découvrent les planches neuves du préau.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch03",
         "src": "bibliotheque/lot-060c-bis/animaux/AN-003/illustration.webp",
         "alt": "Les deux hirondelles observent la grange ouverte et ses poutres sûres, après avoir découvert que le vieux préau avait changé.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 7
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 9,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-09.webp",
+        "alt": "Près de la mare, elles découvrent de la terre humide.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-10.webp",
+        "alt": "Plume et Ciel construisent un nid de boue et d’herbes sous une poutre.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-11.webp",
+        "alt": "La lumière du matin traverse la grange et éclaire leur nouveau nid.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-003/scenes/scene-12.webp",
+        "alt": "Plume et Ciel profitent ensemble du printemps dans le village.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
