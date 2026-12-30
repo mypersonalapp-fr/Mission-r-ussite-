@@ -154,3 +154,4 @@ body:has(#mr-library){background:var(--mv-bg,#211744)!important}
 
 #mr-library .lib-level-action-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 0}
 #mr-library .lib-level-action-row .lib-primary{width:100%;margin:0;padding:9px 7px;font-size:13px}
+#app #mr-library #lib-back{background:var(--lib-card)!important;color:var(--lib-ink)!important;border-color:var(--lib-line)!important}
