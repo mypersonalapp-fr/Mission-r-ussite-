@@ -8,7 +8,7 @@
     "volume": 1,
     "title": "Le Petit Lion courageux",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 2,
@@ -93,7 +93,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -143,7 +143,7 @@
     "volume": 2,
     "title": "L’Éléphant qui protégeait les siens",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 3,
@@ -244,7 +244,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -293,7 +293,7 @@
     "volume": 3,
     "title": "Le Retour des hirondelles",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 4,
@@ -407,7 +407,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -457,7 +457,7 @@
     "volume": 4,
     "title": "Le Dauphin perdu",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 3,
@@ -552,7 +552,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -601,7 +601,7 @@
     "volume": 5,
     "title": "La Grande Migration",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 5,
@@ -755,7 +755,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [

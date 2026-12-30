@@ -8,7 +8,7 @@
     "volume": 1,
     "title": "Prisonniers de la montagne",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 3,
@@ -115,7 +115,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture assistée ; validation éditoriale humaine requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -165,7 +165,7 @@
     "volume": 1,
     "title": "La Traversée du désert",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 4,
@@ -284,7 +284,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture assistée ; validation éditoriale humaine requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -334,7 +334,7 @@
     "volume": 5,
     "title": "Le Pont de la dernière chance",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 4,
@@ -462,7 +462,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture assistée ; validation éditoriale humaine requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -512,7 +512,7 @@
     "volume": 3,
     "title": "L’Expédition du grand canyon",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 5,
@@ -682,7 +682,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture assistée ; validation éditoriale humaine requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [

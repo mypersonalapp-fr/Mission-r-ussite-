@@ -8,7 +8,7 @@
     "volume": 1,
     "title": "Le Roi et le jeune berger",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 3,
@@ -107,7 +107,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -157,7 +157,7 @@
     "volume": 2,
     "title": "Le Marchand malhonnête",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 2,
@@ -247,7 +247,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -297,7 +297,7 @@
     "volume": 3,
     "title": "Les Deux Frères et leur héritage",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 5,
@@ -439,7 +439,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -489,7 +489,7 @@
     "volume": 4,
     "title": "Le Village qui avait oublié le partage",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 4,
@@ -609,7 +609,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -659,7 +659,7 @@
     "volume": 5,
     "title": "Le Prince qui devait apprendre à écouter",
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "level": 4,
@@ -787,7 +787,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [

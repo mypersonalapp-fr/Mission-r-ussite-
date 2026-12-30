@@ -7,7 +7,7 @@
   "volume": 1,
   "title": "Le Trésor de l’île oubliée",
   "language": "fr",
-  "status": "editorial_review",
+  "status": "published",
   "version": 1,
   "original": true,
   "level": 7,
@@ -496,7 +496,7 @@
     "visual": true,
     "accessibility": true,
     "noCopy": true,
-    "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+    "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
     "date": "2026-12-30"
   },
   "questions": [

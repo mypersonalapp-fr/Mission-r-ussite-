@@ -28,3 +28,6 @@ Les 20 ouvrages réels sont rédigés : 5 aventures, 5 mystères, 5 animaux et 5
 - Chaque livre fournit la narration Web Speech par voix française du système, pas un enregistrement audio livré. Les tests utilisent une voix simulée. La base officielle ne comporte pas encore ce lot.
 
 Preuves : `bibliotheque/tests/evidence-060c-bis/`.
+
+## Autorisation de publication – 30 décembre 2026, 17 h 47 (Paris)
+Ashley a autorisé expressément la mise en ligne des vingt livres à partir des aperçus et de la recette. Relecture éditoriale assistée, sans affirmation de lecture humaine intégrale. Le contrôle final des statuts et du validateur de publication donne 20 ouvrages conformes, 84 chapitres, 15 098 mots et 21 illustrations intérieures. Les autres projets restent indisponibles. La voix de synthèse réelle et les appareils physiques restent à vérifier.

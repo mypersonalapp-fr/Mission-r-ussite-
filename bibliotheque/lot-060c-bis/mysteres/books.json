@@ -29,7 +29,7 @@
     "series": "Le Club des petits détectives",
     "volume": 1,
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "plannedChapters": 8,
@@ -268,7 +268,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -344,7 +344,7 @@
     "series": "Le Club des petits détectives",
     "volume": 2,
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "plannedChapters": 4,
@@ -484,7 +484,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -550,7 +550,7 @@
     "series": "Le Club des petits détectives",
     "volume": 3,
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "plannedChapters": 5,
@@ -714,7 +714,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -779,7 +779,7 @@
     "series": "Le Club des petits détectives",
     "volume": 4,
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "plannedChapters": 3,
@@ -892,7 +892,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
@@ -957,7 +957,7 @@
     "series": "Le Club des petits détectives",
     "volume": 5,
     "language": "fr",
-    "status": "editorial_review",
+    "status": "published",
     "version": 1,
     "original": true,
     "plannedChapters": 2,
@@ -1057,7 +1057,7 @@
       "visual": true,
       "accessibility": true,
       "noCopy": true,
-      "reviewer": "Relecture rédactionnelle assistée ; validation éditoriale Ashley requise",
+      "reviewer": "Relecture éditoriale assistée ; publication autorisée par Ashley le 30/12/2026",
       "date": "2026-12-30"
     },
     "questions": [
