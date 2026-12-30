@@ -1,0 +1,56 @@
+/* Shared passport and culture atelier only. Existing other modules unaffected. */
+.k-shell{--k-ink:#26344a;--k-line:#e4e6ed;--k-accent:#445c9f;max-width:560px;margin:0 auto;padding:10px 12px 30px;color:var(--k-ink);box-sizing:border-box;min-width:0}
+.k-shell *{box-sizing:border-box;min-width:0}
+.k-shell header{display:grid;grid-template-columns:78px 1fr 78px;align-items:center;text-align:center;gap:5px;margin:0 0 10px}
+.k-shell header strong{font-size:13px;font-weight:800}.k-shell header small{font-size:11px;color:#65728c}
+.k-shell header button{font-size:12px;white-space:nowrap;min-height:44px;padding:7px 5px}
+.k-shell h1{font-size:clamp(20px,5.3vw,25px);text-align:center;line-height:1.2;margin:8px 0;overflow-wrap:break-word}
+.k-shell h2{font-size:17px;text-align:center;margin:10px 0}
+.k-shell p{font-size:14px;line-height:1.45;margin:7px 0;overflow-wrap:break-word}
+.k-shell .k-muted{font-size:12px;color:#65728c;text-align:center;line-height:1.35}
+.k-shell button{font:inherit;font-weight:750;color:var(--k-ink);background:#fff;border:1px solid var(--k-line);border-radius:14px;min-height:44px;padding:8px;line-height:1.25;white-space:normal;overflow-wrap:break-word;box-shadow:0 2px 6px #26344a08;cursor:pointer;text-align:center}
+.k-shell button:disabled{opacity:.55;cursor:default}.k-shell button[aria-pressed=true],.k-shell .k-primary{background:var(--k-accent);color:#fff;border-color:var(--k-accent)}
+.k-shell .k-grid,.k-shell .k-toggle{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:9px 0}
+.k-shell .k-grid button{display:grid;align-content:center;justify-items:center;gap:4px;min-height:54px}
+.k-shell .k-grid small,.k-shell .k-country-head small{font-size:11px;color:#65728c;line-height:1.35}
+.k-shell .k-tile{min-height:100px;padding:9px}
+.k-shell .k-tile b{font-size:14px}
+.k-shell .k-icon{font-size:24px;line-height:1.2}
+.k-shell .k-hero{position:relative;text-align:center;margin:8px auto;max-width:330px}
+.k-shell .k-hero img{display:block;width:100%;height:100px;object-fit:cover;border-radius:14px}
+.k-shell .k-hero b{display:block;font-size:13px;margin:4px}
+.k-shell .k-card,.k-shell .k-fact,.k-shell .k-audio,.k-shell .k-feedback,.k-shell .k-country-pass{background:#fff;border:1px solid var(--k-line);border-radius:16px;padding:11px;margin:8px 0;text-align:center}
+.k-shell .k-fact small{display:block;font-size:11px;color:#65728c;font-weight:750;margin:0 0 4px}
+.k-shell .k-fact b{font-size:15px;display:block;overflow-wrap:break-word}
+.k-shell .k-fact p{font-size:13px;color:#52617a}
+.k-shell .k-grid .k-fact,.k-shell .k-grid .k-country-pass{margin:0}
+.k-shell .fl,.k-shell .k-nflag{display:block;width:auto;max-width:100%;height:48px;object-fit:contain;margin:3px auto;border-radius:4px}
+.k-shell .k-nflag{font-size:36px}
+.k-shell .k-country-head .fl{height:65px;margin:0 auto 7px}.k-shell .k-country-head b,.k-shell .k-country-pass b{display:block;font-size:15px;text-align:center}
+.k-shell .k-country-head small,.k-shell .k-country-pass small{display:block;margin:4px 0;color:#52617a;font-size:11px}
+.k-shell .k-flag-quiz .fl{height:95px;max-width:85%;margin:12px auto}
+.k-shell .k-map{max-width:350px;margin:8px auto}.k-shell .k-map svg{max-width:100%;display:block;height:auto;border-radius:14px;overflow:hidden}
+.k-shell .k-pager{display:grid;grid-template-columns:48px 1fr 48px;gap:6px;align-items:center;text-align:center;margin:8px 0}
+.k-shell .k-pager:has(#k-disc-next){grid-template-columns:48px 1fr}
+.k-shell .k-pager small{font-size:12px;color:#52617a}
+.k-shell .k-info{background:#f0f3fa;border:1px solid #dfe5f5;border-radius:12px;padding:9px;font-size:13px;line-height:1.45;text-align:center}
+.k-shell .k-stages,.k-shell .k-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:9px 0;text-align:center}
+.k-shell .k-stages span,.k-shell .k-stats div{padding:9px 3px;border-radius:10px;background:#eef0f8;font-size:11px}
+.k-shell .k-stats b,.k-shell .k-stats small{display:block}.k-shell .k-stats b{font-size:18px}.k-shell .k-stats small{font-size:10px;margin-top:3px}
+.k-shell .k-story img{height:60px;width:60px;object-fit:cover;border-radius:50%;display:block;margin:0 auto 6px}
+.k-shell .k-prompt{font-size:16px;text-align:center;font-weight:800;margin:10px 0}
+.k-shell .k-answers button:last-child:nth-child(odd){grid-column:1/-1}
+.k-shell .k-answers button{font-size:13px;min-height:48px}
+.k-shell .k-answers button .fl{height:48px}
+.k-shell .k-feedback.k-ok{background:#e8f4e9;border-color:#c5dec7}.k-shell .k-feedback.k-wrong{background:#fff3dc;border-color:#ead3a6}
+.k-shell label{display:block;font-size:13px;text-align:center;line-height:1.35}
+.k-shell input[type=search],.k-shell input[type=text],.k-shell #k-answer-text,.k-shell textarea{width:100%;max-width:100%;font:inherit;padding:9px;border-radius:10px;border:1px solid var(--k-line);margin:5px 0;box-sizing:border-box;background:#fff;color:var(--k-ink)}
+.k-shell textarea{min-height:100px;resize:vertical}
+.k-shell details{font-size:12px;color:#52617a;margin:6px 0;text-align:center}
+.k-shell details summary{padding:6px;min-height:32px;cursor:pointer}
+.k-shell #k-return,.k-shell #k-continue,.k-shell #k-show-pass,.k-shell #k-world-pass,.k-shell #k-map-toggle,.k-shell #k-zoom,.k-shell #k-save-project,.k-shell #k-text-check,.k-shell #k-tried,.k-shell #k-adult-read{width:100%}
+@media(max-width:350px){.k-shell{padding:8px}.k-shell header{grid-template-columns:64px 1fr 64px}.k-shell .k-tile{min-height:89px}.k-shell .fl{height:40px}}
+.k-shell .k-grid>.k-fact:last-child:nth-child(odd){grid-column:1/-1}
+/* The existing geography flag game's on-screen alphabet must not be hidden
+   beneath the fixed journey navigation. Do not affect mathematics keyboards. */
+body.mv-bar-visible #tnkb.fg-world-keyboard{bottom:calc(72px + env(safe-area-inset-bottom,0px));}

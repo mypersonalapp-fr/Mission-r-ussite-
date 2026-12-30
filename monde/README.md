@@ -1,0 +1,5 @@
+# Référentiel et passeport mondial communs
+
+Les 194 pays déjà présents dans `CT`, leurs drapeaux `FLG` et leurs cartes `WMAP` restent la référence de localisation et de reconnaissance. `monde-anglophone.js` enrichit uniquement les 13 identifiants ISO retenus pour l’anglais (capitales, monnaies, noms anglais, langues et exemples culturels). La fiche géographique existante utilise ce même objet, et le futur cursus de géographie peut l'étendre sans recopier les données. Le Royaume-Uni est GB ; Angleterre, Écosse, pays de Galles et Irlande du Nord sont des subdivisions, et non quatre nouveaux pays souverains du passeport.
+
+`passeport-mondial.js` utilise une seule collection par profil (`mr-world-passport-v1`, index ISO). `flag:true` indique une validation du jeu des drapeaux (nom reconnu et écrit). `english.S/A:true` indique la validation distincte du cursus d’anglais. Aucun tampon n'est converti d'une matière à l'autre. Le record historique `fg_2` est conservé mais ne sert pas à inventer des tampons rétrospectifs : l’ancien jeu ne persistait pas les identifiants pays. Les prochains acquis réels alimentent le passeport.
