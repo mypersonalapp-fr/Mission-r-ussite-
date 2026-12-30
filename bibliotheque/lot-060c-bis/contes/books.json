@@ -603,7 +603,7 @@
     "maxAge": 12,
     "kind": "wisdom",
     "plannedChapters": 4,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 12,
     "minutesMin": 5,
     "minutesMax": 9,
     "audioStatus": "browser-tts",
@@ -623,9 +623,98 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch01-1-a.webp",
+        "alt": "Les habitants gardent leurs réserves chez eux.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch01-2-a.webp",
+        "alt": "Jeanne demande un peu de farine.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch01-3-a.webp",
+        "alt": "La pluie retarde les livraisons.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch02-4-a.webp",
+        "alt": "Inès raconte la situation à sa grand-mère.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch02-5-a.webp",
+        "alt": "Inès propose son idée au comité du village.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 7,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch02-6-a.webp",
+        "alt": "Le boulanger et les habitants proposent des dons.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch03",
         "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-039.webp",
         "alt": "Les habitants se retrouvent autour d’une table et partagent leurs aliments.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 0
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch03-2-b.webp",
+        "alt": "Jeanne offre des sachets en tissu.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch03-3-b.webp",
+        "alt": "Un garçon prête des crayons à son camarade.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch04-4-b.webp",
+        "alt": "Le comité décide de poursuivre les rencontres.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch04-5-b.webp",
+        "alt": "Les voisins donnent du temps et réparent un panier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch04-6-b.webp",
+        "alt": "Les voisins conversent dans le village ensoleillé.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
@@ -773,7 +862,7 @@
     "maxAge": 12,
     "kind": "wisdom",
     "plannedChapters": 4,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 12,
     "minutesMin": 4,
     "minutesMax": 9,
     "audioStatus": "browser-tts",
@@ -793,9 +882,98 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch01-1-a.webp",
+        "alt": "Malik interrompt le jardinier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch01-2-a.webp",
+        "alt": "Le prince prépare sa grande fête.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch01-3-a.webp",
+        "alt": "Malik ne laisse pas le jardinier finir son avertissement.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch02-4-a.webp",
+        "alt": "Les adultes sécurisent les décorations dans le vent.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch02-5-a.webp",
+        "alt": "Le jardinier explique pourquoi la cour est exposée au vent.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 8,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch02-6-a.webp",
+        "alt": "La reine aide Malik à réfléchir.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch03-1-b.webp",
+        "alt": "Le prince écoute les explications du jardinier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch03-2-b.webp",
+        "alt": "Malik écoute les conseils de la cuisinière.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch03-3-b.webp",
+        "alt": "Nour explique sa déception à Malik.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch04-4-b.webp",
+        "alt": "Malik écoute les propositions lors de la réunion.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch04",
         "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-040.webp",
         "alt": "Malik prête attention aux explications du jardinier et aux autres participants.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 2
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/scenes-040/ch04-6-b.webp",
+        "alt": "Malik partage la fête avec les enfants.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }

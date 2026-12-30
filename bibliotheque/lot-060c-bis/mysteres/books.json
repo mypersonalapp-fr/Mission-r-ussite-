@@ -348,7 +348,7 @@
     "version": 1,
     "original": true,
     "plannedChapters": 4,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 12,
     "audioStatus": "browser-tts",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-002/cover.webp",
@@ -358,10 +358,99 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch01-1-a.webp",
+        "alt": "Gabriel découvre la vitrine vide.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch01-2-a.webp",
+        "alt": "Les quatre détectives observent le fil rouge.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 8,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch01-3-a.webp",
+        "alt": "Les enfants notent leurs observations.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch02-4-a.webp",
+        "alt": "Hugo montre son écharpe rouge.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch02-5-a.webp",
+        "alt": "Emma compare la laine et le fil fin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 12,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch02-6-a.webp",
+        "alt": "Mme Alice montre son chiffon rouge.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch03-2-b.webp",
+        "alt": "Noah se souvient du carton blanc.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch03",
         "src": "bibliotheque/lot-060c-bis/mysteres/illustrations/MY-002/interior.webp",
         "alt": "Le directeur et les enfants retrouvent le trophée enveloppé dans un carton de décorations.",
         "rights": "Illustration originale générée pour Mission Réussite.",
+        "consistent": true,
+        "paragraphIndex": 7
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 9,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch03-3-b.webp",
+        "alt": "Monsieur Karim explique le déplacement du carton au directeur.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch04-4-b.webp",
+        "alt": "Gabriel explique la vérité à Hugo.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch04-5-b.webp",
+        "alt": "Le directeur remet le trophée aux gagnants.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch04",
+        "paragraphIndex": 8,
+        "src": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-007/ch04-6-b.webp",
+        "alt": "Emma écrit la conclusion de leur enquête.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
     ],
