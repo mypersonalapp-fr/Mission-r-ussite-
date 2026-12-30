@@ -16,7 +16,7 @@
     "maxAge": 12,
     "kind": "wisdom",
     "plannedChapters": 3,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 9,
     "minutesMin": 3,
     "minutesMax": 6,
     "audioStatus": "browser-tts",
@@ -36,9 +36,74 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/036-scenes/scene-01.webp",
+        "alt": "Le roi Elias rencontre le jeune berger sous un olivier.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/036-scenes/scene-02.webp",
+        "alt": "Le berger explique pourquoi il partage les pâturages avec son voisin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/036-scenes/scene-03.webp",
+        "alt": "Elias invite le berger à venir au palais.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/036-scenes/scene-04.webp",
+        "alt": "Les serviteurs présentent leurs paniers de fruits au palais.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/contes/assets/illustration-036.webp",
         "alt": "Le berger choisit des pommes et le roi l’observe au palais.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 3
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 6,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/036-scenes/scene-05.webp",
+        "alt": "Le berger tient deux pommes tandis que le roi médite sur les fruits gaspillés.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/036-scenes/scene-06.webp",
+        "alt": "Elias parle à ses conseillers du partage des récoltes.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/036-scenes/scene-07.webp",
+        "alt": "Le berger retrouve ses moutons sur les collines.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 2,
+        "src": "bibliotheque/lot-060c-bis/contes/assets/036-scenes/scene-08.webp",
+        "alt": "Sans couronne, Elias discute avec les marchands au marché, près du berger.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }

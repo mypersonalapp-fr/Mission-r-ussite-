@@ -530,7 +530,7 @@
     "maxAge": 9,
     "kind": "illustrated",
     "plannedChapters": 3,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 9,
     "minutesMin": 4,
     "minutesMax": 7,
     "audioStatus": "browser-tts",
@@ -552,9 +552,74 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-01.webp",
+        "alt": "Nino nage auprès de sa mère et du groupe près de la côte.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-02.webp",
+        "alt": "Nino suit un banc de poissons argentés.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-03.webp",
+        "alt": "Le jeune dauphin reste dans l’eau libre, loin des bateaux.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-04.webp",
+        "alt": "Nino remonte respirer à la surface de la mer.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-05.webp",
+        "alt": "Nino écoute et aperçoit deux silhouettes grises au loin.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/animaux/AN-004/illustration.webp",
         "alt": "Le jeune Nino retrouve sa mère, plus grande, dans l’eau libre ; deux silhouettes de dauphins se rejoignent.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 4
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-06.webp",
+        "alt": "Nino retrouve les autres dauphins.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 1,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-07.webp",
+        "alt": "Nino reste près de sa mère lorsque les poissons passent.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-08.webp",
+        "alt": "Le jeune dauphin et ses proches explorent ensemble la mer.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }

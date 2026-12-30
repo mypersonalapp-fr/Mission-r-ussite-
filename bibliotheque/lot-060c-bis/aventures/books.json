@@ -238,7 +238,7 @@
     "maxAge": 12,
     "kind": "short-story",
     "plannedChapters": 3,
-    "plannedIllustrations": 1,
+    "plannedIllustrations": 9,
     "minutesMin": 5,
     "minutesMax": 12,
     "audioStatus": "browser-tts",
@@ -260,10 +260,75 @@
     },
     "illustrations": [
       {
+        "chapterId": "ch01",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/003-scenes/scene-01.webp",
+        "alt": "Yanis et Inès admirent les dunes par la fenêtre du minibus.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 3,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/003-scenes/scene-02.webp",
+        "alt": "Amir montre un arbuste adapté au désert aux enfants et à leur mère.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch01",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/003-scenes/scene-03.webp",
+        "alt": "Yanis se réjouit du goûter et de ses biscuits préférés.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/003-scenes/scene-04.webp",
+        "alt": "Amir s’arrête devant la route temporairement fermée.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch02",
+        "paragraphIndex": 5,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/003-scenes/scene-05.webp",
+        "alt": "Au centre d’accueil, Inès attire l’attention de Yanis sur une enfant qui attend avec sa mère.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/aventures/assets/av-031-interieur.webp",
         "alt": "Dans un centre d’accueil frais, Yanis partage son paquet de biscuits avec une petite fille et sa mère, pendant qu’Inès sourit.",
         "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true,
+        "paragraphIndex": 9
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 0,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/003-scenes/scene-06.webp",
+        "alt": "Les enfants découvrent une exposition sur les animaux du désert.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 4,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/003-scenes/scene-07.webp",
+        "alt": "Les quatre voyageurs admirent les dunes orangées au point de vue autorisé.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "consistent": true
+      },
+      {
+        "chapterId": "ch03",
+        "paragraphIndex": 8,
+        "src": "bibliotheque/lot-060c-bis/aventures/assets/003-scenes/scene-08.webp",
+        "alt": "Yanis dessine dans son carnet les deux itinéraires de leur aventure.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       }
     ],
