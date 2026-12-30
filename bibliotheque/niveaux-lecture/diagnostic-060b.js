@@ -1,0 +1,15 @@
+/* Non-certifying adaptive reading orientation, never a lock on a book. */
+(function(root){'use strict';
+const D=root.MRBOOK060B_DATA||(typeof require==='function'?require('./data-060b.js'):null);
+const KEY='mr-library-reading-060b-v1';
+function initial(){return {version:1,level:1,answers:{},complete:false,recommended:null,needsAdultCheck:false}}
+function evaluate(s){const item=D.diagnostic.find(x=>x.level===s.level);if(!item)return {error:'Niveau non défini'};const submitted=item.questions.filter(q=>Object.hasOwn(s.answers,q.id));const score=submitted.filter(q=>s.answers[q.id]===q.answer).length;return {count:submitted.length,score,total:item.questions.length}}
+function answer(s,id,option){if(!s||s.complete)return {error:'Diagnostic terminé'};const q=D.diagnostic[s.level-1]?.questions.find(q=>q.id===id);if(!q||!Number.isInteger(option)||option<0||option>=q.options.length||Object.hasOwn(s.answers,id))return {error:'Réponse invalide ou déjà enregistrée'};const next={...s,answers:{...s.answers,[id]:option}};const e=evaluate(next);
+ if(e.count===e.total){if(e.score===e.total&&next.level<10)next.level++;else{next.complete=true;next.recommended=e.score===e.total?next.level:Math.max(1,next.level-1);next.needsAdultCheck=next.recommended===1||next.recommended>=7;}}
+ return {state:next,completedLevel:e.count===e.total?{level:s.level,score:e.score,total:e.total}:null}
+}
+function result(s){if(!s?.complete)return null;return {level:s.recommended,provisional:true,requiresReadingObservation:true,needsAdultCheck:s.needsAdultCheck,bookAccess:'all',reason:'Orientation par extraits courts, à affiner par la compréhension, la lecture réelle et les préférences.'}}
+function createStore(getSave,persist){const read=()=>{const x=getSave()?.[KEY];return x?.schemaVersion===1?x:{schemaVersion:1,attempt:initial(),recommendation:null,history:[]}};function write(fn){const s=getSave();if(!s||typeof s!=='object')return false;const before=s[KEY],draft=JSON.parse(JSON.stringify(read()));if(!fn(draft))return false;s[KEY]=draft;try{if(persist()!==true)throw Error('Écriture non confirmée');return true}catch(e){if(before===undefined)delete s[KEY];else s[KEY]=before;return false}}
+return {read,submit(id,n){return write(x=>{const r=answer(x.attempt,id,n);if(r.error)return false;x.attempt=r.state;if(r.state.complete){x.recommendation=result(r.state);x.history.push({level:x.recommendation.level,date:new Date().toISOString().slice(0,10),source:'diagnostic-provisoire'})}return true})},restart(){return write(x=>{x.attempt=initial();return true})},adultRecommendation(level){if(!Number.isInteger(level)||level<1||level>10)return false;return write(x=>{x.recommendation={level,provisional:true,requiresReadingObservation:true,bookAccess:'all',source:'parent'};x.history.push({level,date:new Date().toISOString().slice(0,10),source:'parent'});return true})}}}
+const api={KEY,initial,evaluate,answer,result,createStore};root.MRBOOK060B_DIAG=api;if(typeof module!=='undefined')module.exports=api;
+})(typeof window==='undefined'?globalThis:window);

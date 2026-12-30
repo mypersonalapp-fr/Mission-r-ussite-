@@ -105,3 +105,14 @@
 #mr-library .lib-grid{gap:10px}
 #mr-library .lib-pager{margin:8px 0 4px}
 }
+
+#mr-library .lib-modes>button{background:white;border:1px solid #dfe5df;border-radius:14px;padding:9px;min-width:0;display:grid;gap:5px;text-align:center;box-shadow:0 2px 8px #18352b0b;color:inherit}
+#mr-library .lib-level-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#mr-library .lib-level-card{display:grid;gap:8px;padding:12px;background:#edf5ed;border-radius:12px;min-width:0}
+#mr-library .lib-level-card small{font-size:12px;line-height:1.35}
+#mr-library .lib-level-result{background:#e5f1e4;border-radius:12px;padding:12px;margin:10px 0}
+#mr-library .lib-diag-head h1{font-size:24px}
+#mr-library .lib-diag-passage p{font-size:18px;line-height:1.5;margin:0}
+#mr-library .lib-diag-options{display:grid;gap:10px;margin-top:12px}
+#mr-library .lib-diag-options button{min-height:44px;background:white;border:1px solid #b9d5bd;border-radius:12px;padding:10px;font-size:15px;text-align:center;color:#244738}
+#mr-library #lib-diag-error{color:#8e2626}
