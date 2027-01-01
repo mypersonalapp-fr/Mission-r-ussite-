@@ -180,7 +180,9 @@
     "all 3 banks and 3 remediations plus explicit recovery",
     "draft resume after reload",
     "separate profile B",
-    "advanced unlock only after school"
+    "advanced unlock only after school",
+    "stable bank order on resume",
+    "fixed and alternating guesses rejected in actual UI"
   ],
   "audioSimulation": true,
   "physicalVoice": false,

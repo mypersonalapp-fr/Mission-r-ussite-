@@ -1560,21 +1560,44 @@ const oral=[
   }
 ];
 const id=(n,t)=>'ESP-B-'+String(n).padStart(2,'0')+'-'+t;
-function question(row,target,group,index,tag,refA,refB){
- const reverse=(index+row.number)%2===0;
+// Deterministic, balanced position sequences independent of the target group.
+const patterns=[];
+for(let mask=0;mask<1024;mask++){
+ const p=Array.from({length:10},(_,i)=>(mask>>i)&1);
+ const ones=p.reduce((a,b)=>a+b,0),alt=p.filter((v,i)=>v===i%2).length;
+ if(ones<4||ones>6||alt<3||alt>7||/0000|1111/.test(p.join('')))continue;
+ patterns.push(p);
+}
+let mix=620201;
+for(let i=patterns.length-1;i>0;i--){
+ mix=(Math.imul(mix,1664525)+1013904223)>>>0;
+ const j=mix%(i+1);[patterns[i],patterns[j]]=[patterns[j],patterns[i]];
+}
+if(patterns.length<96)throw Error('Insufficient answer patterns');
+let patternIndex=0;
+const signatures=new Set();
+function unique(q){const key=JSON.stringify([q.kind,q.audio,q.optionAudio,q.options]);if(signatures.has(key))return false;signatures.add(key);return true;}
+function question(row,target,group,position,tag,refA,refB){
+ const reverse=position!==group;
  return {id:tag,kind:'same-group',audio:[target],options:['Mot repère 1','Mot repère 2'],optionAudio:reverse?[refB,refA]:[refA,refB],correct:reverse?1-group:group,group,feedback:row.tip};
 }
 const data=[];
 for(const r of rows){
  for(const [ti,track] of ['S','A'].entries()){
   const cid=id(r.number,track),models=ti?[r.models[2],r.models[3],r.models[0],r.models[1]]:r.models.slice();
-  const banks=Array.from({length:3},(_,b)=>Array.from({length:10},(_,i)=>{
+  const banks=Array.from({length:3},(_,b)=>{const positions=patterns[patternIndex++];return Array.from({length:10},(_,i)=>{
    const group=(i+b+ti+r.number)%2,at=ti*15+b*5+Math.floor(i/2);
    const target=r.groups[group][at],qid=cid+'-E'+(b+1)+'-'+(i+1);
-   if(ti){const same=(i+b+r.number)%2===0,other=same?group:1-group,reference=models[2*((i+b)%2)+other];return {id:qid,kind:'same-feature-pair',audio:[target,reference],options:['Même groupe','Groupes différents'],optionAudio:[],correct:same?0:1,group,feedback:r.tip};}
-   return question(r,target,group,i+b*10,qid,models[(b+i)%2*2],models[(b+i+1)%2*2+1]);
-  }));
-  const guided=models.map((w,i)=>question(r,w,i%2,i,cid+'-G'+(i+1),models[(i+2)%4-(i%2)],models[((i+2)%4-(i%2))+1]));
+   if(ti){const same=positions[i]===0,other=same?group:1-group;
+    for(let k=0;k<2;k++){const reference=models[2*((i+b+k)%2)+other],
+     q={id:qid,kind:'same-feature-pair',audio:[target,reference],options:['Même groupe','Groupes différents'],optionAudio:[],correct:same?0:1,group,feedback:r.tip};
+     if(unique(q))return q;}
+   }else{
+    for(let k=0;k<4;k++){const q=question(r,target,group,positions[i],qid,models[((b+i+(k>>1))%2)*2],models[((b+i+1+k%2)%2)*2+1]);if(unique(q))return q;}
+   }
+   throw Error('Duplicate listening item '+qid);
+  });});
+  const guided=models.map((w,i)=>question(r,w,i%2,[0,1,1,0][(i+r.number+ti)%4],cid+'-G'+(i+1),models[(i+2)%4-(i%2)],models[((i+2)%4-(i%2))+1]));
   data.push({id:cid,number:r.number,period:r.period,track,optional:track==='A',prerequisites:track==='A'?[id(r.number,'S')]:[],title:r.title,tip:r.tip,modelTask:ti?'Compare les sons dans des mots nouveaux.':'Écoute, compare et retrouve le son.',models,guided,banks});
  }
 }

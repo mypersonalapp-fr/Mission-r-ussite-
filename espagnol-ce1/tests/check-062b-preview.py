@@ -64,8 +64,11 @@ with sync_playwright() as pw:
  for i,q in enumerate(first['banks'][0][:3]):
   page.evaluate("()=>(()=>{let b=document.querySelector('#esp-adultread');let d=b.closest('details');if(d&&!d.open)d.querySelector('summary').click();b.click()})()");page.evaluate("(a)=>document.querySelector('[data-answer=\"'+a+'\"]').click()",1-q['correct'])
  assert get_record(page,first['id'])['draft']['p']==3
+ assert get_record(page,first['id'])['draft']['bankVersion']==2
+ positions_before=page.evaluate("MRESP062B_DATA.filter(c=>c.banks).map(c=>c.banks.map(b=>b.map(q=>q.correct)))")
  page.reload();page.select_option('#esp-preview-profile','B');open_course(page,first['id']);click(page,'esp-start')
  assert '4 / 10' in page.locator('.esp-sub').first.inner_text()
+ assert page.evaluate("MRESP062B_DATA.filter(c=>c.banks).map(c=>c.banks.map(b=>b.map(q=>q.correct)))")==positions_before
  quiz(page,first,0,wrong=3,start=3);assert not get_record(page,first['id']).get('mastered');evidence['failureAnswers']+=10
  remediate(page,first,0,3)
  for bi in [1,2]:
@@ -74,6 +77,17 @@ with sync_playwright() as pw:
  click(page,'esp-start');click(page,'esp-repeat');quiz(page,first,0);evidence['recoveryAnswers']+=10
  r=get_record(page,first['id']);assert r['mastered'] and r['history'][-1]['recovery'] and r['history'][-1]['reused']
  evidence['checks']+=['56 actual flows on fictitious profile A','all 3 banks and 3 remediations plus explicit recovery','draft resume after reload','separate profile B','advanced unlock only after school']
+ # Verify position-only guesses through the actual UI on an unused profile.
+ page.select_option('#esp-preview-profile','C')
+ for cid,pattern in [('ESP-B-01-S',[0]*10),('ESP-B-02-S',[i%2 for i in range(10)])]:
+  course=next(x for x in data if x['id']==cid)
+  open_course(page,cid);click(page,'esp-start')
+  for guess in pattern:
+   page.evaluate("()=>{let b=document.querySelector('#esp-adultread');let d=b.closest('details');if(d&&!d.open)d.querySelector('summary').click();b.click()}")
+   page.locator('[data-answer="'+str(guess)+'"]').click()
+  actual=get_record(page,cid)
+  assert not actual.get('mastered') and actual['best']<=7
+ evidence['checks']+=['stable bank order on resume','fixed and alternating guesses rejected in actual UI']
  c.close()
  for w,h in [(320,667),(428,926),(768,1024),(1024,768)]:
   c,page=setup(w,h);click(page,'esp-open-b');m=fit(page,'menu');page.locator('[data-course="ESP-B-01-S"]').click();l=fit(page,'lesson');click(page,'esp-start');q=fit(page,'question');click(page,'esp-play')
