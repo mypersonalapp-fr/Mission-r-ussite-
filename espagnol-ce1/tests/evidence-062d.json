@@ -1,0 +1,52 @@
+{
+  "levels": 10,
+  "answers": 100,
+  "guideCards": 288,
+  "failedAnswers": 30,
+  "recoveryAnswers": 10,
+  "widths": [
+    {
+      "width": 320,
+      "menu": 718,
+      "guide": 667,
+      "feedback": 713,
+      "quiz": 667
+    },
+    {
+      "width": 390,
+      "menu": 844,
+      "guide": 844,
+      "feedback": 844,
+      "quiz": 844
+    },
+    {
+      "width": 428,
+      "menu": 926,
+      "guide": 926,
+      "feedback": 926,
+      "quiz": 926
+    },
+    {
+      "width": 768,
+      "menu": 1024,
+      "guide": 1024,
+      "feedback": 1024,
+      "quiz": 1024
+    },
+    {
+      "width": 1024,
+      "menu": 768,
+      "guide": 768,
+      "feedback": 768,
+      "quiz": 768
+    }
+  ],
+  "checks": [
+    "three failed banks, targeted listening remediation, explicit recovery",
+    "resume after reload, profile isolation, advanced prerequisite",
+    "simulated es-ES speech gating",
+    "failed save rolls back, retry works"
+  ],
+  "physicalVoice": false,
+  "pageErrors": []
+}
