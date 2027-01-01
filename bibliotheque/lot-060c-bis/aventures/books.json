@@ -273,7 +273,7 @@
     ],
     "synopsis": "Yanis et Inès découvrent le désert lors d’une excursion encadrée. Une route fermée les oblige à revoir leur programme et à partager ce qu’ils ont avec une autre famille.",
     "structure": "Situation initiale, obstacle réaliste, choix réfléchi avec des adultes, résolution et évolution des personnages.",
-    "vocabularyNotes": "Dune : colline formée de sable. Itinéraire : chemin prévu pour rejoindre un lieu. Ressource : élément utile à la vie. Adaptation : changer son plan selon la situation.",
+    "vocabularyNotes": "Dune : colline formée de sable. Itinéraire : chemin prévu. Ressource : élément utile à la vie. Adaptation : changer son plan selon la situation. Gerboise : petit rongeur qui se déplace par bonds. Endurance : capacité à poursuivre un effort.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/aventures/assets/av-031-couverture.webp",
       "alt": "Yanis et Inès avec leurs chapeaux près d’un minibus et d’Amir, devant des dunes dorées.",
@@ -386,9 +386,9 @@
         "title": "Les dunes dorées",
         "paragraphs": [
           "Yanis n’avait jamais vu autant de sable. Par la fenêtre du minibus, les dunes ressemblaient à des vagues dorées. Sa sœur Inès comptait les quelques arbres qui apparaissaient au loin.",
-          "Ils participaient à une visite organisée avec leur mère Leïla et Amir, un accompagnateur de la région. Amir expliquait les paysages et signalait les emplacements où les visiteurs pouvaient descendre avec lui.",
+          "Ils participaient à une visite organisée avec leur mère Leïla et Amir, un accompagnateur de la région. Avant de partir, Amir avait vérifié les réserves d’eau et la météo. Il expliquait les paysages et signalait les emplacements où les visiteurs pouvaient descendre avec lui.",
           "— Comment les plantes arrivent-elles à vivre ici ? demanda Inès.",
-          "Amir leur montra un arbuste dont les petites feuilles perdaient peu d’eau. Les enfants furent étonnés : le désert n’était pas un endroit vide. Il abritait des êtres vivants qu’il fallait respecter.",
+          "Amir leur montra un arbuste dont les petites feuilles perdaient peu d’eau. Les enfants furent étonnés : les régions désertiques reçoivent peu de pluie, mais elles ne sont pas vides. Elles abritent des êtres vivants qu’il faut respecter.",
           "Le minibus devait rejoindre une halte aménagée avant les heures les plus chaudes. Yanis imagina le goûter qu’ils prendraient là-bas. Il avait apporté des biscuits qu’il adorait."
         ]
       },
@@ -399,7 +399,7 @@
           "Arrivés près d’un croisement, Amir s’arrêta. Un panneau signalait que l’accès à leur halte avait été fermé temporairement. Des travaux de sécurisation étaient en cours après des vents violents.",
           "— Oh non ! s’exclama Yanis. Nous allons rater notre promenade !",
           "Amir appela le responsable de l’excursion. Ils choisirent un itinéraire différent, vérifié par l’équipe. Leïla rappela aux enfants qu’une excursion pouvait changer si les conditions l’exigeaient.",
-          "Yanis croisa les bras. Il voulait voir les grandes dunes promises sur le programme.",
+          "Yanis croisa les bras. Il voulait voir les grandes dunes promises sur le programme. Il avait l’impression que le changement gâchait toute la journée.",
           "À quelques kilomètres, le véhicule rejoignit un petit centre d’accueil. Il y avait une salle fraîche, des toilettes et un point d’information. Plusieurs voyageurs attendaient également que les organisateurs réaménagent leurs visites.",
           "Une petite fille assise près de sa maman avait oublié son goûter. Inès montra discrètement la scène à Yanis.",
           "— Tu pourrais lui proposer un biscuit, chuchota-t-elle.",
@@ -415,7 +415,7 @@
         "title": "Une autre découverte",
         "paragraphs": [
           "Dans le centre, Amir repéra une exposition sur les animaux du désert. Une maquette permettait de voir leur vie sous le sable et près des rochers.",
-          "Yanis découvrit la gerboise, un petit animal aux grandes pattes. Inès observa des photographies d’oiseaux et posa mille questions.",
+          "Yanis découvrit la gerboise, un petit animal aux longues pattes arrière qui lui permettent de bondir. Inès observa des photographies d’oiseaux et posa mille questions.",
           "Ils rencontrèrent aussi une personne qui expliquait comment les habitants recueillaient et protégeaient leurs ressources en eau. Yanis nota dans son carnet que le désert demandait beaucoup d’attention, pas seulement de l’endurance.",
           "L’organisateur confirma qu’ils pourraient visiter une autre zone, en fin d’après-midi. L’équipe attendit que l’accompagnateur donne son accord avant de repartir.",
           "Quand ils atteignirent enfin le point de vue autorisé, les dunes prenaient une teinte orangée. La lumière faisait briller le sable.",
@@ -469,11 +469,32 @@
           "Qu’il ne faut jamais partager."
         ],
         "answer": 0
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Pourquoi Amir prévoit-il une halte avant les heures les plus chaudes ?",
+        "options": [
+          "Pour rester au frais et limiter les risques liés à la chaleur",
+          "Pour éviter les animaux",
+          "Pour arriver le dernier"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Qu’est-ce qui aide Yanis à surmonter sa déception ?",
+        "options": [
+          "Il refuse de descendre",
+          "Il partage et découvre un autre programme",
+          "Il quitte le groupe"
+        ],
+        "answer": 1
       }
     ],
     "reflection": [
       "Comment réagis-tu quand un projet change ?",
-      "Pourquoi Yanis se sent-il mieux après avoir partagé ?"
+      "Pourquoi Yanis se sent-il mieux après avoir partagé ?",
+      "Comment Amir protège-t-il le groupe sans annuler toute l’aventure ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },
@@ -654,13 +675,13 @@
         "id": "ch02",
         "title": "La barrière",
         "paragraphs": [
-          "Quand ils arrivèrent près du pont, une barrière empêchait de passer. Un panneau expliquait qu’une inspection était nécessaire après la crue récente du ruisseau.",
+          "Quand ils arrivèrent près du pont, une barrière empêchait de passer. Un panneau expliquait qu’une inspection était nécessaire après la crue récente du ruisseau, c’est-à-dire la montée de ses eaux.",
           "Zoé regarda le moulin, si proche. Elle sentit toute sa motivation disparaître.",
           "— On est arrivés trop tard ! s’écria-t-elle.",
           "Camille rappela calmement que personne ne devait franchir la barrière. Elle consulta le plan des sentiers et demanda par téléphone des informations au musée. Un autre passage autorisé existait, mais il demandait une marche supplémentaire.",
           "Malik soupira.",
           "— Je commence à être fatigué.",
-          "Émilie proposa de faire une pause avant de décider. Zoé, elle, voulait profiter de la dernière heure d’ouverture du musée.",
+          "Émilie proposa de faire une pause avant de décider. Zoé, elle, voulait profiter de la dernière heure d’ouverture du musée. Elle regarda le pont barré, puis le plan des sentiers : arriveraient-ils à temps ?",
           "— On va perdre du temps !",
           "Émilie baissa les yeux, déçue.",
           "Camille invita tout le monde à s’installer sur un banc. Elle leur rappela que l’objectif était de passer un bon moment ensemble, pas d’arriver les premiers."
@@ -675,7 +696,7 @@
           "— Tu dessines très bien, dit-elle.",
           "— Merci. Mais je ne connais pas les cartes comme Camille. Et toi, tu observes très bien le paysage.",
           "Zoé sourit. Elle comprit qu’Émilie n’essayait pas de la dépasser.",
-          "Quand ils reprirent la marche, elle demanda à Camille de lui expliquer les symboles du plan. Malik l’aida à repérer sur la carte le petit pont autorisé plus loin sur le sentier. Les adultes vérifièrent leur proposition.",
+          "Quand ils reprirent la marche, elle demanda à Camille de lui expliquer les symboles du plan. Malik l’aida à repérer sur la carte le petit pont autorisé plus loin sur le sentier. Les adultes vérifièrent leur proposition et calculèrent le temps nécessaire. Si le musée fermait avant leur arrivée, ils reviendraient un autre jour.",
           "Ensemble, ils découvrirent une aire de pique-nique et un panneau racontant l’histoire des anciens meuniers.",
           "Même si le détour ajoutait des pas, leurs découvertes rendaient le trajet intéressant."
         ]
@@ -736,11 +757,32 @@
           "Un détour autorisé et l’entraide."
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Quelle contribution permet de trouver un autre passage ?",
+        "options": [
+          "Zoé franchit la barrière",
+          "Émilie et Zoé se disputent",
+          "Malik repère le pont sur le plan, puis les adultes vérifient"
+        ],
+        "answer": 2
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi la pause est-elle utile au groupe ?",
+        "options": [
+          "Elle permet à Malik de reprendre des forces",
+          "Elle rend le pont solide",
+          "Elle supprime la pluie"
+        ],
+        "answer": 0
       }
     ],
     "reflection": [
       "Pourquoi Zoé voulait-elle tout faire seule ?",
-      "Peut-on être fier d’accomplir quelque chose avec l’aide des autres ?"
+      "Peut-on être fier d’accomplir quelque chose avec l’aide des autres ?",
+      "Comment Zoé passe-t-elle de la rivalité à la coopération ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },
@@ -954,7 +996,7 @@
         "id": "ch01",
         "title": "Promesse de découverte",
         "paragraphs": [
-          "Samuel avait affiché dans sa chambre une photographie du Grand Canyon. Depuis qu’il avait lu un livre sur les paysages américains, il rêvait d’observer ces immenses falaises colorées. Il voulait comprendre comment un paysage aussi grand avait pu se former.",
+          "Samuel avait affiché dans sa chambre une photographie du Grand Canyon, en Arizona, aux États-Unis. Depuis qu’il avait lu un livre sur les paysages américains, il rêvait d’observer ces immenses falaises colorées. Il voulait comprendre comment un paysage aussi grand avait pu se former.",
           "Quand Joseph leur annonça qu’une visite organisée du canyon était possible avec leurs familles, les amis bondirent de joie. Sarah prépara un carnet de voyage, Nathan voulut connaître la distance de la promenade et Lina choisit ses jumelles.",
           "— Nous allons faire une mission d’observation, déclara Samuel. Je veux noter cinq découvertes importantes avant de rentrer !",
           "Sarah sourit.",
@@ -970,7 +1012,7 @@
         "paragraphs": [
           "Devant le panorama, les enfants restèrent silencieux pendant un long moment. Au-dessous d’eux, le paysage s’étendait à perte de vue. Des bandes de roches rouges, orange et brunes dessinaient les reliefs.",
           "Sofia leur montra une photographie ancienne et leur demanda de comparer les couleurs visibles.",
-          "— Chaque couche de roche représente une partie de l’histoire de ce paysage, expliqua-t-elle. Pendant très longtemps, l’eau et d’autres phénomènes naturels ont contribué à façonner le canyon.",
+          "— Chaque couche de roche représente une partie de l’histoire de ce paysage, expliqua-t-elle. Pendant des millions d’années, le fleuve Colorado a creusé le canyon. La pluie, le vent et les changements de température ont aussi contribué à façonner ses parois.",
           "Elle précisa que ces changements s’étaient produits sur une très longue durée, et non en quelques années.",
           "Nathan tenta de compter les différentes bandes. Lina remarqua un oiseau au loin et Sofia lui montra une affiche expliquant les espèces de la région.",
           "Samuel nota deux découvertes dans son carnet. Puis Sarah lui proposa d’en écrire une troisième sur les couches de roche.",
@@ -996,7 +1038,7 @@
           "— Tu peux recommencer ici.",
           "— Mais tout était déjà écrit !",
           "— On était ensemble, répondit Sarah. Je me souviens de plusieurs observations.",
-          "Lina ajouta qu’elle pouvait refaire le petit dessin de l’oiseau.",
+          "Lina ajouta qu’elle pouvait refaire le petit dessin de l’oiseau. Samuel releva les yeux : peut-être que toutes ses notes n’étaient pas perdues.",
           "Joseph laissa Samuel respirer un instant. Il lui expliqua qu’un objet, même très important, ne valait pas la peine de se mettre en danger.",
           "Samuel baissa les yeux. Il savait que Joseph avait raison, même si sa colère ne disparaissait pas d’un seul coup."
         ]
@@ -1010,7 +1052,7 @@
           "Joseph leur proposa de distinguer ce qu’ils avaient observé directement et ce que Sofia leur avait expliqué. Sarah traça deux colonnes.",
           "Samuel fut étonné : en réunissant leurs souvenirs, ils avaient déjà retrouvé presque toutes ses notes.",
           "Sofia revint et leur expliqua qu’un membre du personnel avait pu retrouver le carnet dans une zone accessible aux personnes autorisées. Elle leur demanda néanmoins d’être patients : ils le récupéreraient au centre des visiteurs au retour.",
-          "Samuel sourit timidement. Mais avant de repartir, il proposa de poursuivre aussi leur carnet commun.",
+          "Samuel sourit timidement. Un poids semblait lui tomber des épaules. Mais avant de repartir, il proposa de poursuivre aussi leur carnet commun.",
           "— Finalement, je ne veux pas seulement réussir ma mission. Je voudrais qu’on réussisse la nôtre.",
           "Le groupe termina sa visite en observant un autre panorama depuis un emplacement aménagé. Sarah nota une question à vérifier une fois rentrés : « Comment reconnaît-on l’âge des roches ? »",
           "Sofia leur répondit qu’ils pourraient découvrir les méthodes utilisées par les géologues dans les ressources du parc, en compagnie de leurs adultes. Les enfants avaient trouvé une véritable question scientifique, et non simplement une réponse toute prête."
@@ -1087,12 +1129,33 @@
           "Il faut échouer à chaque aventure."
         ],
         "answer": 1
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Quel cours d’eau a contribué à creuser le Grand Canyon ?",
+        "options": [
+          "La Seine",
+          "Le Colorado",
+          "Le Nil"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Pourquoi Sarah trace-t-elle deux colonnes ?",
+        "options": [
+          "Pour distinguer les observations directes des explications reçues",
+          "Pour compter les enfants",
+          "Pour classer les sandwiches"
+        ],
+        "answer": 0
       }
     ],
     "reflection": [
       "Pourquoi Samuel était-il triste de perdre son carnet ?",
       "Quelle différence existe entre persévérance et obstination ?",
-      "Comment les amis ont-ils partagé leurs connaissances ?"
+      "Comment les amis ont-ils partagé leurs connaissances ?",
+      "Pourquoi est-il important de distinguer tes propres observations des informations données par une personne compétente ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   }

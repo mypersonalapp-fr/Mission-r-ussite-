@@ -2,7 +2,7 @@
 
 ## 01 — Le départ vers le nord
 
-Le matin est clair. Plume et Ciel ont passé une longue période loin du village où ils sont nés. Maintenant que les jours deviennent plus doux là-bas, ils reprennent la route du retour.
+Le matin est clair. Plume et Ciel, deux hirondelles rustiques, ont passé l’hiver en Afrique. Au printemps, les insectes redeviennent plus nombreux en Europe. Les deux oiseaux reprennent la route du village où ils sont nés : c’est la migration.
 
 Plume, impatient, imagine déjà le vieux préau de la ferme. Sous son toit, il se rappelle avoir appris à voler.
 
@@ -36,7 +36,7 @@ Enfin, Ciel aperçoit le clocher du village. Le ruisseau brille dans la vallée.
 
 Plume fonce vers la ferme.
 
-Mais le vieux préau a changé. Des planches neuves réparent le toit, et l’emplacement de leur ancien nid n’existe plus.
+Mais le vieux préau a changé. Des planches neuves ont remplacé les anciennes, et l’emplacement de leur ancien nid n’existe plus. Plume ne sait pas ce qui est arrivé pendant l’hiver.
 
 Plume tourne autour du bâtiment. Il est déçu.
 

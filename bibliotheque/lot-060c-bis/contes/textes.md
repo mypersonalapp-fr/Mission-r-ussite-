@@ -94,7 +94,7 @@ Ils se quittèrent ce soir-là sans se saluer.
 ## 2 — Des comptes difficiles
 Le lendemain, Daniel commença à travailler seul. Il chargea les sacs, nota les commandes et entretint le matériel avec le meunier qui les aidait depuis longtemps.
 
-Éric, de son côté, chercha un local pour son futur atelier. Il trouva un petit bâtiment près de l’école, mais le loyer était plus élevé qu’il ne l’avait imaginé. Il calcula ses dépenses et comprit qu’il aurait besoin d’économiser davantage.
+Éric, de son côté, chercha un local pour son futur atelier. Il trouva un petit bâtiment près de l’école, mais le loyer était plus élevé qu’il ne l’avait imaginé. Il calcula ses dépenses, notamment le loyer et les outils, puis comprit qu’il aurait besoin d’économiser davantage.
 
 À la fin de la semaine, Daniel avait gagné moins d’argent que prévu. Deux pièces du moulin devaient être remplacées. Il voulait réparer le matériel, mais il n’avait pas suffisamment de ressources pour racheter immédiatement la part de son frère.
 
@@ -134,7 +134,7 @@ Aucune solution n’était parfaite.
 
 — Et moi, je peux mettre de côté une somme chaque mois, ajouta Daniel. Nous devons faire un accord clair, pour qu’aucun de nous ne soit lésé.
 
-Avec l’aide du professionnel, ils choisirent de conserver provisoirement le moulin ensemble. Ils définiraient les dépenses et les revenus de manière transparente. Plus tard, lorsque Daniel pourrait financer l’achat, ils examineraient la vente de la part d’Éric dans les conditions convenues.
+Avec l’aide du professionnel, ils choisirent de conserver provisoirement le moulin ensemble. Ils définiraient par écrit les dépenses, les charges et les revenus de manière transparente, en prévoyant une réserve pour les réparations. Plus tard, lorsque Daniel pourrait financer l’achat, ils examineraient la vente de la part d’Éric dans les conditions convenues.
 
 Éric tenait néanmoins à préciser une chose.
 
@@ -147,7 +147,7 @@ L’accord ne réglait pas tout, mais il permettait à chacun de continuer à av
 ## 5 — Deux portes ouvertes
 Les mois passèrent. Le moulin reprit son rythme grâce aux réparations. Daniel gardait soigneusement les comptes et envoyait les informations à Éric.
 
-Éric, lui, loua un emplacement modeste à l’intérieur d’un atelier partagé avec d’autres artisans. Il répara d’abord quelques bicyclettes, puis acheta progressivement les outils dont il avait besoin. Il n’avait pas abandonné son rêve pour son frère ; il avait accepté de l’adapter à sa situation réelle.
+Éric, lui, loua un emplacement modeste à l’intérieur d’un atelier partagé avec d’autres artisans. Il répara d’abord quelques bicyclettes, puis acheta progressivement les outils dont il avait besoin, en gardant de l’argent pour payer les prochaines charges. Il n’avait pas abandonné son rêve pour son frère ; il avait accepté de l’adapter à sa situation réelle.
 
 Un jour, le moulin organisa une petite fête. Éric installa un stand de réparation devant la porte. Des enfants vinrent faire vérifier leurs vélos, tandis que Daniel présentait la fabrication de la farine aux familles.
 
@@ -183,7 +183,7 @@ La petite Inès trouvait cela triste. Elle se souvenait des anciennes fêtes du 
 
 Un jour, une forte pluie empêcha plusieurs marchands de livrer leurs produits. Le village n’était pas en danger, mais beaucoup de familles devaient attendre quelques jours avant de refaire leurs courses.
 
-Certains habitants découvrirent qu’ils avaient acheté trop de légumes, d’autres qu’il leur manquait du pain. Personne n’osait demander de l’aide.
+Certains habitants découvrirent qu’ils avaient acheté trop de légumes, d’autres qu’il leur manquait du pain. Personne n’osait demander de l’aide. Pendant ce temps, des légumes commençaient à s’abîmer dans quelques cuisines.
 
 ## 2 — La proposition d’Inès
 Inès raconta la situation à sa grand-mère, qui lui suggéra d’en parler au comité du village.
@@ -196,7 +196,7 @@ Un marchand protesta :
 
 — Je travaille dur. Je ne veux pas donner tout ce que je possède.
 
-— Personne ne te demande de tout donner, répondit Inès. Seulement de proposer les choses dont tu n’as pas besoin.
+— Personne ne te demande de tout donner, répondit Inès. Tu peux garder ce dont ta famille a besoin et partager seulement ce que tu choisis.
 
 Le boulanger réfléchit. Il avait préparé davantage de pains que d’habitude.
 
@@ -219,10 +219,10 @@ Jeanne sourit et choisit deux morceaux. Le lendemain, elle revint avec une pile 
 
 Un garçon qui avait reçu un crayon la semaine précédente décida d’en apporter deux à l’école.
 
-Les gestes étaient minuscules, mais ils changeaient peu à peu l’ambiance du village.
+Les gestes étaient minuscules, mais ils changeaient peu à peu l’ambiance du village. Le marchand qui avait protesté ne participa pas tout de suite. Après avoir vu les voisins s’organiser sans rien imposer, il proposa un panier de légumes.
 
 ## 4 — Le nouveau rendez-vous
-Lorsque les livraisons reprirent, personne ne souhaita fermer la table de partage.
+Lorsque les livraisons reprirent, plusieurs habitants proposèrent de continuer la table de partage. D’autres avaient besoin de temps pour s’organiser.
 
 Le comité décida d’organiser un rendez-vous chaque mois. Les dons resteraient volontaires et seraient organisés par les adultes. Une pancarte rappelait qu’une personne ne devait jamais se sentir obligée de donner ce qui lui était nécessaire.
 
@@ -255,7 +255,7 @@ Le prince choisit une place devant les arbres et demanda que toutes les décorat
 ## 2 — Une fête compliquée
 Le matin de la fête, le vent se leva. Les grandes décorations en tissu bougèrent fortement. Les adultes mirent les installations en sécurité et décidèrent de déplacer une partie des activités.
 
-Malik se mit en colère.
+Malik se mit en colère. Il était fier de sa préparation et supportait mal que son projet change.
 
 — Pourquoi personne ne m’a prévenu ?
 
@@ -267,7 +267,7 @@ Le prince se tut.
 
 Il se rappela l’avoir interrompu, mais il avait déjà oublié la raison pour laquelle le jardinier souhaitait lui parler.
 
-La fête continua dans une salle abritée. Elle fut agréable, mais plusieurs préparatifs durent être refaits.
+La fête continua dans une salle abritée. Elle fut agréable, mais plusieurs préparatifs durent être refaits. Certains serviteurs étaient fatigués et n’avaient pas pu profiter des jeux.
 
 Le soir, la reine, sa mère, lui demanda ce qu’il avait appris.
 
@@ -278,7 +278,7 @@ Le soir, la reine, sa mère, lui demanda ce qu’il avait appris.
 ## 3 — Une journée différente
 Le lendemain, Malik invita le jardinier à se promener avec lui.
 
-— Cette fois, je vais t’écouter jusqu’au bout, promit-il.
+— Cette fois, je vais t’écouter jusqu’au bout, promit-il. Je suis désolé de t’avoir interrompu hier.
 
 Le jardinier lui expliqua comment choisir les endroits les plus adaptés aux plantations et comment observer le temps.
 
@@ -293,7 +293,7 @@ Plus tard, une petite fille nommée Nour lui raconta qu’elle avait été déç
 ## 4 — La prochaine invitation
 Pour la fête suivante, Malik organisa une réunion avant de prendre ses décisions. Il écouta les propositions des adultes et celles des enfants. Il nota les besoins et expliqua les choix retenus.
 
-Toutes les idées ne furent pas réalisées. Certaines coûtaient trop cher, d’autres n’étaient pas possibles. Mais les personnes comprirent mieux les décisions du prince, parce qu’elles avaient pu s’exprimer.
+Toutes les idées ne furent pas réalisées. Certaines coûtaient trop cher, d’autres n’étaient pas possibles. Malik expliqua pourquoi et proposa des jeux pour les plus jeunes. Les personnes comprirent mieux ses décisions, parce qu’elles avaient pu s’exprimer.
 
 Le jardinier sourit lorsque Malik lui demanda son avis sur le lieu.
 

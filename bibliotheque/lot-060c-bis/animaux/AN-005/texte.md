@@ -2,7 +2,7 @@
 
 ## 01 — Quand l’herbe devient sèche
 
-Kito n’a jamais vu un paysage aussi grand que la savane de son enfance. Le matin, le ciel est limpide. Les longues herbes scintillent parfois de gouttes de rosée. Des milliers de gnous vivent dans la région, et des zèbres sont souvent proches d’eux.
+Kito n’a jamais vu un paysage aussi grand que la savane de son enfance, dans la région du Serengeti, en Afrique de l’Est. Le matin, le ciel est limpide. Les longues herbes scintillent parfois de gouttes de rosée. Des milliers de gnous vivent dans la région, et des zèbres sont souvent proches d’eux.
 
 Mais depuis plusieurs jours, le paysage change. Les herbes jaunissent. La poussière s’élève sous les sabots des animaux qui cherchent encore de quoi manger.
 
@@ -12,7 +12,7 @@ Kito entend sa mère parler avec les adultes du troupeau.
 
 — Aussi loin que l’horizon ? demande Kito.
 
-Sa mère lui explique que leur troupeau suit les ressources disponibles. Selon la saison et les pluies, certains endroits offrent de meilleures herbes et davantage d’eau.
+Sa mère lui explique que leur troupeau suit les ressources disponibles. Selon la saison et les pluies, certains endroits offrent de meilleures herbes et davantage d’eau. Les chemins et le rythme de la migration peuvent changer selon les conditions.
 
 Kito regarde la plaine. Il est à la fois impatient et un peu inquiet. Il n’a jamais parcouru une si grande distance.
 
@@ -110,7 +110,7 @@ Sa mère vient les rejoindre.
 
 Kito ne pense pas à sa taille. Il pense à la patience qu’il a apprise, à la peur qu’il a traversée et aux amis qui l’ont accompagné.
 
-Il sait qu’un autre déplacement viendra un jour, lorsque la saison changera de nouveau. La savane n’est jamais exactement la même.
+Il sait qu’un autre déplacement viendra un jour, lorsque la saison changera de nouveau. La savane n’est jamais exactement la même. Leur voyage fait partie d’un déplacement qui se répète au fil des saisons.
 
 Cette fois, il n’a plus besoin de vouloir être le premier.
 

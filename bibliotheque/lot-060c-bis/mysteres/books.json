@@ -17,11 +17,12 @@
     ],
     "synopsis": "Le cartable bleu de Noah disparaît avant son concours scientifique. Gabriel accuse Hugo, mais Emma et Maya lui rappellent que les apparences ne sont pas des preuves. Les quatre amis examinent une étiquette détachée et des témoignages avec leur maîtresse, jusqu’à retrouver le cartable et comprendre la vérité.",
     "structure": "Huit chapitres, mise en place, disparition, accusation, témoignage, indice, recherche encadrée, vérité rationnelle et réparation publique.",
-    "vocabularyNotes": "Indice, preuve, témoin, hypothèse, registre, rumeur, injustice : mots utiles pour distinguer faits et suppositions.",
+    "vocabularyNotes": "Indice : élément qui oriente une recherche. Preuve : élément qui confirme un fait. Hypothèse : explication possible à vérifier. Rumeur : information qui circule sans être vérifiée. Registre : cahier où l’on note les événements.",
     "reflection": [
       "Pourquoi une remarque blessante ne prouve-t-elle pas que quelqu’un a volé un objet ?",
       "Comment Gabriel répare-t-il son erreur ?",
-      "Que peux-tu faire si un camarade est accusé sans preuve ?"
+      "Que peux-tu faire si un camarade est accusé sans preuve ?",
+      "Quelle différence fais-tu entre reconnaître une erreur et réparer une injustice devant les personnes qui ont entendu la rumeur ?"
     ],
     "editorialId": "MY-001",
     "collectionId": "mysteres",
@@ -373,7 +374,7 @@
           "L’étiquette de Noah était un petit rectangle bleu, accroché normalement à la poignée du cartable par une ficelle. Elle portait une marque rouge, comme une trace de crayon.",
           "Emma observa la ficelle. Elle était cassée.",
           "— L’attache du cartable était déjà usée, rappela Noah.",
-          "Gabriel se rappela alors une chose. Quand ils étaient partis en récréation, madame Lenoir avait demandé de dégager l’allée près du bureau, parce que les adultes transporteraient des projets.",
+          "Gabriel se rappela alors une chose. Juste avant la récréation, madame Lenoir avait demandé de dégager l’allée près du bureau, parce que les adultes transporteraient des projets.",
           "— Peut-être qu’un adulte a soulevé ton cartable et que l’étiquette s’est détachée, proposa-t-il.",
           "La maîtresse vérifia le planning du concours. Les objets des autres classes avaient été rassemblés dans le vestiaire voisin de la salle polyvalente.",
           "— Nous allons demander à monsieur Paul, dit-elle. Lui seul saura ce qu’il a déplacé.",
@@ -398,7 +399,7 @@
           "— Lequel est à toi ? demanda Gabriel.",
           "Noah montra du doigt une étoile cousue sur le côté.",
           "— Celui-là !",
-          "Il ouvrit le cartable avec l’accord de la maîtresse. Son carnet et les dessins étaient à leur place. La maquette du pont était intacte.",
+          "Il ouvrit le cartable avec l’accord de la maîtresse. Son carnet et les dessins étaient à leur place. La maquette du pont était intacte. L’attache usée confirmait que c’était bien son sac.",
           "Noah poussa un cri de joie.",
           "Gabriel, lui, pensa aussitôt à Hugo."
         ]
@@ -431,7 +432,7 @@
           "— J’ai accusé Hugo sans preuve, dit-il à ses camarades. Je n’avais pas raison. Le cartable avait été déplacé par un adulte pour le protéger. J’ai répété mon hypothèse comme si elle était vraie, et j’ai fait du mal à Hugo.",
           "Puis il se tourna vers lui.",
           "— Je suis désolé.",
-          "Hugo hocha lentement la tête.",
+          "Hugo hocha lentement la tête. Il était soulagé d’entendre la vérité devant ses camarades, même si le souvenir des accusations lui faisait encore mal.",
           "— D’accord. Merci de l’avoir dit devant tout le monde.",
           "À midi, les enfants aidèrent Noah à transporter sa maquette jusqu’à la table du concours. Noah était un peu inquiet. Gabriel lui rappela qu’il avait travaillé dur et que cela comptait, quel que soit le résultat.",
           "Lorsque les portes de l’exposition s’ouvrirent, son pont était prêt.",
@@ -496,6 +497,46 @@
           "Il cache le cartable"
         ],
         "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Pourquoi les mains tremblantes d’Hugo ne sont-elles pas une preuve ?",
+        "options": [
+          "Il peut être bouleversé par une accusation injuste",
+          "Elles montrent qu’il tient le sac",
+          "Elles prouvent qu’il a menti"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Quelle information Maya peut-elle affirmer ?",
+        "options": [
+          "Elle a reconnu monsieur Paul",
+          "Elle a vu un gilet gris et des cartons, sans reconnaître le visage",
+          "Elle a vu Hugo voler le sac"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch05",
+        "question": "Quels indices rendent plausible le déplacement du sac par un adulte ?",
+        "options": [
+          "Le rire d’Hugo et le concours",
+          "Les dessins de Noah",
+          "L’allée à dégager, la ficelle cassée et les projets à transporter"
+        ],
+        "answer": 2
+      },
+      {
+        "chapterId": "ch07",
+        "question": "Quelle responsabilité monsieur Paul reconnaît-il ?",
+        "options": [
+          "Il aurait dû vérifier le nom et prévenir l’enseignante",
+          "Il a voulu faire perdre Noah",
+          "Il a lancé la rumeur"
+        ],
+        "answer": 0
       }
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
@@ -518,10 +559,11 @@
     ],
     "synopsis": "Une vitrine vide, un fil rouge et un trophée disparu inquiètent le club. Les enfants confrontent les indices et les informations du registre avec les adultes, sans accuser Hugo. Ils retrouvent la coupe dans un carton destiné à la cérémonie.",
     "structure": "Quatre chapitres : problème, fausse piste, recherche d’un témoignage, résolution rationnelle.",
-    "vocabularyNotes": "Vitrine, registre, témoignage, indice, cérémonie.",
+    "vocabularyNotes": "Vitrine : meuble vitré qui protège des objets. Registre : cahier où l’on note des informations. Témoignage : récit de ce que quelqu’un a vu ou entendu. Indice : détail qui aide une recherche, sans prouver seul une conclusion.",
     "reflection": [
       "En quoi le fil rouge est-il un indice, mais pas une preuve ?",
-      "Comment les adultes peuvent-ils éviter un nouveau malentendu ?"
+      "Comment les adultes peuvent-ils éviter un nouveau malentendu ?",
+      "Comment Hugo aurait-il pu se sentir si le club l’avait accusé devant toute l’école ?"
     ],
     "editorialId": "MY-002",
     "collectionId": "mysteres",
@@ -691,7 +733,7 @@
           "Madame Lenoir arriva et leur demanda de rester près du hall.",
           "— Nous allons prévenir le directeur. Vous pouvez nous aider à noter ce que vous voyez. Ne touchez pas aux objets.",
           "Emma dessina la vitrine dans son carnet. Noah nota le fil rouge. Maya écrivit l’heure à laquelle ils avaient remarqué l’absence.",
-          "Le directeur vint les écouter. Il avait prévu de présenter le trophée pendant la cérémonie. Il n'avait pourtant donné à personne l’autorisation de le déplacer."
+          "Le directeur vint les écouter. Il avait prévu de présenter le trophée pendant la cérémonie. Il n’avait pourtant donné à personne l’autorisation de le déplacer."
         ]
       },
       {
@@ -703,7 +745,7 @@
           "— Nous avons trouvé un fil rouge dans la vitrine, expliqua Noah.",
           "Hugo montra son écharpe.",
           "— Vous pouvez vérifier, si vous voulez. Elle n’est pas déchirée.",
-          "Avec l’accord de Hugo, Emma examina l’écharpe qu’il lui avait tendue. Le tissu était fait de grosses mailles de laine. Le fil de la vitrine était beaucoup plus fin.",
+          "Avec l’accord d’Hugo, Emma examina l’écharpe qu’il lui avait tendue. Le tissu était fait de grosses mailles de laine. Le fil de la vitrine était beaucoup plus fin.",
           "— Ce fil ne suffit pas à identifier quelqu’un, conclut-elle.",
           "Le directeur consulta le registre des clés. Mme Alice, responsable du matériel sportif, avait signé le registre ce matin-là. Elle revenait justement de la cour.",
           "— J’ai ouvert la vitrine pour nettoyer le trophée, expliqua-t-elle. Mais j’ai été appelée pour une urgence et je n’ai pas terminé.",
@@ -729,7 +771,7 @@
           "— Le trophée ! s’exclama Gabriel.",
           "Monsieur Karim posa le carton sur une table.",
           "— Je pensais que Mme Alice l’avait préparé pour la cérémonie. Je n’avais pas vérifié.",
-          "Mme Alice se souvint alors avoir enveloppé le trophée et l’avoir posé dans le carton pour le protéger pendant le nettoyage. Son appel l’avait distraite. Le directeur constata que le trophée n’avait pas été volé. Le registre et les témoignages concordaient."
+          "Mme Alice se souvint alors avoir enveloppé le trophée et l’avoir posé dans le carton pour le protéger pendant le nettoyage. Son appel l’avait distraite. Le directeur constata que le trophée n’avait pas été volé. Les témoignages expliquaient son déplacement, mais l’origine exacte du fil restait incertaine."
         ]
       },
       {
@@ -791,6 +833,26 @@
           "Dans un carton de décorations"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Pourquoi Gabriel ne traite-t-il pas Hugo de voleur ?",
+        "options": [
+          "Parce que le fil rouge ne constitue pas une preuve",
+          "Parce que Hugo a caché le carton",
+          "Parce que le trophée a définitivement disparu"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Qui a déplacé le carton jusqu’à la réserve ?",
+        "options": [
+          "Mme Alice",
+          "Monsieur Karim",
+          "Hugo"
+        ],
+        "answer": 1
       }
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
@@ -813,10 +875,11 @@
     ],
     "synopsis": "Une lumière bleue derrière la fenêtre d’une maison fermée éveille la curiosité des détectives. Accompagnés de monsieur André, ils consultent la mairie, écoutent un témoin et découvrent qu’un appareil de surveillance de l’humidité explique la lumière.",
     "structure": "Cinq chapitres : observation initiale, démarches autorisées, témoignage, vérification technique, conclusion et rénovation future.",
-    "vocabularyNotes": "Chantier, rénovation, dispositif, voyant, humidité, autorisation.",
+    "vocabularyNotes": "Clôture : obstacle qui délimite un terrain. Rénovation : travaux pour remettre un bâtiment en état. Inspection : vérification par un spécialiste. Humidité : présence d’eau dans l’air ou les matériaux. Voyant : petite lumière qui indique l’état d’un appareil.",
     "reflection": [
       "Pourquoi les enfants ne doivent-ils pas entrer dans un bâtiment fermé ?",
-      "Que faire lorsqu’une explication semble étrange mais que tu ne connais pas les faits ?"
+      "Que faire lorsqu’une explication semble étrange mais que tu ne connais pas les faits ?",
+      "Quelles observations seraient encore insuffisantes pour prouver qui a causé les bruits ?"
     ],
     "editorialId": "MY-003",
     "collectionId": "mysteres",
@@ -1001,7 +1064,7 @@
         "id": "ch01",
         "title": "Une lumière derrière la fenêtre",
         "paragraphs": [
-          "Sur la place des Tilleuls, une vieille maison attendait depuis longtemps d’être rénovée. Ses volets étaient fermés et un panneau indiquait que l’entrée était interdite.",
+          "Sur la place des Tilleuls, une vieille maison attendait depuis longtemps d’être rénovée. La plupart de ses volets étaient fermés, mais une fenêtre de l’étage restait visible. Un panneau indiquait que l’entrée était interdite.",
           "Un matin, Noah remarqua une lumière derrière une fenêtre du premier étage.",
           "— Quelqu’un habite là ? demanda-t-il à Maya.",
           "Gabriel leva les yeux.",
@@ -1022,7 +1085,7 @@
         "id": "ch02",
         "title": "Des traces sur le trottoir",
         "paragraphs": [
-          "Lorsqu’ils repassèrent devant la maison avec monsieur André l’après-midi, ils remarquèrent deux traces de pneus sur le trottoir humide. Un camion avait manifestement stationné près de la grille.",
+          "Lorsqu’ils repassèrent devant la maison avec monsieur André l’après-midi, ils remarquèrent deux traces de pneus sur le trottoir humide. Un camion avait peut-être stationné près de la grille, mais ils ne savaient pas quand.",
           "Noah aperçut un papier accroché au panneau. Monsieur André le lut : un chantier de rénovation avait été autorisé. Les travaux devaient commencer la semaine suivante.",
           "— Peut-être que les ouvriers ont déjà préparé quelques outils, suggéra Emma.",
           "Gabriel se demanda pourquoi personne n’en avait parlé. Il imagina un inconnu cachant une caisse mystérieuse dans le grenier.",
@@ -1066,7 +1129,7 @@
           "Le technicien ouvrit l’application de contrôle sur son téléphone. Il lança, avec l’accord du responsable, un test à distance.",
           "Les enfants restèrent derrière la clôture, avec monsieur André. La fenêtre brilla brièvement d’une petite lumière bleue, puis s’éteignit.",
           "— Voilà exactement ce que j’ai vu ! s’écria Noah.",
-          "Restait à expliquer les bruits du jardin. Le technicien leur montra le camion utilisé lors de l’inspection et les caisses d'outils déplacées pendant l'inspection.",
+          "Restait à expliquer les bruits du jardin, rapportés par les deux enfants du quartier. Le technicien confirma avoir utilisé un camion et déplacé des caisses d’outils lors de l’inspection. Cela pouvait expliquer les bruits, sans permettre de savoir exactement ce que les enfants avaient entendu.",
           "Gabriel fit une grimace.",
           "— Pas de caisse mystérieuse ?",
           "— Seulement des outils de travail ! répondit le technicien en riant."
@@ -1134,6 +1197,36 @@
           "Un appareil qui mesure l’humidité"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Que sait réellement madame Léonie ?",
+        "options": [
+          "Elle a vu la lumière bleue",
+          "Elle a identifié un coupable",
+          "Elle a vu le technicien lors de l’inspection"
+        ],
+        "answer": 2
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Comment le technicien vérifie-t-il l’origine de la lumière ?",
+        "options": [
+          "Il effectue un test à distance en présence des adultes",
+          "Il demande aux enfants d’entrer",
+          "Il éteint l’électricité du quartier"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch05",
+        "question": "Pourquoi l’enquête est-elle réussie ?",
+        "options": [
+          "Les enfants ont traversé la clôture",
+          "Ils ont recueilli des faits sans prendre de risque",
+          "Ils ont trouvé un objet magique"
+        ],
+        "answer": 1
       }
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."

@@ -456,7 +456,7 @@
     ],
     "synopsis": "Daniel et Éric héritent d’un moulin mais souhaitent suivre des voies différentes. Ils cherchent un accord respectueux.",
     "structure": "Divergence, difficulté financière, écoute, aide professionnelle puis solutions concrètes.",
-    "vocabularyNotes": "Héritage, meunier, ressources, accord, transparent, léser.",
+    "vocabularyNotes": "Héritage : biens transmis après le décès d’une personne. Meunier : personne qui transforme les grains en farine. Épargne : argent mis de côté pour plus tard. Charges : dépenses nécessaires à une activité. Accord transparent : accord dont les conditions sont connues des personnes concernées. Léser : faire subir un désavantage injuste.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-038.webp",
       "alt": "Daniel et Éric près du moulin de leur mère Rose.",
@@ -633,7 +633,7 @@
         "title": "Des comptes difficiles",
         "paragraphs": [
           "Le lendemain, Daniel commença à travailler seul. Il chargea les sacs, nota les commandes et entretint le matériel avec le meunier qui les aidait depuis longtemps.",
-          "Éric, de son côté, chercha un local pour son futur atelier. Il trouva un petit bâtiment près de l’école, mais le loyer était plus élevé qu’il ne l’avait imaginé. Il calcula ses dépenses et comprit qu’il aurait besoin d’économiser davantage.",
+          "Éric, de son côté, chercha un local pour son futur atelier. Il trouva un petit bâtiment près de l’école, mais le loyer était plus élevé qu’il ne l’avait imaginé. Il calcula ses dépenses, notamment le loyer et les outils, puis comprit qu’il aurait besoin d’économiser davantage.",
           "À la fin de la semaine, Daniel avait gagné moins d’argent que prévu. Deux pièces du moulin devaient être remplacées. Il voulait réparer le matériel, mais il n’avait pas suffisamment de ressources pour racheter immédiatement la part de son frère.",
           "— Éric ne pense qu’à lui, confia Daniel au meunier.",
           "— Lui as-tu expliqué tes difficultés ? demanda celui-ci.",
@@ -664,7 +664,7 @@
           "Aucune solution n’était parfaite.",
           "— Je pourrais chercher un atelier plus petit pour commencer, proposa Éric. Cela me laisserait du temps.",
           "— Et moi, je peux mettre de côté une somme chaque mois, ajouta Daniel. Nous devons faire un accord clair, pour qu’aucun de nous ne soit lésé.",
-          "Avec l’aide du professionnel, ils choisirent de conserver provisoirement le moulin ensemble. Ils définiraient les dépenses et les revenus de manière transparente. Plus tard, lorsque Daniel pourrait financer l’achat, ils examineraient la vente de la part d’Éric dans les conditions convenues.",
+          "Avec l’aide du professionnel, ils choisirent de conserver provisoirement le moulin ensemble. Ils définiraient par écrit les dépenses, les charges et les revenus de manière transparente, en prévoyant une réserve pour les réparations. Plus tard, lorsque Daniel pourrait financer l’achat, ils examineraient la vente de la part d’Éric dans les conditions convenues.",
           "Éric tenait néanmoins à préciser une chose.",
           "— Si le projet ne fonctionne pas, nous devrons en reparler. Je ne veux pas que tu promettes quelque chose d’impossible.",
           "Daniel acquiesça.",
@@ -676,7 +676,7 @@
         "title": "Deux portes ouvertes",
         "paragraphs": [
           "Les mois passèrent. Le moulin reprit son rythme grâce aux réparations. Daniel gardait soigneusement les comptes et envoyait les informations à Éric.",
-          "Éric, lui, loua un emplacement modeste à l’intérieur d’un atelier partagé avec d’autres artisans. Il répara d’abord quelques bicyclettes, puis acheta progressivement les outils dont il avait besoin. Il n’avait pas abandonné son rêve pour son frère ; il avait accepté de l’adapter à sa situation réelle.",
+          "Éric, lui, loua un emplacement modeste à l’intérieur d’un atelier partagé avec d’autres artisans. Il répara d’abord quelques bicyclettes, puis acheta progressivement les outils dont il avait besoin, en gardant de l’argent pour payer les prochaines charges. Il n’avait pas abandonné son rêve pour son frère ; il avait accepté de l’adapter à sa situation réelle.",
           "Un jour, le moulin organisa une petite fête. Éric installa un stand de réparation devant la porte. Des enfants vinrent faire vérifier leurs vélos, tandis que Daniel présentait la fabrication de la farine aux familles.",
           "Une petite fille leur demanda :",
           "— Vous travaillez ensemble ?",
@@ -732,11 +732,32 @@
           "Ils ont vendu toutes leurs affaires"
         ],
         "answer": 1
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi Éric ne loue-t-il pas immédiatement le local près de l’école ?",
+        "options": [
+          "Le loyer est trop élevé pour ses moyens",
+          "Il ne veut plus réparer de vélos",
+          "Daniel lui interdit de travailler"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Quelle précaution protège les deux frères ?",
+        "options": [
+          "Promettre un achat impossible",
+          "Établir les conditions par écrit et prévoir les dépenses",
+          "Ignorer la valeur du moulin"
+        ],
+        "answer": 1
       }
     ],
     "reflection": [
       "Est-il possible d’aimer sa famille et de poursuivre un rêve différent ?",
-      "Qu’est-ce qu’un accord juste pour les deux frères ?"
+      "Qu’est-ce qu’un accord juste pour les deux frères ?",
+      "Pourquoi garder une réserve avant d’acheter du matériel peut-il aider Éric à réaliser son rêve ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },
@@ -768,7 +789,7 @@
     ],
     "synopsis": "Inès propose aux habitants de Bellecombe une table de dons volontaires quand les livraisons sont retardées.",
     "structure": "Une difficulté concrète, une proposition réfléchie, entraide progressive et rendez-vous durable.",
-    "vocabularyNotes": "Farine, livraison, don, volontaire, solidarité.",
+    "vocabularyNotes": "Livraison : transport de produits jusqu’à un lieu. Don : chose offerte librement. Volontaire : qui choisit de participer. Solidarité : entraide entre personnes. Horticultrice : personne qui cultive des plantes.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-039.webp",
       "alt": "Inès et les habitants de Bellecombe au village.",
@@ -904,7 +925,7 @@
           "Quand un enfant oubliait son crayon, personne ne voulait lui en prêter un.",
           "La petite Inès trouvait cela triste. Elle se souvenait des anciennes fêtes du village, pendant lesquelles tout le monde préparait ensemble de grandes tables.",
           "Un jour, une forte pluie empêcha plusieurs marchands de livrer leurs produits. Le village n’était pas en danger, mais beaucoup de familles devaient attendre quelques jours avant de refaire leurs courses.",
-          "Certains habitants découvrirent qu’ils avaient acheté trop de légumes, d’autres qu’il leur manquait du pain. Personne n’osait demander de l’aide."
+          "Certains habitants découvrirent qu’ils avaient acheté trop de légumes, d’autres qu’il leur manquait du pain. Personne n’osait demander de l’aide. Pendant ce temps, des légumes commençaient à s’abîmer dans quelques cuisines."
         ]
       },
       {
@@ -916,7 +937,7 @@
           "— Si chacun apportait ce qu’il peut partager, nous aurions moins besoin de jeter de la nourriture.",
           "Un marchand protesta :",
           "— Je travaille dur. Je ne veux pas donner tout ce que je possède.",
-          "— Personne ne te demande de tout donner, répondit Inès. Seulement de proposer les choses dont tu n’as pas besoin.",
+          "— Personne ne te demande de tout donner, répondit Inès. Tu peux garder ce dont ta famille a besoin et partager seulement ce que tu choisis.",
           "Le boulanger réfléchit. Il avait préparé davantage de pains que d’habitude.",
           "— Je pourrais apporter le pain restant de ma boutique, proposa-t-il.",
           "Une horticultrice accepta de donner quelques légumes. Un homme qui n’avait presque rien à partager proposa de transporter les paniers.",
@@ -933,14 +954,14 @@
           "— Ce n’est pas obligatoire, dit le boulanger. Tu peux prendre du pain.",
           "Jeanne sourit et choisit deux morceaux. Le lendemain, elle revint avec une pile de petits sachets en tissu qu’elle avait cousus. Les habitants s’en servirent pour transporter les légumes.",
           "Un garçon qui avait reçu un crayon la semaine précédente décida d’en apporter deux à l’école.",
-          "Les gestes étaient minuscules, mais ils changeaient peu à peu l’ambiance du village."
+          "Les gestes étaient minuscules, mais ils changeaient peu à peu l’ambiance du village. Le marchand qui avait protesté ne participa pas tout de suite. Après avoir vu les voisins s’organiser sans rien imposer, il proposa un panier de légumes."
         ]
       },
       {
         "id": "ch04",
         "title": "Le nouveau rendez-vous",
         "paragraphs": [
-          "Lorsque les livraisons reprirent, personne ne souhaita fermer la table de partage.",
+          "Lorsque les livraisons reprirent, plusieurs habitants proposèrent de continuer la table de partage. D’autres avaient besoin de temps pour s’organiser.",
           "Le comité décida d’organiser un rendez-vous chaque mois. Les dons resteraient volontaires et seraient organisés par les adultes. Une pancarte rappelait qu’une personne ne devait jamais se sentir obligée de donner ce qui lui était nécessaire.",
           "Inès observa des voisins s’entraider. Certains donnaient des aliments, d’autres réparaient un panier, rangeaient les tables ou donnaient du temps.",
           "Elle comprit qu’il existait plusieurs façons de partager. Une personne pouvait avoir besoin d’aide aujourd’hui et devenir une aide précieuse demain.",
@@ -991,11 +1012,32 @@
           "Des sachets en tissu"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Pourquoi la table de partage peut-elle durer ?",
+        "options": [
+          "Parce que les dons sont obligatoires",
+          "Parce que chacun peut contribuer librement et selon ses moyens",
+          "Parce que les livraisons ne reprendront jamais"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Quelle conséquence a le manque de partage ?",
+        "options": [
+          "Des aliments risquent d’être gaspillés tandis que d’autres en manquent",
+          "Tout le monde reçoit assez de pain",
+          "Les voisins se parlent davantage"
+        ],
+        "answer": 0
       }
     ],
     "reflection": [
       "Comment peut-on aider si l’on n’a pas d’objet à donner ?",
-      "Pourquoi peut-on recevoir de l’aide sans avoir à rendre quelque chose immédiatement ?"
+      "Pourquoi peut-on recevoir de l’aide sans avoir à rendre quelque chose immédiatement ?",
+      "À quoi reconnais-tu une générosité qui respecte les besoins de chacun ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },
@@ -1027,7 +1069,7 @@
     ],
     "synopsis": "Le prince Malik organise une fête sans écouter les personnes qui l’entourent, puis apprend à décider avec elles.",
     "structure": "Décision précipitée, difficulté, écoute des personnes concernées, nouvelle organisation.",
-    "vocabularyNotes": "Altesse, préparatifs, exposé, proposition, concertation.",
+    "vocabularyNotes": "Altesse : titre utilisé pour s’adresser à un prince. Préparatifs : choses à faire avant un événement. Exposé au vent : endroit où le vent souffle librement. Proposition : idée présentée aux autres. Concertation : échange d’idées avant de décider.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-040.webp",
       "alt": "Malik, jeune prince, dans le jardin du palais.",
@@ -1178,13 +1220,13 @@
         "title": "Une fête compliquée",
         "paragraphs": [
           "Le matin de la fête, le vent se leva. Les grandes décorations en tissu bougèrent fortement. Les adultes mirent les installations en sécurité et décidèrent de déplacer une partie des activités.",
-          "Malik se mit en colère.",
+          "Malik se mit en colère. Il était fier de sa préparation et supportait mal que son projet change.",
           "— Pourquoi personne ne m’a prévenu ?",
           "Le jardinier s’approcha.",
           "— J’ai essayé de vous expliquer que cette cour est exposée au vent.",
           "Le prince se tut.",
           "Il se rappela l’avoir interrompu, mais il avait déjà oublié la raison pour laquelle le jardinier souhaitait lui parler.",
-          "La fête continua dans une salle abritée. Elle fut agréable, mais plusieurs préparatifs durent être refaits.",
+          "La fête continua dans une salle abritée. Elle fut agréable, mais plusieurs préparatifs durent être refaits. Certains serviteurs étaient fatigués et n’avaient pas pu profiter des jeux.",
           "Le soir, la reine, sa mère, lui demanda ce qu’il avait appris.",
           "— Que le vent peut tout compliquer !",
           "— Et que les personnes qui connaissent leur métier ont parfois des informations que tu ne connais pas, répondit-elle."
@@ -1195,7 +1237,7 @@
         "title": "Une journée différente",
         "paragraphs": [
           "Le lendemain, Malik invita le jardinier à se promener avec lui.",
-          "— Cette fois, je vais t’écouter jusqu’au bout, promit-il.",
+          "— Cette fois, je vais t’écouter jusqu’au bout, promit-il. Je suis désolé de t’avoir interrompu hier.",
           "Le jardinier lui expliqua comment choisir les endroits les plus adaptés aux plantations et comment observer le temps.",
           "Malik posa des questions. Parfois, il savait déjà une partie de la réponse, mais il attendit que le jardinier termine sa phrase.",
           "Ils rencontrèrent ensuite la cuisinière. Elle lui expliqua qu’une fête devait aussi tenir compte du nombre de personnes et des aliments disponibles.",
@@ -1208,7 +1250,7 @@
         "title": "La prochaine invitation",
         "paragraphs": [
           "Pour la fête suivante, Malik organisa une réunion avant de prendre ses décisions. Il écouta les propositions des adultes et celles des enfants. Il nota les besoins et expliqua les choix retenus.",
-          "Toutes les idées ne furent pas réalisées. Certaines coûtaient trop cher, d’autres n’étaient pas possibles. Mais les personnes comprirent mieux les décisions du prince, parce qu’elles avaient pu s’exprimer.",
+          "Toutes les idées ne furent pas réalisées. Certaines coûtaient trop cher, d’autres n’étaient pas possibles. Malik expliqua pourquoi et proposa des jeux pour les plus jeunes. Les personnes comprirent mieux ses décisions, parce qu’elles avaient pu s’exprimer.",
           "Le jardinier sourit lorsque Malik lui demanda son avis sur le lieu.",
           "— Vous commencez à écouter pour de vrai.",
           "Malik se sentait fier, sans avoir besoin d’être celui qui parlait le plus.",
@@ -1258,11 +1300,32 @@
           "Il écoute les propositions avant de décider"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Quelle attitude montre que Malik commence à changer ?",
+        "options": [
+          "Il interrompt encore le jardinier",
+          "Il annule les explications",
+          "Il s’excuse et attend la fin des réponses"
+        ],
+        "answer": 2
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi les serviteurs doivent-ils refaire certains préparatifs ?",
+        "options": [
+          "Malik n’a pas tenu compte de l’avertissement du jardinier",
+          "Ils ont perdu les invitations",
+          "La reine annule la fête"
+        ],
+        "answer": 0
       }
     ],
     "reflection": [
       "Pourquoi faut-il laisser quelqu’un terminer sa phrase ?",
-      "Comment prendre une décision si toutes les idées ne sont pas réalisables ?"
+      "Comment prendre une décision si toutes les idées ne sont pas réalisables ?",
+      "Comment expliquer un refus tout en respectant l’idée proposée ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   }

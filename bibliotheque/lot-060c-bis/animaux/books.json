@@ -442,7 +442,7 @@
     ],
     "synopsis": "Après la mauvaise saison, Plume et Ciel reviennent vers le village où ils ont grandi. Leur ancien abri a changé. Ensemble, ils trouvent un nouveau lieu et apprennent à accueillir le changement.",
     "structure": "Récit de fiction animalière original, découverte et difficulté, action raisonnée et dénouement complet. Animaux imaginés pouvant parler ; ce ne sont pas des documentaires.",
-    "vocabularyNotes": "Migration : déplacement saisonnier de certains animaux. Corniche : partie qui dépasse d’un mur. Poutre : pièce longue qui soutient un toit. Boulette : petite boule.",
+    "vocabularyNotes": "Migration : déplacement saisonnier de certains animaux. Corniche : partie qui dépasse d’un mur. Poutre : pièce longue qui soutient un toit. Boulette : petite boule. Rafale : coup de vent soudain. Hirondelle rustique : oiseau migrateur qui se nourrit d’insectes.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/animaux/AN-003/couverture.webp",
       "alt": "Deux hirondelles rustiques, Plume à gorge rousse, Ciel à gorge un peu plus pâle et une petite plume blanche à l’aile, au-dessus d’un village printanier et de sa grange.",
@@ -572,7 +572,7 @@
         "id": "ch01",
         "title": "Le départ vers le nord",
         "paragraphs": [
-          "Le matin est clair. Plume et Ciel ont passé une longue période loin du village où ils sont nés. Maintenant que les jours deviennent plus doux là-bas, ils reprennent la route du retour.",
+          "Le matin est clair. Plume et Ciel, deux hirondelles rustiques, ont passé l’hiver en Afrique. Au printemps, les insectes redeviennent plus nombreux en Europe. Les deux oiseaux reprennent la route du village où ils sont nés : c’est la migration.",
           "Plume, impatient, imagine déjà le vieux préau de la ferme. Sous son toit, il se rappelle avoir appris à voler.",
           "— Nous y serons bientôt, s’enthousiasme-t-il.",
           "Ciel observe les nuages. Le voyage est encore long. Ils doivent garder des forces, se nourrir et trouver des endroits paisibles pour se poser.",
@@ -599,7 +599,7 @@
         "paragraphs": [
           "Enfin, Ciel aperçoit le clocher du village. Le ruisseau brille dans la vallée. Les fleurs sont revenues dans les jardins.",
           "Plume fonce vers la ferme.",
-          "Mais le vieux préau a changé. Des planches neuves ont remplacé les anciennes, et l’emplacement de leur ancien nid n’existe plus.",
+          "Mais le vieux préau a changé. Des planches neuves ont remplacé les anciennes, et l’emplacement de leur ancien nid n’existe plus. Plume ne sait pas ce qui est arrivé pendant l’hiver.",
           "Plume tourne autour du bâtiment. Il est déçu.",
           "— Ce n’est plus comme avant, dit-il.",
           "Ciel regarde une autre partie de la ferme. Une grange ouverte, plus loin, possède une poutre abritée du vent. D’autres hirondelles y entrent et en sortent.",
@@ -665,11 +665,32 @@
           "Il accepte un nouvel abri"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Pourquoi les hirondelles cherchent-elles un autre endroit ?",
+        "options": [
+          "Elles ont perdu le chemin",
+          "L’ancien emplacement du nid a disparu",
+          "Elles ne savent plus voler"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Pourquoi le printemps leur offre-t-il de meilleures conditions en Europe ?",
+        "options": [
+          "Parce que les insectes sont plus nombreux",
+          "Parce que la neige recouvre les nids",
+          "Parce qu’elles ne mangent plus"
+        ],
+        "answer": 0
       }
     ],
     "reflection": [
       "Qu’est-ce qui t’a aidé à t’adapter à un changement ?",
-      "Pourquoi se reposer peut-il aider à atteindre un objectif ?"
+      "Pourquoi se reposer peut-il aider à atteindre un objectif ?",
+      "Quelles différences y a-t-il entre les comportements réels des hirondelles et les dialogues imaginés ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },
@@ -944,7 +965,7 @@
     ],
     "synopsis": "Kito, un jeune gnou, découvre son premier grand déplacement avec le troupeau. La chaleur, la poussière et les imprévus mettent sa patience à l’épreuve. Il comprend pourquoi les plus expérimentés choisissent de protéger le groupe plutôt que de courir vers l’inconnu.",
     "structure": "Récit de fiction animalière original, découverte et difficulté, action raisonnée et dénouement complet. Animaux imaginés pouvant parler ; ce ne sont pas des documentaires.",
-    "vocabularyNotes": "Ressources : ce qui est disponible pour répondre aux besoins. Migration : déplacement saisonnier. Rafale : coup de vent soudain. Courant : mouvement de l’eau. Persévérance : continuer malgré la difficulté.",
+    "vocabularyNotes": "Ressources : ce qui permet de répondre aux besoins. Migration : déplacement saisonnier. Savane : vaste paysage où les herbes dominent, parfois avec des arbres. Rafale : coup de vent soudain. Courant : mouvement de l’eau. Persévérance : continuer malgré la difficulté.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/animaux/AN-005/couverture.webp",
       "alt": "Kito, jeune gnou gris brun à petite crinière noire et cornes courtes, accompagné de sa mère adulte et de Sana légèrement plus brune devant un troupeau de gnous et de zèbres dans la savane.",
@@ -1108,12 +1129,12 @@
         "id": "ch01",
         "title": "Quand l’herbe devient sèche",
         "paragraphs": [
-          "Kito n’a jamais vu un paysage aussi grand que la savane de son enfance. Le matin, le ciel est limpide. Les longues herbes scintillent parfois de gouttes de rosée. Des milliers de gnous vivent dans la région, et des zèbres sont souvent proches d’eux.",
+          "Kito n’a jamais vu un paysage aussi grand que la savane de son enfance, dans la région du Serengeti, en Afrique de l’Est. Le matin, le ciel est limpide. Les longues herbes scintillent parfois de gouttes de rosée. Des milliers de gnous vivent dans la région, et des zèbres sont souvent proches d’eux.",
           "Mais depuis plusieurs jours, le paysage change. Les herbes jaunissent. La poussière s’élève sous les sabots des animaux qui cherchent encore de quoi manger.",
           "Kito entend sa mère parler avec les adultes du troupeau.",
           "— Nous devons nous déplacer vers des terres plus vertes.",
           "— Aussi loin que l’horizon ? demande Kito.",
-          "Sa mère lui explique que leur troupeau suit les ressources disponibles. Selon la saison et les pluies, certains endroits offrent de meilleures herbes et davantage d’eau.",
+          "Sa mère lui explique que leur troupeau suit les ressources disponibles. Selon la saison et les pluies, certains endroits offrent de meilleures herbes et davantage d’eau. Les chemins et le rythme de la migration peuvent changer selon les conditions.",
           "Kito regarde la plaine. Il est à la fois impatient et un peu inquiet. Il n’a jamais parcouru une si grande distance.",
           "Sana, une jeune femelle gnou, vient se placer près de lui.",
           "— Nous serons ensemble. Ce sera notre première grande migration !",
@@ -1182,7 +1203,7 @@
           "Sa mère vient les rejoindre.",
           "— Tu as beaucoup grandi pendant ce voyage, lui dit-elle.",
           "Kito ne pense pas à sa taille. Il pense à la patience qu’il a apprise, à la peur qu’il a traversée et aux amis qui l’ont accompagné.",
-          "Il sait qu’un autre déplacement viendra un jour, lorsque la saison changera de nouveau. La savane n’est jamais exactement la même.",
+          "Il sait qu’un autre déplacement viendra un jour, lorsque la saison changera de nouveau. La savane n’est jamais exactement la même. Leur voyage fait partie d’un déplacement qui se répète au fil des saisons.",
           "Cette fois, il n’a plus besoin de vouloir être le premier.",
           "La grande migration lui a montré une chose : avancer ensemble, ce n’est pas avancer moins bien. C’est se donner la chance de poursuivre le voyage."
         ]
@@ -1230,11 +1251,32 @@
           "Avancer ensemble et patienter aide à atteindre un but"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi le troupeau choisit-il un détour ?",
+        "options": [
+          "Pour éviter un passage trop abrupt",
+          "Pour chercher un nid",
+          "Pour quitter les jeunes"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch04",
+        "question": "Pourquoi les gnous patientent-ils près du cours d’eau ?",
+        "options": [
+          "Ils veulent dormir toute la saison",
+          "Le courant et les conditions du passage demandent de la prudence",
+          "Ils ont oublié leur chemin"
+        ],
+        "answer": 1
       }
     ],
     "reflection": [
       "Raconte un moment où tu as progressé grâce à ta patience.",
-      "Pourquoi Kito ne considère-t-il plus les détours comme une perte de temps ?"
+      "Pourquoi Kito ne considère-t-il plus les détours comme une perte de temps ?",
+      "Qu’est-ce qui, dans les déplacements des gnous, correspond à un fait réel ? Qu’est-ce qui a été imaginé pour raconter les émotions de Kito ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   }

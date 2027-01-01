@@ -30,7 +30,7 @@
   ],
   "synopsis": "En vacances chez son grand-père Joseph, Samuel découvre une ancienne carte. Avec Sarah, Nathan et Lina, il rejoint une île protégée, accompagnés par des adultes. Victor Delmas, un ancien associé de Joseph, convoite le coffre du gardien Émile Marin. Les jeunes explorateurs devront choisir entre la gloire et la loyauté et découvriront la richesse de la mémoire partagée.",
   "structure": "Intrigue originale, énigme rationnelle, fausses pistes, trahison, choix collectif et résolution auprès des professionnels du patrimoine.",
-  "vocabularyNotes": "Dix mots utiles expliqués en contexte ; réflexion sur les indices, les émotions, la loyauté et la prudence.",
+  "vocabularyNotes": "Boussole : instrument qui indique une direction. Repère : signe permettant de s’orienter. Registre : cahier où l’on note des événements. Inventaire : liste détaillée d’objets. Patrimoine : biens et souvenirs transmis d’une génération à l’autre. Hypothèse : idée à vérifier. Loyauté : fidélité et honnêteté envers les autres.",
   "cover": {
     "src": "bibliotheque/aventures/manuscrits/AV-001/illustrations/couverture.webp",
     "alt": "Samuel, Sarah, Nathan, Lina et Joseph devant le phare sur une île, avec une carte.",
@@ -550,7 +550,7 @@
         "— Non, répondit Samuel trop rapidement.",
         "La phrase lui resta dans la gorge. Il regarda son sandwich, soudain moins appétissant.",
         "Lina parlait des oiseaux. Nathan racontait une plaisanterie. Personne n’avait remarqué la petite hésitation de Samuel, sauf Sarah, qui fronça légèrement les sourcils.",
-        "À la salle d’accueil, monsieur Dumas ouvrit un grand registre relié. Sur une page datée de plusieurs décennies auparavant, une note indiquait qu’Émile avait confié ses souvenirs au responsable du dépôt.",
+        "À la salle d’accueil, monsieur Dumas ouvrit un grand registre relié. Sur une page datée de plusieurs décennies auparavant, une note indiquait qu’Émile avait confié ses souvenirs au responsable du dépôt. Le gardien autorisa Joseph et Sarah à en garder une copie et une photographie.",
         "Puis une autre ligne apparut, écrite plus tard : « Caisse confiée jusqu’à l’inventaire. »",
         "Samuel se redressa. Le coffre pouvait bien être dans ce bâtiment. Mais sa découverte était encore loin d’être certaine."
       ]
@@ -559,7 +559,7 @@
       "id": "ch07",
       "title": "Une dispute inattendue",
       "paragraphs": [
-        "Quand le groupe ressortit de la salle d’accueil, Sarah proposa de rassembler toutes les observations dans un seul carnet.",
+        "Avant de quitter la salle d’accueil, Sarah proposa de rassembler toutes les observations dans un seul carnet.",
         "— Nous avons le symbole du bateau, les initiales possibles d’Émile et le dépôt.",
         "Samuel sentit ses joues chauffer.",
         "— Et toi, Samuel, qu’as-tu noté ? demanda Nathan.",
@@ -590,7 +590,7 @@
         "Samuel recopia son indice dans le carnet commun. Il relut la lettre d’Émile et dit :",
         "— Si la ligne mène au jardin, peut-être que le coffre a été déplacé là où la lumière du phare arrivait autrefois.",
         "Sarah ajouta un point d’interrogation. Un indice ne faisait pas une certitude.",
-        "Au moment de repartir, Joseph chercha la copie de la page du registre qu’ils avaient reçue du musée.",
+        "Au moment de repartir, Joseph chercha la copie de la page du registre que monsieur Dumas leur avait confiée.",
         "Elle n’était plus dans la pochette.",
         "— Quelqu’un l’a prise ? demanda-t-il.",
         "Le rire s’arrêta aussitôt."
@@ -668,7 +668,7 @@
       "paragraphs": [
         "Dans la salle d’accueil, Victor était installé sur une chaise, sa cheville protégée par les secouristes. Il paraissait fatigué et honteux.",
         "Monsieur Dumas lui rappela qu’il avait franchi un espace interdit. Un rapport serait transmis au musée et au responsable de l’île. Victor ne participerait plus à la recherche.",
-        "— J’ai cru que je pourrais trouver le coffre avant vous, avoua-t-il. J’avais besoin d’argent et je pensais que certains objets valaient beaucoup.",
+        "— J’ai cru que je pourrais trouver le coffre avant vous, avoua-t-il. J’avais besoin d’argent et je pensais que certains objets valaient beaucoup. J’ai préféré cacher mes intentions plutôt que vous demander de l’aide.",
         "Joseph s’assit en face de lui.",
         "— Il y a vingt ans, tu m’as fait la même promesse. Tu savais que ces souvenirs n’étaient pas à vendre.",
         "Victor baissa la tête.",
@@ -843,12 +843,114 @@
         "La réussite partagée a autant de valeur"
       ],
       "answer": 2
+    },
+    {
+      "chapterId": "ch02",
+      "question": "Pourquoi Sarah propose-t-elle de photographier la carte ?",
+      "options": [
+        "Pour conserver les informations si le papier est abîmé",
+        "Pour la vendre",
+        "Pour faire croire à un trésor d’or"
+      ],
+      "answer": 0
+    },
+    {
+      "chapterId": "ch05",
+      "question": "Quel indice est confirmé par monsieur Dumas ?",
+      "options": [
+        "La croix désigne sûrement le coffre",
+        "L’étoile correspond à un ancien point de vue",
+        "Victor connaît déjà la cachette"
+      ],
+      "answer": 1
+    },
+    {
+      "chapterId": "ch06",
+      "question": "Pourquoi Samuel cache-t-il son observation ?",
+      "options": [
+        "Il ne sait pas écrire",
+        "Joseph lui a interdit d’en parler",
+        "Il veut être reconnu comme le meilleur explorateur"
+      ],
+      "answer": 2
+    },
+    {
+      "chapterId": "ch07",
+      "question": "Comment Samuel répare-t-il son geste ?",
+      "options": [
+        "Il partage son indice dans le carnet commun",
+        "Il déchire la carte",
+        "Il accuse Nathan"
+      ],
+      "answer": 0
+    },
+    {
+      "chapterId": "ch08",
+      "question": "Pourquoi le coin bleu ne suffit-il pas à accuser Victor ?",
+      "options": [
+        "Le papier est invisible",
+        "D’autres documents peuvent avoir la même bordure",
+        "Victor avait quitté l’île"
+      ],
+      "answer": 1
+    },
+    {
+      "chapterId": "ch09",
+      "question": "Comment les enfants peuvent-ils aider Victor sans danger ?",
+      "options": [
+        "Franchir la barrière à sa suite",
+        "Se séparer pour le retrouver",
+        "Alerter le gardien et rester avec Joseph"
+      ],
+      "answer": 2
+    },
+    {
+      "chapterId": "ch10",
+      "question": "Quelle différence Joseph fait-il entre aider et faire confiance ?",
+      "options": [
+        "On peut aider tout en posant des limites",
+        "Il faut toujours croire une promesse",
+        "On ne doit jamais aider quelqu’un qui a menti"
+      ],
+      "answer": 0
+    },
+    {
+      "chapterId": "ch11",
+      "question": "Quel élément confirme l’hypothèse concernant la caisse ?",
+      "options": [
+        "Sa couleur rouge",
+        "Le numéro correspondant au registre",
+        "L’âge de Samuel"
+      ],
+      "answer": 1
+    },
+    {
+      "chapterId": "ch03",
+      "question": "Quelle règle madame Moreau impose-t-elle pour toute découverte ?",
+      "options": [
+        "La laisser en place et la signaler aux adultes",
+        "L’emporter pour la vendre",
+        "La cacher dans un sac"
+      ],
+      "answer": 0
+    },
+    {
+      "chapterId": "ch04",
+      "question": "Pourquoi Joseph utilise-t-il une copie de la carte ?",
+      "options": [
+        "Pour tromper le gardien",
+        "Pour protéger l’original",
+        "Pour changer le dessin"
+      ],
+      "answer": 1
     }
   ],
   "reflection": [
     "Pourquoi Samuel a-t-il caché son indice à ses amis ?",
     "Est-ce que secourir Victor signifie qu’on doit immédiatement lui refaire confiance ? Explique.",
-    "Quelle richesse le coffre permet-il de conserver ?"
+    "Quelle richesse le coffre permet-il de conserver ?",
+    "Pourquoi les indices de plusieurs personnages sont-ils nécessaires pour retrouver le coffre ?",
+    "Quelle différence entre la promesse de Victor au musée et les actes qu’il accomplit ensuite ?"
   ],
   "audioNotes": "Narration synthétique en français par les voix disponibles de l’appareil ; pas de fichier audio préenregistré."
 }

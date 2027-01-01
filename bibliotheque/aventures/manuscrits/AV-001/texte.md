@@ -312,7 +312,7 @@ La phrase lui resta dans la gorge. Il regarda son sandwich, soudain moins appét
 
 Lina parlait des oiseaux. Nathan racontait une plaisanterie. Personne n’avait remarqué la petite hésitation de Samuel, sauf Sarah, qui fronça légèrement les sourcils.
 
-À la salle d’accueil, monsieur Dumas ouvrit un grand registre relié. Sur une page datée de plusieurs décennies auparavant, une note indiquait qu’Émile avait confié ses souvenirs au responsable du dépôt.
+À la salle d’accueil, monsieur Dumas ouvrit un grand registre relié. Sur une page datée de plusieurs décennies auparavant, une note indiquait qu’Émile avait confié ses souvenirs au responsable du dépôt. Le gardien autorisa Joseph et Sarah à en garder une copie et une photographie.
 
 Puis une autre ligne apparut, écrite plus tard : « Caisse confiée jusqu’à l’inventaire. »
 
@@ -320,7 +320,7 @@ Samuel se redressa. Le coffre pouvait bien être dans ce bâtiment. Mais sa déc
 
 ## 7 — Une dispute inattendue
 
-Quand le groupe ressortit de la salle d’accueil, Sarah proposa de rassembler toutes les observations dans un seul carnet.
+Avant de quitter la salle d’accueil, Sarah proposa de rassembler toutes les observations dans un seul carnet.
 
 — Nous avons le symbole du bateau, les initiales possibles d’Émile et le dépôt.
 
@@ -382,7 +382,7 @@ Samuel recopia son indice dans le carnet commun. Il relut la lettre d’Émile e
 
 Sarah ajouta un point d’interrogation. Un indice ne faisait pas une certitude.
 
-Au moment de repartir, Joseph chercha la copie de la page du registre qu’ils avaient reçue du musée.
+Au moment de repartir, Joseph chercha la copie de la page du registre que monsieur Dumas leur avait confiée.
 
 Elle n’était plus dans la pochette.
 
@@ -508,7 +508,7 @@ Dans la salle d’accueil, Victor était installé sur une chaise, sa cheville p
 
 Monsieur Dumas lui rappela qu’il avait franchi un espace interdit. Un rapport serait transmis au musée et au responsable de l’île. Victor ne participerait plus à la recherche.
 
-— J’ai cru que je pourrais trouver le coffre avant vous, avoua-t-il. J’avais besoin d’argent et je pensais que certains objets valaient beaucoup.
+— J’ai cru que je pourrais trouver le coffre avant vous, avoua-t-il. J’avais besoin d’argent et je pensais que certains objets valaient beaucoup. J’ai préféré cacher mes intentions plutôt que vous demander de l’aide.
 
 Joseph s’assit en face de lui.
 
