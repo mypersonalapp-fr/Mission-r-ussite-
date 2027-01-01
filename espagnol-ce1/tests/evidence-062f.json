@@ -1,0 +1,77 @@
+{
+  "levels": 30,
+  "guidedPaths": 192,
+  "inversePaths": 30,
+  "spokenTurns": 924,
+  "simulatedAdultObservations": 34,
+  "widths": [
+    {
+      "width": 320,
+      "home": 669,
+      "menu": 699,
+      "overview": 667,
+      "turn": 667,
+      "choice": 667,
+      "free": 667,
+      "rubric": 667,
+      "attest": 667
+    },
+    {
+      "width": 390,
+      "home": 844,
+      "menu": 844,
+      "overview": 844,
+      "turn": 844,
+      "choice": 844,
+      "free": 844,
+      "rubric": 844,
+      "attest": 844
+    },
+    {
+      "width": 428,
+      "home": 926,
+      "menu": 926,
+      "overview": 926,
+      "turn": 926,
+      "choice": 926,
+      "free": 926,
+      "rubric": 926,
+      "attest": 926
+    },
+    {
+      "width": 768,
+      "home": 1024,
+      "menu": 1024,
+      "overview": 1024,
+      "turn": 1024,
+      "choice": 1024,
+      "free": 1024,
+      "rubric": 1024,
+      "attest": 1024
+    },
+    {
+      "width": 1024,
+      "home": 768,
+      "menu": 768,
+      "overview": 768,
+      "turn": 768,
+      "choice": 768,
+      "free": 768,
+      "rubric": 768,
+      "attest": 768
+    }
+  ],
+  "checks": [
+    "two branches for every guided conversation and distinct NPC responses",
+    "listen to a choice and change it before speaking",
+    "role reversal changes all four speakers",
+    "solo attempt never unlocks advanced",
+    "three failed distinct adult observations and replay before reuse",
+    "save/reload at branch and free turn, edit adult criterion",
+    "explicit adult checkbox, save rollback and retry",
+    "fictitious profiles isolated and es-ES audio gated",
+    "missing Spanish voice leaves adult fallback available"
+  ],
+  "physicalVoice": false,
+  "pageErrors": []
+}
