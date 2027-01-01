@@ -1,0 +1,68 @@
+{
+  "levels": 60,
+  "practiceCards": 183,
+  "simulatedAdultObservations": 64,
+  "observedCriteria": 192,
+  "widths": [
+    {
+      "width": 320,
+      "home": 667,
+      "menu": 711,
+      "overview": 667,
+      "twoModels": 676,
+      "challenge": 667,
+      "rubric": 710,
+      "attest": 667
+    },
+    {
+      "width": 390,
+      "home": 844,
+      "menu": 844,
+      "overview": 844,
+      "twoModels": 844,
+      "challenge": 844,
+      "rubric": 844,
+      "attest": 844
+    },
+    {
+      "width": 428,
+      "home": 926,
+      "menu": 926,
+      "overview": 926,
+      "twoModels": 926,
+      "challenge": 926,
+      "rubric": 926,
+      "attest": 926
+    },
+    {
+      "width": 768,
+      "home": 1024,
+      "menu": 1024,
+      "overview": 1024,
+      "twoModels": 1024,
+      "challenge": 1024,
+      "rubric": 1024,
+      "attest": 1024
+    },
+    {
+      "width": 1024,
+      "home": 768,
+      "menu": 768,
+      "overview": 768,
+      "twoModels": 768,
+      "challenge": 768,
+      "rubric": 768,
+      "attest": 768
+    }
+  ],
+  "checks": [
+    "solo attempt never unlocks advanced",
+    "three distinct failed observations and remediations, reused variant labeled",
+    "resume adult observation, edit previous criterion",
+    "explicit adult checkbox, save rollback and retry",
+    "real profile isolation and reload",
+    "es-ES voice callback gating"
+  ],
+  "physicalVoice": false,
+  "pageErrors": []
+}
