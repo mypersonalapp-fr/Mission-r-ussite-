@@ -50,3 +50,9 @@ Les exercices restent facultatifs. Les réponses déjà présentes gardent leur 
 - 060C-15 : publication définitive des 20 ouvrages après approbation.
 
 Les contrôles de données ne remplacent pas la recette visuelle ou audio. Aucun ouvrage supplémentaire avant la finalisation. L’objectif ultérieur est 1 000 ouvrages originaux en lots de 20 complets, avant la reprise de la géographie et de l’exploration spatiale.
+
+## Recette navigateur exécutée le 1er janvier 2027
+
+Version réelle de l'application (index du candidat, manuscrits du candidat et ressources statiques inchangées de production), Chromium, profil fictif et aucune écriture sur les comptes réels. 18 parcours complets, 845 pages parcourues, questions répondues, fin de lecture et chapitres sauvegardés ; contrôle horizontal à chaque page et question. 390 px : les 12 ouvrages corrigés des niveaux 4, 5 et 7 (332 pages). 320 px : Désert, Cartable, Trésor (387 pages). 428 px : les mêmes trois ouvrages (126 pages). Les indicateurs fictifs français, mathématiques, anglais et historique sont restés identiques, et aucune erreur JavaScript non interceptée. La narration a été simulée par l'API de synthèse vocale : voix réelle sur iPhone et inspection artistique individuelle des 257 illustrations non vérifiées ici.
+
+La référence de contenu testée est e1679006308ffd70e059039f71ea251de0ed4706 ; le commit de preuves ajoute seulement ce rapport et le script de recette reproductible sur le dépôt complet.
