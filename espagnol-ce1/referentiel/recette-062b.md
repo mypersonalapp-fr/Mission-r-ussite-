@@ -19,3 +19,6 @@
  
 ## Périmètre et limites
 La page `espagnol-ce1/index.html` est une prévisualisation autonome de travail avec adaptateur hôte fictif. Elle contient uniquement l'atelier des sons. **Ne pas présenter comme intégré à l'entrée de l'application principale**, ni publié : intégration hôte de la route Culture générale → Espagnol → Mon année d'espagnol à construire en branche test au prochain lot. Contrôle du profil réel et des matières existantes au moment de l'intégration. L'écoute réelle de la voix sur iPhone et l'observation adulte effective ne sont pas certifiées ; pas encore de fiches graphiques 3D supplémentaires. Les étapes C–N restent à développer, tester et valider avant publication. Aucun fichier hors espagnol-ce1 modifié.
+
+## Mise à jour 062C — 1er janvier 2027
+La candidate de branche test possède maintenant l'entrée CE1 réelle Culture générale → Espagnol → Mon premier voyage en espagnol. Priorité aux premiers mots, atelier B complémentaire débutant par les voyelles et l'alphabet. L'adaptateur par profil mgram et la sauvegarde vérifiée avec retour arrière en cas d'échec ont été mis en place. Les 56 parcours ont été rejoués après modification ; vérifier également le rapport `recette-062c.md`. Les limites ci-dessus sur le prototype initial étaient valables lors de sa création. Aucune publication en production.

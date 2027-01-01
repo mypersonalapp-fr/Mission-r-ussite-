@@ -1,0 +1,156 @@
+{
+  "levels": 60,
+  "answers": 600,
+  "discoveryCards": 660,
+  "failures": 30,
+  "recoveryAnswers": 10,
+  "checks": [
+    "coffre and date-based J+1 then +3 review",
+    "60 actual levels and 600 answers",
+    "advanced locked until school validated",
+    "all 3 banks and targeted remediation, recovery",
+    "draft resumed and separate profiles",
+    "failed save rolls back and retry works",
+    "coffre pagination includes all saved words"
+  ],
+  "widths": [
+    {
+      "width": 320,
+      "menu": {
+        "w": 320,
+        "scroll": 320,
+        "height": 753,
+        "overflow": []
+      },
+      "lesson": {
+        "w": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      },
+      "card": {
+        "w": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      },
+      "quiz": {
+        "w": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      }
+    },
+    {
+      "width": 390,
+      "menu": {
+        "w": 390,
+        "scroll": 390,
+        "height": 844,
+        "overflow": []
+      },
+      "lesson": {
+        "w": 390,
+        "scroll": 390,
+        "height": 844,
+        "overflow": []
+      },
+      "card": {
+        "w": 390,
+        "scroll": 390,
+        "height": 844,
+        "overflow": []
+      },
+      "quiz": {
+        "w": 390,
+        "scroll": 390,
+        "height": 844,
+        "overflow": []
+      }
+    },
+    {
+      "width": 428,
+      "menu": {
+        "w": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      },
+      "lesson": {
+        "w": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      },
+      "card": {
+        "w": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      },
+      "quiz": {
+        "w": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      }
+    },
+    {
+      "width": 768,
+      "menu": {
+        "w": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      },
+      "lesson": {
+        "w": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      },
+      "card": {
+        "w": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      },
+      "quiz": {
+        "w": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      }
+    },
+    {
+      "width": 1024,
+      "menu": {
+        "w": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      },
+      "lesson": {
+        "w": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      },
+      "card": {
+        "w": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      },
+      "quiz": {
+        "w": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      }
+    }
+  ],
+  "audioSimulation": true,
+  "physicalVoice": false,
+  "pageErrors": []
+}

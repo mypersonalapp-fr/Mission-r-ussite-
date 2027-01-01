@@ -6,6 +6,9 @@ Base de production 26a8db30 ; français CE1 552 niveaux, maths 846, anglais 809,
 ## Cadre
 En CE1 2026–2027, repères cycle 2 antérieurs au nouvel arrêté. Le nouveau programme entrera en application pour CE1 en 2027–2028. Priorité à l'écoute, à la parole et à l'interaction ; découverte de l'écrit à partir de mots déjà rencontrés à l'oral, écriture/grammaire développées comme enrichissement, non obstacle scolaire. Progression vers A1 oral au cycle 2, pas de certification A1 au CE1. Sources dans le JSON compagnon.
 
+## Première année d'espagnol — précision d'Ashley (1er janvier 2027)
+Miguel n'a jamais étudié l'espagnol. Le parcours scolaire part donc de zéro. Début oral et ludique, consignes en français, 3 à 5 nouvelles expressions par mini-séance de 5 à 10 minutes sans chronomètre ; présentation progressive et révisions avant d'ajouter des notions. Commencer par saluer, se présenter et comprendre quelques émotions. Les voyelles et modèles simples passent avant les contrastes techniques ; B reste atelier complémentaire. Les phrases contextualisées sont disponibles en écoute facultative d'abord, puis les activités plus complexes dans l'avancé après maîtrise scolaire. Aucune pression sur l'accent, la fluidité ou les hésitations. Ne pas confondre richesse du catalogue avec charge d'une séance.
+
 ## 14 chantiers
 - MR-ESP-062A — Référentiel, architecture et cinq périodes
 - MR-ESP-062B — Phonologie : voyelles, accent tonique, r/rr, ñ, j/g, h muet, ch, ll/y, b/v, c/z/s, intonation

@@ -1,0 +1,58 @@
+{
+  "checks": [
+    "one CE1 entry through actual Culture générale route",
+    "beginner vocabulary, TTS simulation and phonology first vowel lesson",
+    "actual mgram save and reload",
+    "real profile switch snapshots, unrelated fixture records preserved",
+    "English entry still present, Spanish hidden for CP",
+    "five viewport widths"
+  ],
+  "widths": [
+    {
+      "width": 320,
+      "card": {
+        "w": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      }
+    },
+    {
+      "width": 390,
+      "card": {
+        "w": 390,
+        "scroll": 390,
+        "height": 844,
+        "overflow": []
+      }
+    },
+    {
+      "width": 428,
+      "card": {
+        "w": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      }
+    },
+    {
+      "width": 768,
+      "card": {
+        "w": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      }
+    },
+    {
+      "width": 1024,
+      "card": {
+        "w": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      }
+    }
+  ],
+  "pageErrors": []
+}

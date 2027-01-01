@@ -3,7 +3,7 @@
   "status": "conception",
   "class": "CE1",
   "locale": "es-ES",
-  "principle": "Priorité à l'oral; variantes hispanophones intelligibles acceptées. Écrit complémentaire facultatif.",
+  "principle": "Priorité à l'oral; variantes hispanophones intelligibles acceptées. Écrit complémentaire facultatif. Grand débutant, première année ; 3–5 expressions par mini-séance, rythme choisi.",
   "sources": [
     {
       "url": "https://eduscol.education.gouv.fr/sites/default/files/document/2024lvreperes-annuels-progression-c2pdf-105057.pdf",
@@ -296,12 +296,12 @@
     {
       "id": "MR-ESP-062B",
       "title": "Phonologie : voyelles, accent tonique, r/rr, ñ, j/g, h muet, ch, ll/y, b/v, c/z/s, intonation",
-      "status": "a-produire"
+      "status": "test-autonome"
     },
     {
       "id": "MR-ESP-062C",
       "title": "Vocabulaire contextualisé, coffre et révisions",
-      "status": "a-produire"
+      "status": "test-autonome"
     },
     {
       "id": "MR-ESP-062D",
@@ -372,5 +372,21 @@
     "advancedOptional": true,
     "oralHumanObservation": true,
     "microphoneOptional": true
+  },
+  "beginner": {
+    "priorStudy": false,
+    "lessonMinutes": [
+      5,
+      10
+    ],
+    "newExpressionsPerSession": [
+      3,
+      5
+    ],
+    "instructions": "fr",
+    "oralFirst": true,
+    "untimed": true,
+    "advancedOptional": true,
+    "diagnosticOptional": true
   }
 }
