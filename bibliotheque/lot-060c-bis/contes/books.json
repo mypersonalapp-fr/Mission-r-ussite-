@@ -27,7 +27,7 @@
     ],
     "synopsis": "Un jeune berger fait découvrir au roi Elias la sagesse du partage.",
     "structure": "Rencontre, épreuve de sagesse et décision collective.",
-    "vocabularyNotes": "Olivier, récolte, conseiller, excédentaire, sagesse.",
+    "vocabularyNotes": "Récolte : ce que l’on ramasse après avoir cultivé la terre. Conseiller : personne qui aide à réfléchir et à décider. Gaspillage : jeter ou perdre inutilement quelque chose. Sagesse : capacité à réfléchir avant d’agir.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-036.webp",
       "alt": "Un jeune berger et le roi Elias près d’un olivier, avec les moutons.",
@@ -146,7 +146,7 @@
           "Le garçon prit deux pommes, puis s’arrêta.",
           "— Le reste ne te plaît pas ?",
           "— Si, mais deux pommes me suffisent. Ma petite sœur sera heureuse d’en recevoir une.",
-          "Elias regarda silencieusement les fruits. Il se souvint que, la veille, les serviteurs avaient jeté plusieurs aliments restés sur sa table.",
+          "Elias regarda silencieusement les fruits. Il se souvint que, la veille, les serviteurs avaient jeté plusieurs aliments restés sur sa table. Quel gaspillage : ces aliments auraient pu nourrir quelqu’un !",
           "— Pourquoi ai-je besoin de tant de choses, alors que d’autres en manquent ? murmura-t-il."
         ]
       },
@@ -154,7 +154,7 @@
         "id": "ch03",
         "title": "Une décision pour le village",
         "paragraphs": [
-          "De retour dans sa salle de réunion, Elias appela ses conseillers. Il leur demanda d’organiser un partage des récoltes excédentaires, avec l’accord des agriculteurs. Les familles qui le souhaitaient pourraient venir chercher des aliments au marché, sans avoir à justifier leur situation devant tout le monde.",
+          "De retour dans sa salle de réunion, Elias appela ses conseillers. Il leur demanda d’organiser un partage de ce qui restait des récoltes, avec l’accord des agriculteurs. Les familles qui le souhaitaient pourraient venir chercher des aliments au marché, sans avoir à justifier leur situation devant tout le monde.",
           "Le jeune berger retrouva ses moutons sur les collines.",
           "Quelques semaines plus tard, il aperçut le roi au marché. Celui-ci discutait avec les marchands au lieu de porter une couronne brillante.",
           "— Tu m’as appris à réfléchir autrement, dit Elias.",
@@ -205,11 +205,33 @@
           "Organiser le partage des surplus"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi jeter de bons aliments est-il un gaspillage ?",
+        "options": [
+          "Ils auraient pu nourrir quelqu’un",
+          "Tous les aliments sont inutiles",
+          "Le roi n’aime pas les pommes"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Comment le roi montre-t-il son humilité ?",
+        "options": [
+          "Il exige que le berger l’admire",
+          "Il accepte d’apprendre du berger",
+          "Il refuse d’écouter les habitants"
+        ],
+        "answer": 1
       }
     ],
     "reflection": [
       "Que pourrait apprendre un adulte d’un enfant ?",
-      "Pourquoi le partage doit-il rester respectueux de chacun ?"
+      "Pourquoi le partage doit-il rester respectueux de chacun ?",
+      "Pourquoi le berger pense-t-il aussi aux besoins de son voisin ?",
+      "Comment peut-on partager sans faire honte à la personne que l’on aide ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },

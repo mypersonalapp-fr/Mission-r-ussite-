@@ -1155,10 +1155,12 @@
     ],
     "synopsis": "Monsieur André propose aux détectives un message composé de nombres. En reliant les lettres à leur place dans l’alphabet, ils trouvent un atlas et quatre marque-pages.",
     "structure": "Trois chapitres, énigme alphabétique accessible et résoluble, résolution collaborative.",
-    "vocabularyNotes": "Message codé, alphabet, atlas, marque-page.",
+    "vocabularyNotes": "Message codé : message écrit avec une règle secrète à découvrir. Atlas : livre de cartes. Signet ou marque-page : objet glissé entre les pages pour retrouver sa place.",
     "reflection": [
       "Pourquoi les amis ont-ils réussi plus facilement en coopérant ?",
-      "Quel mot pourrais-tu encoder avec la même règle ?"
+      "Quel mot pourrais-tu encoder avec la même règle ?",
+      "Pourquoi est-il utile de comparer les idées avant de choisir une réponse ?",
+      "Invente un message codé pour un ami. Il doit pouvoir retrouver la règle."
     ],
     "editorialId": "MY-004",
     "collectionId": "mysteres",
@@ -1329,7 +1331,7 @@
           "Dans la boîte des crayons, les amis trouvèrent quatre petits marque-pages.",
           "Chacun portait la même phrase : « Un bon détective vérifie ses idées. »",
           "— J’aurais mis longtemps à résoudre cette énigme tout seul, reconnut Gabriel.",
-          "— Moi aussi, répondit Noah. Emma a trouvé la règle, Maya a préparé l’alphabet et nous avons vérifié ensemble les lettres.",
+          "— Moi aussi, répondit Noah. Emma a remarqué l’alphabet, Gabriel a proposé la règle, Maya a préparé les lettres et nous avons vérifié ensemble les réponses.",
           "Monsieur André les félicita pour leur méthode.",
           "Le club rangea l’atlas et remit la boîte des crayons à sa place. Puis les enfants inventèrent ensemble un nouveau message que leurs parents pourraient déchiffrer."
         ]
@@ -1375,6 +1377,26 @@
           "Un jouet",
           "Une médaille",
           "Quatre marque-pages"
+        ],
+        "answer": 2
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Quel détail aide les détectives à comprendre le code ?",
+        "options": [
+          "L’atlas sur l’étagère",
+          "Les nombres placés sous les lettres de l’alphabet",
+          "La couleur de l’enveloppe"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "À toi de déchiffrer ! Avec A = 1, B = 2… quel mot sans accent donne 3 – 12 – 5 ?",
+        "options": [
+          "SAC",
+          "MER",
+          "CLE (clé)"
         ],
         "answer": 2
       }

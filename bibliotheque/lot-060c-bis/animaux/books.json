@@ -205,7 +205,7 @@
     ],
     "synopsis": "Milo voudrait arriver le premier au point d’eau. Quand sa petite sœur éprouve une difficulté, il comprend que protéger les autres, c’est aussi écouter, patienter et rester près du groupe.",
     "structure": "Récit de fiction animalière original, découverte et difficulté, action raisonnée et dénouement complet. Animaux imaginés pouvant parler ; ce ne sont pas des documentaires.",
-    "vocabularyNotes": "Troupeau : groupe d’animaux. Sol ferme : sol qui ne s’enfonce pas facilement. Solidarité : se soutenir et s’aider.",
+    "vocabularyNotes": "Troupeau : groupe d’animaux. Sol ferme : sol qui ne s’enfonce pas facilement. Solidarité : se soutenir et s’aider. Impatience : difficulté à attendre.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/animaux/AN-002/couverture.webp",
       "alt": "Milo, jeune éléphant gris bleuté à la petite marque poussiéreuse, sa petite sœur Nala gris clair et Amara, éléphante adulte, près d’un point d’eau.",
@@ -312,7 +312,7 @@
           "Milo a très soif. Il voudrait courir devant les autres.",
           "— Je serai le premier à boire ! annonce-t-il.",
           "Mais Amara lui demande de rester près du groupe. Nala, sa petite sœur, marche lentement. Ses pattes sont encore courtes.",
-          "Milo soupire. Il trouve que tout le monde avance trop doucement."
+          "Milo soupire. Il est impatient : il trouve que tout le monde avance trop doucement."
         ]
       },
       {
@@ -336,7 +336,7 @@
           "Milo est content. Il n’est pas arrivé le premier, mais il a aidé sa sœur au bon moment.",
           "Amara rassemble le groupe. Il est temps de rejoindre un endroit où les petits peuvent se reposer à l’ombre.",
           "Milo adapte ses pas à ceux de Nala. Il lui montre un arbre dont les feuilles bougent avec le vent.",
-          "Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus sereinement.",
+          "Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.",
           "Sur le chemin du retour, Milo ne cherche plus à dépasser les siens."
         ]
       }
@@ -383,10 +383,32 @@
           "Il est important d’attendre ceux qui ont besoin d’aide"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Quel sentiment explique le soupir de Milo ?",
+        "options": [
+          "L’impatience",
+          "La joie",
+          "Le soulagement"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Qu’est-ce qui a changé dans le comportement de Milo ?",
+        "options": [
+          "Il veut toujours boire en premier",
+          "Il adapte ses pas à ceux de Nala",
+          "Il refuse de rester avec sa famille"
+        ],
+        "answer": 1
       }
     ],
     "reflection": [
-      "Que peux-tu faire lorsqu’un camarade a besoin de plus de temps que toi ?"
+      "Que peux-tu faire lorsqu’un camarade a besoin de plus de temps que toi ?",
+      "Est-ce facile d’attendre quand tu as très envie de faire quelque chose ? Pourquoi ?",
+      "Comment Milo a-t-il montré sa solidarité envers Nala ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },
@@ -680,8 +702,8 @@
       "Émotions"
     ],
     "synopsis": "Nino, un jeune dauphin, s’éloigne de son groupe en poursuivant des poissons. Il apprend à garder son calme et à retrouver les siens sans se précipiter.",
-    "structure": "Récit de fiction animalière original, découverte et difficulté, action raisonnée et dénouement complet. Animaux imaginés pouvant parler ; ce ne sont pas des documentaires.",
-    "vocabularyNotes": "Banc de poissons : groupe de poissons qui nagent ensemble. Silhouette : forme générale. Soulagement : sentiment quand une inquiétude diminue.",
+    "structure": "Fiction animalière. Les dauphins respirent par leur évent et communiquent notamment par des sifflements ; les pensées et intentions de Nino sont imaginées pour le récit.",
+    "vocabularyNotes": "Banc de poissons : groupe de poissons qui nagent ensemble. Sifflement : son aigu. Évent : ouverture sur le dessus de la tête du dauphin par laquelle il respire. Silhouette : forme générale. Soulagement : sentiment quand une inquiétude diminue.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/animaux/AN-004/couverture.webp",
       "alt": "Nino, jeune dauphin gris ardoise avec petite marque grise claire sur la joue droite, nage dans une mer bleue près de poissons argentés.",
@@ -780,7 +802,7 @@
         "title": "Le banc de poissons",
         "paragraphs": [
           "Nino nage avec sa mère et plusieurs autres dauphins. Ils longent une côte tranquille. Tout autour, de petits poissons argentés brillent.",
-          "Nino aperçoit un banc de poissons qui change soudain de direction. Curieux, il le suit un peu trop longtemps.",
+          "Nino aperçoit un banc de poissons, un groupe qui nage ensemble. Les poissons changent soudain de direction. Curieux, il les suit un peu trop longtemps.",
           "Quand il se retourne, il ne voit plus sa mère.",
           "Il s’arrête. La mer est vaste et il ne sait pas dans quelle direction nager.",
           "Il entend au loin du bruit de bateaux. Il évite de s’en approcher et reste dans l’eau libre.",
@@ -791,8 +813,8 @@
         "id": "ch02",
         "title": "Un appel dans l’eau",
         "paragraphs": [
-          "Nino se sent inquiet. Il remonte respirer, puis retourne sous l’eau.",
-          "Il lance des sifflements. Il attend et écoute.",
+          "Nino se sent inquiet. Il remonte respirer par son évent, l’ouverture située sur le dessus de sa tête, puis retourne sous l’eau.",
+          "Il lance des sifflements, des sons aigus qui peuvent servir à communiquer. Il attend et écoute.",
           "Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans la direction du son, en évitant les zones trop bruyantes.",
           "Une silhouette grise apparaît. Puis une autre.",
           "Nino reconnaît enfin sa mère. Elle a entendu ses appels et s’est rapprochée pour le retrouver.",
@@ -803,7 +825,7 @@
         "id": "ch03",
         "title": "Le groupe retrouvé",
         "paragraphs": [
-          "Nino rejoint les autres dauphins. Il est heureux de retrouver leurs silhouettes et leur rythme.",
+          "Nino rejoint les autres dauphins. Il est heureux de les retrouver et de nager à nouveau près d’eux.",
           "Il regarde les poissons nager de nouveau autour de lui. Cette fois, il ne s’éloigne pas pour les suivre.",
           "Il sait que la mer offre beaucoup de choses à découvrir. Mais pour un jeune dauphin, il est important de rester près du groupe.",
           "Nino est encore curieux. Il n’a pas perdu son envie d’explorer.",
@@ -853,10 +875,41 @@
           "Rester près du groupe"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Que désigne un banc de poissons ?",
+        "options": [
+          "Un groupe de poissons qui nagent ensemble",
+          "Un siège dans un bateau",
+          "Un seul très grand poisson"
+        ],
+        "answer": 0
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Par quelle ouverture Nino respire-t-il à la surface ?",
+        "options": [
+          "Ses nageoires",
+          "Son évent",
+          "Sa queue"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch03",
+        "question": "Dans cette fiction, qu’est-ce que l’auteur imagine ?",
+        "options": [
+          "Le fait que les dauphins respirent de l’air",
+          "Le fait qu’ils émettent des sons",
+          "Les pensées précises de Nino"
+        ],
+        "answer": 2
       }
     ],
     "reflection": [
-      "Quand tu te sens perdu, pourquoi est-il utile de garder ton calme et de demander de l’aide ?"
+      "Quand tu te sens perdu, pourquoi est-il utile de garder ton calme et de demander de l’aide ?",
+      "Quelle différence fais-tu entre ce que l’on sait des vrais dauphins et les sentiments imaginés de Nino ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },

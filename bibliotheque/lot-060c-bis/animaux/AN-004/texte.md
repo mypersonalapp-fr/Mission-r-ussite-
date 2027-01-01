@@ -4,7 +4,7 @@
 
 Nino nage avec sa mère et plusieurs autres dauphins. Ils longent une côte tranquille. Tout autour, de petits poissons argentés brillent.
 
-Nino aperçoit un banc de poissons qui change soudain de direction. Curieux, il le suit un peu trop longtemps.
+Nino aperçoit un banc de poissons, un groupe qui nage ensemble. Les poissons changent soudain de direction. Curieux, il les suit un peu trop longtemps.
 
 Quand il se retourne, il ne voit plus sa mère.
 
@@ -16,9 +16,9 @@ Sa curiosité lui a fait oublier une règle : rester près de son groupe.
 
 ## 02 — Un appel dans l’eau
 
-Nino se sent inquiet. Il remonte respirer, puis retourne sous l’eau.
+Nino se sent inquiet. Il remonte respirer par son évent, l’ouverture située sur le dessus de sa tête, puis retourne sous l’eau.
 
-Il lance des sifflements. Il attend et écoute.
+Il lance des sifflements, des sons aigus qui peuvent servir à communiquer. Il attend et écoute.
 
 Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans la direction du son, en évitant les zones trop bruyantes.
 
@@ -30,7 +30,7 @@ Le petit dauphin nage aussitôt près d’elle. Il pousse un sifflement de soula
 
 ## 03 — Le groupe retrouvé
 
-Nino rejoint les autres dauphins. Il est heureux de retrouver leurs silhouettes et leur rythme.
+Nino rejoint les autres dauphins. Il est heureux de les retrouver et de nager à nouveau près d’eux.
 
 Il regarde les poissons nager de nouveau autour de lui. Cette fois, il ne s’éloigne pas pour les suivre.
 

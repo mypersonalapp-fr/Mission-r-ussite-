@@ -54,7 +54,7 @@ Milo a très soif. Il voudrait courir devant les autres.
 
 Mais Amara lui demande de rester près du groupe. Nala, sa petite sœur, marche lentement. Ses pattes sont encore courtes.
 
-Milo soupire. Il trouve que tout le monde avance trop doucement."""),
+Milo soupire. Il est impatient : il trouve que tout le monde avance trop doucement."""),
 ('Dans la boue',"""Au bord du point d’eau, la terre est humide. Nala pose une patte dans la boue et glisse un peu. Elle s’immobilise, surprise.
 
 Milo voit sa sœur. Il pourrait aller boire, mais il se tourne vers elle.
@@ -76,10 +76,10 @@ Amara rassemble le groupe. Il est temps de rejoindre un endroit où les petits p
 
 Milo adapte ses pas à ceux de Nala. Il lui montre un arbre dont les feuilles bougent avec le vent.
 
-Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus sereinement.
+Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.
 
 Sur le chemin du retour, Milo ne cherche plus à dépasser les siens.""")],[
-q(1,'Pourquoi Milo veut-il aller vite ?',['Il a soif','Il veut dormir','Il cherche un arbre'],0),q(2,'Que fait Milo lorsque Nala glisse ?',['Il l’abandonne','Il appelle Amara','Il traverse la rivière seul'],1),q(3,'Que comprend Milo ?',['Seul le premier compte','Il faut cacher les difficultés','Il est important d’attendre ceux qui ont besoin d’aide'],2)],['Que peux-tu faire lorsqu’un camarade a besoin de plus de temps que toi ?'],'Troupeau : groupe d’animaux. Sol ferme : sol qui ne s’enfonce pas facilement. Solidarité : se soutenir et s’aider.','Milo, jeune éléphant gris bleuté à la petite marque poussiéreuse, sa petite sœur Nala gris clair et Amara, éléphante adulte, près d’un point d’eau.','Amara guide la petite Nala vers le sol ferme ; Milo reste près de sa sœur.',2,(4,7)))
+q(1,'Pourquoi Milo veut-il aller vite ?',['Il a soif','Il veut dormir','Il cherche un arbre'],0),q(2,'Que fait Milo lorsque Nala glisse ?',['Il l’abandonne','Il appelle Amara','Il traverse la rivière seul'],1),q(3,'Que comprend Milo ?',['Seul le premier compte','Il faut cacher les difficultés','Il est important d’attendre ceux qui ont besoin d’aide'],2),q(1,'Quel sentiment explique le soupir de Milo ?',['L’impatience','La joie','Le soulagement'],0),q(3,'Qu’est-ce qui a changé dans le comportement de Milo ?',['Il veut toujours boire en premier','Il adapte ses pas à ceux de Nala','Il refuse de rester avec sa famille'],1)],['Que peux-tu faire lorsqu’un camarade a besoin de plus de temps que toi ?','Est-ce facile d’attendre quand tu as très envie de faire quelque chose ? Pourquoi ?','Comment Milo a-t-il montré sa solidarité envers Nala ?'],'Troupeau : groupe d’animaux. Sol ferme : sol qui ne s’enfonce pas facilement. Solidarité : se soutenir et s’aider. Impatience : difficulté à attendre.','Milo, jeune éléphant gris bleuté à la petite marque poussiéreuse, sa petite sœur Nala gris clair et Amara, éléphante adulte, près d’un point d’eau.','Amara guide la petite Nala vers le sol ferme ; Milo reste près de sa sœur.',2,(4,7)))
 books.append(book(3,'Le Retour des hirondelles',4,(7,10),'Après la mauvaise saison, Plume et Ciel reviennent vers le village où ils ont grandi. Leur ancien abri a changé. Ensemble, ils trouvent un nouveau lieu et apprennent à accueillir le changement.',['Animaux','Oiseaux','Migration','Espérance','Adaptation'],[
 character(46,'Plume','Hirondelle rustique adulte au dos bleu sombre brillant, gorge rousse, ventre crème et longue queue fourchue. Le regard curieux.'),character(47,'Ciel','Hirondelle rustique adulte au dos bleu sombre, gorge rousse légèrement plus pâle, ventre crème et queue fourchue. Une petite plume blanche naturelle au bord d’une aile permet de la reconnaître.')],[
 ('Le départ vers le nord',"""Le matin est clair. Plume et Ciel ont passé une longue période loin du village où ils sont nés. Maintenant que les jours deviennent plus doux là-bas, ils reprennent la route du retour.
@@ -143,7 +143,7 @@ books.append(book(4,'Le Dauphin perdu',3,(7,9),'Nino, un jeune dauphin, s’élo
 character(48,'Nino','Jeune grand dauphin au dos gris ardoise et ventre gris pâle, petite tache naturelle gris clair sur la joue droite, museau court et doux regard.'),character(49,'Mère de Nino','Grand dauphin adulte au dos gris foncé, ventre clair, plus grande que Nino, nageoire dorsale légèrement courbée.')],[
 ('Le banc de poissons',"""Nino nage avec sa mère et plusieurs autres dauphins. Ils longent une côte tranquille. Tout autour, de petits poissons argentés brillent.
 
-Nino aperçoit un banc de poissons qui change soudain de direction. Curieux, il le suit un peu trop longtemps.
+Nino aperçoit un banc de poissons, un groupe qui nage ensemble. Les poissons changent soudain de direction. Curieux, il les suit un peu trop longtemps.
 
 Quand il se retourne, il ne voit plus sa mère.
 
@@ -152,9 +152,9 @@ Il s’arrête. La mer est vaste et il ne sait pas dans quelle direction nager.
 Il entend au loin du bruit de bateaux. Il évite de s’en approcher et reste dans l’eau libre.
 
 Sa curiosité lui a fait oublier une règle : rester près de son groupe."""),
-('Un appel dans l’eau',"""Nino se sent inquiet. Il remonte respirer, puis retourne sous l’eau.
+('Un appel dans l’eau',"""Nino se sent inquiet. Il remonte respirer par son évent, l’ouverture située sur le dessus de sa tête, puis retourne sous l’eau.
 
-Il lance des sifflements. Il attend et écoute.
+Il lance des sifflements, des sons aigus qui peuvent servir à communiquer. Il attend et écoute.
 
 Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans la direction du son, en évitant les zones trop bruyantes.
 
@@ -163,7 +163,7 @@ Une silhouette grise apparaît. Puis une autre.
 Nino reconnaît enfin sa mère. Elle a entendu ses appels et s’est rapprochée pour le retrouver.
 
 Le petit dauphin nage aussitôt près d’elle. Il pousse un sifflement de soulagement."""),
-('Le groupe retrouvé',"""Nino rejoint les autres dauphins. Il est heureux de retrouver leurs silhouettes et leur rythme.
+('Le groupe retrouvé',"""Nino rejoint les autres dauphins. Il est heureux de les retrouver et de nager à nouveau près d’eux.
 
 Il regarde les poissons nager de nouveau autour de lui. Cette fois, il ne s’éloigne pas pour les suivre.
 
@@ -172,7 +172,7 @@ Il sait que la mer offre beaucoup de choses à découvrir. Mais pour un jeune da
 Nino est encore curieux. Il n’a pas perdu son envie d’explorer.
 
 Il a simplement appris qu’une belle découverte est encore meilleure lorsque l’on peut la partager avec les siens.""")],[
-q(1,'Pourquoi Nino s’éloigne-t-il ?',['Il suit des poissons','Il cherche un bateau','Il doit dormir'],0),q(2,'Comment Nino essaie-t-il de retrouver son groupe ?',['Il se précipite vers les bateaux','Il lance des sifflements et écoute','Il reste au fond sans respirer'],1),q(3,'Quelle règle décide-t-il de respecter ?',['Ne plus explorer','S’éloigner toujours','Rester près du groupe'],2)],['Quand tu te sens perdu, pourquoi est-il utile de garder ton calme et de demander de l’aide ?'],'Banc de poissons : groupe de poissons qui nagent ensemble. Silhouette : forme générale. Soulagement : sentiment quand une inquiétude diminue.','Nino, jeune dauphin gris ardoise avec petite marque grise claire sur la joue droite, nage dans une mer bleue près de poissons argentés.','Le jeune Nino retrouve sa mère, plus grande, dans l’eau libre ; deux silhouettes de dauphins se rejoignent.',2,(4,7)))
+q(1,'Pourquoi Nino s’éloigne-t-il ?',['Il suit des poissons','Il cherche un bateau','Il doit dormir'],0),q(2,'Comment Nino essaie-t-il de retrouver son groupe ?',['Il se précipite vers les bateaux','Il lance des sifflements et écoute','Il reste au fond sans respirer'],1),q(3,'Quelle règle décide-t-il de respecter ?',['Ne plus explorer','S’éloigner toujours','Rester près du groupe'],2),q(1,'Que désigne un banc de poissons ?',['Un groupe de poissons qui nagent ensemble','Un siège dans un bateau','Un seul très grand poisson'],0),q(2,'Par quelle ouverture Nino respire-t-il à la surface ?',['Ses nageoires','Son évent','Sa queue'],1),q(3,'Dans cette fiction, qu’est-ce que l’auteur imagine ?',['Le fait que les dauphins respirent de l’air','Le fait qu’ils émettent des sons','Les pensées précises de Nino'],2)],['Quand tu te sens perdu, pourquoi est-il utile de garder ton calme et de demander de l’aide ?','Quelle différence fais-tu entre ce que l’on sait des vrais dauphins et les sentiments imaginés de Nino ?'],'Banc de poissons : groupe de poissons qui nagent ensemble. Sifflement : son aigu. Évent : ouverture sur le dessus de la tête du dauphin par laquelle il respire. Silhouette : forme générale. Soulagement : sentiment quand une inquiétude diminue.','Nino, jeune dauphin gris ardoise avec petite marque grise claire sur la joue droite, nage dans une mer bleue près de poissons argentés.','Le jeune Nino retrouve sa mère, plus grande, dans l’eau libre ; deux silhouettes de dauphins se rejoignent.',2,(4,7)))
 books.append(book(5,'La Grande Migration',5,(8,11),'Kito, un jeune gnou, découvre son premier grand déplacement avec le troupeau. La chaleur, la poussière et les imprévus mettent sa patience à l’épreuve. Il comprend pourquoi les plus expérimentés choisissent de protéger le groupe plutôt que de courir vers l’inconnu.',['Animaux','Savane','Nature','Persévérance','Solidarité','Prudence'],[
 character(50,'Kito','Jeune gnou bleu au pelage gris brun, petite crinière noire, cornes courtes courbées et museau foncé. Impatient de découvrir le monde.'),character(51,'Mère de Kito','Gnou femelle adulte au pelage gris brun, rayures discrètes sur le côté, cornes courbées plus longues, attentive à son petit.'),character(52,'Sana','Jeune femelle gnou au pelage brun gris plus chaud, touffe noire un peu ébouriffée. Persévérante, amie de Kito.'),character(53,'Boro','Gnou adulte robuste à la crinière noire longue, museau foncé, silhouette caractéristique, expérimenté.')],[
 ('Quand l’herbe devient sèche',"""Kito n’a jamais vu un paysage aussi grand que la savane de son enfance. Le matin, le ciel est limpide. Les longues herbes scintillent parfois de gouttes de rosée. Des milliers de gnous vivent dans la région, et des zèbres sont souvent proches d’eux.
@@ -277,6 +277,8 @@ Cette fois, il n’a plus besoin de vouloir être le premier.
 
 La grande migration lui a montré une chose : avancer ensemble, ce n’est pas avancer moins bien. C’est se donner la chance de poursuivre le voyage.""")],[
 q(1,'Pourquoi les gnous commencent-ils leur déplacement ?',['Pour trouver de meilleures ressources','Pour échapper à un autre troupeau','Pour construire un nid'],0),q(3,'Que fait Kito dans le vent de poussière ?',['Il part seul chercher Sana','Il reste près de sa mère','Il ferme les yeux et court'],1),q(5,'Quelle leçon Kito retient-il ?',['Il faut être le premier','Il faut toujours avancer sans pause','Avancer ensemble et patienter aide à atteindre un but'],2)],['Raconte un moment où tu as progressé grâce à ta patience.','Pourquoi Kito ne considère-t-il plus les détours comme une perte de temps ?'],'Ressources : ce qui est disponible pour répondre aux besoins. Migration : déplacement saisonnier. Rafale : coup de vent soudain. Courant : mouvement de l’eau. Persévérance : continuer malgré la difficulté.','Kito, jeune gnou gris brun à petite crinière noire et cornes courtes, accompagné de sa mère adulte et de Sana légèrement plus brune devant un troupeau de gnous et de zèbres dans la savane.','Kito et Sana retrouvent une plaine d’herbe fraîche avec le troupeau de gnous et quelques zèbres après leur long voyage.',5,(8,13)))
+# MR-LECTURE-060C-08 lot 2 : ne pas confondre fiction et observation.
+next(b for b in books if b['id']=='MR-LIV-014')['structure']="Fiction animalière. Les dauphins respirent par leur évent et communiquent notamment par des sifflements ; les pensées et intentions de Nino sont imaginées pour le récit."
 # Generate independent markdown manuscripts besides canonical JSON.
 for b in books:
  folder=BASE/b['editorialId'];folder.mkdir(exist_ok=True)

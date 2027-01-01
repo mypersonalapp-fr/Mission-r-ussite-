@@ -27,12 +27,12 @@ Le garçon prit deux pommes, puis s’arrêta.
 
 — Si, mais deux pommes me suffisent. Ma petite sœur sera heureuse d’en recevoir une.
 
-Elias regarda silencieusement les fruits. Il se souvint que, la veille, les serviteurs avaient jeté plusieurs aliments restés sur sa table.
+Elias regarda silencieusement les fruits. Il se souvint que, la veille, les serviteurs avaient jeté plusieurs aliments restés sur sa table. Quel gaspillage : ces aliments auraient pu nourrir quelqu’un !
 
 — Pourquoi ai-je besoin de tant de choses, alors que d’autres en manquent ? murmura-t-il.
 
 ## 3 — Une décision pour le village
-De retour dans sa salle de réunion, Elias appela ses conseillers. Il leur demanda d’organiser un partage des récoltes excédentaires, avec l’accord des agriculteurs. Les familles qui le souhaitaient pourraient venir chercher des aliments au marché, sans avoir à justifier leur situation devant tout le monde.
+De retour dans sa salle de réunion, Elias appela ses conseillers. Il leur demanda d’organiser un partage de ce qui restait des récoltes, avec l’accord des agriculteurs. Les familles qui le souhaitaient pourraient venir chercher des aliments au marché, sans avoir à justifier leur situation devant tout le monde.
 
 Le jeune berger retrouva ses moutons sur les collines.
 

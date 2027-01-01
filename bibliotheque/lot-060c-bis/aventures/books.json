@@ -137,10 +137,10 @@
         "paragraphs": [
           "Zoé et Malik découvraient la montagne avec Camille, une guide. Les sommets semblaient toucher le ciel.",
           "— On arrivera en haut avant midi ! annonça Zoé.",
-          "Camille regarda les nuages gris qui s’accumulaient. Elle leur proposa de rejoindre un petit refuge gardé, un peu plus bas.",
+          "Camille regarda les nuages gris qui s’accumulaient. Elle leur proposa de rejoindre un petit refuge gardé, un abri en montagne, un peu plus bas.",
           "La pluie commença à tomber. Sur le sentier, ils aperçurent de l’eau qui coulait entre les pierres.",
           "— Nous ne poursuivons pas, décida Camille. Nous allons attendre au refuge.",
-          "Zoé avait tant rêvé du sommet qu’elle n’eut pas envie de répondre. Malik, lui, grelottait."
+          "Zoé avait tant rêvé du sommet qu’elle n’eut pas envie de répondre. Elle était déçue. Malik, lui, grelottait : il tremblait de froid."
         ]
       },
       {
@@ -151,7 +151,7 @@
           "Malik regardait les grosses gouttes sur la vitre.",
           "— Et si on restait prisonniers ici ?",
           "— Nous sommes à l’abri, répondit Camille. La gardienne et moi surveillons la situation.",
-          "Zoé tapa du pied. Puis elle vit son frère trembler. Elle lui prêta son bonnet.",
+          "Zoé tapa du pied. Elle regrettait de ne pas atteindre le sommet. Puis elle vit son frère trembler. Elle lui prêta son bonnet.",
           "— Tu veux qu’on dessine le sommet ? demanda-t-elle.",
           "Bientôt, leurs crayons transformèrent une feuille blanche en paysage immense. Malik retrouva son sourire.",
           "La gardienne apporta aussi un jeu. L’attente devint plus agréable."
@@ -161,7 +161,7 @@
         "id": "ch03",
         "title": "Un sommet à retrouver",
         "paragraphs": [
-          "En début d’après-midi, la pluie se calma. Camille vérifia les conditions avec la gardienne. Le chemin du village était de nouveau praticable.",
+          "En début d’après-midi, la pluie se calma. Camille vérifia les conditions avec la gardienne. Le chemin du village était de nouveau praticable : on pouvait y passer en sécurité.",
           "À leur arrivée, les parents serrèrent les enfants dans leurs bras.",
           "— Tu n’es pas triste de ne pas avoir atteint le sommet ? demanda maman.",
           "Zoé regarda Malik.",
@@ -213,11 +213,33 @@
           "La prudence et l’entraide comptent autant que la réussite."
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Que ressent Zoé quand Camille décide de renoncer au sommet ?",
+        "options": [
+          "De la joie",
+          "De la déception",
+          "De la fierté"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi attendre au refuge est-il une bonne décision ?",
+        "options": [
+          "Pour rester à l’abri du mauvais temps",
+          "Pour arriver au sommet plus vite",
+          "Pour éviter de parler aux parents"
+        ],
+        "answer": 0
       }
     ],
     "reflection": [
       "Pourquoi est-il parfois courageux de renoncer à un objectif ?",
-      "Comment peux-tu réconforter quelqu’un sans partager exactement sa peur ?"
+      "Comment peux-tu réconforter quelqu’un sans partager exactement sa peur ?",
+      "Comment Zoé montre-t-elle qu’elle peut être déçue tout en aidant Malik ?",
+      "Que ferais-tu si un adulte te demandait d’arrêter une activité pour ta sécurité ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },

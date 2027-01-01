@@ -10,7 +10,7 @@ Milo a très soif. Il voudrait courir devant les autres.
 
 Mais Amara lui demande de rester près du groupe. Nala, sa petite sœur, marche lentement. Ses pattes sont encore courtes.
 
-Milo soupire. Il trouve que tout le monde avance trop doucement.
+Milo soupire. Il est impatient : il trouve que tout le monde avance trop doucement.
 
 ## 02 — Dans la boue
 
@@ -38,6 +38,6 @@ Amara rassemble le groupe. Il est temps de rejoindre un endroit où les petits p
 
 Milo adapte ses pas à ceux de Nala. Il lui montre un arbre dont les feuilles bougent avec le vent.
 
-Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus sereinement.
+Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.
 
 Sur le chemin du retour, Milo ne cherche plus à dépasser les siens.
