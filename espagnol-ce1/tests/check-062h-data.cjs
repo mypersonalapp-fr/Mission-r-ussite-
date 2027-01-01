@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict');global.window={};require('../ecriture/data.js');require('../vocabulaire/data.js');
+const {themes,periods}=window.MRESP062H_DATA;const ids=new Set(),signatures=new Set();let items=0,guided=0,builds=0;
+function check(q){assert(q.answer&&q.fr&&q.theme&&q.track);assert(!ids.has(q.id));ids.add(q.id);if(q.kind==='build'){builds++;const orig=q.join?q.answer.split(' '):Array.from(q.answer);assert.deepEqual([...orig].sort(),[...q.tiles].sort());assert.notEqual(q.tiles.join(q.join),q.answer)}}
+for(const t of themes)for(const tr of ['S','A']){assert.equal(t.guide[tr].length,3);assert(t.journal[tr].model);for(const q of t.guide[tr]){check(q);guided++}}
+for(const p of periods)for(const tr of ['S','A']){assert.equal(p.banks[tr].length,3);for(const b of p.banks[tr]){assert.equal(b.length,10);assert.equal(new Set(b.map(q=>q.theme)).size,6);for(const q of b){check(q);const sig=JSON.stringify([q.theme,tr,q.kind,q.answer]);assert(!signatures.has(sig));signatures.add(sig);if(tr==='S'&&q.kind==='recall')assert(themes.find(t=>t.id===q.theme).guide.S.some(x=>x.answer===q.answer));items++}}}
+assert.equal(items,300);assert.equal(guided,180);console.log(JSON.stringify({themes:30,guided,periods:5,banks:30,items,builds,freeJournals:60}))
