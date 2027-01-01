@@ -104,7 +104,7 @@
         "title": "Le bruit dans l’herbe",
         "paragraphs": [
           "Tano est un petit lion. Il dort près de sa mère, sous un arbre de la savane.",
-          "Tout à coup, une herbe remue. Tano entend un bruit.",
+          "Tout à coup, les hautes herbes bougent. Tano entend un bruit.",
           "Il a peur. Il voudrait courir et se cacher.",
           "— Maman, écoute ! dit-il.",
           "La lionne se lève. Tano reste près d’elle. Ensemble, ils regardent sans s’approcher.",
@@ -562,13 +562,13 @@
         "title": "L’orage",
         "paragraphs": [
           "Un après-midi, le vent devient fort. De gros nuages gris cachent le soleil.",
-          "Plume presse le vol. Il espère atteindre le village avant la nuit.",
+          "Plume vole plus vite. Il espère atteindre le village avant la nuit.",
           "Mais Ciel lui fait signe. Plusieurs hirondelles ont trouvé un endroit protégé sous une corniche de pierre, à l’abri des fortes rafales.",
           "— Nous pourrons repartir lorsque le temps sera meilleur, propose-t-elle.",
           "Plume hésite. Chaque pause lui semble retarder son retour. Pourtant, il a les ailes fatiguées.",
           "Il rejoint les autres.",
           "Ils attendent que l’air redevienne calme. Au matin, le soleil revient et de petits insectes volent dans les champs. Les hirondelles se nourrissent avant de reprendre leur route.",
-          "Plume se sent mieux. La pause n’a pas effacé leur progrès."
+          "Plume se sent mieux. La pause n’a pas effacé leur progression."
         ]
       },
       {
@@ -577,7 +577,7 @@
         "paragraphs": [
           "Enfin, Ciel aperçoit le clocher du village. Le ruisseau brille dans la vallée. Les fleurs sont revenues dans les jardins.",
           "Plume fonce vers la ferme.",
-          "Mais le vieux préau a changé. Des planches neuves réparent le toit, et l’emplacement de leur ancien nid n’existe plus.",
+          "Mais le vieux préau a changé. Des planches neuves ont remplacé les anciennes, et l’emplacement de leur ancien nid n’existe plus.",
           "Plume tourne autour du bâtiment. Il est déçu.",
           "— Ce n’est plus comme avant, dit-il.",
           "Ciel regarde une autre partie de la ferme. Une grange ouverte, plus loin, possède une poutre abritée du vent. D’autres hirondelles y entrent et en sortent.",
@@ -591,7 +591,7 @@
         "id": "ch04",
         "title": "Un nouveau printemps",
         "paragraphs": [
-          "Au fil des jours, les hirondelles apportent de petites boulettes de boue et de brins d’herbe. Elles bâtissent leur nouveau nid sous la poutre de la grange.",
+          "Au fil des jours, les hirondelles apportent de petites boulettes de boue et quelques brins d’herbe. Elles bâtissent leur nouveau nid sous la poutre de la grange.",
           "Le village leur est familier, mais elles découvrent des recoins qu’elles ne connaissaient pas.",
           "Plume aime désormais la vue depuis cette nouvelle maison. Chaque matin, la lumière passe entre les planches et dessine de fines lignes dorées.",
           "— Je pensais que revenir voulait dire retrouver exactement la même chose, confie-t-il à Ciel.",
@@ -1042,7 +1042,7 @@
       {
         "id": "MR-PERS-052",
         "name": "Sana",
-        "bible": "Jeune gnoue au pelage brun gris plus chaud, touffe noire un peu ébouriffée. Persévérante, amie de Kito."
+        "bible": "Jeune femelle gnou au pelage brun gris plus chaud, touffe noire un peu ébouriffée. Persévérante, amie de Kito."
       },
       {
         "id": "MR-PERS-053",
@@ -1062,7 +1062,7 @@
           "— Aussi loin que l’horizon ? demande Kito.",
           "Sa mère lui explique que leur troupeau suit les ressources disponibles. Selon la saison et les pluies, certains endroits offrent de meilleures herbes et davantage d’eau.",
           "Kito regarde la plaine. Il est à la fois impatient et un peu inquiet. Il n’a jamais parcouru une si grande distance.",
-          "Sana, une jeune gnoue, vient se placer près de lui.",
+          "Sana, une jeune femelle gnou, vient se placer près de lui.",
           "— Nous serons ensemble. Ce sera notre première grande migration !",
           "Kito sourit. Le troupeau s’ébranle, et les deux amis avancent derrière les adultes."
         ]
@@ -1081,7 +1081,7 @@
           "— Nous allons perdre du temps !",
           "Sana l’encourage à regarder les animaux autour d’eux. Les jeunes, les plus petits et les adultes ont tous besoin de rester groupés.",
           "Kito comprend que courir tout droit n’est pas toujours le meilleur chemin.",
-          "Le soir, le troupeau atteint une petite zone herbeuse. Ils se nourrissent et restent ensemble. Kito est fatigué, mais il est également fier d’avoir suivi le rythme."
+          "Le soir, les gnous atteignent une petite zone herbeuse. Ils se nourrissent et restent ensemble. Kito est fatigué, mais il est également fier d’avoir suivi le rythme."
         ]
       },
       {

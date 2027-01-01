@@ -65,14 +65,14 @@
         "chapterId": "ch02",
         "paragraphIndex": 0,
         "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch02-scene-4.webp",
-        "alt": "Le gardien apporte du chocolat chaud ; Camille avertit les parents.",
+        "alt": "La gardienne apporte du chocolat chaud ; Camille avertit les parents.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       },
       {
         "chapterId": "ch02",
         "src": "bibliotheque/lot-060c-bis/aventures/assets/av-021-interieur.webp",
-        "alt": "Zoé prête son bonnet à Malik près de la fenêtre du refuge, pendant que Camille parle avec le gardien.",
+        "alt": "Zoé prête son bonnet à Malik près de la fenêtre du refuge, pendant que Camille parle avec la gardienne.",
         "rights": "Illustration originale créée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true,
         "paragraphIndex": 4
@@ -89,7 +89,7 @@
         "chapterId": "ch03",
         "paragraphIndex": 0,
         "src": "bibliotheque/lot-060c-bis/aventures/assets/mr-liv-002-ch03-scene-6.webp",
-        "alt": "Camille et le gardien vérifient les conditions après la pluie.",
+        "alt": "Camille et la gardienne vérifient les conditions après la pluie.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       },
@@ -147,21 +147,21 @@
         "id": "ch02",
         "title": "Une attente utile",
         "paragraphs": [
-          "Dans le refuge, le gardien leur apporta du chocolat chaud. Camille avertit les parents que la sortie serait plus courte que prévu.",
+          "Dans le refuge, la gardienne leur apporta du chocolat chaud. Camille avertit les parents que la sortie serait plus courte que prévu.",
           "Malik regardait les grosses gouttes sur la vitre.",
           "— Et si on restait prisonniers ici ?",
-          "— Nous sommes à l’abri, répondit Camille. Le gardien et moi surveillons la situation.",
+          "— Nous sommes à l’abri, répondit Camille. La gardienne et moi surveillons la situation.",
           "Zoé tapa du pied. Puis elle vit son frère trembler. Elle lui prêta son bonnet.",
           "— Tu veux qu’on dessine le sommet ? demanda-t-elle.",
           "Bientôt, leurs crayons transformèrent une feuille blanche en paysage immense. Malik retrouva son sourire.",
-          "Le gardien apporta aussi un jeu. L’attente devint plus agréable."
+          "La gardienne apporta aussi un jeu. L’attente devint plus agréable."
         ]
       },
       {
         "id": "ch03",
         "title": "Un sommet à retrouver",
         "paragraphs": [
-          "En début d’après-midi, la pluie se calma. Camille vérifia les conditions avec le gardien. Le chemin du village était de nouveau praticable.",
+          "En début d’après-midi, la pluie se calma. Camille vérifia les conditions avec la gardienne. Le chemin du village était de nouveau praticable.",
           "À leur arrivée, les parents serrèrent les enfants dans leurs bras.",
           "— Tu n’es pas triste de ne pas avoir atteint le sommet ? demanda maman.",
           "Zoé regarda Malik.",

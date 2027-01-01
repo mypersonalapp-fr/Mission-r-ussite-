@@ -46,7 +46,7 @@ Il avait découvert qu’un roi pouvait apprendre d’un simple berger. Et Elias
 
 # MR-LIV-037 — Le Marchand malhonnête
 ## 1 — La balance
-Au marché, Simon vendait des pommes. Il utilisait une balance dont un plateau était plus lourd que l’autre. Ainsi, ses clients payaient trop cher.
+Au marché, Simon vendait des pommes. Le plateau des pommes était trop lourd, même vide. Quand Simon posait un poids d’un kilo sur l’autre plateau, il lui fallait moins de pommes pour mettre les deux plateaux au même niveau. Il faisait pourtant payer un kilo à ses clients.
 
 Une petite fille, Anna, observa la balance.
 
@@ -56,12 +56,12 @@ Simon rougit.
 
 — Tu vas me faire perdre mes clients !
 
-Anna appela sa mère. Ensemble, elles demandèrent au responsable du marché de vérifier l’instrument.
+Anna appela sa mère. Ensemble, elles demandèrent au responsable du marché de vérifier la balance.
 
 ## 2 — Le retour des clients
 Simon dut rendre l’argent qu’il avait pris en trop. Il remplaça sa balance et afficha les vrais prix.
 
-Pendant quelques jours, presque personne ne vint à son étal.
+Pendant quelques jours, presque personne ne vint à son stand.
 
 Un matin, Anna s’arrêta devant ses pommes. Simon pesa le sac avec soin et lui montra le résultat.
 

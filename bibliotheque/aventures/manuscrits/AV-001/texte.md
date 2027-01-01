@@ -274,7 +274,7 @@ Sarah comparait le paysage avec la photographie. Elle remarqua une différence :
 
 — On peut lire trois lettres, dit-elle. E, M, et… peut-être R ?
 
-— Émile Marin, suggéra Lina. Ce sont ses initiales !
+— E et M pourraient être les initiales d’Émile Marin, suggéra Lina. La troisième lettre reste à vérifier.
 
 Victor se pencha.
 
@@ -288,7 +288,7 @@ Joseph proposa aux enfants de relever l’inscription visible sur le mur extéri
 
 — Là ! Un bateau avec une étoile au-dessus !
 
-Sarah feuilleta la photocopie de la carte.
+Sarah déplia la photocopie de la carte.
 
 — C’est le même symbole.
 
@@ -322,13 +322,13 @@ Samuel se redressa. Le coffre pouvait bien être dans ce bâtiment. Mais sa déc
 
 Quand le groupe ressortit de la salle d’accueil, Sarah proposa de rassembler toutes les observations dans un seul carnet.
 
-— Nous avons le symbole du bateau, les initiales d’Émile, le dépôt et la ligne sur la carte.
+— Nous avons le symbole du bateau, les initiales possibles d’Émile et le dépôt.
 
 Samuel sentit ses joues chauffer.
 
-— Quelle ligne ? demanda Nathan.
+— Et toi, Samuel, qu’as-tu noté ? demanda Nathan.
 
-Sarah ouvrit le carnet de Samuel qu’il avait laissé sur la table en se levant. Elle n’avait pas l’intention de fouiller ses affaires ; elle croyait qu’ils avaient décidé de comparer leurs notes. Quand elle vit le dessin de la ligne, elle se tourna vers lui.
+Sarah aperçut le carnet de Samuel, resté ouvert sur la table. Sur la page, une ligne reliait l’étoile au mur du jardin. Elle se tourna vers lui, surprise.
 
 — Tu l’avais trouvée ? Mais pourquoi tu ne nous l’as pas dit ?
 
@@ -342,7 +342,7 @@ Nathan fronça les sourcils.
 
 — C’est moi qui ai trouvé la carte !
 
-— Et c’est Lina qui a reconnu l’étoile, rappela Sarah. Et grand-père a organisé la visite. Tu n’as pas tout fait seul.
+— Et c’est Nathan qui a repéré le bateau, rappela Sarah. Et grand-père a organisé la visite. Tu n’as pas tout fait seul.
 
 Samuel avait l’impression que ses amis lui retiraient quelque chose. Il s’éloigna de quelques pas, toujours près des adultes.
 
@@ -626,7 +626,7 @@ Samuel n’eut pas envie de répondre tout de suite. Sarah souffla :
 
 Victor hocha la tête.
 
-Quelques semaines plus tard, madame Moreau invita les familles au musée. La caisse d’Émile avait été examinée et ses objets étaient prêts à rejoindre une petite exposition temporaire. Les carnets n’étaient pas tous exposés, car certains étaient fragiles. Des copies lisibles étaient disponibles à côté de la vitrine.
+Quelques semaines plus tard, madame Moreau invita les familles au musée. La caisse d’Émile avait été examinée et ses objets étaient prêts à rejoindre une petite exposition temporaire. Le carnet n’était pas exposé en entier, car certaines pages étaient fragiles. Des copies lisibles étaient disponibles à côté de la vitrine.
 
 Le musée avait préparé une affiche : « Redécouverte du patrimoine de l’île. » Sous le titre figuraient les noms de l’équipe, des habitants et des enfants qui avaient participé à la recherche.
 

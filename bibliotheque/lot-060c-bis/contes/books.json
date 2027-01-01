@@ -241,7 +241,7 @@
     ],
     "synopsis": "Anna observe une balance faussée ; le marchand Simon apprend à réparer sa faute.",
     "structure": "Observation, intervention d’un adulte, réparation et reconstruction de la confiance.",
-    "vocabularyNotes": "Balance, plateau, étal, honnêteté.",
+    "vocabularyNotes": "Balance : appareil qui sert à peser. Plateau : endroit où l’on pose les objets à peser. Honnêteté : dire la vérité et ne pas tromper les autres.",
     "cover": {
       "src": "bibliotheque/lot-060c-bis/contes/assets/couverture-037.webp",
       "alt": "Anna, sa mère et Simon devant les pommes du marché.",
@@ -285,7 +285,7 @@
         "chapterId": "ch02",
         "paragraphIndex": 1,
         "src": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch02-scene-5.webp",
-        "alt": "Simon réfléchit devant son étal désert.",
+        "alt": "Simon réfléchit devant son stand sans clients.",
         "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
         "consistent": true
       },
@@ -323,12 +323,12 @@
         "id": "ch01",
         "title": "La balance",
         "paragraphs": [
-          "Au marché, Simon vendait des pommes. Il utilisait une balance dont un plateau était plus lourd que l’autre. Ainsi, ses clients payaient trop cher.",
+          "Au marché, Simon vendait des pommes. Le plateau des pommes était trop lourd, même vide. Quand Simon posait un poids d’un kilo sur l’autre plateau, il lui fallait moins de pommes pour mettre les deux plateaux au même niveau. Il faisait pourtant payer un kilo à ses clients.",
           "Une petite fille, Anna, observa la balance.",
           "— Monsieur, elle ne revient pas au milieu quand elle est vide.",
           "Simon rougit.",
           "— Tu vas me faire perdre mes clients !",
-          "Anna appela sa mère. Ensemble, elles demandèrent au responsable du marché de vérifier l’instrument."
+          "Anna appela sa mère. Ensemble, elles demandèrent au responsable du marché de vérifier la balance."
         ]
       },
       {
@@ -336,7 +336,7 @@
         "title": "Le retour des clients",
         "paragraphs": [
           "Simon dut rendre l’argent qu’il avait pris en trop. Il remplaça sa balance et afficha les vrais prix.",
-          "Pendant quelques jours, presque personne ne vint à son étal.",
+          "Pendant quelques jours, presque personne ne vint à son stand.",
           "Un matin, Anna s’arrêta devant ses pommes. Simon pesa le sac avec soin et lui montra le résultat.",
           "— Cette fois, la quantité est juste, dit-elle.",
           "Simon lui sourit.",
@@ -386,11 +386,22 @@
           "Il rend l’argent pris en trop"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Pourquoi les clients paient-ils trop cher ?",
+        "options": [
+          "Les pommes sont trop grosses",
+          "Le marché ferme tôt",
+          "Le plateau des pommes est trop lourd, même vide"
+        ],
+        "answer": 2
       }
     ],
     "reflection": [
       "Comment peut-on reconnaître une erreur ?",
-      "Pourquoi la confiance revient-elle parfois lentement ?"
+      "Pourquoi la confiance revient-elle parfois lentement ?",
+      "Comment Simon peut-il regagner la confiance des clients ?"
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
   },

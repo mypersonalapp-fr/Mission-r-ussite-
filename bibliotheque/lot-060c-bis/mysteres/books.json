@@ -314,7 +314,7 @@
         "id": "ch02",
         "title": "Le Premier Suspect",
         "paragraphs": [
-          "La maîtresse, madame Lenoir, les rejoignit. Elle regarda le cartable absent, puis écouta Noah sans l’interrompre.",
+          "La maîtresse, madame Lenoir, les rejoignit. Elle regarda l’emplacement vide du cartable, puis écouta Noah sans l’interrompre.",
           "— Vous pouvez chercher des indices dans la classe, dit-elle, mais vous ne toucherez aux affaires de personne sans sa permission.",
           "Emma ouvrit son carnet et dessina deux colonnes.",
           "Dans la première, elle écrivit : « Ce que nous savons ». Dans la seconde : « Ce que nous pensons ».",
@@ -334,7 +334,7 @@
         "id": "ch03",
         "title": "Une accusation trop rapide",
         "paragraphs": [
-          "Pendant que Noah vérifiait son casier, Gabriel annonça à deux camarades que Hugo était probablement responsable de la disparition.",
+          "Pendant que Noah vérifiait son casier, Gabriel murmura à Emma et Maya que Hugo était probablement responsable de la disparition. Il répéta ensuite cette supposition à deux camarades.",
           "Les deux garçons répétèrent la nouvelle dans la cour. En moins de cinq minutes, plusieurs élèves regardaient Hugo d’un air méfiant.",
           "Hugo se leva brusquement.",
           "— Vous croyez tous que je suis un voleur !",
@@ -469,7 +469,7 @@
       },
       {
         "chapterId": "ch02",
-        "question": "Quel détail Emma note-t-elle dans les deux colonnes ?",
+        "question": "Que distingue Emma dans les deux colonnes de son carnet ?",
         "options": [
           "Les couleurs",
           "Les faits et les suppositions",
@@ -703,7 +703,7 @@
           "— Nous avons trouvé un fil rouge dans la vitrine, expliqua Noah.",
           "Hugo montra son écharpe.",
           "— Vous pouvez vérifier, si vous voulez. Elle n’est pas déchirée.",
-          "Emma observa l’écharpe sans la lui prendre. Le tissu était fait de grosses mailles de laine. Le fil de la vitrine était beaucoup plus fin.",
+          "Avec l’accord de Hugo, Emma examina l’écharpe qu’il lui avait tendue. Le tissu était fait de grosses mailles de laine. Le fil de la vitrine était beaucoup plus fin.",
           "— Ce fil ne suffit pas à identifier quelqu’un, conclut-elle.",
           "Le directeur consulta le registre des clés. Mme Alice, responsable du matériel sportif, avait signé le registre ce matin-là. Elle revenait justement de la cour.",
           "— J’ai ouvert la vitrine pour nettoyer le trophée, expliqua-t-elle. Mais j’ai été appelée pour une urgence et je n’ai pas terminé.",
@@ -729,7 +729,7 @@
           "— Le trophée ! s’exclama Gabriel.",
           "Monsieur Karim posa le carton sur une table.",
           "— Je pensais que Mme Alice l’avait préparé pour la cérémonie. Je n’avais pas vérifié.",
-          "Le directeur constata que le trophée n’avait pas été volé. Mme Alice avait dû le poser dans le carton pendant son nettoyage, puis l’oublier lorsqu’elle avait été appelée. Le registre et les témoignages concordaient."
+          "Mme Alice se souvint alors avoir enveloppé le trophée et l’avoir posé dans le carton pour le protéger pendant le nettoyage. Son appel l’avait distraite. Le directeur constata que le trophée n’avait pas été volé. Le registre et les témoignages concordaient."
         ]
       },
       {
@@ -739,7 +739,7 @@
           "Le lendemain, le trophée retrouva sa place pour la cérémonie.",
           "Mme Alice et monsieur Karim s’étaient excusés pour le malentendu. Ils avaient convenu de noter chaque déplacement du matériel dans le registre.",
           "Gabriel expliqua à Hugo ce qui s’était passé.",
-          "— Au début, j’ai pensé à ton écharpe. Mais le fil venait du chiffon et nous avons retrouvé la coupe dans un carton.",
+          "— Au début, j’ai pensé à ton écharpe. Mais le fil pouvait provenir du chiffon et nous avons retrouvé la coupe dans un carton.",
           "Hugo lui répondit :",
           "— Merci de ne pas m’avoir accusé cette fois.",
           "Les enfants applaudissaient les équipes. Le directeur souleva le trophée et le tendit aux gagnants.",
@@ -1059,14 +1059,14 @@
         "paragraphs": [
           "Mardi matin, ils se retrouvèrent devant la maison avec monsieur André. Le technicien était là, accompagné du responsable des travaux.",
           "Il leur montra une photographie prise à l’intérieur du bâtiment pendant l’inspection.",
-          "Près de la fenêtre se trouvait un appareil qui surveillait l’humidité. Chaque matin, l’appareil affichait brièvement un voyant lumineux pour indiquer qu'il transmettait la mesure enregistrée la nuit précédente.",
+          "Il y avait deux appareils. Celui de la grille surveillait les ouvertures de la porte. Un autre, près de la fenêtre, mesurait l’humidité. Chaque matin, son voyant lumineux s’allumait brièvement pour indiquer que la mesure de la nuit venait d’être transmise.",
           "— C’est ce petit voyant qui a dû attirer votre attention, expliqua le technicien. Il est puissant et son reflet apparaît sur la vitre.",
           "Noah regarda la photographie et reconnut la fenêtre.",
           "— La lumière était bleue !",
           "Le technicien ouvrit l’application de contrôle sur son téléphone. Il lança, avec l’accord du responsable, un test à distance.",
           "Les enfants restèrent derrière la clôture, avec monsieur André. La fenêtre brilla brièvement d’une petite lumière bleue, puis s’éteignit.",
           "— Voilà exactement ce que j’ai vu ! s’écria Noah.",
-          "Restait à expliquer les bruits du jardin. Le technicien leur montra le camion utilisé la veille et les caisses d'outils déplacées pendant l'inspection.",
+          "Restait à expliquer les bruits du jardin. Le technicien leur montra le camion utilisé lors de l’inspection et les caisses d'outils déplacées pendant l'inspection.",
           "Gabriel fit une grimace.",
           "— Pas de caisse mystérieuse ?",
           "— Seulement des outils de travail ! répondit le technicien en riant."
@@ -1401,7 +1401,10 @@
     "vocabularyNotes": "Tache, avouer, honte, réparer, mensonge.",
     "reflection": [
       "Pourquoi Gabriel a-t-il menti ?",
-      "Que peux-tu faire quand tu as peur d’avouer une erreur ?"
+      "Que peux-tu faire quand tu as peur d’avouer une erreur ?",
+      "Comment Noah a-t-il pu se sentir quand Gabriel l’a accusé ?",
+      "Quel geste pourrait aider Gabriel à retrouver la confiance de Noah ?",
+      "Que se serait-il passé si Gabriel avait dit la vérité dès le début ?"
     ],
     "editorialId": "MY-005",
     "collectionId": "mysteres",
@@ -1591,6 +1594,26 @@
           "Une loupe"
         ],
         "answer": 2
+      },
+      {
+        "chapterId": "ch01",
+        "question": "Pourquoi Gabriel cache-t-il son erreur ?",
+        "options": [
+          "Il veut terminer un autre dessin",
+          "Il a peur qu’Emma soit fâchée",
+          "Il ne connaît pas Noah"
+        ],
+        "answer": 1
+      },
+      {
+        "chapterId": "ch02",
+        "question": "Pourquoi Emma est-elle déçue ?",
+        "options": [
+          "Gabriel a menti et Noah a été accusé à tort",
+          "La loupe est trop grande",
+          "Il n’y a plus de feutre"
+        ],
+        "answer": 0
       }
     ],
     "audioNotes": "Narration des chapitres par les voix françaises de l’appareil ; pas de piste préenregistrée."
