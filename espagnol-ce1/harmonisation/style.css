@@ -1,0 +1,24 @@
+/* MR-ESP-062M. Palette locale, quatre univers existants ; aucune couleur injectée dans les autres matières. */
+:root{--esp-accent:#6543a4;--esp-soft:#eee7fa;--esp-line:#bcaedb;--esp-ink:#26344f}
+:root[data-voyage=galaxie],body[data-theme=galaxie]{--esp-accent:#6543a4;--esp-soft:#eee7fa;--esp-line:#bcaedb}
+:root[data-voyage=iles],body[data-theme=iles]{--esp-accent:#086b70;--esp-soft:#e2f5ef;--esp-line:#92c6bd}
+:root[data-voyage=avion],body[data-theme=avion]{--esp-accent:#285b98;--esp-soft:#e5f1fc;--esp-line:#a9c5e1}
+:root[data-voyage=terre-etoiles],body[data-theme=terre]{--esp-accent:#365c70;--esp-soft:#f6eee0;--esp-line:#b8c5cd}
+.esp-home .el-home-main{border-color:var(--esp-line);background:linear-gradient(135deg,#fff,var(--esp-soft));color:var(--esp-ink)}
+.esp-home .el-home-main img{width:53px;height:53px;border-radius:17px;object-fit:cover}
+.esp-home .el-home-grid button,.esp-home #esp-home-back{border-color:var(--esp-line)}
+:is(#esp062b,#esp062c,#esp062d,#esp062e,#esp062f,#esp062g,#esp062h,#esp062i,#esp062j,#esp062k,#esp062l){color:var(--esp-ink);--eg-accent:var(--esp-accent);--eh-accent:var(--esp-accent);--ei-accent:var(--esp-accent);--ej-accent:var(--esp-accent);--ek-accent:var(--esp-accent);--ec-border:var(--esp-line);--ed-border:var(--esp-line);--ee-border:var(--esp-line);--ef-border:var(--esp-line);--eg-border:var(--esp-line);--eh-border:var(--esp-line);--ei-border:var(--esp-line);--ej-border:var(--esp-line);--ek-border:var(--esp-line)}
+:is(#esp062b,#esp062c,#esp062d,#esp062e,#esp062f,#esp062g,#esp062h,#esp062i,#esp062j,#esp062k,#esp062l) button[aria-pressed=true]:not([disabled]){background:var(--esp-soft);color:var(--esp-ink);border-color:var(--esp-accent);box-shadow:0 0 0 1px var(--esp-accent)}
+#esp062l #esp-l-next,#esp062l #esp-l-first{background:var(--esp-accent);border-color:var(--esp-accent);color:#fff}
+#esp062l .el-progress span.filled{background:var(--esp-accent)}
+#esp062l .el-card,#esp062l button{border-color:var(--esp-line)}
+#esp062j .ej-scene,#esp062k .ek-scene{background:linear-gradient(140deg,#fff,var(--esp-soft))}
+:is(#esp062b,#esp062c,#esp062d,#esp062e,#esp062f,#esp062g,#esp062h,#esp062i,#esp062j,#esp062k,#esp062l,.esp-home) :is(button,input,textarea,select,summary,a):focus-visible{outline:3px solid var(--esp-accent);outline-offset:3px}
+:is(#esp062b,#esp062c,#esp062d,#esp062e,#esp062f,#esp062g,#esp062h,#esp062i,#esp062j,#esp062k,#esp062l,.esp-home) h1[tabindex="-1"]:focus-visible{outline:2px solid var(--esp-accent);outline-offset:2px;border-radius:6px}
+:is(#esp062b,#esp062c,#esp062d,#esp062e,#esp062f,#esp062g,#esp062h,#esp062i,#esp062j,#esp062k,#esp062l,.esp-home) button{min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal;text-align:center;touch-action:manipulation}
+@media(prefers-reduced-motion:reduce){:is(#esp062b,#esp062c,#esp062d,#esp062e,#esp062f,#esp062g,#esp062h,#esp062i,#esp062j,#esp062k,#esp062l,.esp-home) *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* The host's main grid was narrowing the nested home grid to one column.
+   Keep the title, hero and nested two-column workshop grid at full content width. */
+.preview-home.esp-home{display:block;grid-template-columns:none}
+.preview-home.esp-home .el-home-main,.preview-home.esp-home .el-home-grid,.preview-home.esp-home #esp-home-back{width:100%;max-width:none}
+.preview-home.esp-home .el-home-grid b{min-width:0;overflow-wrap:normal;word-break:normal}
