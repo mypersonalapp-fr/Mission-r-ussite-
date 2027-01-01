@@ -1,0 +1,24 @@
+# MR-ESP-062K — Passeport culturel du monde hispanophone (TEST)
+Base J : 4f5bf075c5361c31f013ee2f5fec9e55b1021754. Main : 26a8db301fed7d7ee8f49dbe31fe3bd107ba52d6.
+ 
+## Audit préalable et réponse
+Le cursus ne présentait pas encore de parcours culturel documenté. Pour un CE1 qui commence l'espagnol, éviter les capitales apprises par cœur, les classements, les stéréotypes ou l'accumulation de noms. Chaque visite présente trois faits courts, une expression espagnole avec le sens et écoute facultative en français ou espagnol, puis une question guidée. Les familles et personnes ne sont jamais réduites à une cuisine, une danse ou une langue. Aucun audio de musique traditionnelle protégé ni contenu surnaturel ; les pratiques sont décrites sans en reproduire les performances. Un passeport de dix visites S marque une découverte et non un niveau linguistique.
+ 
+## Contenu réel
+20 visites (10 S + 10 A), 60 cartes et questions, cinq périodes à deux visites par parcours. Espagne et Mexique (langues, jardins, alimentation), Colombie/Équateur et Pérou (port, marimba, Andes), Argentine/Uruguay et Chili (tradition partagée, métiers et paysage), Costa Rica et République dominicaine (protection naturelle et musique), Guinée équatoriale (langues et Bioko) et mots régionaux de transport. Les exemples sont choisis, non une liste exhaustive de tous les pays hispanophones. L'avancé se débloque après la visite correspondante S ; erreur permet de relire et réessayer sans note de performance. La clé mr-esp-ce1-062k-v1 est propre au profil. Sources pour adultes repliées par défaut, liens HTTPS explicites sans requête automatique ; pas d'images externes non autorisées. Visuels = pictogrammes et drapeaux, pas de carte géographique précise ni 3D définitive.
+ 
+## Références officielles contrôlées le 01/01/2027
+Les 16 pages sont indexées dans `culture/data.js` et dans les cartes. Aucune capitale de Guinée équatoriale n'est affirmée, afin d'éviter une information ancienne ou ambiguë.
+- [ONU M49](https://unstats.un.org/unsd/methodology/m49/) : régions géographiques, Espagne, Amériques, Afrique centrale.
+- [Instituto Cervantes — panorama linguistique](https://cvc.cervantes.es/Lengua/anuario/anuario_24/moreno-alvarez/cuadros.htm), [statut des langues en Guinée équatoriale](https://cvc.cervantes.es/lengua/anuario/anuario_24/bibang-larre/p03.htm) et [langues parlées](https://cvc.cervantes.es/lengua/anuario/anuario_24/bibang-larre/p04.htm) : espagnol partagé, diversité linguistique.
+- [UNESCO — patios de Cordoue](https://ich.unesco.org/es/RL/fiesta-de-los-patios-de-cordoba-00846), [cuisine traditionnelle mexicaine](https://ich.unesco.org/en/RL/traditional-mexican-cuisine-community-family-and-communal-00400), [Carthagène des Indes](https://whc.unesco.org/en/list/285/), [marimba de Colombie et d'Équateur](https://ich.unesco.org/es/RL/la-musica-de-marimba-y-los-cantos-y-bailes-tradicionales-01099), [Machu Picchu](https://whc.unesco.org/en/list/274/), [tango](https://ich.unesco.org/es/RL/el-tango-00258), [Humberstone et Santa Laura](https://whc.unesco.org/en/list/1178/), [Guanacaste](https://whc.unesco.org/en/list/928/), [merengue dominicain](https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162), [réserve de Bioko](https://www.unesco.org/en/mab/isla-de-bioko).
+- [ASALE, colectivo](https://www.asale.org/damer/colectivo) et [RAE/ASALE, autobús](https://temporalweb.asale.org/diccionario-estudiante/autob%C3%BAs) : le sens de colectivo est circonscrit au contexte argentin, pas universalisé.
+ 
+Les textes sont reformulés pour l'enfant ; le lien vers chaque source permet le contrôle adulte.
+ 
+## Recette
+- Tests de données B–K : réussis ; 20 visites, 60 questions et faits distincts, 16 pages officielles, stratégies aveugles plafonnées à 15/30. Une question guidée ne vaut pas évaluation scolaire.
+- Prévisualisation autonome : 320/375/390/428/768/1024 px sans débordement horizontal ni erreur JS ; voix fr-FR et es-ES simulées, source adulte, reprise, erreur puis bonne réponse, tampon culturel, avancé verrouillé puis ouvert, visite Guinée équatoriale et profil B isolé.
+- Entrée réelle Culture générale → Espagnol → CE1 sur fixtures locales : profils séparés, accès B–J et anglais présents, CP exclu, reprise par mgram, six tailles sans débordement/erreur JS. Capture 390 px inspectée. Court défilement vertical sur certains petits écrans ; regrouper la navigation générale en L/M.
+- L'index principal a reçu seulement une feuille CSS, deux scripts et la nouvelle version du menu espagnol. Retirer ces modifications restitue exactement le blob J (00e38ae562dbfd20954e47556e5109bffbf8d100). Les autres cursus ne sont pas modifiés.
+- Limites : voix simulées en test et pictogrammes, pas de voix physique iPhone ni illustration 3D finale ; aucun déploiement, aucune donnée réelle. L–N restent à faire.
