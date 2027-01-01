@@ -16,11 +16,11 @@ Sa curiosité lui a fait oublier une règle : rester près de son groupe.
 
 ## 02 — Un appel dans l’eau
 
-Nino se sent inquiet. Il remonte respirer par son évent, l’ouverture située sur le dessus de sa tête, puis retourne sous l’eau.
+Nino se sent inquiet. Il remonte respirer par son évent, une ouverture située sur le dessus de sa tête. Puis il retourne sous l’eau.
 
 Il lance des sifflements, des sons aigus qui peuvent servir à communiquer. Il attend et écoute.
 
-Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans la direction du son, en évitant les zones trop bruyantes.
+Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans sa direction. Il évite les zones trop bruyantes.
 
 Une silhouette grise apparaît. Puis une autre.
 

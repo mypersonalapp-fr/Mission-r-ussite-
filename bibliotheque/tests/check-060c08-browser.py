@@ -44,7 +44,7 @@ with sync_playwright() as pw:
    if not p.locator('#lib-next').count() or not p.locator('#lib-next').is_enabled():break
    click(p,'#lib-next')
   assert len(seen)==20 and len(set(seen))==20
-  for n,needle in [(10,'Il avait honte.'),(11,'les hautes herbes bougent'),(37,'moins de pommes pour mettre les deux plateaux au même niveau')]:
+  for n,needle in [(10,'Il avait honte.'),(11,'les hautes herbes bougent'),(37,'il lui fallait moins d’un kilo de pommes')]:
    id=f'MR-LIV-{n:03}';find_book(p,id);book=p.evaluate(f'MRBOOK060_DATA.books.find(b=>b.id==="{id}")');assert book['level']==2
    p.locator('.lib-book-detail img').evaluate('(e)=>e.decode()');click(p,'#lib-read-start');fit(p);click(p,'#lib-narrate')
    p.wait_for_function("document.getElementById('lib-reading-status').textContent.includes('Page écoutée')")

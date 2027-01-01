@@ -1,0 +1,85 @@
+{
+  "reference": "MR-LECTURE-060C-10",
+  "base": "5a35d3e85e3d4dd5e6baa51bd3442f67965a5713",
+  "originalAudit": {
+    "covers": 20,
+    "illustrations": 257,
+    "decoded": 277,
+    "gitBlobShaVerified": 277,
+    "unique": 277,
+    "chaptersWithThree": 79,
+    "chaptersWithFour": 5
+  },
+  "corrections": [
+    {
+      "id": "MR-LIV-001",
+      "old": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch04-scene-2.webp",
+      "new": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch04-scene-2-060c10.webp",
+      "reason": "Gilets correctement fermés sur les quatre enfants."
+    },
+    {
+      "id": "MR-LIV-001",
+      "old": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch12-scene-1.webp",
+      "new": "bibliotheque/aventures/manuscrits/AV-001/illustrations/ch12-scene-1-060c10.webp",
+      "reason": "Gilets correctement fermés sur les quatre enfants."
+    },
+    {
+      "id": "MR-LIV-005",
+      "old": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch04-2-b.webp",
+      "new": "bibliotheque/lot-060c-bis/aventures/assets/scenes-005/ch04-2-b-060c10.webp",
+      "reason": "Carnet retiré de la scène où Sofia annonce sa découverte."
+    },
+    {
+      "id": "MR-LIV-006",
+      "old": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch04-2-b.webp",
+      "new": "bibliotheque/lot-060c-bis/mysteres/assets/scenes-006/ch04-2-b-060c10.webp",
+      "reason": "Témoin non identifié : adulte entièrement de dos."
+    },
+    {
+      "id": "MR-LIV-014",
+      "old": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-04.webp",
+      "new": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-04-060c10.webp",
+      "reason": "Évent visible et bouche fermée lors de la respiration."
+    },
+    {
+      "id": "MR-LIV-037",
+      "old": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-1.webp",
+      "new": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-1-060c10.webp",
+      "reason": "Balance correctement représentée : poids, équilibre et déséquilibre."
+    },
+    {
+      "id": "MR-LIV-037",
+      "old": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-2.webp",
+      "new": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-2-060c10.webp",
+      "reason": "Balance correctement représentée : poids, équilibre et déséquilibre."
+    },
+    {
+      "id": "MR-LIV-037",
+      "old": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-3.webp",
+      "new": "bibliotheque/lot-060c-bis/contes/assets/mr-liv-037-ch01-scene-3-060c10.webp",
+      "reason": "Balance correctement représentée : poids, équilibre et déséquilibre."
+    },
+    {
+      "id": "MR-LIV-039",
+      "old": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch01-2-a.webp",
+      "new": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch01-2-a-060c10.webp",
+      "reason": "Jeanne distinguée de la grand-mère en lavande ; continuité de trois scènes."
+    },
+    {
+      "id": "MR-LIV-039",
+      "old": "bibliotheque/lot-060c-bis/contes/assets/illustration-039.webp",
+      "new": "bibliotheque/lot-060c-bis/contes/assets/illustration-039-060c10.webp",
+      "reason": "Jeanne distinguée de la grand-mère en lavande ; continuité de trois scènes."
+    },
+    {
+      "id": "MR-LIV-039",
+      "old": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch03-2-b.webp",
+      "new": "bibliotheque/lot-060c-bis/contes/assets/scenes-039/ch03-2-b-060c10.webp",
+      "reason": "Jeanne distinguée de la grand-mère en lavande ; continuité de trois scènes."
+    }
+  ],
+  "notes": [
+    "Tous les originaux sont conservés dans le dépôt ; onze nouvelles versions sont référencées dans les ouvrages.",
+    "Deux ajustements textuels : volets ouverts conformément aux images, Victor rejoint le groupe après son évacuation vers le chemin sécurisé."
+  ]
+}

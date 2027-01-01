@@ -76,7 +76,7 @@ Amara rassemble le groupe. Il est temps de rejoindre un endroit où les petits p
 
 Milo adapte ses pas à ceux de Nala. Il lui montre un arbre dont les feuilles bougent avec le vent.
 
-Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.
+Il comprend enfin pourquoi Amara garde toujours la famille réunie. Quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.
 
 Sur le chemin du retour, Milo ne cherche plus à dépasser les siens.""")],[
 q(1,'Pourquoi Milo veut-il aller vite ?',['Il a soif','Il veut dormir','Il cherche un arbre'],0),q(2,'Que fait Milo lorsque Nala glisse ?',['Il l’abandonne','Il appelle Amara','Il traverse la rivière seul'],1),q(3,'Que comprend Milo ?',['Seul le premier compte','Il faut cacher les difficultés','Il est important d’attendre ceux qui ont besoin d’aide'],2),q(1,'Quel sentiment explique le soupir de Milo ?',['L’impatience','La joie','Le soulagement'],0),q(3,'Qu’est-ce qui a changé dans le comportement de Milo ?',['Il veut toujours boire en premier','Il adapte ses pas à ceux de Nala','Il refuse de rester avec sa famille'],1)],['Que peux-tu faire lorsqu’un camarade a besoin de plus de temps que toi ?','Est-ce facile d’attendre quand tu as très envie de faire quelque chose ? Pourquoi ?','Comment Milo a-t-il montré sa solidarité envers Nala ?'],'Troupeau : groupe d’animaux. Sol ferme : sol qui ne s’enfonce pas facilement. Solidarité : se soutenir et s’aider. Impatience : difficulté à attendre.','Milo, jeune éléphant gris bleuté à la petite marque poussiéreuse, sa petite sœur Nala gris clair et Amara, éléphante adulte, près d’un point d’eau.','Amara guide la petite Nala vers le sol ferme ; Milo reste près de sa sœur.',2,(4,7)))
@@ -152,11 +152,11 @@ Il s’arrête. La mer est vaste et il ne sait pas dans quelle direction nager.
 Il entend au loin du bruit de bateaux. Il évite de s’en approcher et reste dans l’eau libre.
 
 Sa curiosité lui a fait oublier une règle : rester près de son groupe."""),
-('Un appel dans l’eau',"""Nino se sent inquiet. Il remonte respirer par son évent, l’ouverture située sur le dessus de sa tête, puis retourne sous l’eau.
+('Un appel dans l’eau',"""Nino se sent inquiet. Il remonte respirer par son évent, une ouverture située sur le dessus de sa tête. Puis il retourne sous l’eau.
 
 Il lance des sifflements, des sons aigus qui peuvent servir à communiquer. Il attend et écoute.
 
-Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans la direction du son, en évitant les zones trop bruyantes.
+Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans sa direction. Il évite les zones trop bruyantes.
 
 Une silhouette grise apparaît. Puis une autre.
 

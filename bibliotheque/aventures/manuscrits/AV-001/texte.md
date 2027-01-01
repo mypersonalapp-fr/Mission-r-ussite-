@@ -498,7 +498,7 @@ Joseph acquiesça.
 
 — Vous pouvez être en colère contre ses choix et vouloir qu’il soit secouru. Ces sentiments peuvent exister ensemble.
 
-Au loin, les secouristes confirmèrent que Victor serait ramené à la salle d’accueil, où il attendrait le bateau.
+Après avoir protégé sa cheville, les secouristes ramenèrent Victor sur le chemin sécurisé. Joseph put brièvement le rassurer en présence des enfants. L’équipe confirma qu’il serait ensuite ramené à la salle d’accueil, où il attendrait le bateau.
 
 Samuel respira enfin. Leur quête aurait pu s’arrêter à cet instant. Mais il savait déjà qu’ils avaient fait le bon choix.
 

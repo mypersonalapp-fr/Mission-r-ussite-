@@ -32,7 +32,7 @@ Elias regarda silencieusement les fruits. Il se souvint que, la veille, les serv
 — Pourquoi ai-je besoin de tant de choses, alors que d’autres en manquent ? murmura-t-il.
 
 ## 3 — Une décision pour le village
-De retour dans sa salle de réunion, Elias appela ses conseillers. Il leur demanda d’organiser un partage de ce qui restait des récoltes, avec l’accord des agriculteurs. Les familles qui le souhaitaient pourraient venir chercher des aliments au marché, sans avoir à justifier leur situation devant tout le monde.
+De retour dans sa salle de réunion, Elias appela ses conseillers. Avec l’accord des agriculteurs, ils organiseraient le partage de ce qui restait des récoltes. Les familles qui le souhaitaient pourraient venir chercher des aliments au marché. Elles n’auraient pas à expliquer leurs difficultés devant tout le monde.
 
 Le jeune berger retrouva ses moutons sur les collines.
 
@@ -46,7 +46,7 @@ Il avait découvert qu’un roi pouvait apprendre d’un simple berger. Et Elias
 
 # MR-LIV-037 — Le Marchand malhonnête
 ## 1 — La balance
-Au marché, Simon vendait des pommes. Le plateau des pommes était trop lourd, même vide. Quand Simon posait un poids d’un kilo sur l’autre plateau, il lui fallait moins de pommes pour mettre les deux plateaux au même niveau. Il faisait pourtant payer un kilo à ses clients.
+Au marché, Simon vendait des pommes. Le plateau des pommes était trop lourd, même vide. Simon posait un poids d’un kilo sur l’autre plateau. Pour que les deux plateaux soient au même niveau, il lui fallait moins d’un kilo de pommes. Pourtant, il faisait payer un kilo à ses clients.
 
 Une petite fille, Anna, observa la balance.
 
@@ -69,7 +69,7 @@ Un matin, Anna s’arrêta devant ses pommes. Simon pesa le sac avec soin et lui
 
 Simon lui sourit.
 
-Il n’avait pas retrouvé immédiatement la confiance de tous. Mais il savait désormais que l’honnêteté demande parfois du courage, surtout lorsqu’il faut reconnaître une faute.
+Il n’avait pas encore retrouvé la confiance de tous. Mais il savait que l’honnêteté demande du courage. Il faut parfois reconnaître une faute.
 
 # MR-LIV-038 — Les Deux Frères et leur héritage
 ## 1 — Le moulin près de la rivière

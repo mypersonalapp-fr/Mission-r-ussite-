@@ -1,0 +1,7 @@
+# MR-LECTURE-060C-13 — Charte éditoriale
+
+Relecture des 20 textes intégralement corrigés en 060C-08, recalibrés en 060C-09 et vérifiés avec leurs illustrations en 060C-10. Aucun récit ne repose sur des pouvoirs magiques, la sorcellerie, l’occultisme, des démons, une créature horrifique ou un phénomène paranormal. Les animaux qui parlent constituent un procédé de fiction ; aucune scène sexualisée ni violence graphique. Les fausses accusations, la jalousie, les mensonges, la perte et la déception ont des conséquences et ne sont pas valorisés. La valeur de la personne n’est pas assimilée à son origine ni à son apparence. Les adultes compétents encadrent les explorations ; le pardon ne force pas à restaurer une confiance dangereuse.
+
+Les épreuves réalistes et les antagonistes sont conservés. Les conclusions morales et questions ouvertes restent non notées et peuvent recevoir plusieurs réponses pertinentes. Les récits documentaires à venir nécessiteront des sources dédiées ; les faits scientifiques présents dans les fictions existantes ont été vérifiés dans la relecture 060C-08 (NOAA, LPO, UNESCO, NPS).
+
+Attention : l’occurrence d’un mot tel que « magique » dans une mauvaise option de QCM ne constitue pas un élément surnaturel narratif. Le contrôle lexical ne remplace jamais la lecture du contexte. La vérification technique des ressources et le contrôle sur navigateur sont distincts du jugement éditorial, et la validation finale appartient à Ashley.

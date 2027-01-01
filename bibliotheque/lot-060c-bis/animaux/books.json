@@ -336,7 +336,7 @@
           "Milo est content. Il n’est pas arrivé le premier, mais il a aidé sa sœur au bon moment.",
           "Amara rassemble le groupe. Il est temps de rejoindre un endroit où les petits peuvent se reposer à l’ombre.",
           "Milo adapte ses pas à ceux de Nala. Il lui montre un arbre dont les feuilles bougent avec le vent.",
-          "Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.",
+          "Il comprend enfin pourquoi Amara garde toujours la famille réunie. Quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.",
           "Sur le chemin du retour, Milo ne cherche plus à dépasser les siens."
         ]
       }
@@ -759,9 +759,9 @@
       {
         "chapterId": "ch02",
         "paragraphIndex": 0,
-        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-04.webp",
+        "src": "bibliotheque/lot-060c-bis/animaux/AN-004/scenes/scene-04-060c10.webp",
         "alt": "Nino remonte respirer à la surface de la mer.",
-        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026.",
+        "rights": "Illustration originale générée pour Mission Réussite, 30 décembre 2026. Correction visuelle originale du 1er janvier 2027.",
         "consistent": true
       },
       {
@@ -834,9 +834,9 @@
         "id": "ch02",
         "title": "Un appel dans l’eau",
         "paragraphs": [
-          "Nino se sent inquiet. Il remonte respirer par son évent, l’ouverture située sur le dessus de sa tête, puis retourne sous l’eau.",
+          "Nino se sent inquiet. Il remonte respirer par son évent, une ouverture située sur le dessus de sa tête. Puis il retourne sous l’eau.",
           "Il lance des sifflements, des sons aigus qui peuvent servir à communiquer. Il attend et écoute.",
-          "Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans la direction du son, en évitant les zones trop bruyantes.",
+          "Au loin, un son lui paraît familier. Il ne part pas au hasard : il avance prudemment dans sa direction. Il évite les zones trop bruyantes.",
           "Une silhouette grise apparaît. Puis une autre.",
           "Nino reconnaît enfin sa mère. Elle a entendu ses appels et s’est rapprochée pour le retrouver.",
           "Le petit dauphin nage aussitôt près d’elle. Il pousse un sifflement de soulagement."

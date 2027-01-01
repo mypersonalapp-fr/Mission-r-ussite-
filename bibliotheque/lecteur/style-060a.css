@@ -194,3 +194,13 @@ body:has(#mr-library){background:var(--mv-bg,#211744)!important}
 #mr-library .lib-story-art-grid figcaption{font-size:11px;line-height:1.35;margin-top:4px;text-align:center;opacity:.8}
 #mr-library #lib-question-slot:empty{display:none}
 #mr-library #lib-question-slot .lib-primary{font-size:12px;min-height:44px;margin:0}
+
+/* 060C-11/12: compact controls, optional glossary and reflection. */
+#mr-library .lib-reader-toolbar{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#mr-library .lib-reader-toolbar button{padding:7px 3px;font-size:12px;white-space:nowrap}
+@media(max-width:350px){#mr-library .lib-reader-toolbar button{font-size:10.5px;padding:6px 2px}}
+#mr-library .lib-real-reader .lib-reading-word{display:inline;min-height:0;padding:0;border:0;background:transparent;color:inherit;font:inherit;line-height:inherit;text-decoration:underline dotted;text-underline-offset:.19em;vertical-align:baseline;white-space:normal;text-align:inherit;cursor:pointer}
+#mr-library .lib-level-card[aria-pressed=true]{border:2px solid var(--lib-accent);background:var(--lib-card);color:var(--lib-ink)}
+#mr-library textarea{display:block;width:100%;font:inherit;color:var(--lib-ink);background:var(--lib-card);border:1px solid var(--lib-line);border-radius:10px;padding:10px;resize:vertical;min-height:88px;margin:6px 0}
+#mr-library #lib-size,#mr-library #lib-spacing{display:block;width:100%;margin:5px 0 10px}
+#mr-library :is(#lib-book-words,#lib-book-reflect,#lib-book-speak,.lib-level-action-row button[data-lib-journal-open],.lib-level-action-row button[data-lib-journal-read]){border:1px solid var(--lib-line);border-radius:12px;background:var(--lib-card);color:var(--lib-ink);padding:6px}

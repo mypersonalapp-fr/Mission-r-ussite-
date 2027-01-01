@@ -38,6 +38,6 @@ Amara rassemble le groupe. Il est temps de rejoindre un endroit où les petits p
 
 Milo adapte ses pas à ceux de Nala. Il lui montre un arbre dont les feuilles bougent avec le vent.
 
-Il comprend enfin pourquoi Amara veille toujours à garder la famille réunie : quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.
+Il comprend enfin pourquoi Amara garde toujours la famille réunie. Quand chacun fait attention aux autres, tous peuvent avancer plus tranquillement.
 
 Sur le chemin du retour, Milo ne cherche plus à dépasser les siens.
