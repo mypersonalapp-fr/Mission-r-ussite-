@@ -1,0 +1,188 @@
+{
+  "inventory": {
+    "levels": 56
+  },
+  "widths": [
+    {
+      "width": 390,
+      "menu": {
+        "viewport": 390,
+        "scroll": 390,
+        "height": 844,
+        "overflow": []
+      }
+    },
+    {
+      "width": 320,
+      "menu": {
+        "viewport": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      },
+      "lesson": {
+        "viewport": 320,
+        "scroll": 320,
+        "height": 779,
+        "overflow": []
+      },
+      "question": {
+        "viewport": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      },
+      "oralModels": {
+        "viewport": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      },
+      "oralPractice": {
+        "viewport": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      },
+      "oralValidation": {
+        "viewport": 320,
+        "scroll": 320,
+        "height": 667,
+        "overflow": []
+      }
+    },
+    {
+      "width": 428,
+      "menu": {
+        "viewport": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      },
+      "lesson": {
+        "viewport": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      },
+      "question": {
+        "viewport": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      },
+      "oralModels": {
+        "viewport": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      },
+      "oralPractice": {
+        "viewport": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      },
+      "oralValidation": {
+        "viewport": 428,
+        "scroll": 428,
+        "height": 926,
+        "overflow": []
+      }
+    },
+    {
+      "width": 768,
+      "menu": {
+        "viewport": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      },
+      "lesson": {
+        "viewport": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      },
+      "question": {
+        "viewport": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      },
+      "oralModels": {
+        "viewport": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      },
+      "oralPractice": {
+        "viewport": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      },
+      "oralValidation": {
+        "viewport": 768,
+        "scroll": 768,
+        "height": 1024,
+        "overflow": []
+      }
+    },
+    {
+      "width": 1024,
+      "menu": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      },
+      "lesson": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "height": 773,
+        "overflow": []
+      },
+      "question": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      },
+      "oralModels": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      },
+      "oralPractice": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      },
+      "oralValidation": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "height": 768,
+        "overflow": []
+      }
+    }
+  ],
+  "levels": 56,
+  "answers": 320,
+  "oralAttestations": 24,
+  "guided": 4,
+  "failureAnswers": 30,
+  "recoveryAnswers": 10,
+  "checks": [
+    "56 actual flows on fictitious profile A",
+    "all 3 banks and 3 remediations plus explicit recovery",
+    "draft resume after reload",
+    "separate profile B",
+    "advanced unlock only after school"
+  ],
+  "audioSimulation": true,
+  "physicalVoice": false,
+  "pageErrors": []
+}
