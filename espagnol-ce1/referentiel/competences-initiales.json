@@ -1,0 +1,376 @@
+{
+  "version": "062A-initial",
+  "status": "conception",
+  "class": "CE1",
+  "locale": "es-ES",
+  "principle": "Priorité à l'oral; variantes hispanophones intelligibles acceptées. Écrit complémentaire facultatif.",
+  "sources": [
+    {
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/2024lvreperes-annuels-progression-c2pdf-105057.pdf",
+      "role": "Repères cycle 2 applicables CE1 2026–2027"
+    },
+    {
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo12/MENE2602911A",
+      "role": "Nouveau programme applicable au CE1 à la rentrée 2027–2028"
+    },
+    {
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/exemplemiseenoeuvreespagnol1151682pdf-75147.pdf",
+      "role": "Exemples pédagogiques espagnol, sans copier les contenus"
+    }
+  ],
+  "periods": [
+    {
+      "id": 1,
+      "themeIds": [
+        "ESP-T01",
+        "ESP-T02",
+        "ESP-T03",
+        "ESP-T04",
+        "ESP-T05",
+        "ESP-T06"
+      ]
+    },
+    {
+      "id": 2,
+      "themeIds": [
+        "ESP-T07",
+        "ESP-T08",
+        "ESP-T09",
+        "ESP-T10",
+        "ESP-T11",
+        "ESP-T12"
+      ]
+    },
+    {
+      "id": 3,
+      "themeIds": [
+        "ESP-T13",
+        "ESP-T14",
+        "ESP-T15",
+        "ESP-T16",
+        "ESP-T17",
+        "ESP-T18"
+      ]
+    },
+    {
+      "id": 4,
+      "themeIds": [
+        "ESP-T19",
+        "ESP-T20",
+        "ESP-T21",
+        "ESP-T22",
+        "ESP-T23",
+        "ESP-T24"
+      ]
+    },
+    {
+      "id": 5,
+      "themeIds": [
+        "ESP-T25",
+        "ESP-T26",
+        "ESP-T27",
+        "ESP-T28",
+        "ESP-T29",
+        "ESP-T30"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "ESP-T01",
+      "period": 1,
+      "label": "Saluer et prendre congé",
+      "model": "Hola. Buenos días. Hasta luego.",
+      "task": "Salue un camarade puis prends congé."
+    },
+    {
+      "id": "ESP-T02",
+      "period": 1,
+      "label": "Se présenter et demander le prénom",
+      "model": "Me llamo Elena. ¿Cómo te llamas?",
+      "task": "Échange deux prénoms sans traduction."
+    },
+    {
+      "id": "ESP-T03",
+      "period": 1,
+      "label": "Émotions et état",
+      "model": "Estoy bien. Estoy triste. ¿Cómo estás?",
+      "task": "Réponds au salut selon l'image."
+    },
+    {
+      "id": "ESP-T04",
+      "period": 1,
+      "label": "Les nombres et l’âge",
+      "model": "Tengo siete años. ¿Cuántos años tienes?",
+      "task": "Demande l’âge et compte des objets de 0 à 20."
+    },
+    {
+      "id": "ESP-T05",
+      "period": 1,
+      "label": "Couleurs et formes",
+      "model": "Es un círculo rojo. Es azul.",
+      "task": "Trouve la forme demandée à l’oral."
+    },
+    {
+      "id": "ESP-T06",
+      "period": 1,
+      "label": "École et consignes",
+      "model": "Abre el cuaderno. Escucha. ¿Puedo entrar?",
+      "task": "Exécute une consigne puis demande la permission."
+    },
+    {
+      "id": "ESP-T07",
+      "period": 2,
+      "label": "Famille",
+      "model": "Esta es mi abuela. Tengo un hermano.",
+      "task": "Présente une famille fictive à partir d'une image."
+    },
+    {
+      "id": "ESP-T08",
+      "period": 2,
+      "label": "Corps et visage",
+      "model": "Tengo dos ojos. Me duele la cabeza.",
+      "task": "Identifie des parties du corps et exprime un besoin."
+    },
+    {
+      "id": "ESP-T09",
+      "period": 2,
+      "label": "Animaux",
+      "model": "El perro es pequeño. ¿Dónde está el gato?",
+      "task": "Décris un animal et retrouve celui entendu."
+    },
+    {
+      "id": "ESP-T10",
+      "period": 2,
+      "label": "Aliments et boissons",
+      "model": "Me gusta la manzana. Quiero agua, por favor.",
+      "task": "Choisis un goûter et demande une boisson."
+    },
+    {
+      "id": "ESP-T11",
+      "period": 2,
+      "label": "Vêtements",
+      "model": "Llevo una camiseta verde. ¿De qué color es?",
+      "task": "Décris une tenue."
+    },
+    {
+      "id": "ESP-T12",
+      "period": 2,
+      "label": "Maison",
+      "model": "La pelota está debajo de la mesa.",
+      "task": "Retrouve un objet selon sa position."
+    },
+    {
+      "id": "ESP-T13",
+      "period": 3,
+      "label": "Jours et calendrier",
+      "model": "Hoy es lunes. Mañana es martes.",
+      "task": "Identifie le jour et annonce un rendez-vous."
+    },
+    {
+      "id": "ESP-T14",
+      "period": 3,
+      "label": "Saisons et météo",
+      "model": "Hace frío. Está lloviendo.",
+      "task": "Présente une météo avec pictogrammes."
+    },
+    {
+      "id": "ESP-T15",
+      "period": 3,
+      "label": "Routines quotidiennes",
+      "model": "Me levanto. Desayuno. Voy al colegio.",
+      "task": "Remets une journée en ordre et décris-la."
+    },
+    {
+      "id": "ESP-T16",
+      "period": 3,
+      "label": "Heures et moments de la journée",
+      "model": "Son las ocho. Por la tarde juego.",
+      "task": "Associe une heure entière à un moment."
+    },
+    {
+      "id": "ESP-T17",
+      "period": 3,
+      "label": "Sports et loisirs",
+      "model": "Juego al baloncesto. Me gusta el judo.",
+      "task": "Échange sur les préférences sportives."
+    },
+    {
+      "id": "ESP-T18",
+      "period": 3,
+      "label": "Goûts et choix",
+      "model": "Prefiero el libro azul. No me gusta el limón.",
+      "task": "Exprime un choix et écoute celui d’un ami."
+    },
+    {
+      "id": "ESP-T19",
+      "period": 4,
+      "label": "Transports",
+      "model": "Voy en autobús. Vamos a pie.",
+      "task": "Choisis un trajet et explique comment te déplacer."
+    },
+    {
+      "id": "ESP-T20",
+      "period": 4,
+      "label": "Lieux de la ville",
+      "model": "La biblioteca está cerca del parque.",
+      "task": "Localise des lieux sur un plan simple."
+    },
+    {
+      "id": "ESP-T21",
+      "period": 4,
+      "label": "Orientation",
+      "model": "Gira a la derecha. Sigue recto.",
+      "task": "Fais suivre un itinéraire court."
+    },
+    {
+      "id": "ESP-T22",
+      "period": 4,
+      "label": "Achats et quantités",
+      "model": "¿Cuánto cuesta? Quiero dos peras.",
+      "task": "Joue un dialogue au marché."
+    },
+    {
+      "id": "ESP-T23",
+      "period": 4,
+      "label": "Restaurant et politesse",
+      "model": "La cuenta, por favor. Muchas gracias.",
+      "task": "Demande un plat et remercie."
+    },
+    {
+      "id": "ESP-T24",
+      "period": 4,
+      "label": "Invitations et entraide",
+      "model": "¿Quieres jugar? ¿Me ayudas, por favor?",
+      "task": "Invite quelqu'un, accepte ou refuse poliment."
+    },
+    {
+      "id": "ESP-T25",
+      "period": 5,
+      "label": "Voyages et pays",
+      "model": "Vivo en Francia. ¿De dónde eres?",
+      "task": "Situe des pays et présente sa provenance."
+    },
+    {
+      "id": "ESP-T26",
+      "period": 5,
+      "label": "Paysages et environnement",
+      "model": "Hay un río y montañas. Cuida el agua.",
+      "task": "Décris un paysage et une action écologique."
+    },
+    {
+      "id": "ESP-T27",
+      "period": 5,
+      "label": "Fêtes et traditions",
+      "model": "¡Feliz cumpleaños! Hay música y comida.",
+      "task": "Compare deux célébrations sans généralisation."
+    },
+    {
+      "id": "ESP-T28",
+      "period": 5,
+      "label": "Histoires et personnages",
+      "model": "Primero llega Ana. Después encuentra un mapa.",
+      "task": "Reconstitue une aventure illustrée."
+    },
+    {
+      "id": "ESP-T29",
+      "period": 5,
+      "label": "Professions",
+      "model": "Es médica. El panadero hace pan.",
+      "task": "Associe des métiers à leurs activités et présente un métier."
+    },
+    {
+      "id": "ESP-T30",
+      "period": 5,
+      "label": "Projet final",
+      "model": "Hola, soy Leo. Vivo en Francia. Me gusta leer.",
+      "task": "Présente-toi, raconte une activité et réponds à deux questions."
+    }
+  ],
+  "stages": [
+    {
+      "id": "MR-ESP-062A",
+      "title": "Référentiel, architecture et cinq périodes",
+      "status": "referentiel-initial"
+    },
+    {
+      "id": "MR-ESP-062B",
+      "title": "Phonologie : voyelles, accent tonique, r/rr, ñ, j/g, h muet, ch, ll/y, b/v, c/z/s, intonation",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062C",
+      "title": "Vocabulaire contextualisé, coffre et révisions",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062D",
+      "title": "Compréhension orale : écoute/action, discrimination, consignes, récits",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062E",
+      "title": "Expression orale : modèles, description, récit, opinion simple",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062F",
+      "title": "Conversations : jeux de rôles, tours de parole, clarification, entraide",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062G",
+      "title": "Lecture : mots déjà entendus, phrases et courts textes",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062H",
+      "title": "Écriture : copie, reconstitution, phrases simples facultatives",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062I",
+      "title": "Grammaire contextualisée : articles, genre/nombre, ser/estar, tener, hay, gustar, présent, négation, questions",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062J",
+      "title": "Immersion : jeux, histoires, aventures, chansons originales autorisées",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062K",
+      "title": "Culture et monde hispanophone : Espagne, Amériques, Guinée équatoriale ; variations linguistiques respectées",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062L",
+      "title": "Progression annuelle, diagnostic, bilans et révisions espacées",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062M",
+      "title": "Harmonisation scolaire/avancé, accessibilité et protection des acquis",
+      "status": "a-produire"
+    },
+    {
+      "id": "MR-ESP-062N",
+      "title": "Recette complète : simulation annuelle, non-régression, prévisualisation et autorisation avant production",
+      "status": "a-produire"
+    }
+  ],
+  "validation": {
+    "thresholdPercent": 90,
+    "minimumIndependentAssessmentBanks": 3,
+    "reviewDays": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "advancedOptional": true,
+    "oralHumanObservation": true,
+    "microphoneOptional": true
+  }
+}
