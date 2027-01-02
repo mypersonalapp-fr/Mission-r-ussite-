@@ -5,7 +5,7 @@ ap=argparse.ArgumentParser();ap.add_argument('--url',default='http://127.0.0.1:8
 init="""window.__heard=[];Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{getVoices:()=>[{lang:'es-ES',name:'test voice'}],cancel:()=>{},speak:u=>{window.__heard.push([u.lang,u.text]);setTimeout(()=>u.onend&&u.onend(),1)}}});Object.defineProperty(window,'SpeechSynthesisUtterance',{configurable:true,value:class{constructor(t){this.text=t}}});"""
 out={'checks':[],'widths':[],'errors':[]}
 with sync_playwright() as pw:
- b=pw.chromium.launch(executable_path=args.chromium,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--single-process'])
+ b=pw.chromium.launch(executable_path=args.chromium,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']+(['--single-process'] if args.chromium=='/tmp/chromium' else []))
  c=b.new_context(viewport={'width':390,'height':844});p=c.new_page();p.add_init_script(init);p.on('pageerror',lambda e:out['errors'].append(str(e)))
  p.route('https://**',lambda r:r.abort())
  p.goto(args.url,wait_until='domcontentloaded');p.locator('#esp-open-g').wait_for()

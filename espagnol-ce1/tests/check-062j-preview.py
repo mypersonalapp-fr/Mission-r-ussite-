@@ -5,7 +5,7 @@ ap=argparse.ArgumentParser();ap.add_argument('--url',default='http://127.0.0.1:8
 out={'widths':[],'checks':[],'pageErrors':[]}
 init="""window.__heard=[];window.__osc=0;window.__closed=0;Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{getVoices:()=>[{lang:'es-ES'}],cancel:()=>{},speak:u=>{window.__heard.push(u.lang);setTimeout(()=>u.onend&&u.onend(),1)}}});Object.defineProperty(window,'SpeechSynthesisUtterance',{configurable:true,value:class{constructor(t){this.text=t}}});const AC=window.AudioContext;window.AudioContext=class extends AC{createOscillator(){window.__osc++;return super.createOscillator()}close(){window.__closed++;return super.close()}};"""
 with sync_playwright() as pw:
- b=pw.chromium.launch(executable_path=args.chromium,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--single-process'])
+ b=pw.chromium.launch(executable_path=args.chromium,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']+(['--single-process'] if args.chromium=='/tmp/chromium' else []))
  c=b.new_context(viewport={'width':390,'height':844});p=c.new_page();p.add_init_script(init);p.on('pageerror',lambda e:out['pageErrors'].append(str(e)));p.route('https://**',lambda r:r.abort())
  p.goto(args.url,wait_until='domcontentloaded');p.locator('#esp-open-j').wait_for()
  def click(s):p.locator(s).click(timeout=5000)

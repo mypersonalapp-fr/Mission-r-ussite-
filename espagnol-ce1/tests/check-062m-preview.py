@@ -8,7 +8,7 @@ def contrast(h):
  rgb=[int(h[i:i+2],16)/255 for i in (0,2,4)]
  l=sum(a*(v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4) for a,v in zip([.2126,.7152,.0722],rgb));return 1.05/(l+.05)
 with sync_playwright() as pw:
- b=pw.chromium.launch(executable_path=args.chromium,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--single-process'])
+ b=pw.chromium.launch(executable_path=args.chromium,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']+(['--single-process'] if args.chromium=='/tmp/chromium' else []))
  c=b.new_context(viewport={'width':390,'height':844},reduced_motion='reduce');p=c.new_page();p.on('pageerror',lambda e:out['errors'].append(str(e)));p.goto(args.url,wait_until='domcontentloaded')
  def click(s):
   p.evaluate("(s)=>{const a=document.querySelector(s);if(!a||a.disabled)throw Error('missing '+s);if(a.closest('details'))a.closest('details').open=true;a.click()}",s)
