@@ -1,0 +1,14 @@
+#mrgeo059.geo-france .geo-d-map{max-height:300px;object-fit:contain}
+#mrgeo059.geo-france .geo-d-world-wrap{display:grid;grid-template-columns: minmax(0, 1fr) 98px;gap:7px;align-items:center;margin:10px 0}
+#mrgeo059.geo-france .geo-d-world-wrap svg{width:100%;height:auto;border-radius:12px}
+#mrgeo059.geo-france .geo-d-note{font-size:12px;text-align:center;margin:3px 0}
+#mrgeo059.geo-france .geo-d-cap{text-align:center}
+#mrgeo059.geo-france .geo-d-reading{font-weight:600;line-height:1.45;margin:8px 0}
+#mrgeo059.geo-france .geo-d-visual{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:12px 0}
+#mrgeo059.geo-france .geo-d-visual>div{border:2px solid var(--line,#bdcbe8);border-radius:13px;background:var(--card,#fff);padding:8px 4px;display:grid;place-items:center;gap:5px;text-align:center}
+#mrgeo059.geo-france .geo-d-visual span{font-size:30px}
+#mrgeo059.geo-france .geo-d-visual small{font-size:13px}
+#mrgeo059.geo-france :is(#geo-d-school,#geo-d-advanced,#geo-d-resume,#geo-d-new,#geo-d-continue,#geo-d-group){width:100%;margin:5px 0}
+#mrgeo059.geo-france #geo-d-error{color:var(--ko,#942b2b)}#mrgeo059.geo-france #geo-d-error:empty{display:none}
+#mrgeo059.geo-france a{color:inherit;text-decoration:underline}
+#mrgeo059.geo-france header button{flex:0 0 auto;min-width:76px;white-space:nowrap}#mrgeo059.geo-france .geo-d-world-wrap svg{max-height:210px}

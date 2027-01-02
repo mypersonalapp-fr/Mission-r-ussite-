@@ -18,7 +18,7 @@ Sources : [Éduscol cycle 2](https://eduscol.education.gouv.fr/4770/ressources-d
 | 059A | Terre, continents, océans, repères | Candidat TEST |
 | 059B | Pays du monde : fiches et repères | Candidat TEST : 195 fiches, 39 étapes |
 | 059C | Cultures, traditions et modes de vie | Candidat TEST : 20 escales, 80 exercices |
-| 059D | France, régions et outre-mer | À réaliser |
+| 059D | France, régions et outre-mer | Candidat TEST : 18 régions, 20 repères, 80 exercices |
 | 059E | Paysages et climats | À réaliser |
 | 059F | Orientation, plans, cartes et boussole | À réaliser |
 | 059G | Monuments et merveilles du monde | À réaliser |
