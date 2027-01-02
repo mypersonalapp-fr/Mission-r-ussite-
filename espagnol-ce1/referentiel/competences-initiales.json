@@ -1,6 +1,6 @@
 {
   "version": "062N-test",
-  "status": "recette-locale-reussie-test-ci-en-attente",
+  "status": "recette-test-verifiee-publication-en-attente",
   "class": "CE1",
   "locale": "es-ES",
   "principle": "Priorité à l'oral; variantes hispanophones intelligibles acceptées. Écrit complémentaire facultatif. Grand débutant, première année ; 3–5 expressions par mini-séance, rythme choisi.",
@@ -360,7 +360,7 @@
     {
       "id": "MR-ESP-062N",
       "title": "Recette complète : simulation annuelle, non-régression, prévisualisation et autorisation avant production",
-      "status": "recette-locale-reussie-test-ci-en-attente"
+      "status": "recette-test-verifiee-publication-en-attente"
     }
   ],
   "validation": {
