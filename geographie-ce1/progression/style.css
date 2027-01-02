@@ -1,0 +1,18 @@
+#mrgeo059.geo-year header button{flex:0 0 auto;white-space:nowrap}
+#mrgeo059.geo-year :is(#geo-j-start,#geo-j-resume,#geo-j-new,#geo-j-continue,#geo-j-period){display:block;width:100%;margin:7px 0}
+#mrgeo059.geo-year .geo-j-heading{font-size:16px;margin:12px 0 4px}
+#mrgeo059.geo-year .geo-j-step{min-height:77px}
+#mrgeo059.geo-year .geo-grid{margin:8px 0}
+#mrgeo059.geo-year #geo-j-error{color:var(--ko,#942b2b)}
+#mrgeo059.geo-year #geo-j-error:empty{display:none}
+#mrgeo059.geo-year a{color:inherit;text-decoration:underline}
+#mrgeo059.geo-year header span{max-width:70%}
+
+#mrgeo059 .geo-year-entry{display:block;width:100%;margin:8px 0}
+
+#mrgeo059.geo-hub .geo-grid{gap:7px;margin:9px 0}
+#mrgeo059.geo-hub .geo-tile{min-height:90px;padding:5px 5px;gap:3px}
+#mrgeo059.geo-hub .geo-tile>span{font-size:23px}
+#mrgeo059.geo-hub .geo-tile b{font-size:14px;line-height:1.16}
+#mrgeo059.geo-hub .geo-tile small{font-size:11px;line-height:1.15}
+#mrgeo059.geo-hub .geo-grid>.geo-tile:last-child:nth-child(odd){grid-column:1/-1;min-height:66px}

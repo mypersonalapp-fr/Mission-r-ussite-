@@ -26,5 +26,5 @@ function route(id){const r=D.routes.find(x=>x.id===id);if(!r)return workshop();c
  document.querySelectorAll('[data-geo-f-way]').forEach(b=>b.onclick=()=>{const d=b.dataset.geoFWay;if(code.length>=200){$('geo-f-route-alert').textContent='Tu peux annuler un pas ou recommencer.';return}if(!D.step(r,pos,d)){$('geo-f-route-alert').textContent='Ce passage est fermé ou hors du plan. Essaie une autre direction.';return}change([...code,d])});
  bind('geo-f-undo',()=>{if(code.length)change(code.slice(0,-1))});if($('geo-f-undo'))$('geo-f-undo').disabled=!code.length;bind('geo-f-reset',()=>change([]));bind('geo-f-finish',workshop);
 }
-root.MRGEO059F=Object.freeze({open,questions,optionsFor,workshop});
+root.MRGEO059F=Object.freeze({open,openGroup:groupPage,questions,optionsFor,workshop});
 })(window);

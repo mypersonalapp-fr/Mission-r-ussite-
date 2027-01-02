@@ -1,0 +1,66 @@
+name: MR-GEO-059 recette
+on:
+  push:
+    branches: [mr-geo-059-test, main]
+    paths:
+      - 'geographie-ce1/**'
+      - 'monde/geographie-pays.js'
+      - 'monde/passeport-mondial.js'
+      - '.github/workflows/mr-geo-059-recette.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  geographie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        tranche: [abcd, efgh, ij]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0
+      - name: Recette géographie (données et navigateur)
+        shell: bash
+        run: |
+          set -euo pipefail
+          chrome="$(command -v google-chrome || command -v chromium)"
+          test -x "$chrome"
+          mkdir -p "$RUNNER_TEMP/geo"
+          letters="${{ matrix.tranche }}"
+          for ((i=0;i<${#letters};i++)); do
+            x="${letters:i:1}"
+            node "geographie-ce1/tests/check-059${x}-data.cjs" 2>&1 | tee "$RUNNER_TEMP/geo/059${x}-data.log"
+            python "geographie-ce1/tests/check-059${x}-browser.py" --chromium "$chrome" 2>&1 | tee "$RUNNER_TEMP/geo/059${x}-browser.log"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: geo-059-${{ matrix.tranche }}
+          path: ${{ runner.temp }}/geo/*.log
+          retention-days: 7
+  protection-et-non-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0
+      - name: Protection de la version 062O approuvée
+        run: |
+          git fetch --depth 1 origin 7ad304655687b10b16f8cb28c0543c8aaa625fec
+          python geographie-ce1/tests/check-059j-protection.py
+      - name: Passeport et culture anglaise existants
+        run: MR_CHROME="$(command -v google-chrome || command -v chromium)" python anglais-ce1/tests/check-058k.py
+      - name: Interface espagnole approuvée
+        run: python espagnol-ce1/tests/check-062o-menu.py --chromium "$(command -v google-chrome || command -v chromium)"
