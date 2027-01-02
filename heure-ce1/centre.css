@@ -40,3 +40,10 @@ body:has(#mrheure) #mr-fx,body:has(#mrheure) .cf{display:none!important}
 #mrheure .hr-control button{min-height:44px}
 #mrheure .hr-note{font-size:15px;padding:8px;margin:7px 0}
 #mrheure .hr-digital{margin:4px 0}
+#mrheure input{display:block;width:100%;margin:5px auto;min-height:44px;background:var(--card,#fff);color:var(--ink,#24304c);border:1.5px solid var(--line,#d5deed);border-radius:12px;text-align:center;padding:6px;font:800 21px system-ui}
+#mrheure .hr-number-answer{display:block;max-width:180px;margin:10px auto}
+#mrheure [data-hr-option][aria-pressed=true]{background:#265aa8;color:#fff}
+#mrheure .hr-help{margin:10px 0;color:var(--soft,#66758e);font-size:14px}
+#mrheure .hr-help summary{cursor:pointer;min-height:44px;display:grid;place-items:center;font-weight:800}
+#mrheure #hr-a-error{font-size:14px;color:#b24b42;font-weight:700}
+#mrheure .hr-review{width:100%;margin:4px 0}
