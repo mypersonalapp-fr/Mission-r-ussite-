@@ -1,0 +1,17 @@
+# MR-MATH-056I-HEURE-V2 — Audit préalable (2 janvier 2027)
+
+Base production : `62a6c062ae36bab308c339715c84bb8e03e32e11`. Refonte ciblée heure/temps CE1 demandée après calcul mental. Pas de modification des longueurs, masses et monnaie, des autres maths ou des autres matières. TEST séparé avant publication autorisée.
+
+## Anomalies avant modification
+- Entrée réelle Maths → Maths par domaine → Heures et durées : liste de dix niveaux scolaires, pas de véritable atelier d'apprentissage visuel guidé par étapes. 22 niveaux temps existants : 28–37 en scolaire/avancé, 41–42 en avancé seulement. Les conserver avec leurs IDs et acquis.
+- La lecture des heures entières, demi-heures, quarts, format 24 h et durées est déjà présente dans les exercices 056I. Les minutes intermédiaires sont classées avancées (41) avec pas de 5 minutes : pas de séquence systématique accessible aux élèves qui débutent, pas de minutes une à une. Il faut expliquer le cadran à deux échelles et non demander dès le départ le format 24 h. Les cas historiques alternent lecture et réglage, avec des boutons heure/minutes ; pas de manipulation directe des aiguilles par glissement. La petite aiguille avance déjà proportionnellement aux minutes : préserver cette exactitude.
+- Forme : pouvoir reconnaître petite/grande aiguille par taille, couleur ET libellé, afficher 60 graduations nettes sans surcharge, aide progressive en 5 puis 1 minute. Écriture : « 3 h », « 3 h 15 », « 3 h et quart », « 3 h 30 », « 3 h 45 / 4 h moins le quart » ; pas d'assimilation arbitraire matin/après-midi si cadran 12 h sans contexte. Placement : une seule entrée dans Heures et durées, progression courte et écran d'horloge qui tient sur iPhone.
+
+## Référentiel et progression
+[BO 31 octobre 2024, programme cycle 2, CE1, p. 27–28](https://www.education.gouv.fr/sites/default/files/document/Annexe%204%20%E2%80%93%20Programme%20de%20math%C3%A9matiques%20du%20cycle%202-403821.pdf) : lire et régler les heures pleines, demi-heures, quarts, relier format 12/24 h avec contexte ; 60 min = 1 h, 30 min demi-heure, 15 min quart ; comparer et calculer durées. Minutes par 5 puis à l'unité en enrichissement progressif au-delà du minimum scolaire CE1, conformément à la demande (aucune obligation pour certification scolaire).
+- HEURE-A : centre unique, cours guidés des deux aiguilles et heures entières ; manipulation statique sur demande.
+- HEURE-B : minutes par 5, demi-heure, quarts, moins le quart, minutes exactes, 12/24 h, passage midi/minuit et durées ; représentations et exemples réellement interactifs.
+- HEURE-C : entraînement lecture/réglage, réponse numérique, glissement des aiguilles avec modèle d'horloge réel (petite avance avec la grande, pas de cadran incohérent) et alternative bouton/clavier ; feedback étape par étape et reprise sauvegardée ; distinguer heure de passage de durée, 12 h ambigu sans contexte ; bonus exact minutes facultatif sans certification automatique.
+- HEURE-D : bilan et remédiation ciblés, recette de toutes les étapes (12h30, 11h45, 23h59, 0h00, etc.), préservation 056I et données par profil, tests 6 largeurs/4 thèmes/clair-sombre, CI, aperçu réel, approbation avant production.
+
+Protection : ne pas écraser `mr_math_056b_v1` ni les scores `m056i-28-...`, conserver tous les codes existants et l'ancien moteur ; nouveaux exercices d'atelier clairement non certifiants ou validation réelle via même moteur, pas de tampon fabriqué. Ne pas écrire en ouvrant un écran.
