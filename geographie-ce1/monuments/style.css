@@ -1,0 +1,13 @@
+#mrgeo059.geo-monuments header button{flex:0 0 auto;white-space:nowrap}
+#mrgeo059.geo-monuments .geo-g-visual{margin:8px 0;border-radius:14px;overflow:hidden;border:1px solid var(--line,#bdcbe8);background:#c7e9f4}
+#mrgeo059.geo-monuments .geo-g-scene{display:block;width:100%;height:auto;max-height:210px}
+#mrgeo059.geo-monuments .geo-g-reading{font-weight:600;line-height:1.42;margin:6px 0}
+#mrgeo059.geo-monuments :is(#geo-g-school,#geo-g-advanced,#geo-g-resume,#geo-g-new,#geo-g-continue,#geo-g-group){width:100%;margin:5px 0}
+#mrgeo059.geo-monuments #geo-g-error{color:var(--ko,#942b2b)}#mrgeo059.geo-monuments #geo-g-error:empty{display:none}
+#mrgeo059.geo-monuments a{color:inherit;text-decoration:underline}
+#mrgeo059.geo-monuments .geo-question{margin:8px 0;font-size:19px}
+#mrgeo059.geo-monuments .geo-g-flags{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:7px 0}
+#mrgeo059.geo-monuments .geo-g-flags img{width:auto;height:25px;border:1px solid var(--line,#bdcbe8);border-radius:4px;object-fit:contain}
+#mrgeo059.geo-monuments .geo-g-flags span{margin-left:auto;font-size:12px;color:var(--soft,#465a76);text-align:right}
+
+#mrgeo059.geo-monuments :is(#geo-g-map-button,#geo-g-zoom){width:100%;margin:4px 0}
