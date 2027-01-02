@@ -34,6 +34,19 @@ with sync_playwright() as pw:
  p.reload(wait_until='domcontentloaded');click('#esp-open-i');click('#esp-i-bilan');click('#esp-i-start');assert '2 / 10' in p.locator('#esp062i h1').inner_text()
  for i in range(1,10):solve(p.evaluate("(i)=>MRESP062I_DATA.periods[0].banks.S[1][i]",i))
  assert state()['courses']['1-S']['mastered'] and state()['courses']['1-S']['best']==10;click('#esp-i-result');click('#esp-i-back');click('[data-itrack="A"]');assert p.locator('[data-iunit="ESP-I11-A"]').is_enabled()
- p.locator('#esp-preview-profile').select_option('B');click('#esp-open-i');assert not state();assert not out['pageErrors'],out
- print(json.dumps({**out,'checks':['audio simulé es-ES','reprise guide','8/10 et remédiation','banque distincte et reprise','10/10 et avancé','profil séparé']}))
+ p.locator('#esp-preview-profile').select_option('B');click('#esp-open-i');assert not state();click('[data-itrack="S"]');click('[data-iperiod="1"]')
+ for unit in ['ESP-I11-S','ESP-I12-S']:
+  click('[data-iunit="'+unit+'"]');click('#esp-i-practice')
+  for i in range(3):solve(p.evaluate("(x)=>MRESP062I_DATA.units.find(u=>u.id===x[0]).guide[x[1]]",[unit,i]),guided=True)
+  click('#esp-i-back')
+ click('#esp-i-bilan');click('#esp-i-start')
+ for bank in [0,1]:
+  for i in range(10):solve(p.evaluate("(x)=>MRESP062I_DATA.periods[0].banks.S[x[0]][x[1]]",[bank,i]),right=i>=2)
+  assert state()['courses']['1-S']['bank']==bank and not state()['courses']['1-S']['mastered']
+  click('#esp-i-result');click('#esp-i-start');click('#esp-i-remnext');click('#esp-i-remnext');click('#esp-i-start')
+ assert state()['courses']['1-S']['draft']['bank']==2
+ for i in range(10):solve(p.evaluate("(i)=>MRESP062I_DATA.periods[0].banks.S[2][i]",i))
+ assert state()['courses']['1-S']['mastered'] and state()['courses']['1-S']['bank']==2
+ assert not out['pageErrors'],out
+ print(json.dumps({**out,'checks':['audio simulé es-ES','reprise guide','8/10 et remédiation','banque distincte et reprise','10/10 et avancé','profil séparé, deux échecs suivis d’une troisième banque distincte']}))
  b.close()

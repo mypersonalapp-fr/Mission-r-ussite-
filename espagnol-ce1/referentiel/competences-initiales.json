@@ -1,6 +1,6 @@
 {
-  "version": "062A-initial",
-  "status": "conception",
+  "version": "062N-test",
+  "status": "recette-locale-reussie-test-ci-en-attente",
   "class": "CE1",
   "locale": "es-ES",
   "principle": "Priorité à l'oral; variantes hispanophones intelligibles acceptées. Écrit complémentaire facultatif. Grand débutant, première année ; 3–5 expressions par mini-séance, rythme choisi.",
@@ -16,6 +16,10 @@
     {
       "url": "https://eduscol.education.gouv.fr/sites/default/files/document/exemplemiseenoeuvreespagnol1151682pdf-75147.pdf",
       "role": "Exemples pédagogiques espagnol, sans copier les contenus"
+    },
+    {
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Annexe%201%20%E2%80%93%20Programme%20de%20langues%20vivantes%20%C3%A9trang%C3%A8res%20et%20r%C3%A9gionales%20pour%20le%20cycle%202%20-481187.pdf",
+      "role": "Annexe cycle 2, CE1 à partir de la rentrée 2027–2028 : pré-A1 oral, médiation ; écrit CE2"
     }
   ],
   "periods": [
@@ -291,72 +295,72 @@
     {
       "id": "MR-ESP-062A",
       "title": "Référentiel, architecture et cinq périodes",
-      "status": "referentiel-initial"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062B",
       "title": "Phonologie : voyelles, accent tonique, r/rr, ñ, j/g, h muet, ch, ll/y, b/v, c/z/s, intonation",
-      "status": "test-autonome"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062C",
       "title": "Vocabulaire contextualisé, coffre et révisions",
-      "status": "test-autonome"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062D",
       "title": "Compréhension orale : écoute/action, discrimination, consignes, récits",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062E",
       "title": "Expression orale : modèles, description, récit, opinion simple",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062F",
       "title": "Conversations : jeux de rôles, tours de parole, clarification, entraide",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062G",
       "title": "Lecture : mots déjà entendus, phrases et courts textes",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062H",
       "title": "Écriture : copie, reconstitution, phrases simples facultatives",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062I",
       "title": "Grammaire contextualisée : articles, genre/nombre, ser/estar, tener, hay, gustar, présent, négation, questions",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062J",
       "title": "Immersion : jeux, histoires, aventures, chansons originales autorisées",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062K",
       "title": "Culture et monde hispanophone : Espagne, Amériques, Guinée équatoriale ; variations linguistiques respectées",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062L",
       "title": "Progression annuelle, diagnostic, bilans et révisions espacées",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062M",
       "title": "Harmonisation scolaire/avancé, accessibilité et protection des acquis",
-      "status": "a-produire"
+      "status": "implemente-teste-branche"
     },
     {
       "id": "MR-ESP-062N",
       "title": "Recette complète : simulation annuelle, non-régression, prévisualisation et autorisation avant production",
-      "status": "a-produire"
+      "status": "recette-locale-reussie-test-ci-en-attente"
     }
   ],
   "validation": {
@@ -371,7 +375,8 @@
     ],
     "advancedOptional": true,
     "oralHumanObservation": true,
-    "microphoneOptional": true
+    "microphoneOptional": true,
+    "bankExceptions": "J/K exploration accompagnée sans examen, E/F observation humaine ; 062B oral ouvert non noté automatiquement."
   },
   "beginner": {
     "priorStudy": false,

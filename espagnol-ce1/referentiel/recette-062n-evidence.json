@@ -1,0 +1,1918 @@
+{
+  "spanish": {
+    "check-062b-data": {
+      "levels": 56,
+      "assessed": 32,
+      "oral": 24,
+      "items": 960,
+      "guided": 128,
+      "uniqueTargetsPerContrast": 60,
+      "duplicateSignatures": 0,
+      "advancedOptional": true,
+      "uniqueAnswerPatterns": 96,
+      "worstBlindScore": 7
+    },
+    "check-062b-preview": {
+      "inventory": {
+        "levels": 56
+      },
+      "widths": [
+        {
+          "width": 390,
+          "menu": {
+            "viewport": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 320,
+          "menu": {
+            "viewport": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          },
+          "lesson": {
+            "viewport": 320,
+            "scroll": 320,
+            "height": 779,
+            "overflow": []
+          },
+          "question": {
+            "viewport": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          },
+          "oralModels": {
+            "viewport": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          },
+          "oralPractice": {
+            "viewport": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          },
+          "oralValidation": {
+            "viewport": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "menu": {
+            "viewport": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "lesson": {
+            "viewport": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "question": {
+            "viewport": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "oralModels": {
+            "viewport": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "oralPractice": {
+            "viewport": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "oralValidation": {
+            "viewport": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "menu": {
+            "viewport": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "lesson": {
+            "viewport": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "question": {
+            "viewport": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "oralModels": {
+            "viewport": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "oralPractice": {
+            "viewport": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "oralValidation": {
+            "viewport": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "menu": {
+            "viewport": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "lesson": {
+            "viewport": 1024,
+            "scroll": 1024,
+            "height": 773,
+            "overflow": []
+          },
+          "question": {
+            "viewport": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "oralModels": {
+            "viewport": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "oralPractice": {
+            "viewport": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "oralValidation": {
+            "viewport": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "levels": 56,
+      "answers": 320,
+      "oralAttestations": 24,
+      "guided": 4,
+      "failureAnswers": 30,
+      "recoveryAnswers": 10,
+      "checks": [
+        "56 actual flows on fictitious profile A",
+        "all 3 banks and 3 remediations plus explicit recovery",
+        "draft resume after reload",
+        "separate profile B",
+        "advanced unlock only after school",
+        "stable bank order on resume",
+        "fixed and alternating guesses rejected in actual UI"
+      ],
+      "audioSimulation": true,
+      "physicalVoice": false,
+      "pageErrors": []
+    },
+    "check-062c-data": {
+      "themes": 30,
+      "lexicalEntries": 300,
+      "levels": 60,
+      "banks": 180,
+      "scoredItems": 1800,
+      "uniqueSignatures": 1800,
+      "uniqueAnswerSequences": 180,
+      "maxGuessScore": 7,
+      "miniPacks": 90
+    },
+    "check-062c-integration": {
+      "checks": [
+        "one CE1 entry through actual Culture générale route",
+        "beginner vocabulary, TTS simulation and phonology first vowel lesson",
+        "actual mgram save and reload",
+        "real profile switch snapshots, unrelated fixture records preserved",
+        "English entry still present, Spanish hidden for CP",
+        "five viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "card": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "card": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "card": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "card": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "card": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062c-preview": {
+      "levels": 60,
+      "answers": 600,
+      "discoveryCards": 660,
+      "failures": 30,
+      "recoveryAnswers": 10,
+      "checks": [
+        "coffre and date-based J+1 then +3 review",
+        "60 actual levels and 600 answers",
+        "advanced locked until school validated",
+        "all 3 banks and targeted remediation, recovery",
+        "draft resumed and separate profiles",
+        "failed save rolls back and retry works",
+        "coffre pagination includes all saved words"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "menu": {
+            "w": 320,
+            "scroll": 320,
+            "height": 753,
+            "overflow": []
+          },
+          "lesson": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          },
+          "card": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          },
+          "quiz": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "menu": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          },
+          "lesson": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          },
+          "card": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          },
+          "quiz": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "menu": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "lesson": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "card": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "quiz": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "menu": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "lesson": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "card": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "quiz": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "menu": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "lesson": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "card": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "quiz": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "audioSimulation": true,
+      "physicalVoice": false,
+      "pageErrors": []
+    },
+    "check-062d-data": {
+      "themes": 30,
+      "guidedCards": 180,
+      "periodLevels": 10,
+      "banks": 30,
+      "distinctSituations": 300,
+      "overlapWithC": 0,
+      "worstBlindScore": 7
+    },
+    "check-062d-integration": {
+      "checks": [
+        "actual CE1 route, D and existing B/C navigation",
+        "es-ES simulated, guide response",
+        "actual mgram save and reload",
+        "profile isolation and unrelated fixture data",
+        "English route intact, CP excluded",
+        "five viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "guide": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "guide": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "guide": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "guide": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "guide": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062d-preview": "failed save rolls back, retry works",
+    "check-062e-data": {
+      "themes": 30,
+      "levels": 60,
+      "practice": 180,
+      "observations": 180,
+      "assessment": "human observation only"
+    },
+    "check-062e-integration": {
+      "checks": [
+        "actual CE1 route, E and existing B/C/D navigation",
+        "es-ES simulated, beginner practice and explicit simulated adult observation",
+        "solo attempt does not create observed mastery",
+        "actual mgram save and reload",
+        "profile isolation and unrelated fixture data",
+        "English route intact, CP excluded",
+        "five viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "practice": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "practice": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "practice": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "practice": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "practice": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062e-preview": "es-ES voice callback gating",
+    "check-062f-data": {
+      "skills": 15,
+      "levels": 30,
+      "guided": 90,
+      "paths": 180,
+      "observations": 90,
+      "themes": 30,
+      "assessment": "open interaction, adult observation"
+    },
+    "check-062f-integration": {
+      "checks": [
+        "actual CE1 route, F and existing B/C/D/E navigation",
+        "es-ES simulated, branch 1 saved and actual reply confirmed",
+        "solo attempt does not create observed mastery; simulated adult observation",
+        "actual mgram save and reload",
+        "profile isolation and unrelated fixture data",
+        "English route intact, CP excluded",
+        "five viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "reply": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "reply": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "reply": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "reply": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "reply": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062f-preview": "missing Spanish voice leaves adult fallback available",
+    "check-062g-data": {
+      "themes": 30,
+      "guided": 180,
+      "periods": 5,
+      "banks": 30,
+      "items": 300,
+      "originalTexts": 120,
+      "maxTrivial": 7
+    },
+    "check-062g-integration": {
+      "checks": [
+        "actual CE1 route, G and existing B/C/D/E/F navigation",
+        "es-ES simulated, guide persisted and resumed",
+        "actual mgram save and reload",
+        "profile isolation and unrelated fixture data",
+        "English route intact, CP excluded",
+        "six viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "guide": {
+            "w": 320,
+            "scroll": 320,
+            "height": 736,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "guide": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "guide": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "guide": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "guide": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "guide": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 788,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062g-preview": {
+      "checks": [
+        "6 widths, menu and question",
+        "oral-first simulated es-ES and adult fallback",
+        "guided progress save and reload",
+        "6 themes completed",
+        "accompanied 10/10 does not grant autonomous mastery",
+        "autonomous without audio, 8/10 fail, two remediations, distinct bank 10/10",
+        "answer draft restored",
+        "advanced unlock only after mastery",
+        "fictional profile isolation and existing home entry"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "menu": {
+            "w": 320,
+            "scroll": 320,
+            "height": 713,
+            "overflow": []
+          },
+          "question": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "menu": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          },
+          "question": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "menu": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          },
+          "question": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "menu": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "question": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "menu": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "question": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "menu": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "question": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "errors": []
+    },
+    "check-062h-data": {
+      "themes": 30,
+      "guided": 180,
+      "periods": 5,
+      "banks": 30,
+      "items": 300,
+      "builds": 180,
+      "freeJournals": 60
+    },
+    "check-062h-integration": {
+      "checks": [
+        "actual CE1 route, H and B through G navigation",
+        "optional es-ES audio simulated",
+        "actual mgram partial draft and accent saved, reload",
+        "free journal no grade",
+        "profile isolation and unrelated fixture data",
+        "English route intact, CP excluded",
+        "six viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "guide": {
+            "w": 320,
+            "scroll": 320,
+            "height": 732,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "guide": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "guide": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "guide": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "guide": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "guide": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062h-preview": {
+      "checks": [
+        "6 widths, no overflow",
+        "optional Spanish voice simulated",
+        "copy draft persists after reload",
+        "guide copy and letter/word reassembly",
+        "journal saved without automatic grade",
+        "8/10 fail, remediations, different bank 10/10",
+        "advanced optional unlock after school mastery",
+        "fictional profile isolation"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "menu": {
+            "w": 320,
+            "scroll": 320,
+            "height": 696,
+            "overflow": []
+          },
+          "exercise": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "menu": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          },
+          "exercise": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "menu": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          },
+          "exercise": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "menu": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "exercise": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "menu": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "exercise": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "menu": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "exercise": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "errors": []
+    },
+    "check-062i-data": {
+      "units": 20,
+      "guided": 60,
+      "items": 300,
+      "banks": 30,
+      "maxGuess": 7
+    },
+    "check-062i-integration": {
+      "checks": [
+        "actual CE1 route, I and B through H navigation",
+        "optional es-ES audio simulated",
+        "actual mgram guide step saved and reloaded",
+        "profile isolation and unrelated fixture data",
+        "English route intact, CP excluded",
+        "six viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "guide": {
+            "w": 320,
+            "scroll": 320,
+            "height": 685,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "guide": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "guide": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "guide": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "guide": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "guide": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 772,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062i-preview": {
+      "widths": [
+        {
+          "width": 320,
+          "menu": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "menu": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "menu": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "menu": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "menu": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "menu": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "checks": [
+        "audio simulé es-ES",
+        "reprise guide",
+        "8/10 et remédiation",
+        "banque distincte et reprise",
+        "10/10 et avancé",
+        "profil séparé, deux échecs suivis d’une troisième banque distincte"
+      ],
+      "pageErrors": []
+    },
+    "check-062j-data": {
+      "experiences": 30,
+      "story": 10,
+      "role": 10,
+      "rhythm": 10,
+      "objective": 60,
+      "spokenLines": 30,
+      "originalMotifs": 10,
+      "maxGuessOf30": 14,
+      "coverage": 30
+    },
+    "check-062j-integration": {
+      "checks": [
+        "actual CE1 route, J and B through I navigation",
+        "optional es-ES audio simulated",
+        "actual mgram story step saved and reloaded",
+        "profile isolation and unrelated fixture data",
+        "English route intact, CP excluded",
+        "six viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "story": {
+            "w": 320,
+            "scroll": 320,
+            "height": 721,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "story": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "story": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "story": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "story": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "story": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 840,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062j-preview": {
+      "widths": [
+        {
+          "width": 320,
+          "menu": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "menu": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "menu": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "menu": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "menu": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "menu": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "checks": [
+        "audio simulé es-ES",
+        "écoute ou texte facultatif",
+        "erreur et reprise guide",
+        "validation découverte avant avancé",
+        "jeu de rôle et options audio",
+        "motif natif 8 oscillateurs et arrêt à la navigation",
+        "comptine sans score",
+        "profil séparé"
+      ],
+      "pageErrors": []
+    },
+    "check-062k-data": {
+      "visits": 20,
+      "school": 10,
+      "advanced": 10,
+      "facts": 60,
+      "sourcePages": 16,
+      "maxGuessOf30": 15
+    },
+    "check-062k-integration": {
+      "checks": [
+        "actual CE1 route, K and B through J navigation",
+        "optional es-ES and fr-FR audio simulated",
+        "actual mgram culture step saved and reloaded",
+        "profile isolation and unrelated fixture data",
+        "English route intact, CP excluded",
+        "six viewport widths"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "culture": {
+            "w": 320,
+            "scroll": 320,
+            "height": 779,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "culture": {
+            "w": 375,
+            "scroll": 375,
+            "height": 837,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "culture": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "culture": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "culture": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "culture": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 864,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062k-preview": {
+      "widths": [
+        {
+          "width": 320,
+          "menu": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "menu": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "menu": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "menu": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "menu": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "menu": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          }
+        }
+      ],
+      "checks": [
+        "audio simulé français et espagnol",
+        "source officielle accessible sans chargement automatique",
+        "réponse et reprise",
+        "tampon culturel",
+        "option avancée après découverte",
+        "Guinée équatoriale incluse",
+        "profil séparé"
+      ],
+      "pageErrors": []
+    },
+    "check-062l-data": {
+      "periods": 5,
+      "weeks": 30,
+      "diagnostic": 5,
+      "linksChecked": true,
+      "progressReadOnly": true
+    },
+    "check-062l-integration": {
+      "checks": [
+        "actual CE1 route, 6 viewport widths",
+        "diagnostic resumed on reload, actual mgram",
+        "real C pack changes recommendation",
+        "period 5 route and return",
+        "profile isolation and unrelated fixture data",
+        "all B–K entries, English route intact, CP excluded"
+      ],
+      "widths": [
+        {
+          "width": 320,
+          "annual": {
+            "w": 320,
+            "scroll": 320,
+            "height": 989,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "annual": {
+            "w": 375,
+            "scroll": 375,
+            "height": 904,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "annual": {
+            "w": 390,
+            "scroll": 390,
+            "height": 904,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "annual": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "annual": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "annual": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 905,
+            "overflow": []
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    "check-062l-preview": {
+      "widths": [
+        {
+          "width": 320,
+          "home": {
+            "w": 320,
+            "scroll": 320,
+            "height": 667,
+            "overflow": []
+          },
+          "annual": {
+            "w": 320,
+            "scroll": 320,
+            "height": 924,
+            "overflow": []
+          }
+        },
+        {
+          "width": 375,
+          "home": {
+            "w": 375,
+            "scroll": 375,
+            "height": 812,
+            "overflow": []
+          },
+          "annual": {
+            "w": 375,
+            "scroll": 375,
+            "height": 865,
+            "overflow": []
+          }
+        },
+        {
+          "width": 390,
+          "home": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          },
+          "annual": {
+            "w": 390,
+            "scroll": 390,
+            "height": 844,
+            "overflow": []
+          }
+        },
+        {
+          "width": 428,
+          "home": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          },
+          "annual": {
+            "w": 428,
+            "scroll": 428,
+            "height": 926,
+            "overflow": []
+          }
+        },
+        {
+          "width": 768,
+          "home": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          },
+          "annual": {
+            "w": 768,
+            "scroll": 768,
+            "height": 1024,
+            "overflow": []
+          }
+        },
+        {
+          "width": 1024,
+          "home": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 768,
+            "overflow": []
+          },
+          "annual": {
+            "w": 1024,
+            "scroll": 1024,
+            "height": 821,
+            "overflow": []
+          }
+        }
+      ],
+      "checks": [
+        "6 widths, compact home",
+        "optional diagnostic, audio, skip and resume",
+        "real C pack completion changes recommendation",
+        "all periods access, real D–K routes and return",
+        "period bilan respects prerequisites",
+        "profile isolation and saved choice"
+      ],
+      "pageErrors": []
+    },
+    "check-062m-integration": {
+      "checks": [
+        "actual theme modal persisted 4 themes",
+        "all 12 Spanish menus x 4 themes x 6 viewports",
+        "keyboard focus on new headings",
+        "no Spanish progress created merely by opening",
+        "unrelated fixture values and English route preserved"
+      ],
+      "widths": [],
+      "pageErrors": [],
+      "themes": {
+        "galaxie": "#6543a4",
+        "iles": "#086b70",
+        "avion": "#285b98",
+        "terre-etoiles": "#365c70"
+      },
+      "frames": 288
+    },
+    "check-062m-preview": {
+      "frames": 288,
+      "themes": {
+        "galaxie": {
+          "accent": "#6543a4",
+          "contrastWhite": 7.26
+        },
+        "iles": {
+          "accent": "#086b70",
+          "contrastWhite": 6.27
+        },
+        "avion": {
+          "accent": "#285b98",
+          "contrastWhite": 6.91
+        },
+        "terre": {
+          "accent": "#365c70",
+          "contrastWhite": 7.19
+        }
+      },
+      "issues": [],
+      "errors": []
+    },
+    "check-062n-protected": {
+      "baseFilesIdenticalExceptIndex": 1084,
+      "indexReversible": true,
+      "actualMissionsIdentical": 1376,
+      "frenchAnnualUnitsIdentical": 276,
+      "booksIdentical": 20,
+      "savedDataIdentical": true
+    },
+    "check-062n-year": {
+      "periods": [
+        {
+          "period": 1,
+          "words": 60,
+          "wordAnswers": 60,
+          "listeningCards": 18,
+          "listeningAnswers": 10,
+          "spokenModels": 18,
+          "soloAttempts": 6,
+          "observations": 1,
+          "mediation": 1
+        },
+        {
+          "period": 2,
+          "words": 60,
+          "wordAnswers": 60,
+          "listeningCards": 18,
+          "listeningAnswers": 10,
+          "spokenModels": 18,
+          "soloAttempts": 6,
+          "observations": 1,
+          "mediation": 1
+        },
+        {
+          "period": 3,
+          "words": 60,
+          "wordAnswers": 60,
+          "listeningCards": 18,
+          "listeningAnswers": 10,
+          "spokenModels": 18,
+          "soloAttempts": 6,
+          "observations": 1,
+          "mediation": 1
+        },
+        {
+          "period": 4,
+          "words": 60,
+          "wordAnswers": 60,
+          "listeningCards": 18,
+          "listeningAnswers": 10,
+          "spokenModels": 18,
+          "soloAttempts": 6,
+          "observations": 1,
+          "mediation": 1
+        },
+        {
+          "period": 5,
+          "words": 60,
+          "wordAnswers": 60,
+          "listeningCards": 18,
+          "listeningAnswers": 10,
+          "spokenModels": 18,
+          "soloAttempts": 6,
+          "observations": 1,
+          "mediation": 1
+        }
+      ],
+      "errors": [],
+      "failedLocalAssets": [],
+      "simulated": true,
+      "checks": [
+        "five periods, annual screen → 30 real theme pathways",
+        "90 small groups, 300 lexical trials, 90 guided listening cards, 90 oral models, 30 solo attempts, 5 simulated observations, 5 listening assessments, 5 optional mediation attempts",
+        "reload after each period, profile switch and prior fixture values"
+      ]
+    }
+  },
+  "protected": {
+    "check-058b-data": {
+      "status": "pass",
+      "tail": "PASS 28 paires, 38 parcours objectifs et 18 oraux accompagnés, 1140 items contrôlés, banques distinctes dans chaque parcours, modèles imposés et prérequis."
+    },
+    "check-058c-data": {
+      "status": "pass",
+      "tail": "PASS 40 thèmes, 134 séances (94 S / 40 A), 477 expressions scolaires uniques + 400 avancées, 30 illustrations, 4020 items, banques distinctes."
+    },
+    "check-058d-data": {
+      "status": "pass",
+      "tail": "PASS 76 parcours, six univers, 380 guidages, 380 remédiations, 2280 évaluations, 3040 IDs, banques d’audio distinctes intra-parcours, 16 types; 13 fichiers images existants contrôlés."
+    },
+    "check-058e-data": {
+      "status": "pass",
+      "tail": "PASS 86 parcours, 8 univers, 15 ateliers, 430 guidages, 1290 observations, 430 remédiations, 2150 situations sans duplication exacte intra-parcours, 14 fichiers images existants."
+    },
+    "check-058f-data": {
+      "status": "pass",
+      "tail": "PASS 84 parcours, 12 univers, 168 guidages, 756 dialogues évalués, 168 remédiations, 1092 situations, 49062 chemins finis explorés, scolaires 3–5 tours et avancés 9 tours (hors mode inversion)."
+    },
+    "check-058g-data": {
+      "status": "pass",
+      "tail": "PASS 20 reading levels, 900 unique question signatures (including examples), 150 separate advanced cumulative questions, 3 banks per period, correct ratios and separate pathways"
+    },
+    "check-058h-data": {
+      "status": "pass",
+      "tail": "{\"levels\":92,\"training\":1104,\"evaluation\":1824,\"remedy\":368,\"objective\":1840,\"free\":1456,\"unique\":3296}"
+    },
+    "check-058i-data": {
+      "status": "pass",
+      "tail": "{\"levels\":89,\"training\":1195,\"evaluation\":2562,\"remedy\":356,\"unique\":4113,\"modes\":{\"choice\":2610,\"order\":710,\"text\":569,\"move\":47,\"free\":177}}"
+    },
+    "check-058j-data": {
+      "status": "pass",
+      "tail": "}"
+    },
+    "check-058k-data": {
+      "status": "pass",
+      "tail": "}"
+    },
+    "check-058l-data": {
+      "status": "pass",
+      "tail": "809 levels / 425 S + 384 A; periods [ 164, 185, 167, 180, 113 ] 45 diagnostic tasks; 150 cumulative questions; 3 synthetic annual profiles; calendar and review logic OK"
+    },
+    "check-058m-data": {
+      "status": "pass",
+      "tail": "AUDIT I {\"total\":2562,\"local\":0,\"across\":0,\"crossTrack\":0,\"countBanks\":{\"10/10/10\":83,\"4/4/4\":6},\"remedyMin\":89,\"trainMin\":0}"
+    },
+    "check-058n-inventory": {
+      "status": "pass",
+      "tail": "}"
+    },
+    "check-058n-resume": {
+      "status": "pass",
+      "tail": "LAYOUT 32 / 32"
+    },
+    "check-060c08-final": {
+      "status": "pass",
+      "tail": "PASS 20 manuscrits, 84 chapitres, 257 illustrations, 115 QCM, 67 réflexions ; niveaux 2 à 7 conformes."
+    },
+    "check-060c09-13": {
+      "status": "pass",
+      "tail": "PASS 20 livres, calibrage, 277 références, 95 définitions / 85 termes, fonctions de sauvegarde et retour en cas d’échec."
+    },
+    "check-060c14-app": {
+      "status": "pass",
+      "tail": "PASS width 428"
+    },
+    "mr-fr-055a-bis-audit": {
+      "status": "pass",
+      "tail": "[]"
+    },
+    "mr-fr-055c-audit": {
+      "status": "pass",
+      "tail": "{\"training\":4400,\"orthographyTrainAndAssessment\":1400,\"dictationTraining\":600,\"review\":63,\"evaluation\":1200,\"syntax\":\"OK\",\"exactOverlap\":0}"
+    },
+    "mr-fr-055d-audit": {
+      "status": "pass",
+      "tail": "{\"competences\":14,\"parcours\":2,\"entrainements\":280,\"evaluations\":280,\"reevaluations\":140,\"supportsUniques\":700,\"seancesMotsHistoriques\":20,\"syntax\":\"OK\"}"
+    },
+    "mr-fr-055e-audit": {
+      "status": "pass",
+      "tail": "{\"competences\":16,\"parcours\":2,\"train\":160,\"test\":160,\"retry\":96,\"exact\":52,\"flex\":26,\"correct\":26,\"open\":312,\"formulationsAutomatiques\":247,\"syntaxe\":\"OK\"}"
+    },
+    "mr-fr-055f-audit": {
+      "status": "pass",
+      "tail": "{\"competences\":12,\"niveaux\":24,\"supports\":312,\"types\":{\"choice\":282,\"order\":20,\"write\":10},\"reseaux\":25,\"anciens\":18,\"fiches\":291}"
+    },
+    "mr-fr-055g-audit": {
+      "status": "pass",
+      "tail": "{\"competences\":14,\"niveaux\":28,\"supports\":364,\"types\":{\"choice\":104,\"sequence\":26,\"speech\":234},\"dialogues\":26}"
+    },
+    "mr-fr-055i-audit": {
+      "status": "pass",
+      "tail": "{\"trainingsPreserved\":4400,\"distinctCoreAssessmentSupports\":4800,\"orthographyRetrySupports\":700,\"lessonExamples\":720,\"distinctExampleTexts\":634,\"exactOverlap\":0}"
+    },
+    "mr-fr-055j-audit": {
+      "status": "pass",
+      "tail": "{\"counts\":{\"D\":700,\"E\":416,\"F\":312,\"G\":364},\"longReadingQuestions\":12,\"periodQuestions\":100,\"crossModuleSignatures\":1904,\"collisions\":[]}"
+    },
+    "mr-fr-reset-audit": {
+      "status": "pass",
+      "tail": "PASS : périmètres, clés connues, refus de stockage, préservation des activités et idempotence."
+    },
+    "mr-math-056c-audit": {
+      "status": "pass",
+      "tail": "}"
+    },
+    "mr-math-056d-audit": {
+      "status": "pass",
+      "tail": "}"
+    },
+    "mr-math-056e-audit": {
+      "status": "pass",
+      "tail": "PASS 204 IDs historiques, 28 nouveaux cours, 187 scolaires, 45 avancés, 280 supports distincts, prérequis acycliques et scolaires seulement. Types : { num: 146, build: 4, choice: 112, col: 12, ck: 6 }"
+    },
+    "mr-math-add-056c-audit": {
+      "status": "pass",
+      "tail": "PASS {\"levels\":60,\"supports\":2700,\"phase\":{\"example\":120,\"guided\":180,\"practice\":300,\"assessment\":1800,\"remediation\":300},\"kinds\":{\"story\":372,\"choice\":114,\"number\":1186,\"fields\":376,\"column\":652},\"traces\":{\"plus\":1373,\"minus\":1231},\"retired\":28,\"active\":277,\"uniquePrompts\":2700}"
+    },
+    "mr-math-data-056k-audit": {
+      "status": "pass",
+      "tail": "PASS 119 niveaux, 5355 supports, 653 actifs, 12 anciens archivés ; 5355 réponses et états initiaux, 3421 graphiques exacts, 644 tableaux double entrée, 734 collections, {\"choice\":586,\"survey\":186,\"select\":90,\"classify\":94,\"sortObjects\":90,\"number\":1833,\"tableBuild\":276,\"cell\":551,\"matrixCell\":366,\"matrixBuild\":92,\"compare\":185,\"pictBuild\":92,\"axis\":92,\"barsBuild\":282,\"order\":180,\"categories\":90,\"multi\":180,\"projectBuild\":90} {\"example\":238,\"guided\":357,\"practice\":595,\"assessment\":3570,\"remediation\":595}"
+    },
+    "mr-math-div-056e-audit": {
+      "status": "pass",
+      "tail": "} 55 niveaux, 2475 supports, 100100 divisions entières, prérequis, réponses et symboles"
+    },
+    "mr-math-fractions-056h-audit": {
+      "status": "pass",
+      "tail": "}"
+    },
+    "mr-math-geometry-056j-audit": {
+      "status": "pass",
+      "tail": "}"
+    },
+    "mr-math-jk-audit": {
+      "status": "pass",
+      "tail": "PASS 818 actifs : 546 + 195−30 +119−12 ; archives disjointes, 314 nouveaux niveaux, 14 130 supports ; prérequis existants, B–H conservés."
+    },
+    "mr-math-lmn-audit": {
+      "status": "pass",
+      "tail": "PASS compas obligatoire CE1 et suites ordinales : 27 motifs répétitifs, 18 suites évolutives, 90 supports de rang vérifiés."
+    },
+    "mr-math-mbis-audit": {
+      "status": "pass",
+      "tail": "PASS M-BIS : 412 paires ID/titre/objectif/compétence/période, prérequis direct et banques indépendantes, 22 extensions facultatives ; aucun niveau scolaire manquant."
+    },
+    "mr-math-mbis-micro-audit": {
+      "status": "pass",
+      "tail": "PASS contraintes réelles, calculs et invariance des corrections { m30: 18, i21: 46, i31: 46, i32: 46, example: 1 }"
+    },
+    "mr-math-measures-056i-audit": {
+      "status": "pass",
+      "tail": "} { charts: 507, balances: 94, money: 307, len: 182 }"
+    },
+    "mr-math-mental-056f-audit": {
+      "status": "pass",
+      "tail": "} 74 niveaux, 3330 supports, 119880 traces, échéances et isolation de profils"
+    },
+    "mr-math-mul-056d-audit": {
+      "status": "pass",
+      "tail": "PASS {\"levels\":61,\"supports\":2745,\"phase\":{\"example\":122,\"guided\":183,\"practice\":305,\"assessment\":1830,\"remediation\":305},\"kinds\":{\"kit\":832,\"choice\":291,\"fields\":445,\"repeated\":160,\"story\":277,\"number\":694,\"written\":46},\"traces\":{\"simple\":1017,\"compare\":92,\"multi\":94,\"written\":46,\"table\":18},\"retired\":12,\"active\":326,\"uniquePrompts\":2745}"
+    },
+    "mr-math-num-056b-audit": {
+      "status": "pass",
+      "tail": "PASS 48 niveaux, 2160 supports indépendants, 1440 évaluations en trois banques, 144 guidages, 240 entraînements, 96 exemples, 240 reprises. 1001 graphies. 35 anciennes entrées inactives, 3 distinctes et toutes les clés préservées."
+    },
+    "mr-math-problems-056g-audit": {
+      "status": "pass",
+      "tail": "}"
+    },
+    "test_mr_055i": {
+      "status": "pass",
+      "tail": "PASS 9920 réponses via DOM ; 310 niveaux ; six largeurs ; deux branches indépendantes ; restauration des acquis."
+    },
+    "test_mr_fr_menu_ui": {
+      "status": "pass",
+      "tail": "PASS 1024 926 terre-etoiles"
+    },
+    "test_mr_math_mbis": {
+      "status": "pass",
+      "tail": "PASS 11 paires, 22 niveaux, 220 réponses, persistance après réouverture ; 434 avancés verrouillés au départ."
+    },
+    "legacy_ci": {
+      "base_run": 53148444222,
+      "M_run": 53215950802,
+      "same_failing_steps": [
+        "test_mr_navigation.py:58, hidden legacy bar on subject transition",
+        "test_mr_057_routes.py:27, obsolete pre-English inventory"
+      ],
+      "annual_math_job": "success on both"
+    }
+  }
+}

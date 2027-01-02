@@ -1,0 +1,31 @@
+name: MR-ESP-062 recette
+on:
+  push:
+    branches: [mr-esp-062-test, main]
+    paths:
+      - 'espagnol-ce1/**'
+      - 'index.html'
+      - '.github/workflows/mr-esp-062-recette.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recette-espagnol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0
+      - name: Recette espagnole et parcours annuel
+        run: CHROMIUM="$(command -v google-chrome || command -v chromium)" RESULT_DIR="$RUNNER_TEMP/esp-062" bash espagnol-ce1/tests/run-062n.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esp-062-recette
+          path: ${{ runner.temp }}/esp-062/*.log
+          retention-days: 7

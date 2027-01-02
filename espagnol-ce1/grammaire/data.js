@@ -1350,6 +1350,148 @@ window.MRESP062I_DATA={
        ],
        "rule": "Pour dire mon prénom : Me llamo. Pour demander celui de quelqu’un : ¿Cómo te llamas?"
       }
+     ],
+     [
+      {
+       "id": "ESP-I11-S-R1",
+       "unit": "ESP-I11-S",
+       "fr": "Bonjour, je m’appelle Inés.",
+       "stem": "Hola, … Inés.",
+       "model": "Hola, me llamo Inés.",
+       "answer": "me llamo",
+       "choices": [
+        "te llamas",
+        "me llamo",
+        "tengo"
+       ],
+       "rule": "Pour dire mon prénom : Me llamo. Pour demander celui de quelqu’un : ¿Cómo te llamas?"
+      },
+      {
+       "id": "ESP-I11-S-R4",
+       "unit": "ESP-I11-S",
+       "fr": "Comment t’appelles-tu, mon ami ?",
+       "stem": "¿…, amigo?",
+       "model": "¿Cómo te llamas, amigo?",
+       "answer": "Cómo te llamas",
+       "choices": [
+        "Cómo te llamas",
+        "Cómo me llamo",
+        "Cuántos años tienes"
+       ],
+       "rule": "Pour dire mon prénom : Me llamo. Pour demander celui de quelqu’un : ¿Cómo te llamas?"
+      },
+      {
+       "id": "ESP-I12-S-R2",
+       "unit": "ESP-I12-S",
+       "fr": "Bonjour, je suis Marcos.",
+       "stem": "Hola, … Marcos.",
+       "model": "Hola, soy Marcos.",
+       "answer": "soy",
+       "choices": [
+        "tengo",
+        "estoy",
+        "soy"
+       ],
+       "rule": "Pour dire son âge, on utilise tener : Tengo siete años. Pour son prénom, Soy Elena est possible."
+      },
+      {
+       "id": "ESP-I12-S-R3",
+       "unit": "ESP-I12-S",
+       "fr": "Je suis Laura et j’ai six ans.",
+       "stem": "Soy Laura y … seis años.",
+       "model": "Soy Laura y tengo seis años.",
+       "answer": "tengo",
+       "choices": [
+        "soy",
+        "estoy",
+        "tengo"
+       ],
+       "rule": "Pour dire son âge, on utilise tener : Tengo siete años. Pour son prénom, Soy Elena est possible."
+      },
+      {
+       "id": "ESP-I11-S-R5",
+       "unit": "ESP-I11-S",
+       "fr": "Salut, je m’appelle Julia, et toi ?",
+       "stem": "Hola, … Julia, ¿y tú?",
+       "model": "Hola, me llamo Julia, ¿y tú?",
+       "answer": "me llamo",
+       "choices": [
+        "tengo",
+        "te llamas",
+        "me llamo"
+       ],
+       "rule": "Pour dire mon prénom : Me llamo. Pour demander celui de quelqu’un : ¿Cómo te llamas?"
+      },
+      {
+       "id": "ESP-I11-S-R3",
+       "unit": "ESP-I11-S",
+       "fr": "Tu t’appelles Isabel, n’est-ce pas ?",
+       "stem": "… Isabel, ¿verdad?",
+       "model": "Te llamas Isabel, ¿verdad?",
+       "answer": "Te llamas",
+       "choices": [
+        "Te llamas",
+        "Me llamo",
+        "Tengo"
+       ],
+       "rule": "Pour dire mon prénom : Me llamo. Pour demander celui de quelqu’un : ¿Cómo te llamas?"
+      },
+      {
+       "id": "ESP-I12-S-R1",
+       "unit": "ESP-I12-S",
+       "fr": "J’ai huit ans, et toi ?",
+       "stem": "… ocho años, ¿y tú?",
+       "model": "Tengo ocho años, ¿y tú?",
+       "answer": "Tengo",
+       "choices": [
+        "Soy",
+        "Estoy",
+        "Tengo"
+       ],
+       "rule": "Pour dire son âge, on utilise tener : Tengo siete años. Pour son prénom, Soy Elena est possible."
+      },
+      {
+       "id": "ESP-I12-S-R5",
+       "unit": "ESP-I12-S",
+       "fr": "Je m’appelle Alba (je suis Alba).",
+       "stem": "… Alba.",
+       "model": "Soy Alba.",
+       "answer": "Soy",
+       "choices": [
+        "Estoy",
+        "Tengo",
+        "Soy"
+       ],
+       "rule": "Pour dire son âge, on utilise tener : Tengo siete años. Pour son prénom, Soy Elena est possible."
+      },
+      {
+       "id": "ESP-I11-S-R2",
+       "unit": "ESP-I11-S",
+       "fr": "Bonjour (l’après-midi), je m’appelle Daniel.",
+       "stem": "Buenas tardes, … Daniel.",
+       "model": "Buenas tardes, me llamo Daniel.",
+       "answer": "me llamo",
+       "choices": [
+        "tengo",
+        "me llamo",
+        "te llamas"
+       ],
+       "rule": "Pour dire mon prénom : Me llamo. Pour demander celui de quelqu’un : ¿Cómo te llamas?"
+      },
+      {
+       "id": "ESP-I12-S-R4",
+       "unit": "ESP-I12-S",
+       "fr": "J’ai neuf ans aujourd’hui.",
+       "stem": "Hoy … nueve años.",
+       "model": "Hoy tengo nueve años.",
+       "answer": "tengo",
+       "choices": [
+        "tengo",
+        "soy",
+        "estoy"
+       ],
+       "rule": "Pour dire son âge, on utilise tener : Tengo siete años. Pour son prénom, Soy Elena est possible."
+      }
      ]
     ],
     "A": [
@@ -1635,6 +1777,148 @@ window.MRESP062I_DATA={
         "tranquila"
        ],
        "rule": "Certains adjectifs changent : contento/contenta. Triste reste le même."
+      }
+     ],
+     [
+      {
+       "id": "ESP-I12-A-R1",
+       "unit": "ESP-I12-A",
+       "fr": "Je suis une fille et je suis heureuse aujourd’hui.",
+       "stem": "Hoy estoy ….",
+       "model": "Hoy estoy contenta.",
+       "answer": "contenta",
+       "choices": [
+        "cansada",
+        "contento",
+        "contenta"
+       ],
+       "rule": "Certains adjectifs changent : contento/contenta. Triste reste le même."
+      },
+      {
+       "id": "ESP-I11-A-R1",
+       "unit": "ESP-I11-A",
+       "fr": "Je (garçon) suis content aujourd’hui.",
+       "stem": "Hoy … contento.",
+       "model": "Hoy estoy contento.",
+       "answer": "estoy",
+       "choices": [
+        "es",
+        "estás",
+        "estoy"
+       ],
+       "rule": "¿Cómo estás? demande comment tu vas. Estoy indique comment je me sens, estás comment tu te sens."
+      },
+      {
+       "id": "ESP-I11-A-R4",
+       "unit": "ESP-I11-A",
+       "fr": "Comment vas-tu aujourd’hui ?",
+       "stem": "¿Cómo … hoy?",
+       "model": "¿Cómo estás hoy?",
+       "answer": "estás",
+       "choices": [
+        "estás",
+        "es",
+        "estoy"
+       ],
+       "rule": "¿Cómo estás? demande comment tu vas. Estoy indique comment je me sens, estás comment tu te sens."
+      },
+      {
+       "id": "ESP-I11-A-R5",
+       "unit": "ESP-I11-A",
+       "fr": "Tu (garçon) es calme maintenant.",
+       "stem": "Ahora … tranquilo.",
+       "model": "Ahora estás tranquilo.",
+       "answer": "estás",
+       "choices": [
+        "es",
+        "estás",
+        "estoy"
+       ],
+       "rule": "¿Cómo estás? demande comment tu vas. Estoy indique comment je me sens, estás comment tu te sens."
+      },
+      {
+       "id": "ESP-I12-A-R3",
+       "unit": "ESP-I12-A",
+       "fr": "Je suis une fille et je suis calme maintenant.",
+       "stem": "Ahora estoy ….",
+       "model": "Ahora estoy tranquila.",
+       "answer": "tranquila",
+       "choices": [
+        "tranquila",
+        "enfadada",
+        "tranquilo"
+       ],
+       "rule": "Certains adjectifs changent : contento/contenta. Triste reste le même."
+      },
+      {
+       "id": "ESP-I12-A-R2",
+       "unit": "ESP-I12-A",
+       "fr": "Je suis un garçon et je suis fatigué le soir.",
+       "stem": "Por la noche estoy ….",
+       "model": "Por la noche estoy cansado.",
+       "answer": "cansado",
+       "choices": [
+        "cansado",
+        "cansada",
+        "contento"
+       ],
+       "rule": "Certains adjectifs changent : contento/contenta. Triste reste le même."
+      },
+      {
+       "id": "ESP-I12-A-R5",
+       "unit": "ESP-I12-A",
+       "fr": "Je suis une fille et je suis fâchée.",
+       "stem": "Estoy … ahora.",
+       "model": "Estoy enfadada ahora.",
+       "answer": "enfadada",
+       "choices": [
+        "tranquila",
+        "enfadado",
+        "enfadada"
+       ],
+       "rule": "Certains adjectifs changent : contento/contenta. Triste reste le même."
+      },
+      {
+       "id": "ESP-I11-A-R3",
+       "unit": "ESP-I11-A",
+       "fr": "Je (fille) vais bien, merci.",
+       "stem": "… bien, gracias.",
+       "model": "Estoy bien, gracias.",
+       "answer": "Estoy",
+       "choices": [
+        "Es",
+        "Estás",
+        "Estoy"
+       ],
+       "rule": "¿Cómo estás? demande comment tu vas. Estoy indique comment je me sens, estás comment tu te sens."
+      },
+      {
+       "id": "ESP-I12-A-R4",
+       "unit": "ESP-I12-A",
+       "fr": "Je suis un garçon et je suis effrayé ; je ne veux pas entrer.",
+       "stem": "Estoy …, no quiero entrar.",
+       "model": "Estoy asustado, no quiero entrar.",
+       "answer": "asustado",
+       "choices": [
+        "asustada",
+        "contento",
+        "asustado"
+       ],
+       "rule": "Certains adjectifs changent : contento/contenta. Triste reste le même."
+      },
+      {
+       "id": "ESP-I11-A-R2",
+       "unit": "ESP-I11-A",
+       "fr": "Tu (fille) es fatiguée ce matin.",
+       "stem": "Esta mañana … cansada.",
+       "model": "Esta mañana estás cansada.",
+       "answer": "estás",
+       "choices": [
+        "es",
+        "estoy",
+        "estás"
+       ],
+       "rule": "¿Cómo estás? demande comment tu vas. Estoy indique comment je me sens, estás comment tu te sens."
       }
      ]
     ]
@@ -1927,6 +2211,148 @@ window.MRESP062I_DATA={
        ],
        "rule": "Un précède un mot masculin, una un mot féminin : un libro, una mesa."
       }
+     ],
+     [
+      {
+       "id": "ESP-I22-S-R1",
+       "unit": "ESP-I22-S",
+       "fr": "Le chien de ma sœur.",
+       "stem": "… perro de mi hermana.",
+       "model": "El perro de mi hermana.",
+       "answer": "El",
+       "choices": [
+        "La",
+        "Los",
+        "El"
+       ],
+       "rule": "El accompagne les mots masculins ; la accompagne les mots féminins. Écoute les mots ensemble."
+      },
+      {
+       "id": "ESP-I21-S-R4",
+       "unit": "ESP-I21-S",
+       "fr": "Une maison bleue.",
+       "stem": "… casa azul.",
+       "model": "Una casa azul.",
+       "answer": "Una",
+       "choices": [
+        "Un",
+        "Dos",
+        "Una"
+       ],
+       "rule": "Un précède un mot masculin, una un mot féminin : un libro, una mesa."
+      },
+      {
+       "id": "ESP-I22-S-R4",
+       "unit": "ESP-I22-S",
+       "fr": "La maison de ma grand-mère.",
+       "stem": "… casa de mi abuela.",
+       "model": "La casa de mi abuela.",
+       "answer": "La",
+       "choices": [
+        "Los",
+        "La",
+        "El"
+       ],
+       "rule": "El accompagne les mots masculins ; la accompagne les mots féminins. Écoute les mots ensemble."
+      },
+      {
+       "id": "ESP-I21-S-R5",
+       "unit": "ESP-I21-S",
+       "fr": "Un chat noir.",
+       "stem": "… gato negro.",
+       "model": "Un gato negro.",
+       "answer": "Un",
+       "choices": [
+        "Un",
+        "Una",
+        "Dos"
+       ],
+       "rule": "Un précède un mot masculin, una un mot féminin : un libro, una mesa."
+      },
+      {
+       "id": "ESP-I21-S-R2",
+       "unit": "ESP-I21-S",
+       "fr": "Une pomme dans le panier.",
+       "stem": "… manzana en la cesta.",
+       "model": "Una manzana en la cesta.",
+       "answer": "Una",
+       "choices": [
+        "Un",
+        "Dos",
+        "Una"
+       ],
+       "rule": "Un précède un mot masculin, una un mot féminin : un libro, una mesa."
+      },
+      {
+       "id": "ESP-I21-S-R3",
+       "unit": "ESP-I21-S",
+       "fr": "Un crayon rouge.",
+       "stem": "… lápiz rojo.",
+       "model": "Un lápiz rojo.",
+       "answer": "Un",
+       "choices": [
+        "Un",
+        "Una",
+        "Dos"
+       ],
+       "rule": "Un précède un mot masculin, una un mot féminin : un libro, una mesa."
+      },
+      {
+       "id": "ESP-I21-S-R1",
+       "unit": "ESP-I21-S",
+       "fr": "Un chien dans le jardin.",
+       "stem": "… perro en el jardín.",
+       "model": "Un perro en el jardín.",
+       "answer": "Un",
+       "choices": [
+        "Dos",
+        "Un",
+        "Una"
+       ],
+       "rule": "Un précède un mot masculin, una un mot féminin : un libro, una mesa."
+      },
+      {
+       "id": "ESP-I22-S-R5",
+       "unit": "ESP-I22-S",
+       "fr": "Le livre bleu.",
+       "stem": "… libro azul.",
+       "model": "El libro azul.",
+       "answer": "El",
+       "choices": [
+        "Los",
+        "El",
+        "La"
+       ],
+       "rule": "El accompagne les mots masculins ; la accompagne les mots féminins. Écoute les mots ensemble."
+      },
+      {
+       "id": "ESP-I22-S-R3",
+       "unit": "ESP-I22-S",
+       "fr": "Le cartable.",
+       "stem": "… mochila.",
+       "model": "La mochila.",
+       "answer": "La",
+       "choices": [
+        "La",
+        "El",
+        "Los"
+       ],
+       "rule": "El accompagne les mots masculins ; la accompagne les mots féminins. Écoute les mots ensemble."
+      },
+      {
+       "id": "ESP-I22-S-R2",
+       "unit": "ESP-I22-S",
+       "fr": "La pomme rouge.",
+       "stem": "… manzana roja.",
+       "model": "La manzana roja.",
+       "answer": "La",
+       "choices": [
+        "La",
+        "El",
+        "Los"
+       ],
+       "rule": "El accompagne les mots masculins ; la accompagne les mots féminins. Écoute les mots ensemble."
+      }
      ]
     ],
     "A": [
@@ -2210,6 +2636,148 @@ window.MRESP062I_DATA={
         "está",
         "soy",
         "están"
+       ],
+       "rule": "Estar situe un objet ou un animal : está pour un objet ; están pour plusieurs."
+      }
+     ],
+     [
+      {
+       "id": "ESP-I21-A-R3",
+       "unit": "ESP-I21-A",
+       "fr": "Les crayons bleus.",
+       "stem": "… lápices azules.",
+       "model": "Los lápices azules.",
+       "answer": "Los",
+       "choices": [
+        "Las",
+        "Los",
+        "El"
+       ],
+       "rule": "Au pluriel, el devient los et la devient las. Certains mots changent aussi, comme lápiz/lápices."
+      },
+      {
+       "id": "ESP-I21-A-R5",
+       "unit": "ESP-I21-A",
+       "fr": "Les livres de mon frère.",
+       "stem": "… libros de mi hermano.",
+       "model": "Los libros de mi hermano.",
+       "answer": "Los",
+       "choices": [
+        "Las",
+        "Los",
+        "El"
+       ],
+       "rule": "Au pluriel, el devient los et la devient las. Certains mots changent aussi, comme lápiz/lápices."
+      },
+      {
+       "id": "ESP-I21-A-R1",
+       "unit": "ESP-I21-A",
+       "fr": "Les chiens noirs.",
+       "stem": "… perros negros.",
+       "model": "Los perros negros.",
+       "answer": "Los",
+       "choices": [
+        "Las",
+        "Los",
+        "El"
+       ],
+       "rule": "Au pluriel, el devient los et la devient las. Certains mots changent aussi, comme lápiz/lápices."
+      },
+      {
+       "id": "ESP-I21-A-R2",
+       "unit": "ESP-I21-A",
+       "fr": "Les pommes rouges.",
+       "stem": "… manzanas rojas.",
+       "model": "Las manzanas rojas.",
+       "answer": "Las",
+       "choices": [
+        "La",
+        "Las",
+        "Los"
+       ],
+       "rule": "Au pluriel, el devient los et la devient las. Certains mots changent aussi, comme lápiz/lápices."
+      },
+      {
+       "id": "ESP-I21-A-R4",
+       "unit": "ESP-I21-A",
+       "fr": "Les maisons blanches.",
+       "stem": "… casas blancas.",
+       "model": "Las casas blancas.",
+       "answer": "Las",
+       "choices": [
+        "Los",
+        "Las",
+        "La"
+       ],
+       "rule": "Au pluriel, el devient los et la devient las. Certains mots changent aussi, comme lápiz/lápices."
+      },
+      {
+       "id": "ESP-I22-A-R2",
+       "unit": "ESP-I22-A",
+       "fr": "Les livres sont sur la table.",
+       "stem": "Los libros … encima de la mesa.",
+       "model": "Los libros están encima de la mesa.",
+       "answer": "están",
+       "choices": [
+        "está",
+        "están",
+        "es"
+       ],
+       "rule": "Estar situe un objet ou un animal : está pour un objet ; están pour plusieurs."
+      },
+      {
+       "id": "ESP-I22-A-R3",
+       "unit": "ESP-I22-A",
+       "fr": "Le cartable est près de la porte.",
+       "stem": "La mochila … cerca de la puerta.",
+       "model": "La mochila está cerca de la puerta.",
+       "answer": "está",
+       "choices": [
+        "es",
+        "están",
+        "está"
+       ],
+       "rule": "Estar situe un objet ou un animal : está pour un objet ; están pour plusieurs."
+      },
+      {
+       "id": "ESP-I22-A-R4",
+       "unit": "ESP-I22-A",
+       "fr": "Les crayons sont devant le cahier.",
+       "stem": "Los lápices … delante del cuaderno.",
+       "model": "Los lápices están delante del cuaderno.",
+       "answer": "están",
+       "choices": [
+        "están",
+        "es",
+        "está"
+       ],
+       "rule": "Estar situe un objet ou un animal : está pour un objet ; están pour plusieurs."
+      },
+      {
+       "id": "ESP-I22-A-R1",
+       "unit": "ESP-I22-A",
+       "fr": "Le chat est sous la chaise.",
+       "stem": "El gato … debajo de la silla.",
+       "model": "El gato está debajo de la silla.",
+       "answer": "está",
+       "choices": [
+        "está",
+        "están",
+        "es"
+       ],
+       "rule": "Estar situe un objet ou un animal : está pour un objet ; están pour plusieurs."
+      },
+      {
+       "id": "ESP-I22-A-R5",
+       "unit": "ESP-I22-A",
+       "fr": "La chaise est derrière la table.",
+       "stem": "La silla … detrás de la mesa.",
+       "model": "La silla está detrás de la mesa.",
+       "answer": "está",
+       "choices": [
+        "están",
+        "es",
+        "está"
        ],
        "rule": "Estar situe un objet ou un animal : está pour un objet ; están pour plusieurs."
       }
@@ -2504,6 +3072,148 @@ window.MRESP062I_DATA={
        ],
        "rule": "Me gusta exprime un goût ; No me gusta exprime le contraire."
       }
+     ],
+     [
+      {
+       "id": "ESP-I32-S-R1",
+       "unit": "ESP-I32-S",
+       "fr": "J’aime jouer au basket.",
+       "stem": "… jugar al baloncesto.",
+       "model": "Me gusta jugar al baloncesto.",
+       "answer": "Me gusta",
+       "choices": [
+        "No me gusta",
+        "Me gusta",
+        "Tengo"
+       ],
+       "rule": "Me gusta exprime un goût ; No me gusta exprime le contraire."
+      },
+      {
+       "id": "ESP-I31-S-R4",
+       "unit": "ESP-I31-S",
+       "fr": "Je dessine une maison.",
+       "stem": "… una casa.",
+       "model": "Dibujo una casa.",
+       "answer": "Dibujo",
+       "choices": [
+        "Ceno",
+        "Juego",
+        "Dibujo"
+       ],
+       "rule": "Pour parler de moi, j’écoute des formes telles que juego, leo, desayuno."
+      },
+      {
+       "id": "ESP-I31-S-R5",
+       "unit": "ESP-I31-S",
+       "fr": "Le samedi, je chante.",
+       "stem": "El sábado ….",
+       "model": "El sábado canto.",
+       "answer": "canto",
+       "choices": [
+        "canto",
+        "como",
+        "leo"
+       ],
+       "rule": "Pour parler de moi, j’écoute des formes telles que juego, leo, desayuno."
+      },
+      {
+       "id": "ESP-I32-S-R3",
+       "unit": "ESP-I32-S",
+       "fr": "J’aime lire le soir.",
+       "stem": "… leer por la noche.",
+       "model": "Me gusta leer por la noche.",
+       "answer": "Me gusta",
+       "choices": [
+        "Tengo",
+        "Me gusta",
+        "No me gusta"
+       ],
+       "rule": "Me gusta exprime un goût ; No me gusta exprime le contraire."
+      },
+      {
+       "id": "ESP-I31-S-R1",
+       "unit": "ESP-I31-S",
+       "fr": "Aujourd’hui, je lis un livre.",
+       "stem": "Hoy … un libro.",
+       "model": "Hoy leo un libro.",
+       "answer": "leo",
+       "choices": [
+        "canto",
+        "juego",
+        "leo"
+       ],
+       "rule": "Pour parler de moi, j’écoute des formes telles que juego, leo, desayuno."
+      },
+      {
+       "id": "ESP-I32-S-R5",
+       "unit": "ESP-I32-S",
+       "fr": "J’aime dessiner avec mon frère.",
+       "stem": "… dibujar con mi hermano.",
+       "model": "Me gusta dibujar con mi hermano.",
+       "answer": "Me gusta",
+       "choices": [
+        "Tengo",
+        "Me gusta",
+        "No me gusta"
+       ],
+       "rule": "Me gusta exprime un goût ; No me gusta exprime le contraire."
+      },
+      {
+       "id": "ESP-I32-S-R4",
+       "unit": "ESP-I32-S",
+       "fr": "Je n’aime pas le fromage au goûter.",
+       "stem": "… el queso para merendar.",
+       "model": "No me gusta el queso para merendar.",
+       "answer": "No me gusta",
+       "choices": [
+        "No me gusta",
+        "Tengo",
+        "Me gusta"
+       ],
+       "rule": "Me gusta exprime un goût ; No me gusta exprime le contraire."
+      },
+      {
+       "id": "ESP-I31-S-R3",
+       "unit": "ESP-I31-S",
+       "fr": "Le matin, je prends mon petit-déjeuner.",
+       "stem": "Por la mañana ….",
+       "model": "Por la mañana desayuno.",
+       "answer": "desayuno",
+       "choices": [
+        "canto",
+        "ceno",
+        "desayuno"
+       ],
+       "rule": "Pour parler de moi, j’écoute des formes telles que juego, leo, desayuno."
+      },
+      {
+       "id": "ESP-I32-S-R2",
+       "unit": "ESP-I32-S",
+       "fr": "Je n’aime pas courir le matin.",
+       "stem": "… correr por la mañana.",
+       "model": "No me gusta correr por la mañana.",
+       "answer": "No me gusta",
+       "choices": [
+        "Tengo",
+        "No me gusta",
+        "Me gusta"
+       ],
+       "rule": "Me gusta exprime un goût ; No me gusta exprime le contraire."
+      },
+      {
+       "id": "ESP-I31-S-R2",
+       "unit": "ESP-I31-S",
+       "fr": "Le soir, je dîne avec ma famille.",
+       "stem": "Por la noche … con mi familia.",
+       "model": "Por la noche ceno con mi familia.",
+       "answer": "ceno",
+       "choices": [
+        "dibujo",
+        "ceno",
+        "leo"
+       ],
+       "rule": "Pour parler de moi, j’écoute des formes telles que juego, leo, desayuno."
+      }
      ]
     ],
     "A": [
@@ -2787,6 +3497,148 @@ window.MRESP062I_DATA={
         "comes",
         "dibujo",
         "como"
+       ],
+       "rule": "Yo juego, tú juegas. Les formes changent selon la personne ; écoute d’abord."
+      }
+     ],
+     [
+      {
+       "id": "ESP-I31-A-R4",
+       "unit": "ESP-I31-A",
+       "fr": "Moi, je chante dans ma chambre.",
+       "stem": "Yo … en mi habitación.",
+       "model": "Yo canto en mi habitación.",
+       "answer": "canto",
+       "choices": [
+        "como",
+        "canto",
+        "cantas"
+       ],
+       "rule": "Yo juego, tú juegas. Les formes changent selon la personne ; écoute d’abord."
+      },
+      {
+       "id": "ESP-I32-A-R5",
+       "unit": "ESP-I32-A",
+       "fr": "Je n’aime pas les livres trop longs.",
+       "stem": "No me … los libros muy largos.",
+       "model": "No me gustan los libros muy largos.",
+       "answer": "gustan",
+       "choices": [
+        "gustan",
+        "gusta",
+        "tengo"
+       ],
+       "rule": "Me gusta le singulier ou une action ; me gustan les choses au pluriel."
+      },
+      {
+       "id": "ESP-I32-A-R3",
+       "unit": "ESP-I32-A",
+       "fr": "Je n’aime pas les chaussures noires.",
+       "stem": "No me … los zapatos negros.",
+       "model": "No me gustan los zapatos negros.",
+       "answer": "gustan",
+       "choices": [
+        "gustan",
+        "gusta",
+        "tengo"
+       ],
+       "rule": "Me gusta le singulier ou une action ; me gustan les choses au pluriel."
+      },
+      {
+       "id": "ESP-I31-A-R1",
+       "unit": "ESP-I31-A",
+       "fr": "Moi, je lis un conte.",
+       "stem": "Yo … un cuento.",
+       "model": "Yo leo un cuento.",
+       "answer": "leo",
+       "choices": [
+        "lees",
+        "juego",
+        "leo"
+       ],
+       "rule": "Yo juego, tú juegas. Les formes changent selon la personne ; écoute d’abord."
+      },
+      {
+       "id": "ESP-I32-A-R4",
+       "unit": "ESP-I32-A",
+       "fr": "J’aime dessiner le samedi.",
+       "stem": "Me … dibujar el sábado.",
+       "model": "Me gusta dibujar el sábado.",
+       "answer": "gusta",
+       "choices": [
+        "gusta",
+        "tengo",
+        "gustan"
+       ],
+       "rule": "Me gusta le singulier ou une action ; me gustan les choses au pluriel."
+      },
+      {
+       "id": "ESP-I31-A-R2",
+       "unit": "ESP-I31-A",
+       "fr": "Toi, tu dessines un chat.",
+       "stem": "Tú … un gato.",
+       "model": "Tú dibujas un gato.",
+       "answer": "dibujas",
+       "choices": [
+        "cenas",
+        "dibujo",
+        "dibujas"
+       ],
+       "rule": "Yo juego, tú juegas. Les formes changent selon la personne ; écoute d’abord."
+      },
+      {
+       "id": "ESP-I32-A-R1",
+       "unit": "ESP-I32-A",
+       "fr": "J’aime les pommes rouges.",
+       "stem": "Me … las manzanas rojas.",
+       "model": "Me gustan las manzanas rojas.",
+       "answer": "gustan",
+       "choices": [
+        "gustan",
+        "gusta",
+        "tengo"
+       ],
+       "rule": "Me gusta le singulier ou une action ; me gustan les choses au pluriel."
+      },
+      {
+       "id": "ESP-I31-A-R3",
+       "unit": "ESP-I31-A",
+       "fr": "Toi, tu joues le samedi.",
+       "stem": "Tú … el sábado.",
+       "model": "Tú juegas el sábado.",
+       "answer": "juegas",
+       "choices": [
+        "juegas",
+        "lees",
+        "juego"
+       ],
+       "rule": "Yo juego, tú juegas. Les formes changent selon la personne ; écoute d’abord."
+      },
+      {
+       "id": "ESP-I32-A-R2",
+       "unit": "ESP-I32-A",
+       "fr": "J’aime le fromage.",
+       "stem": "Me … el queso.",
+       "model": "Me gusta el queso.",
+       "answer": "gusta",
+       "choices": [
+        "tengo",
+        "gusta",
+        "gustan"
+       ],
+       "rule": "Me gusta le singulier ou une action ; me gustan les choses au pluriel."
+      },
+      {
+       "id": "ESP-I31-A-R5",
+       "unit": "ESP-I31-A",
+       "fr": "Toi, tu manges une pomme.",
+       "stem": "Tú … una manzana.",
+       "model": "Tú comes una manzana.",
+       "answer": "comes",
+       "choices": [
+        "como",
+        "juegas",
+        "comes"
        ],
        "rule": "Yo juego, tú juegas. Les formes changent selon la personne ; écoute d’abord."
       }
@@ -3081,6 +3933,148 @@ window.MRESP062I_DATA={
        ],
        "rule": "Voy : je vais. En accompagne certains transports, a pie signifie à pied."
       }
+     ],
+     [
+      {
+       "id": "ESP-I42-S-R3",
+       "unit": "ESP-I42-S",
+       "fr": "Je voudrais une pomme rouge, s’il te plaît.",
+       "stem": "… una manzana roja, por favor.",
+       "model": "Quiero una manzana roja, por favor.",
+       "answer": "Quiero",
+       "choices": [
+        "Tengo",
+        "Quiero",
+        "Soy"
+       ],
+       "rule": "Quiero indique ce que je voudrais. Por favor permet de demander poliment."
+      },
+      {
+       "id": "ESP-I42-S-R2",
+       "unit": "ESP-I42-S",
+       "fr": "Je voudrais du pain, s’il te plaît.",
+       "stem": "Quiero pan, ….",
+       "model": "Quiero pan, por favor.",
+       "answer": "por favor",
+       "choices": [
+        "adiós",
+        "por favor",
+        "hola"
+       ],
+       "rule": "Quiero indique ce que je voudrais. Por favor permet de demander poliment."
+      },
+      {
+       "id": "ESP-I41-S-R4",
+       "unit": "ESP-I41-S",
+       "fr": "Je vais à la bibliothèque à pied.",
+       "stem": "Voy … a la biblioteca.",
+       "model": "Voy a pie a la biblioteca.",
+       "answer": "a pie",
+       "choices": [
+        "a pie",
+        "en pie",
+        "de pie"
+       ],
+       "rule": "Voy : je vais. En accompagne certains transports, a pie signifie à pied."
+      },
+      {
+       "id": "ESP-I41-S-R5",
+       "unit": "ESP-I41-S",
+       "fr": "Je vais au marché en voiture.",
+       "stem": "Voy … coche al mercado.",
+       "model": "Voy en coche al mercado.",
+       "answer": "en",
+       "choices": [
+        "en",
+        "de",
+        "a"
+       ],
+       "rule": "Voy : je vais. En accompagne certains transports, a pie signifie à pied."
+      },
+      {
+       "id": "ESP-I42-S-R1",
+       "unit": "ESP-I42-S",
+       "fr": "Je voudrais un verre d’eau, s’il te plaît.",
+       "stem": "… un vaso de agua, por favor.",
+       "model": "Quiero un vaso de agua, por favor.",
+       "answer": "Quiero",
+       "choices": [
+        "Quiero",
+        "Tengo",
+        "Soy"
+       ],
+       "rule": "Quiero indique ce que je voudrais. Por favor permet de demander poliment."
+      },
+      {
+       "id": "ESP-I42-S-R4",
+       "unit": "ESP-I42-S",
+       "fr": "Je voudrais deux jus, s’il te plaît.",
+       "stem": "Quiero dos zumos, ….",
+       "model": "Quiero dos zumos, por favor.",
+       "answer": "por favor",
+       "choices": [
+        "adiós",
+        "de nada",
+        "por favor"
+       ],
+       "rule": "Quiero indique ce que je voudrais. Por favor permet de demander poliment."
+      },
+      {
+       "id": "ESP-I41-S-R1",
+       "unit": "ESP-I41-S",
+       "fr": "Je vais à l’école en bus.",
+       "stem": "Voy … autobús al colegio.",
+       "model": "Voy en autobús al colegio.",
+       "answer": "en",
+       "choices": [
+        "de",
+        "en",
+        "a"
+       ],
+       "rule": "Voy : je vais. En accompagne certains transports, a pie signifie à pied."
+      },
+      {
+       "id": "ESP-I41-S-R3",
+       "unit": "ESP-I41-S",
+       "fr": "Je vais au musée en train.",
+       "stem": "Voy … tren al museo.",
+       "model": "Voy en tren al museo.",
+       "answer": "en",
+       "choices": [
+        "a",
+        "de",
+        "en"
+       ],
+       "rule": "Voy : je vais. En accompagne certains transports, a pie signifie à pied."
+      },
+      {
+       "id": "ESP-I42-S-R5",
+       "unit": "ESP-I42-S",
+       "fr": "Je voudrais une soupe chaude, s’il te plaît.",
+       "stem": "… una sopa caliente, por favor.",
+       "model": "Quiero una sopa caliente, por favor.",
+       "answer": "Quiero",
+       "choices": [
+        "Tengo",
+        "Quiero",
+        "Soy"
+       ],
+       "rule": "Quiero indique ce que je voudrais. Por favor permet de demander poliment."
+      },
+      {
+       "id": "ESP-I41-S-R2",
+       "unit": "ESP-I41-S",
+       "fr": "Je vais au parc à pied.",
+       "stem": "Voy … al parque.",
+       "model": "Voy a pie al parque.",
+       "answer": "a pie",
+       "choices": [
+        "a pie",
+        "en pie",
+        "de pie"
+       ],
+       "rule": "Voy : je vais. En accompagne certains transports, a pie signifie à pied."
+      }
      ]
     ],
     "A": [
@@ -3366,6 +4360,148 @@ window.MRESP062I_DATA={
         "hay"
        ],
        "rule": "Hay présente ce qui existe ; está indique où se trouve un lieu déjà identifié."
+      }
+     ],
+     [
+      {
+       "id": "ESP-I41-A-R4",
+       "unit": "ESP-I41-A",
+       "fr": "Le marché se trouve derrière la place.",
+       "stem": "El mercado … detrás de la plaza.",
+       "model": "El mercado está detrás de la plaza.",
+       "answer": "está",
+       "choices": [
+        "están",
+        "hay",
+        "está"
+       ],
+       "rule": "Hay présente ce qui existe ; está indique où se trouve un lieu déjà identifié."
+      },
+      {
+       "id": "ESP-I41-A-R2",
+       "unit": "ESP-I41-A",
+       "fr": "Le cinéma est près de l’école.",
+       "stem": "El cine … cerca del colegio.",
+       "model": "El cine está cerca del colegio.",
+       "answer": "está",
+       "choices": [
+        "están",
+        "hay",
+        "está"
+       ],
+       "rule": "Hay présente ce qui existe ; está indique où se trouve un lieu déjà identifié."
+      },
+      {
+       "id": "ESP-I42-A-R5",
+       "unit": "ESP-I42-A",
+       "fr": "Combien coûte ce jus ?",
+       "stem": "¿Cuánto … este zumo?",
+       "model": "¿Cuánto cuesta este zumo?",
+       "answer": "cuesta",
+       "choices": [
+        "cuesta",
+        "cuestan",
+        "quiero"
+       ],
+       "rule": "¿Cuánto cuesta? pour un article ; ¿Cuánto cuestan? pour plusieurs."
+      },
+      {
+       "id": "ESP-I42-A-R1",
+       "unit": "ESP-I42-A",
+       "fr": "Combien coûte la pomme rouge ?",
+       "stem": "¿Cuánto … la manzana roja?",
+       "model": "¿Cuánto cuesta la manzana roja?",
+       "answer": "cuesta",
+       "choices": [
+        "cuestan",
+        "quiero",
+        "cuesta"
+       ],
+       "rule": "¿Cuánto cuesta? pour un article ; ¿Cuánto cuestan? pour plusieurs."
+      },
+      {
+       "id": "ESP-I41-A-R5",
+       "unit": "ESP-I41-A",
+       "fr": "Il y a deux magasins dans la rue.",
+       "stem": "… dos tiendas en la calle.",
+       "model": "Hay dos tiendas en la calle.",
+       "answer": "Hay",
+       "choices": [
+        "Hay",
+        "Están",
+        "Está"
+       ],
+       "rule": "Hay présente ce qui existe ; está indique où se trouve un lieu déjà identifié."
+      },
+      {
+       "id": "ESP-I41-A-R1",
+       "unit": "ESP-I41-A",
+       "fr": "Il y a un parc dans ma ville.",
+       "stem": "… un parque en mi ciudad.",
+       "model": "Hay un parque en mi ciudad.",
+       "answer": "Hay",
+       "choices": [
+        "Están",
+        "Está",
+        "Hay"
+       ],
+       "rule": "Hay présente ce qui existe ; está indique où se trouve un lieu déjà identifié."
+      },
+      {
+       "id": "ESP-I41-A-R3",
+       "unit": "ESP-I41-A",
+       "fr": "Il y a une bibliothèque ici.",
+       "stem": "… una biblioteca aquí.",
+       "model": "Hay una biblioteca aquí.",
+       "answer": "Hay",
+       "choices": [
+        "Está",
+        "Están",
+        "Hay"
+       ],
+       "rule": "Hay présente ce qui existe ; está indique où se trouve un lieu déjà identifié."
+      },
+      {
+       "id": "ESP-I42-A-R2",
+       "unit": "ESP-I42-A",
+       "fr": "Combien coûtent les deux livres ?",
+       "stem": "¿Cuánto … los dos libros?",
+       "model": "¿Cuánto cuestan los dos libros?",
+       "answer": "cuestan",
+       "choices": [
+        "cuesta",
+        "cuestan",
+        "quiero"
+       ],
+       "rule": "¿Cuánto cuesta? pour un article ; ¿Cuánto cuestan? pour plusieurs."
+      },
+      {
+       "id": "ESP-I42-A-R3",
+       "unit": "ESP-I42-A",
+       "fr": "Combien coûte le crayon bleu ?",
+       "stem": "¿Cuánto … el lápiz azul?",
+       "model": "¿Cuánto cuesta el lápiz azul?",
+       "answer": "cuesta",
+       "choices": [
+        "quiero",
+        "cuestan",
+        "cuesta"
+       ],
+       "rule": "¿Cuánto cuesta? pour un article ; ¿Cuánto cuestan? pour plusieurs."
+      },
+      {
+       "id": "ESP-I42-A-R4",
+       "unit": "ESP-I42-A",
+       "fr": "Combien coûtent les chaussures noires ?",
+       "stem": "¿Cuánto … los zapatos negros?",
+       "model": "¿Cuánto cuestan los zapatos negros?",
+       "answer": "cuestan",
+       "choices": [
+        "quiero",
+        "cuestan",
+        "cuesta"
+       ],
+       "rule": "¿Cuánto cuesta? pour un article ; ¿Cuánto cuestan? pour plusieurs."
       }
      ]
     ]
@@ -3658,6 +4794,148 @@ window.MRESP062I_DATA={
        ],
        "rule": "Vivo en : j’habite à / en. Soy de : je suis originaire de."
       }
+     ],
+     [
+      {
+       "id": "ESP-I52-S-R2",
+       "unit": "ESP-I52-S",
+       "fr": "Ensuite, je me lave les mains.",
+       "stem": "…, me lavo las manos.",
+       "model": "Después, me lavo las manos.",
+       "answer": "Después",
+       "choices": [
+        "Al final",
+        "Primero",
+        "Después"
+       ],
+       "rule": "Primero annonce le début, después la suite, al final la fin."
+      },
+      {
+       "id": "ESP-I51-S-R1",
+       "unit": "ESP-I51-S",
+       "fr": "J’habite en Espagne avec ma famille.",
+       "stem": "… España con mi familia.",
+       "model": "Vivo en España con mi familia.",
+       "answer": "Vivo en",
+       "choices": [
+        "Vivo en",
+        "Tengo",
+        "Soy de"
+       ],
+       "rule": "Vivo en : j’habite à / en. Soy de : je suis originaire de."
+      },
+      {
+       "id": "ESP-I51-S-R3",
+       "unit": "ESP-I51-S",
+       "fr": "J’habite à Madrid maintenant.",
+       "stem": "Ahora … Madrid.",
+       "model": "Ahora vivo en Madrid.",
+       "answer": "vivo en",
+       "choices": [
+        "tengo",
+        "vivo en",
+        "soy de"
+       ],
+       "rule": "Vivo en : j’habite à / en. Soy de : je suis originaire de."
+      },
+      {
+       "id": "ESP-I52-S-R5",
+       "unit": "ESP-I52-S",
+       "fr": "Ensuite, je lis un conte.",
+       "stem": "…, leo un cuento.",
+       "model": "Después, leo un cuento.",
+       "answer": "Después",
+       "choices": [
+        "Al final",
+        "Primero",
+        "Después"
+       ],
+       "rule": "Primero annonce le début, después la suite, al final la fin."
+      },
+      {
+       "id": "ESP-I51-S-R2",
+       "unit": "ESP-I51-S",
+       "fr": "Je suis originaire du Mexique, mais j’habite en France.",
+       "stem": "… México, pero vivo en Francia.",
+       "model": "Soy de México, pero vivo en Francia.",
+       "answer": "Soy de",
+       "choices": [
+        "Soy de",
+        "Vivo en",
+        "Tengo"
+       ],
+       "rule": "Vivo en : j’habite à / en. Soy de : je suis originaire de."
+      },
+      {
+       "id": "ESP-I52-S-R1",
+       "unit": "ESP-I52-S",
+       "fr": "D’abord, je me lève.",
+       "stem": "…, me levanto.",
+       "model": "Primero, me levanto.",
+       "answer": "Primero",
+       "choices": [
+        "Primero",
+        "Después",
+        "Al final"
+       ],
+       "rule": "Primero annonce le début, después la suite, al final la fin."
+      },
+      {
+       "id": "ESP-I52-S-R3",
+       "unit": "ESP-I52-S",
+       "fr": "À la fin, je range mes livres.",
+       "stem": "…, ordeno mis libros.",
+       "model": "Al final, ordeno mis libros.",
+       "answer": "Al final",
+       "choices": [
+        "Primero",
+        "Después",
+        "Al final"
+       ],
+       "rule": "Primero annonce le début, después la suite, al final la fin."
+      },
+      {
+       "id": "ESP-I52-S-R4",
+       "unit": "ESP-I52-S",
+       "fr": "D’abord, je joue avec ma sœur.",
+       "stem": "…, juego con mi hermana.",
+       "model": "Primero, juego con mi hermana.",
+       "answer": "Primero",
+       "choices": [
+        "Después",
+        "Primero",
+        "Al final"
+       ],
+       "rule": "Primero annonce le début, después la suite, al final la fin."
+      },
+      {
+       "id": "ESP-I51-S-R5",
+       "unit": "ESP-I51-S",
+       "fr": "J’habite à Lima avec mon frère.",
+       "stem": "… Lima con mi hermano.",
+       "model": "Vivo en Lima con mi hermano.",
+       "answer": "Vivo en",
+       "choices": [
+        "Soy de",
+        "Vivo en",
+        "Tengo"
+       ],
+       "rule": "Vivo en : j’habite à / en. Soy de : je suis originaire de."
+      },
+      {
+       "id": "ESP-I51-S-R4",
+       "unit": "ESP-I51-S",
+       "fr": "Je suis originaire de Colombie et je vis au Pérou.",
+       "stem": "… Colombia y vivo en Perú.",
+       "model": "Soy de Colombia y vivo en Perú.",
+       "answer": "Soy de",
+       "choices": [
+        "Soy de",
+        "Tengo",
+        "Vivo en"
+       ],
+       "rule": "Vivo en : j’habite à / en. Soy de : je suis originaire de."
+      }
      ]
     ],
     "A": [
@@ -3943,6 +5221,148 @@ window.MRESP062I_DATA={
         "porque"
        ],
        "rule": "Y signifie et ; pero signifie mais ; porque introduit une raison."
+      }
+     ],
+     [
+      {
+       "id": "ESP-I52-A-R2",
+       "unit": "ESP-I52-A",
+       "fr": "J’aime le conte, mais je ne comprends pas un mot.",
+       "stem": "Me gusta el cuento, … no entiendo una palabra.",
+       "model": "Me gusta el cuento, pero no entiendo una palabra.",
+       "answer": "pero",
+       "choices": [
+        "pero",
+        "y",
+        "porque"
+       ],
+       "rule": "Y signifie et ; pero signifie mais ; porque introduit une raison."
+      },
+      {
+       "id": "ESP-I51-A-R2",
+       "unit": "ESP-I51-A",
+       "fr": "Tu veux savoir où vit Ana maintenant.",
+       "stem": "Ana, ¿… ahora?",
+       "model": "Ana, ¿dónde vives ahora?",
+       "answer": "dónde vives",
+       "choices": [
+        "dónde vives",
+        "de dónde eres",
+        "cómo estás"
+       ],
+       "rule": "¿De dónde eres? demande l’origine ; ¿Dónde vives? demande le lieu de vie."
+      },
+      {
+       "id": "ESP-I52-A-R3",
+       "unit": "ESP-I52-A",
+       "fr": "Je suis heureux parce que je trouve la clé.",
+       "stem": "Estoy contento … encuentro la llave.",
+       "model": "Estoy contento porque encuentro la llave.",
+       "answer": "porque",
+       "choices": [
+        "pero",
+        "y",
+        "porque"
+       ],
+       "rule": "Y signifie et ; pero signifie mais ; porque introduit une raison."
+      },
+      {
+       "id": "ESP-I52-A-R1",
+       "unit": "ESP-I52-A",
+       "fr": "Je vois une rivière et une montagne.",
+       "stem": "Veo un río … una montaña.",
+       "model": "Veo un río y una montaña.",
+       "answer": "y",
+       "choices": [
+        "pero",
+        "porque",
+        "y"
+       ],
+       "rule": "Y signifie et ; pero signifie mais ; porque introduit une raison."
+      },
+      {
+       "id": "ESP-I51-A-R1",
+       "unit": "ESP-I51-A",
+       "fr": "Tu veux connaître le pays d’origine de ton ami.",
+       "stem": "¿…, amigo?",
+       "model": "¿De dónde eres, amigo?",
+       "answer": "De dónde eres",
+       "choices": [
+        "Cómo estás",
+        "De dónde eres",
+        "Dónde vives"
+       ],
+       "rule": "¿De dónde eres? demande l’origine ; ¿Dónde vives? demande le lieu de vie."
+      },
+      {
+       "id": "ESP-I52-A-R5",
+       "unit": "ESP-I52-A",
+       "fr": "Je lis le conte, mais mon frère joue.",
+       "stem": "Leo el cuento, … mi hermano juega.",
+       "model": "Leo el cuento, pero mi hermano juega.",
+       "answer": "pero",
+       "choices": [
+        "y",
+        "pero",
+        "porque"
+       ],
+       "rule": "Y signifie et ; pero signifie mais ; porque introduit une raison."
+      },
+      {
+       "id": "ESP-I52-A-R4",
+       "unit": "ESP-I52-A",
+       "fr": "Je vois une fleur et un arbre.",
+       "stem": "Veo una flor … un árbol.",
+       "model": "Veo una flor y un árbol.",
+       "answer": "y",
+       "choices": [
+        "y",
+        "porque",
+        "pero"
+       ],
+       "rule": "Y signifie et ; pero signifie mais ; porque introduit une raison."
+      },
+      {
+       "id": "ESP-I51-A-R3",
+       "unit": "ESP-I51-A",
+       "fr": "Je suis de France : demande l’origine au voyageur.",
+       "stem": "Hola, ¿…?",
+       "model": "Hola, ¿de dónde eres?",
+       "answer": "de dónde eres",
+       "choices": [
+        "cómo estás",
+        "dónde vives",
+        "de dónde eres"
+       ],
+       "rule": "¿De dónde eres? demande l’origine ; ¿Dónde vives? demande le lieu de vie."
+      },
+      {
+       "id": "ESP-I51-A-R5",
+       "unit": "ESP-I51-A",
+       "fr": "Demande où habite le personnage.",
+       "stem": "¿…, Leo?",
+       "model": "¿Dónde vives, Leo?",
+       "answer": "Dónde vives",
+       "choices": [
+        "Cómo estás",
+        "De dónde eres",
+        "Dónde vives"
+       ],
+       "rule": "¿De dónde eres? demande l’origine ; ¿Dónde vives? demande le lieu de vie."
+      },
+      {
+       "id": "ESP-I51-A-R4",
+       "unit": "ESP-I51-A",
+       "fr": "Tu habites à Madrid : quelle question sur le domicile ?",
+       "stem": "¿… entonces?",
+       "model": "¿Dónde vives entonces?",
+       "answer": "Dónde vives",
+       "choices": [
+        "Cómo estás",
+        "De dónde eres",
+        "Dónde vives"
+       ],
+       "rule": "¿De dónde eres? demande l’origine ; ¿Dónde vives? demande le lieu de vie."
       }
      ]
     ]

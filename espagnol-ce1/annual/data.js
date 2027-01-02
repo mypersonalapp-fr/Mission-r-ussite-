@@ -11,5 +11,13 @@ const diagnostic=[
  {audio:'Estoy triste',choices:['Je suis triste','Je suis fatigué','Je suis content'],correct:0},
  {audio:'Dos',choices:['Un','Trois','Deux'],correct:2}
 ];
-window.MRESP062L_DATA={names,labels,weeks,diagnostic};
+// Petits projets de médiation orale : transmettre du sens à quelqu’un, sans note.
+const mediation=[
+ {audio:'Hola, me llamo Ana.',scene:'Un enfant accueille ton ami en espagnol.',task:'Explique à ton ami ce que cette personne vient de dire.',help:'Elle dit bonjour et se présente : elle s’appelle Ana.'},
+ {audio:'Dame el lápiz, por favor.',scene:'Un camarade n’a pas compris une demande.',task:'Explique-lui ce qu’il peut donner. Montre le crayon si tu veux.',help:'On lui demande de donner le crayon, poliment.'},
+ {audio:'Hoy llueve. Me gusta leer.',scene:'Tu écoutes le message d’un correspondant fictif.',task:'Raconte à quelqu’un les deux informations que tu as comprises.',help:'Il pleut aujourd’hui. La personne aime lire.'},
+ {audio:'Gira a la derecha.',scene:'Ton ami cherche son chemin et ne comprend pas l’espagnol.',task:'Explique-lui le chemin, avec un geste si tu veux.',help:'Il doit tourner à droite.'},
+ {audio:'Vivo en México. Me gusta jugar.',scene:'Un enfant fictif présente son pays et une activité.',task:'Présente ce que tu as compris à un proche qui ne parle pas espagnol.',help:'L’enfant habite au Mexique et aime jouer.'}
+];
+window.MRESP062L_DATA={names,labels,weeks,diagnostic,mediation};
 })();
