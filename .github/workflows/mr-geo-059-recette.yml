@@ -61,6 +61,6 @@ jobs:
           git fetch --depth 1 origin 7ad304655687b10b16f8cb28c0543c8aaa625fec
           python geographie-ce1/tests/check-059j-protection.py
       - name: Passeport et culture anglaise existants
-        run: MR_CHROME="$(command -v google-chrome || command -v chromium)" python anglais-ce1/tests/check-058k.py
+        run: python geographie-ce1/tests/check-059j-regression.py --chromium "$(command -v google-chrome || command -v chromium)"
       - name: Interface espagnole approuvée
         run: python espagnol-ce1/tests/check-062o-menu.py --chromium "$(command -v google-chrome || command -v chromium)"
