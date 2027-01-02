@@ -1,0 +1,57 @@
+name: MR-HEURE-056I-V2 recette
+on:
+  push:
+    branches: [mr-heure-056i-v2-test, main]
+    paths:
+      - 'heure-ce1/**'
+      - '.github/workflows/mr-heure-056i-v2-recette.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  nouveau-parcours:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0
+      - name: Données et cadrans
+        run: |
+          node heure-ce1/tests/check-v2ab-data.cjs
+          node heure-ce1/tests/check-v2c-data.cjs
+      - name: Parcours réel, réponses, profils et écrans
+        run: |
+          python heure-ce1/tests/check-v2ab-browser.py
+          python heure-ce1/tests/check-v2c-browser.py
+          python heure-ce1/tests/check-v2d-browser.py
+  ancien-moteur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0
+      - name: Recette 056I historique isolée
+        run: |
+          node tests/mr-math-measures-056i-audit.cjs
+          python tests/test_mr_math_measures_056i.py
+  protection:
+    if: github.ref_name == 'mr-heure-056i-v2-test'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Contrôle des fichiers approuvés
+        run: |
+          git fetch --depth 1 origin 62a6c062ae36bab308c339715c84bb8e03e32e11
+          python heure-ce1/tests/check-v2d-protection.py
