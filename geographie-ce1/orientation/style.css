@@ -1,0 +1,12 @@
+#mrgeo059.geo-orientation header button{flex:0 0 auto;white-space:nowrap}
+#mrgeo059.geo-orientation .geo-f-visual{margin:8px 0;border-radius:14px;overflow:hidden;border:1px solid var(--line,#bdcbe8);background:#edf6f6}
+#mrgeo059.geo-orientation .geo-f-scene{display:block;width:100%;height:auto;max-height:264px}
+#mrgeo059.geo-orientation .geo-f-reading{font-weight:600;line-height:1.42;margin:6px 0}
+#mrgeo059.geo-orientation :is(#geo-f-school,#geo-f-advanced,#geo-f-resume,#geo-f-new,#geo-f-continue,#geo-f-group,#geo-f-workshop,#geo-f-finish){width:100%;margin:5px 0}
+#mrgeo059.geo-orientation #geo-f-error{color:var(--ko,#942b2b)}#mrgeo059.geo-orientation #geo-f-error:empty,#mrgeo059.geo-orientation #geo-f-route-alert:empty{display:none}
+#mrgeo059.geo-orientation a{color:inherit;text-decoration:underline}
+#mrgeo059.geo-orientation .geo-question{margin:8px 0;font-size:19px}
+#mrgeo059.geo-orientation .geo-f-pad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:6px 0}
+#mrgeo059.geo-orientation .geo-f-pad button{min-height:44px}
+#mrgeo059.geo-orientation .geo-f-status{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px;border:1px solid var(--line,#bdcbe8);border-radius:11px;background:var(--card,#fff);font-size:13px;text-align:center}
+#mrgeo059.geo-orientation .geo-f-status span{color:var(--soft,#465a76)}#mrgeo059.geo-orientation #geo-f-route-alert{font-size:14px;color:var(--ko,#942b2b)}
