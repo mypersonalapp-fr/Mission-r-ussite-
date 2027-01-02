@@ -1,0 +1,8 @@
+#mrgeo059.geo-paysages header button{flex:0 0 auto;white-space:nowrap}
+#mrgeo059.geo-paysages .geo-e-visual{margin:10px 0;border-radius:14px;overflow:hidden;border:1px solid var(--line,#bdcbe8);background:#c7e9f5}
+#mrgeo059.geo-paysages .geo-e-scene{display:block;width:100%;height:auto;max-height:210px}
+#mrgeo059.geo-paysages .geo-e-reading{font-weight:600;line-height:1.44;margin:8px 0}
+#mrgeo059.geo-paysages :is(#geo-e-school,#geo-e-advanced,#geo-e-resume,#geo-e-new,#geo-e-continue,#geo-e-group){width:100%;margin:5px 0}
+#mrgeo059.geo-paysages #geo-e-error{color:var(--ko,#942b2b)}#mrgeo059.geo-paysages #geo-e-error:empty{display:none}
+#mrgeo059.geo-paysages a{color:inherit;text-decoration:underline}
+#mrgeo059.geo-paysages .geo-question{margin:9px 0;font-size:19px}
