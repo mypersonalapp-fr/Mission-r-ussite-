@@ -13,7 +13,7 @@ try:
  with sync_playwright() as pw:
   b=pw.chromium.launch(executable_path=args.chromium,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']+(['--single-process'] if args.chromium=='/tmp/chromium' else []));c=b.new_context(viewport={'width':390,'height':844});p=c.new_page();p.add_init_script(init);p.on('pageerror',lambda e:out['pageErrors'].append(str(e)));p.route('https://**',lambda r:r.abort());p.on('response',lambda r:out['failedAssets'].append(r.url) if r.url.startswith(f'http://127.0.0.1:{s.server_port}/') and r.status>=400 else None)
   def load():p.goto(f'http://127.0.0.1:{s.server_port}/',wait_until='domcontentloaded');p.wait_for_function("window.MRNIV&&MRNIV.lv()==='CE1'&&window.MRGEO059A")
-  def enter():p.evaluate("MRNIV.voyageAction('k')");p.locator('[data-cg]').filter(has_text='Géographie').click();p.locator('[data-geo059]').click();p.locator('#mrgeo059').wait_for()
+  def enter():p.evaluate("MRNIV.voyageAction('k')");p.locator('[data-cg]').filter(has_text='Géographie').click();p.locator('[data-geo059]').click();p.locator('[data-geo-module="A"]').click();p.locator('#mrgeo059').wait_for()
   def fit():
    info=p.evaluate("""()=>({w:innerWidth,scroll:document.documentElement.scrollWidth,overflow:[...document.querySelectorAll('#mrgeo059 button')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)})""");assert info['scroll']<=info['w']+1 and not info['overflow'],info;out['frames']+=1
   load();out['legacy']=p.evaluate("({countries:CT.length,regions:[...new Set(CT.map(c=>c.r))],worldFacts:MRWORLD_DATA.codes.length,oldLessons:M.filter(x=>['esp','env'].includes(x.qt)).map(x=>[x.id,x.t||x.n||x.name||''])})");enter();assert p.evaluate("!JSON.parse(localStorage.getItem('mgram'))['mr-geo-ce1-059a-v1']")
