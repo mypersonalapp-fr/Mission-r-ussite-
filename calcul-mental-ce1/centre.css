@@ -10,3 +10,18 @@
 
 body:has(#mr-mental-v2) #mr-fx{display:none!important}
 #mr-mental-v2 header span:only-child{margin-left:auto}
+#mr-mental-v2 .mtv-question h2{font-size:clamp(20px,5.5vw,25px);text-align:center;line-height:1.35;margin:9px 0 15px}
+#mr-mental-v2 .mtv-answer{display:block;text-align:center;margin:10px auto;font-size:15px;max-width:230px}
+#mr-mental-v2 .mtv-answer input{display:block;width:100%;min-height:48px;border:1.5px solid var(--line,#bdcbe8);border-radius:13px;font:800 24px/1.2 var(--body,system-ui);color:var(--ink,#19314d);background:var(--card,#fff);padding:8px;text-align:center;margin:5px 0}
+#mr-mental-v2 [data-mtv-option][aria-pressed=true]{background:#176d77;border-color:#176d77;color:#fff}
+#mr-mental-v2 .mtv-feedback{padding:10px;background:rgba(207,87,102,.12);border-radius:13px;text-align:center}
+#mr-mental-v2 .mtv-feedback.good{background:rgba(41,140,145,.13)}
+#mr-mental-v2 .mtv-timer{text-align:center;font-size:24px;font-weight:850;font-variant-numeric:tabular-nums}
+#mr-mental-v2 #mtv-p-error{font-size:14px;color:var(--ko,#b24b42);text-align:center}
+#mr-mental-v2 #mtv-p-error:empty{display:none}
+#mr-mental-v2 .mtv-result{text-align:center}
+#mr-mental-v2 .mtv-result>b{font-size:32px;color:var(--ink,#19314d)}
+#mr-mental-v2 #mtv-p-help summary{min-height:44px;display:grid;place-items:center;cursor:pointer}
+#mr-mental-v2 .mtv-top button{min-height:46px}
+#mr-mental-v2 .mtv-keypad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;width:min(100%,264px);margin:7px auto 10px}
+#mr-mental-v2 .mtv-keypad button{font-size:20px;min-height:44px;padding:4px}
