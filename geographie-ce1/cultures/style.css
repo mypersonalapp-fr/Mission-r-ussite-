@@ -1,0 +1,10 @@
+#mrgeo059.geo-cultures .geo-c-flags{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}
+#mrgeo059.geo-cultures .geo-c-flags img{max-width:22%;height:34px;width:auto;object-fit:contain;border:1px solid var(--line,#bdcbe8);border-radius:4px}
+#mrgeo059.geo-cultures .geo-c-visual{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:12px 0}
+#mrgeo059.geo-cultures .geo-c-visual>div{border:2px solid var(--line,#bdcbe8);border-radius:13px;background:var(--card,#fff);padding:8px 4px;display:grid;place-items:center;gap:5px;text-align:center}
+#mrgeo059.geo-cultures .geo-c-visual span{font-size:30px;line-height:1.2}
+#mrgeo059.geo-cultures .geo-c-visual small{font-size:13px;line-height:1.25;color:var(--ink,#19314d)}
+#mrgeo059.geo-cultures .geo-c-reading{font-weight:600;line-height:1.48;margin:8px 0}
+#mrgeo059.geo-cultures :is(#geo-c-school,#geo-c-advanced,#geo-c-resume,#geo-c-new,#geo-c-continue,#geo-c-group){width:100%;margin:5px 0}
+#mrgeo059.geo-cultures #geo-c-error{color:var(--ko,#942b2b)}#mrgeo059.geo-cultures #geo-c-error:empty{display:none}
+#mrgeo059.geo-cultures a{color:inherit;text-decoration:underline}

@@ -1,0 +1,7 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('fs');global.window=global;require('../cultures/data.js');require('../cultures/module.js');
+const {visits,groups}=MRGEO059C_DATA,all=groups.flatMap(g=>g.ids),qs=new Set();assert.equal(visits.length,20);assert.equal(groups.length,4);assert.equal(new Set(all).size,20);assert.equal(all.length,20);
+const index=fs.readFileSync(require('path').join(__dirname,'../../index.html'),'utf8'),start=index.indexOf('const CT=')+9,end=index.indexOf('\nconst FLG=',start),ct=JSON.parse(index.slice(start,end).trim().replace(/;$/,''));
+for(const v of visits){assert.ok(all.includes(v.id));assert.equal(v.visual.length,3);assert.equal(v.text.length,2);assert.ok(v.word&&v.definition&&/^https:\/\/ich\.unesco\.org\/en\/(RL\/|lists\?RL=)/.test(v.source));for(const c of v.codes)assert.ok(ct.some(x=>x.c===c),c);}
+for(const g of groups){assert.equal(g.ids.length,5);for(const t of ['S','A']){const list=MRGEO059C.questions(g,t);assert.equal(list.length,10);for(const q of list){assert.ok(q.e&&q.p);assert.equal(new Set(q.o).size,3);assert.ok(q.o.includes(q.a));assert.ok(!qs.has(q.p),q.p);qs.add(q.p)}for(let seed=1;seed<=25;seed++){const counts=[0,0,0];list.forEach((q,i)=>{const opts=MRGEO059C.optionsFor(q,seed,i);assert.deepEqual(new Set(opts),new Set(q.o));counts[opts.indexOf(q.a)]++});assert.deepEqual(counts.sort(),[3,3,4]);}}}
+assert.equal(qs.size,80);console.log(JSON.stringify({visits:20,groups:4,uniqueQuestions:qs.size,seedsPerTrack:25,sourceCount:new Set(visits.map(v=>v.source)).size}));
