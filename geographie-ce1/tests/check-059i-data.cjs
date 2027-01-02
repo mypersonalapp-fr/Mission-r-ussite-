@@ -1,0 +1,23 @@
+'use strict';
+const assert=require('node:assert/strict');global.window=global;require('../pays/data.js');require('../cultures/data.js');require('../monuments/data.js');require('../passeport/evidence.js');
+const E=MRGEO059I_EVIDENCE,B='mr-geo-ce1-059b-v1',C='mr-geo-ce1-059c-v1',G='mr-geo-ce1-059g-v1',P='mr-world-passport-v1';
+assert.deepEqual(E.stats({}),{total:195,discovered:0,school:0,advanced:0});assert.equal(E.country({},'XX'),null);
+const s={[B]:{schema:1,visits:{FR:true,BE:true,CZ:1},groups:{B01:{S:{best:9},A:{best:9}},B03:{S:{best:8},A:{best:10}}},evidence:{FR:{map:true,region:true,capital:true,reverse:true},BE:{map:true,region:false,capital:true,reverse:true},DE:{map:true,region:true,capital:true},CZ:{map:true,region:true,capital:true,reverse:true}},attempt:{id:'B01',answers:[{code:'ES',type:'map',ok:true}]}},[C]:{visits:{C01:true,C08:true,FAKE:true}},[G]:{visits:{G01:true,G02:true,G09:true}},[P]:{schema:1,countries:{FR:{flag:true,english:{S:true},metadata:{kept:1}},BE:{flag:true},CZ:{english:{A:true}}}}};
+const before=JSON.stringify(s);
+assert.deepEqual(E.stats(s),{total:195,discovered:2,school:2,advanced:1});
+assert.ok(E.country(s,'FR').advanced&&E.country(s,'FR').flag&&E.country(s,'FR').english.S);
+assert.equal(E.country(s,'FR').monuments.length,2);assert.equal(E.country(s,'FR').cultures.length,1);
+assert.ok(E.country(s,'BE').discovered&&!E.country(s,'BE').school&&!E.country(s,'BE').advanced);
+assert.ok(E.country(s,'DE').school&&!E.country(s,'DE').advanced&&!E.country(s,'DE').discovered);
+assert.ok(!E.country(s,'CZ').school&&!E.country(s,'CZ').advanced&&!E.country(s,'CZ').discovered&&E.country(s,'CZ').english.A);
+assert.ok(!E.country(s,'ES').map&&!E.country(s,'ES').school);
+assert.equal(E.country(s,'ZM').monuments.length,1);assert.equal(E.country(s,'ZW').monuments.length,1);
+assert.equal(JSON.stringify(s),before);
+s[B].groups.B01.S.best=11;assert.equal(E.stats(s).school,0);s[B].groups.B01.S.best='9';assert.equal(E.stats(s).school,0);
+s[B].groups.B01.S.best=9;s[B].evidence.FR.map='true';assert.ok(!E.country(s,'FR').school);
+assert.deepEqual(E.stats({[P]:{countries:{FR:{flag:true,english:{S:true,A:true},geography:{S:true,A:true}}}}}),{total:195,discovered:0,school:0,advanced:0});
+// Test all canonical ISO exactly once, and shared cultural sites do not multiply any country.
+const all=MRGEO059B_GROUPS.flatMap(g=>g.codes);assert.equal(new Set(all).size,195);
+const full={[B]:{visits:Object.fromEntries(all.map(c=>[c,true])),groups:Object.fromEntries(MRGEO059B_GROUPS.map(g=>[g.id,{S:{best:10},A:{best:10}}])),evidence:Object.fromEntries(all.map(c=>[c,{map:true,region:true,capital:true,reverse:true}]))}};
+assert.deepEqual(E.stats(full),{total:195,discovered:195,school:195,advanced:195});assert.deepEqual(E.stats({}),{total:195,discovered:0,school:0,advanced:0});
+console.log(JSON.stringify({countryIds:195,threshold:9,strictEvidence:true,noMutation:true,noRetroactiveFlags:true,multiCountrySite:true,attemptNotCertified:true,allStamps:195}));

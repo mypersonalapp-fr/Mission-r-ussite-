@@ -1,0 +1,28 @@
+#mrgeo059.geo-passport header button{flex:0 0 auto;white-space:nowrap}
+#mrgeo059.geo-passport .geo-i-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:9px 0}
+#mrgeo059.geo-passport .geo-i-stats>div{border:1px solid var(--line,#bdcbe8);background:var(--card,#fff);border-radius:13px;text-align:center;padding:8px 3px}
+#mrgeo059.geo-passport .geo-i-stats b,#mrgeo059.geo-passport .geo-i-stats small{display:block}
+#mrgeo059.geo-passport .geo-i-stats b{font-size:23px}
+#mrgeo059.geo-passport .geo-i-stats small{font-size:11px;line-height:1.2;color:var(--soft,#465a76)}
+#mrgeo059.geo-passport .geo-i-filters{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:9px 0}
+#mrgeo059.geo-passport .geo-i-filters label{font-size:12px;display:grid;gap:3px}
+#mrgeo059.geo-passport :is(input,select){min-height:44px;width:100%;border:1px solid var(--line,#bdcbe8);border-radius:11px;background:var(--card,#fff);color:inherit;font:inherit;font-size:13px;padding:7px;box-sizing:border-box}
+#mrgeo059.geo-passport .geo-i-count{margin:4px 0}
+#mrgeo059.geo-passport .geo-grid{margin:7px 0}
+#mrgeo059.geo-passport .geo-tile{min-height:91px}
+#mrgeo059.geo-passport .geo-tile b{overflow-wrap:normal;word-break:normal}
+#mrgeo059.geo-passport .geo-i-flag{width:auto;height:32px;max-width:95%;object-fit:contain;display:block;margin:auto;border:1px solid var(--line,#bdcbe8);border-radius:4px}
+#mrgeo059.geo-passport .geo-i-ok{color:inherit;font-weight:850}
+#mrgeo059.geo-passport .geo-i-pager{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center;gap:7px;margin:7px 0;font-size:13px}
+#mrgeo059.geo-passport .geo-i-full{width:100%;margin:5px 0}
+#mrgeo059.geo-passport .geo-i-empty{grid-column:1/-1;text-align:center}
+#mrgeo059.geo-passport .geo-i-detail{display:grid;justify-items:center;gap:4px;margin:8px 0;text-align:center}
+#mrgeo059.geo-passport .geo-i-detail .geo-i-flag{height:48px}
+#mrgeo059.geo-passport .geo-i-detail small{font-size:12px;color:var(--soft,#465a76)}
+#mrgeo059.geo-passport .geo-i-check{margin:8px 0}
+#mrgeo059.geo-passport ul{list-style:none;padding:0;margin:6px 0}
+#mrgeo059.geo-passport li{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;font-size:13px;padding:4px 0;border-bottom:1px solid var(--line,#bdcbe8)}
+#mrgeo059.geo-passport li:last-child{border-bottom:0}
+#mrgeo059.geo-passport li small{margin-left:auto;font-size:10px;color:var(--soft,#465a76)}
+#mrgeo059.geo-passport details h2{font-size:15px;margin-top:8px}
+#mr-world-passport #world-geo{width:100%;margin:3px 0}
