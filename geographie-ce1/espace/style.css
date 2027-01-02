@@ -1,0 +1,10 @@
+#mrgeo059.geo-espace header button{flex:0 0 auto;white-space:nowrap}
+#mrgeo059.geo-espace .geo-h-visual{margin:10px 0;border-radius:14px;overflow:hidden;border:1px solid var(--line,#bdcbe8);background:#121c39}
+#mrgeo059.geo-espace .geo-h-scene{display:block;width:100%;height:auto;max-height:210px}
+#mrgeo059.geo-espace .geo-h-reading{font-weight:600;line-height:1.44;margin:8px 0}
+#mrgeo059.geo-espace :is(#geo-h-school,#geo-h-advanced,#geo-h-resume,#geo-h-new,#geo-h-continue,#geo-h-group){width:100%;margin:5px 0}
+#mrgeo059.geo-espace #geo-h-error{color:var(--ko,#942b2b)}#mrgeo059.geo-espace #geo-h-error:empty{display:none}
+#mrgeo059.geo-espace a{color:inherit;text-decoration:underline}
+#mrgeo059.geo-espace .geo-question{margin:9px 0;font-size:19px}
+
+#mrgeo059.geo-espace :is(#geo-h-demo,#geo-h-turn,#geo-h-reset){width:100%;margin:4px 0}
