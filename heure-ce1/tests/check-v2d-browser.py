@@ -56,6 +56,6 @@ try:
     p.set_viewport_size({'width':390,'height':844})
    check_all();p.locator('[data-hr-course="4"]').click();check_all();p.locator('#hr-back').click();p.locator('#hr-practice').click();p.locator('#hr-a-resume').click();check_all()
   assert not errs,errs;assert not missing,missing
-  print(f'PASS {checks} contrôles d’écran, 4 univers, 2 modes, 3 profils, glissement tactile, 846 niveaux intactes')
+  print(f'PASS {checks} contrôles d’écran, 4 univers, 2 modes, 3 profils, glissement tactile, 846 niveaux intacts')
   br.close()
 finally:server.shutdown()

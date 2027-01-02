@@ -47,3 +47,12 @@ body:has(#mrheure) #mr-fx,body:has(#mrheure) .cf{display:none!important}
 #mrheure .hr-help summary{cursor:pointer;min-height:44px;display:grid;place-items:center;font-weight:800}
 #mrheure #hr-a-error{font-size:14px;color:#b24b42;font-weight:700}
 #mrheure .hr-review{width:100%;margin:4px 0}
+#mrheure .hr-hero-content{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;gap:12px}
+#mrheure .hr-hero-content .hr-clock{width:100%;margin:0 auto}
+#mrheure .hr-hero-content h2{margin:4px 0}
+#mrheure .hr-hero-content p{margin:4px 0;font-size:14px}
+#mrheure .hr-hero{padding:10px 12px}
+#mrheure .hr-hero .hr-primary{margin-top:8px;background:#1f4b90}
+#mrheure .hr-grid{gap:7px;margin:9px 0}
+#mrheure .hr-grid button{min-height:80px;padding:7px 5px;gap:3px;font-size:15px}
+#mrheure .hr-icon{font-size:23px}

@@ -14,3 +14,5 @@
 - Protection de la base main approuvée : réversibilité exacte des deux seuls raccords techniques, vérification des autres fichiers.
 
 Chiffres de tests locaux (pas un test sur l'iPhone physique). CI dédié sur branche test et, après autorisation, sur main.
+
+La dernière révision compacte le centre pour afficher les huit notions dès le premier écran iPhone 428 px ; recette D rejouée avec succès.
